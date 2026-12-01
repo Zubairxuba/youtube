@@ -75,7 +75,10 @@ def due(rows, now):
         try:
             t = datetime.strptime(r["posted_at"], "%Y-%m-%d %H:%M").replace(tzinfo=PKT)
         except ValueError:
-            continue
+            try:  # date only (older rows): assume the latest slot
+                t = datetime.strptime(r["posted_at"], "%Y-%m-%d").replace(hour=21, tzinfo=PKT)
+            except ValueError:
+                continue
         if now - t >= timedelta(hours=48):
             out.append(f"{r['title']} (posted {r['posted_at']}, {int((now - t).total_seconds() // 3600)} h ago)")
     return out
