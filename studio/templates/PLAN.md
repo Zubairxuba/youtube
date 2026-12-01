@@ -1,11 +1,11 @@
-# Build plan: <Title>  (projects/<slug>, WORKFLOW.md §4 Step P)
+# Build plan: <Title>  (projects/<slug>, WORKFLOW.md §4 step 1)
 
-## 1. Step 0 (improvement item)
-- Backlog item(s) from IMPROVEMENTS.md:
-- What changes in the kit, and how it is tested in Play:
+## 1. Block and arm (from `python3 channel/gate.py`)
+- Block / arm / slot:
+- What this arm changes (everything else held):
 
 ## 2. Sets
-- Reused set(s) / new set (module `roblox/src/<X>.lua`):
+- Reused set(s) first (`roblox/KIT.md` K4); a new set only if nothing fits (module `roblox/src/<X>.lua`, small):
 - Room sizes and camera space per scene (two-shots need room; small rooms = singles):
 - Light look per story time (day / overcast / dusk / night) and target brightness:
 
@@ -14,7 +14,7 @@
 |-------|--------|------|
 - Props (which ones carry text, which get an FM_ focus mark):
 
-## 4. Shot list (one row per script line)
+## 4. Shot list (one row per script line; the first 10 s in most detail)
 | Line | Who does what (to whom / which prop) | Shot size + angle | Insert? | One shot (force)? |
 |------|--------------------------------------|-------------------|---------|-------------------|
 - Inserts share (target 25-35%):
@@ -24,21 +24,17 @@
 - KIT2 small rooms / text inserts cropped:
 - JUMP near-identical framings in a row:
 - Overlap with furniture, camera inside furniture:
-- Push-in on every shot; face sizes (§5.5: head <= 40%, reaction close-ups 50-65%), head inside frame:
+- Push-in on every shot; face sizes (§5 item 4: head <= 40%, reaction close-ups 50-65%), head inside frame:
 - Frozen / still characters (ACT, INTERACT):
 - Other open IMPROVEMENTS.md rows that apply:
 
 ## 6. Length and take
 - Lines / words / estimated length (110-160 s):
-- Take length (for the "ready" ask: user steps away ~length + 2 min):
-
-## Opening test (§4.0)
-- Shown to the user on / their verdict / changes:
+- Take length (for the batch "ready" ask: about length + 2 min per take):
 
 ## Review log
 - Round 1 (Opus): verdict, fixes applied:
-- Round 2 (Opus): verdict, fixes applied:
-- Approved: (by Opus in round N / automatically after round 2)
+- Approved after the one round (open fixes go below)
 
 ## Open issues (fixes not applied, carried to the end report)
 -
