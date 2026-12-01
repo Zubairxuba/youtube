@@ -38,6 +38,7 @@ Read this only while building, rehearsing, filming or assembling. The rules are 
 - Body clips: `K.clip(name, "fp_help"|"fp_startle"|"fp_pull"|"fp_hug"|"fp_dive", {from, speed, loop, hold})`; the client acting layer skips that actor. New clips: `generate_animation` in Edit, in-place prompts.
 - Lying or riding: `K.prone(name, pos, lookAt, pose)` / `K.proneAt` (anchored, `Float` set). `K.STRIDE.walk` 6.5 (one step about 2.2 studs); small actors set attribute `Stride`.
 - Reaction close-up: `react = true` on a `close` beat.
+- First-2-seconds push from frame 1 (WORKFLOW §5.0): hand keyframes with `linear = true` and no `SPEC.CALM` on that line (constant speed; DirectorCam `sample`); the 0.0 and 0.5 s stills must visibly differ.
 - Ground props and two-shots on open ground: hand-placed keys. Frame for the **centre 9:16 strip** only.
 - Beat: `{frame, actor|actors, angle, move, move_strength, dist, focus, from, top, pad}`; eye level unless a beat says otherwise (until the v3 push-in is built, a beat has no move unless set). `top` = studs above the head to keep in frame (balloons), `pad` = extra arm room for a reaching or carrying pose.
 - Close actors 5.4+ studs apart for clean singles, about 4 for a two-shot. Close-ups over 25% of shots are downgraded to medium (raise to 35% in the v3 kit work, §4).

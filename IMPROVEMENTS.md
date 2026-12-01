@@ -24,7 +24,7 @@ Goal: **pass the Shorts feed's test batch**: stayed-to-watch 70%+ and views at 4
 | # | Gap | Now | Target | Next step |
 |---|-----|-----|--------|-----------|
 | CAM | Off-centre and cut-off subjects, blocked camera or camera inside walls, static shots, faces too small (user 2026-12-01) | frozen 37%, motion 3.0 (Most Coins); hand keys unchecked | as the references (camera_grammar.md) | Phase 3C |
-| LOOP | 350-960 tool calls in the big sessions, mostly rehearse, inspect and patch | ~120 calls/video (rough median) | half | Phase 3 |
+| LOOP | 350-960 tool calls in the big sessions, mostly rehearse, inspect and patch | Most Coins 246 calls / 142 active min (`channel/session_cost.py`; +132 in a parallel session) | ≤123 calls | Phase 3 |
 | CHAR | Faces show too little: few face-filling reactions, no bold signature looks | react close-ups rare | a new face almost every shot | Block B4 |
 | ANIM | Body motion still short of the references (seated and talk scenes freeze) | motion 1-3 | 4.6+ | rides on CAM moves + caused actions (§4.4) |
 | HOOK | ~44% swipe away in the first seconds | stayed ~56% | 70% | Block B2 |

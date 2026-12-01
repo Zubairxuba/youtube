@@ -14,6 +14,8 @@ from pathlib import Path
 CSV = Path(__file__).with_name("retention.csv")
 PKT = timezone(timedelta(hours=5))
 PER_ARM = 6
+# Set to "" when IMPROVEMENTS phase 3C (camera v4) is DONE.
+HOLD = "HOLD: no B1 build until camera v4 (IMPROVEMENTS phase 3C) is DONE; write scripts only, post the delivered buffer as singles"
 # The test agenda (§G). Change only when a block closes or the user asks.
 BLOCKS = [
     ("B1", "v3 package + 3 posts a day (one arm, vs baseline)", False),
@@ -107,6 +109,8 @@ def report(rows, now):
         print("  -", x)
     block, desc, arm, slot = next_video(rows)
     print(f"Next video: {block} arm {arm}, slot {slot} ({desc})" if block else f"Next video: {desc}")
+    if HOLD:
+        print(HOLD)
 
 
 def load(path=CSV):
@@ -143,6 +147,7 @@ def selftest():
     assert next_video(base)[:2] == ("B1", BLOCKS[0][1]) and next_video(base)[2:] == ("B", 1)
     built = base + b1 + [row("B2", "A", None), row("B2", "B", None), row("B2", "A", None)]
     assert next_video(built)[0] == "B2" and next_video(built)[2:] == ("B", 1)
+    assert next_video(base + [row("single", "", 50)] * 3)[2:] == ("B", 1)  # rejected singles count toward no block
     now = datetime(2026, 12, 5, 12, 0, tzinfo=PKT)
     pend = [row("B1", "B", None, posted="2026-12-03 11:00"), row("B1", "B", None, posted="2026-12-04 18:00")]
     assert len(due(pend, now)) == 1

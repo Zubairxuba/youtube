@@ -7,7 +7,7 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 - **Never upload.** The user uploads. **No burned-in captions** (`CAPTIONS = False`).
 - **A take records the real screen:** film only after the user says "ready" (§7).
 - Original stories only: copy the reference channels' format, never their stories, lines or titles.
-- **Rules change only when a test block closes, or when the user asks.** A rejected video is logged as a single and does not reset the block.
+- **Rules change only when a test block closes, or when the user asks.** A rejected video is logged with `block = single` and does not reset the block.
 - Production is frozen (no new kit features, looks or clip libraries) except the current block's variable and fixes for a visibly broken shot.
 - After every delivered video, commit code and docs in the local git repo (media is ignored; no push, no Claude attribution).
 
@@ -35,7 +35,7 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 ## 2. Trigger: "let's start work" / "next video" / "script"
 1. Run `gate.py` (§G). Check `Finalized_videos/` and the memory status entry; do not repeat a premise.
 2. Check the latest ~10 titles and view counts of @GreenBroRants, @PotAnimations, @butterbloxe, @SensBloxx, @Gelo2MC, @Gneef, @ItsBaseplate (yt-dlp) into `reference/hot_<date>.txt` (channel, title, views, age in days). Never copy a premise.
-3. Read `reference/transcripts/top_shorts_2026-11-27.txt` and the evidence file.
+3. Read the evidence file and 4 transcripts from `reference/transcripts/top_shorts_2026-11-27.txt` (66 KB: read by line range, one `###` entry = 3 lines; pick ones near the premise).
 4. **Write 3 scripts (one day's posts)**, each with its title, a one-line frame 1, cast, sets (reused first), twist and alt title. Save each to `projects/<slug>/script_draft.txt` + `title.txt`; run `python3 studio/templates/script_lint.py <draft>` and fix every FAIL.
 5. **One Opus review for the batch** (one round): it reads the drafts, §3 and the evidence file, and answers APPROVED or fixes per script. Apply the fixes, then show the user all 3 for **one approval**.
 6. After "approved": copy each to `script.txt`. From here on, no more approvals except "ready" before takes (§7).
@@ -57,14 +57,15 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 - **Title = the rule sentence + one emoji**, ≤45 characters, Title Case, no hashtags. The rule text in frame 1 matches it word for word.
 
 ## 4. Build (one fresh chat per video)
+**HOLD (2026-12-01): no B1 video is built until camera v4 (IMPROVEMENTS phase 3C) is DONE.** The B1 variable includes the v3 camera: push-in on every shot, the §5 face sizes in the guard, the close-up cap at 35%. Until then, "next video" produces the script batch only (§2), plus the buffer of already delivered, unposted videos (logged as singles, not B1).
 1. **Plan:** copy `studio/templates/PLAN.md` to `projects/<slug>/PLAN.md` (first-10-s shot list, set and cast reuse, the block's variable). **One Opus review round** (inputs: file paths only; most effort on the first 5 s and sound-off clarity); apply its fixes; open items go under "Open issues". Build exactly what the plan says.
 2. **Apply the block's arm** (`gate.py` says which) and hold everything else.
-3. Start from the latest project's scripts (`projects/most-coins/`); per-video data is written fresh, never copied (`repairs.json`, `force.json`, `voices.json`, events and walks, quotes). Voice, timeline, Studio, cast, sets: `roblox/KIT.md` K1-K5.
+3. Start from the latest project's scripts (`projects/most-coins/`); part writers get `studio/templates/BRIEF.md`; per-video data is written fresh, never copied (`repairs.json`, `force.json`, `voices.json`, events and walks, quotes). Voice, timeline, Studio, cast, sets: `roblox/KIT.md` K1-K5.
 4. **Cast:** classic blocky avatars; the regulars look the same every video (Sam, Mom, Juno, Leo); one hero in a bold outfit; most shots hold 1-3 characters; every person shot has a face matching the words; body actions caused by the words, no idle fidgets, never people just standing.
 5. **Sets and light:** at least 6 places, most shots indoors, reused sets first; detailed props, no flat backdrops; numbers live on world objects (no floating counters or name tags); shadows on; warm, dim, contrasted light indoors, night for the threat; brightness indoor day 80-100, night 55-85; the look is held within a block.
 
 ## 5. Camera
-0. **The first 2 seconds** (checked on rehearsal stills and the finished video; all yes or no take): the camera is already pushing in at frame 1 toward the hero or villain with something moving, the main face at least 30% of frame height; the threat is visible by 1.5 s; the rule text is readable at phone size and lives in the world; mean luma of the first 2 s ≥85; sound on frame 1; ours side by side with `reference/first_frames/` is not smaller, darker or calmer. In the first 10 s cut every 0.8-1.2 s, each cut a new framing.
+0. **The first 2 seconds** (checked on rehearsal stills and the finished video; all yes or no take): the camera is already pushing in at frame 1 toward the hero or villain with something moving, the main face at least 30% of frame height; the threat is visible by 1.5 s; the rule text is readable at phone size and lives in the world; mean luma of the first 2 s ≥85; sound on frame 1; ours side by side with `reference/first_frames/` is not smaller, darker or calmer (until those frames exist, compare with the references' thumbnails: `yt-dlp --write-thumbnail --skip-download`; never skip it silently). In the first 10 s cut every 0.8-1.2 s, each cut a new framing.
 1. **Every shot moves:** a slow constant push-in (5-10% closer by the cut) from the first frame; follow walkers; one quick punch-in on the scare. No handheld sway, orbit or roll.
 2. **Level, one side of the action, varied angles with a reason** (three-quarter, over-the-shoulder, profile, slightly low for a threat, slightly high for a small moment); never more than two cuts in a row from the same angle; no near-identical framings back to back.
 3. **Subject whole and centred where it matters:** the head stays inside 9:16 for the whole push, with the hand or prop the line is about; both people of a two-shot visible.
