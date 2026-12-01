@@ -233,6 +233,13 @@ local function headTop(plan)
 	return y
 end
 local cur = nil   -- {key, plan or pseudo (checked hand keys), c, bt, peak, prev, m}
+local function timedPlan(key, c, ctx)   -- a slow search stalls the cut frame: the log says which and how long
+	local t0 = os.clock()
+	local p = Framer.plan(c, ctx)
+	local ms = (os.clock() - t0) * 1000
+	if ms > 5 then log(string.format("[PLANMS] %s %.1f", key, ms)) end
+	return p
+end
 local vpLogged = false
 local function finish(shot)
 	if not shot then return end
@@ -245,12 +252,11 @@ local function finish(shot)
 	if not shot.m then shot.m = Framer.measure(cam, p) end
 	shot.htop = shot.htop or headTop(p)   -- very short shots: measure on their last frame
 	local m = shot.m
-	local yaw = p.ctx and ((p.ctx.yaw or 0) + (p.ctx.yawExact and 0 or (p.A and p.A.yaw or 0) * (p.ctx.side or 1))) or 0
 	local who = shot.c.focus or shot.c.actor or (shot.c.actors and shot.c.actors[1]) or (shot.c.at and "at") or "-"
 	log((shot.c.react and "[REACT] " or "") .. string.format("[CAMQA] %s %s %s angle=%s move=%s beat=%s fov=%.0f dist=%.1f frac=%.2f face=%.3f nx=%.2f ny=%.2f safe916=%d ok169=%d occ=%s seen=%s vpeak=%.1f capped=%d pushes=%d blocked=%s htop=%.2f yaw=%.0f head=%.3f clear=%d",
 		shot.key, p.size, tostring(who), p.angle, p.move, shot.bt, p.vfov, p.dist or 0, m and m.frac or -1, m and m.face or -1,
 		m and m.nx or -1, m and m.ny or -1, (m and m.safe916) and 1 or 0, (m and m.ok169) and 1 or 0,
-		table.concat(p.occ or {"?", "?", "?"}, "/"), table.concat({(shot.occR or {})[1] or "?", (shot.occR or {})[2] or "?", (shot.occR or {})[3] or "?"}, "/"), shot.peak or 0, p.capped and 1 or 0, shot.pushes or 0, tostring(p.blocked), shot.htop, yaw, m and m.head or -1, clear))
+		table.concat(p.occ or {"?", "?", "?"}, "/"), table.concat({(shot.occR or {})[1] or "?", (shot.occR or {})[2] or "?", (shot.occR or {})[3] or "?"}, "/"), shot.peak or 0, p.capped and 1 or 0, shot.pushes or 0, tostring(p.blocked), shot.htop, p.yaw or 0, m and m.head or -1, clear))
 end
 
 -- camera v4: hand keys that name a subject (actor / actors / focus) get the planned shots' checks before they are shown.
@@ -329,7 +335,7 @@ local function onRender(dt)
 		if not c[1] and (c.frame or c.at or c.focus) then
 			local ctx, bt = choose(b, spec, c)
 			cur.bt, cur.ctx = bt, ctx
-			cur.plan = Framer.plan(ctx.c or c, ctx)
+			cur.plan = timedPlan(key, ctx.c or c, ctx)
 			cur.c = ctx.c or c   -- what is really filmed (budget downgrade, auto react)
 			-- foreground layer (explicit `fg` on a beat only; see note below)
 			local sz = Framer.effectiveSize(ctx.c or c)
@@ -366,7 +372,7 @@ local function onRender(dt)
 			local ctx = cur.ctx
 			if ctx._axKey then Framer.axes[ctx._axKey] = ctx._axPrev; ctx._axKey, ctx._axPrev = nil, nil end
 			ctx.partner = Framer.describe(ctx.c or c).partner
-			cur.plan = Framer.plan(ctx.c or c, ctx) or cur.plan
+			cur.plan = timedPlan(key, ctx.c or c, ctx) or cur.plan
 		end
 		log(string.format(staged and "[REPLAN] %s cut=%.3f t=%.3f" or "[STAGELATE] %s cut=%.3f t=%.3f", key, b.start, t))   -- assemble.py freezes REPLAN frames out
 	end
@@ -379,7 +385,7 @@ local function onRender(dt)
 				local c2 = {frame = c.frame or "medium", actor = c.actor, actors = c.actors, focus = c.focus, react = c.react}
 				local ctx, bt = choose(b, spec, c2)
 				cur.c, cur.bt, cur.ctx = ctx.c or c2, bt, ctx
-				cur.plan = Framer.plan(cur.c, ctx)
+				cur.plan = timedPlan(key, cur.c, ctx)
 				log(string.format("[KEYFAIL] %s %s", key, why))
 			else
 				cur.pseudo = pseudo

@@ -413,19 +413,25 @@ end
 -- the lens inside (or against) a solid block: many interior walls and ceilings are CanQuery=false, which rays and
 -- spatial queries skip, so this is a plain point-in-box test over the set
 -- shortcut: block Parts only (a mesh's bounding box covers doorways and tree crowns); add shapes if one gets through
-local solids, solidsAt = {}, -10
+local solids, solidsAt, solidsLine = {}, -10, nil
 function F.inside(pos, pad)
-	if os.clock() - solidsAt > 0.5 then
-		solidsAt = os.clock(); table.clear(solids)
+	local line = workspace:GetAttribute("Staged")
+	if line ~= solidsLine or os.clock() - solidsAt > 5 then
+		solidsAt, solidsLine = os.clock(), line; table.clear(solids)
 		local set = workspace:FindFirstChild("Set")
 		for _, p in ipairs(set and set:GetDescendants() or {}) do
-			if p:IsA("Part") and p.Shape == Enum.PartType.Block and p.Transparency < 0.6 and p.LocalTransparencyModifier < 0.6 then table.insert(solids, p) end
+			if p:IsA("Part") and p.Shape == Enum.PartType.Block and p.Transparency < 0.6 and p.LocalTransparencyModifier < 0.6 then
+				table.insert(solids, {p, p.Position, p.Size.Magnitude / 2})   -- centre and radius: a cheap first test
+			end
 		end
 	end
 	pad = pad or 0.4
-	for _, p in ipairs(solids) do
-		local l, h = p.CFrame:PointToObjectSpace(pos), p.Size / 2
-		if math.abs(l.X) < h.X + pad and math.abs(l.Y) < h.Y + pad and math.abs(l.Z) < h.Z + pad then return p end
+	for _, e in ipairs(solids) do
+		if (pos - e[2]).Magnitude < e[3] + pad * 2 then
+			local p = e[1]
+			local l, h = p.CFrame:PointToObjectSpace(pos), p.Size / 2
+			if math.abs(l.X) < h.X + pad and math.abs(l.Y) < h.Y + pad and math.abs(l.Z) < h.Z + pad then return p end
+		end
 	end
 	return nil
 end
@@ -519,7 +525,7 @@ function F.plan(c, ctx)
 		local up = occlusion(sub0, pos, rp)
 		local spread = (spk.head - pi.head).Magnitude
 		if not up and facing and spread >= 2.5 and spread <= 9 and not F.inside(pos) then
-			return {c = c, size = size, angle = "ots", A = A, move = move, s = s, vfov = fov, sub0 = sub0, dist = dist,
+			return {c = c, size = size, angle = "ots", A = A, move = move, s = s, vfov = fov, sub0 = sub0, dist = dist, yaw = yaw0,
 				center0 = sub0.center, offset = function(sc) return (pos - sub0.center) * sc end, roll = 0,
 				dur = ctx.dur or 1.2, occ = {"ok", "ok", "ok"}, legs = false, blocked = false, partner = pm.Name,
 				dof = dist, t0 = os.clock(), ctx = ctx, peak = 0}
@@ -551,12 +557,12 @@ function F.plan(c, ctx)
 							local subU = d.Magnitude > 0.3 and shiftSub(sub, d) or sub
 							local pos = camAt(sub, rotY(dirH, dyaw), dist * ds, A, sz, ctx.dy) + d
 							local up, lg, fr = occlusion(subU, pos, rpSub)
-							if F.inside(pos) then up, fr = true, 0 end   -- a camera inside a wall is as bad as a blocked view
+							if not up and F.inside(pos) then up, fr = true, 0 end   -- a camera inside a wall is as bad as a blocked view
 							occ[k] = up and "X" or (lg and "legs" or "ok")
 							anyUpper = anyUpper or up; legsAny = legsAny or lg; freeMin = math.min(freeMin, fr)
 						end
 						if not anyUpper then
-							local plan = {c = c, size = sz, angle = angleName, A = A, move = move, s = sm, vfov = fovZ, sub0 = sub,
+							local plan = {c = c, size = sz, angle = angleName, A = A, move = move, s = sm, vfov = fovZ, sub0 = sub, yaw = yaw0 + off,
 								center0 = sub.center, dirH = dirH, dist = dist, roll = A.roll or 0, dur = ctx.dur or 1.2,
 								occ = occ, legs = legsAny, blocked = false, t0 = os.clock(), ctx = ctx, partner = ctx.partner,
 								shifted = (sz ~= size) or (scale ~= 1) or (off ~= 0)}
@@ -564,7 +570,7 @@ function F.plan(c, ctx)
 							return plan
 						end
 						if not fallback or freeMin > fallback.free then
-							fallback = {sz = sz, sub = sub, dirH = dirH, dist = math.min(dist, math.max(freeMin - 0.6, F.MIN_DIST)), occ = occ, free = freeMin, fov = fovZ, s = sm}
+							fallback = {sz = sz, sub = sub, dirH = dirH, yaw = yaw0 + off, dist = math.min(dist, math.max(freeMin - 0.6, F.MIN_DIST)), occ = occ, free = freeMin, fov = fovZ, s = sm}
 						end
 					end
 				end
@@ -578,7 +584,7 @@ function F.plan(c, ctx)
 	end
 	local fb = fallback
 	if fb.dist < 0.75 * distanceFor(fb.sub, fb.dirH, fb.fov) then fb.dist = distanceFor(fb.sub, fb.dirH, fb.fov) end   -- keep the framing; a foreground object beats a face-filling lens
-	local plan = {c = c, size = fb.sz, angle = angleName, A = A, move = move, s = fb.s, vfov = fb.fov, sub0 = fb.sub,
+	local plan = {c = c, size = fb.sz, angle = angleName, A = A, move = move, s = fb.s, vfov = fb.fov, sub0 = fb.sub, yaw = fb.yaw,
 		center0 = fb.sub.center, dirH = fb.dirH, dist = fb.dist, roll = A.roll or 0, dur = ctx.dur or 1.2, occ = fb.occ,
 		legs = true, blocked = true, t0 = os.clock(), ctx = ctx, partner = ctx.partner, shifted = true}
 	F.capSpeed(plan)

@@ -82,8 +82,8 @@ if rows and "angle" in rows[0]:
     # SHOT-MIX LINT (2026-11-23): GreenBroRants ~25-33% inserts, angles varied. Warn before the real take, not after.
     n = max(len(rows), 1)
     ins = sz.get("insert", 0) / n; lhd = sum(ang.get(k, 0) for k in ("low", "high", "dutch")) / n
-    print(f"shot mix: inserts {ins*100:.0f}% (target 25-35%), low/high/dutch {lhd*100:.0f}% (level camera wanted)")
-    if ins > 0.35: print("  WARN: too many inserts: turn some into close/medium reaction shots")
+    print(f"shot mix: inserts {ins*100:.0f}% (max 10; references 0-12%), low/high/dutch {lhd*100:.0f}% (level camera wanted)")
+    if ins > 0.10: print("  WARN: too many inserts: turn some into close/medium reaction shots")
     print(f"9:16 safe: {sum(r.get('safe916') == '1' for r in rows)}/{len(rows)}   16:9 ok: {sum(r.get('ok169') == '1' for r in rows)}/{len(rows)}   "
           f"occlusion-free: {sum('X' not in r.get('occ', '') + r.get('seen', '') for r in rows)}/{len(rows)}   peak speed max {max(num(r, 'vpeak', 0) for r in rows):.1f}")
 
