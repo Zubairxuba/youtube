@@ -41,8 +41,9 @@ for r in rows:
     v2 = "safe916" in r
     if v2:
         if r.get("safe916") == "0" and not r.get("react"): why.append("outside 9:16 safe region")   # CHAR react close-ups are tight on purpose
-        fmax = {"extreme": 0.6, "close": 0.4}.get(size, 0.16)   # close/extreme are tight on purpose (GreenBroRants, user 2026-11-23)
-        if size != "insert" and num(r, "face") > fmax: why.append(f"face {num(r, 'face'):.2f} > {fmax}")
+        if "head" not in r:   # logs before camera v4; v4 logs have their head sizes checked by cam_gate.py
+            fmax = {"extreme": 0.6, "close": 0.4}.get(size, 0.16)
+            if size != "insert" and num(r, "face") > fmax: why.append(f"face {num(r, 'face'):.2f} > {fmax}")
         ht = num(r, "htop", num(r, "ny") - num(r, "face") / 2)
         if size not in ("insert", "extreme") and num(r, "face") >= 0 and ht < 0.01: why.append(f"head cut off (top y {ht:.2f})")
         if num(r, "vpeak", 0) > CAP: why.append(f"speed {num(r, 'vpeak'):.1f} > {CAP}")

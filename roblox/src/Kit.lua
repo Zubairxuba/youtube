@@ -412,7 +412,7 @@ function K.walk(name, to, speed)
 	local gait = speed > 10 and "run" or "walk"
 	K.anim(name, gait)
 	tracks[m][gait]:AdjustSpeed(math.max(speed / (K.STRIDE[gait] * (m:GetAttribute("Stride") or 1)), 0.35))  -- leg speed follows ground speed
-	m:SetAttribute("Walking", true)
+	m:SetAttribute("WalkTo", to); m:SetAttribute("Walking", true)
 	hum:MoveTo(to)
 	walkEnd[m] = hum.MoveToFinished:Connect(function() K.stopWalk(m) end)
 end

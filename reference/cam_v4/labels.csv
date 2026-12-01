@@ -1,0 +1,225 @@
+vid,shot,size,head,angle,move,pos,bg,problem,kind
+coins,1,full,10,eye,push-in,centre,other,crowd running toward cam; slight push,
+coins,4,insert,,high,static,cut-off,plain,camera against door; coin bag cropped,
+coins,8,medium,20,over-shoulder,static,off-centre,plain,back of yellow guy fills left half,
+coins,11,insert,,low,static,centre,street,,
+coins,14,wide,5,eye,static,centre,street,tiny subjects; empty street,
+coins,17,insert,,eye,static,centre,other,sign fills frame,
+coins,21,wide,5,eye,static,centre,other,tiny subjects,
+coins,24,wide,5,high,static,centre,other,tiny subjects; tag clutter,
+coins,27,medium,25,eye,track,off-centre,street,,
+coins,30,close,40,eye,static,centre,plain,,
+coins,34,medium,25,eye,static,off-centre,street,,
+coins,37,full,10,eye,track,off-centre,street,small subject,
+coins,40,wide,,eye,static,centre,street,blank frame - no subject,
+coins,43,medium,25,eye,static,centre,street,foreground box blocks lower left,
+coins,47,medium,25,eye,static,centre,other,,
+coins,50,medium,20,eye,static,centre,street,back to camera - no face,
+coins,53,full,10,eye,static,centre,street,subjects vanish by end frame,
+coins,56,full,10,eye,static,centre,street,,
+coins,60,medium,20,eye,static,centre,other,heads pushed to top under signs,
+coins,63,full,15,high,static,centre,street,,
+coins,66,wide,5,high,static,centre,other,tiny subjects; tag clutter,
+coins,69,medium,25,low,static,centre,street,,
+coins,73,full,15,over-shoulder,static,off-centre,other,back of head blocks a third of frame,
+coins,76,medium,25,eye,static,centre,street,,
+coins,79,full,10,over-shoulder,static,off-centre,other,back of character fills frame - no face,
+coins,82,close,30,eye,static,centre,other,face pushed to bottom; sign fills top 60%,
+coins,86,medium,25,eye,static,centre,street,,
+coins,89,full,10,eye,static,centre,other,small subjects,
+coins,92,medium,20,high,static,cut-off,street,,
+coins,95,wide,5,high,static,centre,other,tiny subjects; tag clutter,
+coins,99,full,10,eye,static,off-centre,street,,
+coins,102,medium,20,eye,static,centre,other,faces at bottom under sign,
+gbr,1,wide,5,high,push-in,centre,street,,opening
+gbr,5,medium,25,eye,track,off-centre,street,,walk
+gbr,8,medium,25,eye,static,cut-off,room,,talk
+gbr,12,close,30,eye,unclear,centre,room,,reaction
+gbr,16,insert,,eye,pan-tilt,centre,room,,insert
+gbr,19,full,15,eye,track,centre,room,,talk
+gbr,23,face-filling,55,eye,push-in,centre,plain,,reaction
+gbr,27,face-filling,60,eye,push-in,centre,plain,,scare
+gbr,30,close,30,low,track,centre,room,,talk
+gbr,34,insert,,eye,static,cut-off,room,,insert
+gbr,38,medium,20,eye,pan-tilt,off-centre,other,,talk
+gbr,41,close,45,profile,static,off-centre,room,,talk
+gbr,45,medium,20,eye,track,cut-off,room,,walk
+gbr,49,medium,20,over-shoulder,static,cut-off,room,,talk
+gbr,52,full,15,eye,static,centre,other,,talk
+gbr,56,full,10,high,pan-tilt,centre,other,,reveal
+gbr,60,full,15,top-down,static,centre,plain,,reveal
+gbr,64,medium,20,eye,unclear,centre,room,fast move from full to close,walk
+gbr,67,insert,,eye,static,centre,room,,scare
+gbr,71,full,10,high,static,centre,room,,reveal
+gbr,75,medium,25,eye,unclear,centre,other,fast push from wide to close,talk
+gbr,78,full,10,over-shoulder,static,cut-off,room,,talk
+gbr,82,full,10,eye,unclear,centre,room,,unclear
+gbr,86,close,30,eye,static,centre,room,,scare
+gbr,89,full,15,high,unclear,centre,room,,unclear
+gbr,93,close,30,eye,pan-tilt,centre,plain,tilt up body to face,reveal
+gbr,97,full,10,eye,push-in,centre,room,,walk
+gbr,100,insert,,eye,pan-tilt,centre,plain,,insert
+gbr,104,wide,,low,pan-tilt,centre,street,,reveal
+gbr,108,close,35,eye,pan-tilt,off-centre,room,,reaction
+gbr,111,full,10,high,static,centre,other,,reveal
+gbr,115,close,30,eye,track,cut-off,other,,talk
+santa,1,insert,,eye,push-in,centre,other,,
+santa,3,full,15,eye,static,off-centre,room,,
+santa,4,insert,,eye,static,centre,room,person behind cut by top edge,
+santa,6,full,15,eye,track,cut-off,room,camera passes through desk - middle frame blank brown,
+santa,7,full,15,high,static,centre,other,,
+santa,9,insert,,eye,static,centre,room,,
+santa,10,medium,20,eye,static,cut-off,other,head cut by top edge,
+santa,12,full,15,over-shoulder,static,cut-off,other,back of head blocks left half; subject cut at right edge,
+santa,14,medium,20,eye,unclear,off-centre,room,three unrelated frames - fast drift,
+santa,15,insert,,eye,static,centre,plain,,
+santa,17,insert,,eye,static,centre,plain,,
+santa,18,full,15,profile,static,off-centre,room,face hidden under hat brim,
+santa,20,wide,5,eye,static,centre,room,back of seated head blocks frame; tiny subject,
+santa,22,insert,,eye,static,centre,plain,,
+santa,23,full,15,eye,static,centre,plain,,
+santa,25,medium,25,high,static,off-centre,plain,,
+santa,26,full,15,eye,static,off-centre,room,,
+santa,28,full,15,profile,static,off-centre,room,face turned away in profile; pillar splits frame,
+santa,29,wide,5,high,static,centre,room,tiny subjects,
+santa,31,medium,25,eye,static,cut-off,other,head cut by top edge; globe blocks body,
+santa,33,full,15,over-shoulder,static,off-centre,room,back of head enters and fills right half,
+santa,34,full,10,profile,static,off-centre,plain,small subject in empty wall,
+santa,36,insert,,eye,static,centre,plain,,
+santa,37,insert,,eye,pan-tilt,centre,room,,
+santa,39,full,15,eye,static,off-centre,room,,
+santa,41,medium,20,eye,static,centre,plain,,
+santa,42,full,15,over-shoulder,static,cut-off,plain,camera behind head against wooden shelf - no face,
+santa,44,full,15,eye,static,centre,room,,
+santa,45,close,45,eye,static,centre,room,,
+santa,47,insert,,eye,track,centre,plain,,
+santa,48,insert,,eye,track,centre,plain,,
+santa,50,full,15,eye,static,centre,other,4.8 s static full shot,
+gneef,1,full,10,high,track,centre,street,,opening
+gneef,5,full,15,eye,track,off-centre,street,,walk
+gneef,9,close,30,eye,static,centre,room,,talk
+gneef,13,full,10,eye,static,centre,other,,reveal
+gneef,18,full,10,top-down,static,centre,room,,reveal
+gneef,22,close,35,eye,static,centre,room,,talk
+gneef,26,full,15,over-shoulder,static,off-centre,room,,talk
+gneef,30,close,35,eye,static,centre,room,,talk
+gneef,34,full,15,high,static,centre,other,,talk
+gneef,38,close,30,eye,static,centre,room,,talk
+gneef,42,medium,20,eye,push-in,centre,other,,talk
+gneef,46,full,10,over-shoulder,static,off-centre,other,,talk
+gneef,51,medium,25,eye,static,centre,room,,talk
+gneef,55,medium,25,eye,push-in,off-centre,room,,walk
+gneef,59,medium,25,high,static,centre,room,,talk
+gneef,63,full,10,eye,static,centre,room,,talk
+gneef,67,medium,20,eye,pan-tilt,off-centre,room,,reveal
+gneef,71,medium,20,over-shoulder,static,cut-off,other,,talk
+gneef,75,full,10,eye,static,centre,room,,talk
+gneef,79,face-filling,55,eye,push-in,centre,room,,reaction
+gneef,84,insert,,eye,static,cut-off,room,,insert
+gneef,88,medium,20,over-shoulder,static,off-centre,room,,talk
+gneef,92,close,30,low,static,centre,room,,talk
+gneef,96,full,10,high,static,centre,other,,talk
+gneef,100,close,35,eye,static,off-centre,room,,reaction
+gneef,104,medium,20,eye,track,centre,street,,walk
+gneef,108,full,10,eye,pan-tilt,off-centre,other,,scare
+gneef,112,medium,20,top-down,unclear,centre,street,fast push top-down to upside-down face,scare
+gneef,117,medium,20,eye,static,centre,plain,,reveal
+gneef,121,full,10,eye,static,centre,street,,talk
+gneef,125,medium,20,eye,track,off-centre,street,,walk
+gneef,129,close,45,eye,push-in,centre,plain,,reaction
+walk,1,wide,5,eye,static,centre,street,tiny subjects far away,
+walk,3,medium,20,low,track,centre,street,,
+walk,4,wide,5,eye,track,centre,other,tiny subjects,
+walk,6,full,15,eye,unclear,off-centre,street,end frame empty grass - subject lost,
+walk,8,wide,5,eye,track,centre,other,tiny subjects,
+walk,9,full,15,high,track,off-centre,street,,
+walk,11,full,15,eye,track,cut-off,street,foreground body blocks right third,
+walk,13,wide,5,eye,track,centre,other,tiny subjects,
+walk,14,full,15,eye,track,cut-off,street,foreground body blocks right third,
+walk,16,full,15,eye,track,centre,street,,
+walk,18,full,15,high,track,centre,street,,
+walk,19,full,15,eye,track,centre,other,,
+walk,21,full,15,eye,track,centre,street,another body clips into end frame,
+walk,23,medium,25,eye,track,centre,other,,
+walk,24,medium,20,eye,track,centre,other,,
+walk,26,full,15,eye,unclear,centre,street,subject lost - 2 of 3 frames empty houses/grass,
+walk,28,full,15,eye,track,off-centre,street,,
+walk,30,wide,5,eye,track,centre,street,tiny subjects,
+walk,31,full,15,eye,track,centre,other,,
+walk,33,full,15,eye,static,centre,other,,
+walk,35,wide,5,high,static,centre,other,tiny subjects; 3.4 s,
+walk,36,full,10,high,static,cut-off,street,frame two-thirds black sky; subject at bottom edge,
+walk,38,insert,,low,static,centre,street,,
+walk,40,full,15,eye,static,centre,other,,
+walk,41,face-filling,55,eye,static,centre,plain,,
+walk,43,full,10,high,static,cut-off,street,subject cut by bottom edge,
+walk,45,medium,20,eye,track,centre,other,,
+walk,46,full,15,eye,static,centre,other,,
+walk,48,wide,5,high,static,centre,other,tiny subjects,
+walk,50,full,15,eye,static,centre,other,,
+walk,51,wide,5,eye,track,centre,street,tiny subjects,
+walk,53,full,10,eye,static,cut-off,street,subject cut by bottom edge; empty grass,
+butter,1,full,10,eye,static,centre,other,,opening
+butter,4,medium,25,eye,static,centre,room,,talk
+butter,7,medium,25,eye,static,centre,plain,,talk
+butter,10,full,15,eye,track,off-centre,street,,walk
+butter,13,close,30,eye,static,centre,plain,,talk
+butter,16,medium,25,eye,static,off-centre,street,,talk
+butter,18,medium,20,eye,static,off-centre,plain,,talk
+butter,21,full,15,eye,static,cut-off,room,,talk
+butter,24,full,10,eye,static,centre,other,,talk
+butter,27,wide,,eye,static,centre,room,,reveal
+butter,30,full,15,eye,static,centre,room,,talk
+butter,33,face-filling,50,high,static,centre,plain,,reaction
+butter,36,full,10,eye,static,centre,other,,talk
+butter,39,full,15,eye,track,off-centre,room,,walk
+butter,42,medium,25,eye,static,centre,room,,scare
+butter,45,full,15,eye,static,centre,plain,,talk
+butter,47,medium,20,low,static,off-centre,plain,,talk
+butter,50,full,10,over-shoulder,static,centre,room,,talk
+butter,53,full,10,over-shoulder,static,centre,room,,talk
+butter,56,medium,25,eye,static,cut-off,other,,talk
+butter,59,medium,25,low,static,off-centre,plain,,talk
+butter,62,full,15,eye,static,centre,street,,talk
+butter,65,full,15,eye,static,centre,other,,talk
+butter,68,medium,25,low,static,centre,plain,,talk
+butter,71,close,30,eye,static,centre,room,,talk
+butter,74,medium,20,eye,static,centre,plain,,talk
+butter,76,full,10,eye,static,centre,street,,walk
+butter,79,full,15,eye,static,off-centre,other,,talk
+butter,82,full,15,eye,static,centre,other,,walk
+butter,85,full,15,eye,track,centre,street,,walk
+butter,88,medium,20,low,static,off-centre,street,,talk
+butter,91,full,10,eye,static,centre,street,,walk
+sens,1,full,10,high,unclear,centre,street,,
+sens,2,wide,5,high,unclear,centre,street,,
+sens,3,wide,5,high,track,centre,street,,
+sens,4,medium,25,top-down,unclear,centre,street,,
+sens,5,wide,,eye,unclear,centre,street,,
+sens,6,wide,5,high,unclear,centre,street,,
+sens,7,wide,,eye,track,centre,street,,
+sens,8,medium,25,high,pull-out,centre,room,,
+sens,9,close,45,eye,unclear,cut-off,room,,
+sens,10,full,15,eye,unclear,centre,street,,
+sens,11,medium,25,eye,orbit,off-centre,other,,
+sens,12,full,15,high,track,centre,street,,
+sens,13,full,10,low,track,centre,street,,
+sens,14,wide,,low,push-in,centre,street,,
+sens,15,full,15,eye,unclear,centre,street,,
+sens,16,medium,25,eye,unclear,off-centre,street,,
+sens,17,full,10,eye,unclear,centre,street,,
+sens,18,full,15,eye,pan-tilt,centre,street,,
+sens,19,medium,25,low,unclear,off-centre,street,,
+sens,20,full,10,low,track,centre,street,,
+sens,21,full,10,high,unclear,centre,other,,
+sens,22,full,10,eye,unclear,centre,other,,
+sens,23,full,10,eye,track,off-centre,street,,
+sens,24,wide,5,high,track,centre,street,,
+sens,25,wide,,low,unclear,centre,street,,
+sens,26,full,10,low,orbit,centre,street,,
+sens,27,full,10,top-down,unclear,centre,street,,
+sens,28,full,15,top-down,unclear,centre,street,,
+sens,29,full,15,over-shoulder,unclear,centre,other,,
+sens,30,wide,,high,unclear,centre,street,,
+sens,31,full,10,eye,pull-out,centre,street,,
+sens,32,full,10,eye,unclear,centre,room,,

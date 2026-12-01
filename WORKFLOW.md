@@ -75,7 +75,7 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 - Kit facts for all of this: `roblox/KIT.md` K5.
 
 ## 6. Rehearse and review (before asking "ready")
-- One full pass in Play, then `qa_log.py` on `qa/camlog.txt` (every beat has a CAMQA/CAMKEY line); stills of every beat with `stills.py`; check §5 on them.
+- One full pass in Play, then `studio/templates/cam_gate.py` and `qa_log.py` on `qa/camlog.txt` (every beat has a CAMQA/CAMKEY line); stills of every beat with `stills.py`; check §5 on them, the gate's failing beats first.
 - Transcribe the narration (`qa_voice.py` + one full transcript) and fix unclear lines now; re-still every camera changed after the last stills.
 - One Opus frame review: §5.0 item by item, then sound-off story clarity, twist, ending and flagged beats. One fix round (§1). Details: `roblox/KIT.md` K6.
 

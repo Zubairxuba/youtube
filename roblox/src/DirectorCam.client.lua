@@ -78,7 +78,7 @@ local function sample(keys, u)
 		local a, b = keys[i], keys[i + 1]
 		if u <= b[1] then
 			local f = (u - a[1]) / math.max(b[1] - a[1], 1e-3)
-			local x = keys.linear and f or Framer.sine(f)   -- keys.linear: constant speed, already moving on frame 1 (WORKFLOW §5.0.1)
+			local x = keys.ease and Framer.sine(f) or f   -- constant speed, already moving on frame 1 (WORKFLOW §5.1); keys.ease = settle on purpose
 			return point(a[2]):Lerp(point(b[2]), x), point(a[3]):Lerp(point(b[3]), x), (a[4] or 50) + ((b[4] or 50) - (a[4] or 50)) * x
 		end
 	end
@@ -103,7 +103,7 @@ local function beatType(b, spec, c)
 	return "plan"
 end
 
-local BUDGET = {n = 0, tight = 0, persons = 0}   -- tight-shot budget (2026-11-23): close <= ~25% of all shots
+local BUDGET = {n = 0, tight = 0, persons = 0}   -- tight-shot budget: close-ups <= ~35% of all shots (camera v4)
 
 local function choose(b, spec, c)
 	local bt = beatType(b, spec, c)
@@ -112,14 +112,14 @@ local function choose(b, spec, c)
 		local sz0 = Framer.effectiveSize(c)
 		BUDGET.n = BUDGET.n + 1
 		if (sz0 == "close" or sz0 == "extreme") and not c.actors then
-			if not (bt == "scare" or bt == "twist" or bt == "hook" or bt == "ending") and BUDGET.tight + 1 > 0.25 * BUDGET.n then c = table.clone(c); c.frame = "medium"
+			if not (bt == "scare" or bt == "twist" or bt == "hook" or bt == "ending") and BUDGET.tight + 1 > 0.35 * BUDGET.n then c = table.clone(c); c.frame = "medium"
 			else BUDGET.tight = BUDGET.tight + 1 end
 		end
 	end
 	local d = Framer.describe(c)
 	local ctx = {line = b.line, dur = b.stop - b.start, partner = d.partner}
 	if c ~= c0 then ctx.c = c end
-	-- CAM (user 2026-11-27: steady, level, consistent): eye level, one side, no move. Only what a beat asks for explicitly changes that.
+	-- CAM v4 (WORKFLOW §5): level, one side, and every shot moves (a push-in; one punch on the scare). move = "static" in a beat = hold still.
 	local angle = type(c.angle) == "string" and c.angle or nil
 	if type(c.angle) == "number" then ctx.yaw = c.angle; ctx.yawExact = true end   -- explicit yaw: kept exactly (presets only set height/roll)
 	if not angle then
@@ -131,8 +131,14 @@ local function choose(b, spec, c)
 	ctx.side = (ctx.yaw and ctx.yaw < 0) and -1 or 1
 	local move, s = c.move, c.move_strength
 	if not move and type(c.push) == "number" and c.push > 0 then move, s = "push_in", c.push end
-	move = move or "static"
+	if move == "static" then move = "hold" end
+	if not move then move = (bt == "scare" and scareIn(b.start + 0.15, b.stop)) and "snap_zoom" or "push_in" end
+	if (bt == "scare" or bt == "twist") and not c.actors and not c.react then   -- §5.4: scare and twist close-ups fill the frame
+		local sz = Framer.effectiveSize(c)
+		if sz == "close" or sz == "extreme" then c = table.clone(c); c.react = true; ctx.c = c end
+	end
 	if move == "snap_zoom" then ctx.snapAt = scareIn(b.start + 0.15, b.stop) or (b.start + (b.stop - b.start) * 0.5) end
+	if move == "push_in" and not s then s = math.clamp(0.07 * ctx.dur, 0.05, 0.10) end   -- about 7% closer a second, 5-10% a shot (camera_grammar.md §0)
 	ctx.move, ctx.s = move, s
 	ctx.handheld = c.handheld or (c.shake and true) or false
 	return ctx, bt
@@ -176,19 +182,7 @@ end
 ------------------------------------------------------------------------------------------------ the render step
 -- FACE ROOM (user 2026-11-27: "camera is too close to face"): in EVERY shot, auto or hand-placed, a head WITH its hat or hair in the 9:16
 -- strip never fills more than this share of the frame height. Too close = pull the camera back; widen the lens only where a wall stops it.
-local MAX_HEAD = 0.28
-local function headSpan(m, h)   -- studs from the chin to the top of the highest head accessory (capped, so a huge one can't push the camera away)
-	local top = h.Position.Y + h.Size.Y * 0.75
-	for _, a in ipairs(m:GetChildren()) do
-		local p = a:IsA("Accessory") and a:FindFirstChild("Handle") or (a:IsA("BasePart") and (a.Name == "Hair" or a.Name == "Bun") and a)   -- built hair (Mrs. Frost)
-		if p and p.Position.Y > h.Position.Y - 0.2 then
-			local c = p.CFrame
-			local half = (math.abs(c.RightVector.Y) * p.Size.X + math.abs(c.UpVector.Y) * p.Size.Y + math.abs(c.LookVector.Y) * p.Size.Z) / 2
-			top = math.max(top, p.Position.Y + half)
-		end
-	end
-	return math.min(top - (h.Position.Y - h.Size.Y / 2), h.Size.Y * 2.4)
-end
+local MAX_HEAD = 0.40   -- WORKFLOW §5.4
 -- rem = how far a push-in still has to travel: the guard limits the END of the push, so the push stays visible (2026-11-27: it froze close-ups)
 local function faceRoom(cf, fov, rem)
 	local tanHalf, back, heads = math.tan(math.rad(fov / 2)), 0, {}
@@ -198,7 +192,7 @@ local function faceRoom(cf, fov, rem)
 			local rel = cf:PointToObjectSpace(h.Position)
 			local d = -rel.Z
 			if d > 0.5 and math.abs(rel.X) < d * tanHalf * 0.5625 and math.abs(rel.Y) < d * tanHalf then
-				local need = headSpan(m, h) / (2 * MAX_HEAD)   -- half the frame height, in studs, at the head
+				local need = Framer.headSpan(m, h) / (2 * MAX_HEAD)   -- half the frame height, in studs, at the head
 				heads[#heads + 1] = {d = d, need = need}
 				back = math.max(back, need / tanHalf - (d - (rem or 0)))
 			end
@@ -212,15 +206,16 @@ local function faceRoom(cf, fov, rem)
 	return cf + -cf.LookVector * back, math.min(fov, 75)
 end
 -- CHAR (user 2026-11-29): reaction close-up (`react = true` on a beat, scare and twist only): same angle as planned, the head with its hat
--- fills REACT_HEAD of the frame height.
-local REACT_HEAD = 0.46
-local function reactFrame(cf, fov, name)
+-- fills REACT_HEAD of the frame height, pushing from the first value to the second (§5.4: 50-65%).
+local REACT_HEAD = {0.52, 0.60}
+local function reactFrame(cf, fov, name, u)
 	local m = name and Framer.actorModel(name)
 	local h = m and m:FindFirstChild("ClassicHead")
 	if not h then return cf, fov end
-	local span = headSpan(m, h)
+	local span = Framer.headSpan(m, h)
 	local mid = h.Position + Vector3.new(0, span / 2 - h.Size.Y / 2, 0)
-	local d = span / (2 * REACT_HEAD * math.tan(math.rad(fov / 2)))
+	local share = REACT_HEAD[1] + (REACT_HEAD[2] - REACT_HEAD[1]) * u
+	local d = span / (2 * share * math.tan(math.rad(fov / 2)))
 	local dir = (cf.Position - mid) * Vector3.new(1, 0.35, 1)   -- flattened: near eye level
 	local aim = mid - Vector3.new(0, span * 0.12, 0)
 	return CFrame.lookAt(aim + dir.Unit * d, aim), fov
@@ -237,19 +232,46 @@ local function headTop(plan)
 	end
 	return y
 end
-local cur = nil   -- {key, plan, c, bt, peak, prev, m}
+local cur = nil   -- {key, plan or pseudo (checked hand keys), c, bt, peak, prev, m}
 local vpLogged = false
 local function finish(shot)
-	if shot and shot.bt == "keys" then log("[CAMKEY] " .. shot.key) end   -- backlog K (2026-11-26): hand-keyed shots count as shot beats in QA
-	if not shot or not shot.plan then return end
-	if not shot.m then shot.m = Framer.measure(cam, shot.plan) end
-	shot.htop = shot.htop or headTop(shot.plan)   -- very short shots: measure on their last frame
-	local p, m = shot.plan, shot.m
+	if not shot then return end
+	local p = shot.plan or shot.pseudo
+	local clear = shot.inside and 0 or 1
+	if not p then
+		if shot.bt == "keys" then log(string.format("[CAMKEY] %s clear=%d", shot.key, clear)) end   -- hand keys naming no subject: nothing to measure
+		return
+	end
+	if not shot.m then shot.m = Framer.measure(cam, p) end
+	shot.htop = shot.htop or headTop(p)   -- very short shots: measure on their last frame
+	local m = shot.m
+	local yaw = p.ctx and ((p.ctx.yaw or 0) + (p.ctx.yawExact and 0 or (p.A and p.A.yaw or 0) * (p.ctx.side or 1))) or 0
 	local who = shot.c.focus or shot.c.actor or (shot.c.actors and shot.c.actors[1]) or (shot.c.at and "at") or "-"
-	log((shot.c.react and "[REACT] " or "") .. string.format("[CAMQA] %s %s %s angle=%s move=%s beat=%s fov=%.0f dist=%.1f frac=%.2f face=%.3f nx=%.2f ny=%.2f safe916=%d ok169=%d occ=%s seen=%s vpeak=%.1f capped=%d pushes=%d blocked=%s htop=%.2f",
+	log((shot.c.react and "[REACT] " or "") .. string.format("[CAMQA] %s %s %s angle=%s move=%s beat=%s fov=%.0f dist=%.1f frac=%.2f face=%.3f nx=%.2f ny=%.2f safe916=%d ok169=%d occ=%s seen=%s vpeak=%.1f capped=%d pushes=%d blocked=%s htop=%.2f yaw=%.0f head=%.3f clear=%d",
 		shot.key, p.size, tostring(who), p.angle, p.move, shot.bt, p.vfov, p.dist or 0, m and m.frac or -1, m and m.face or -1,
 		m and m.nx or -1, m and m.ny or -1, (m and m.safe916) and 1 or 0, (m and m.ok169) and 1 or 0,
-		table.concat(p.occ or {"?", "?", "?"}, "/"), table.concat({(shot.occR or {})[1] or "?", (shot.occR or {})[2] or "?", (shot.occR or {})[3] or "?"}, "/"), shot.peak or 0, p.capped and 1 or 0, shot.pushes or 0, tostring(p.blocked), shot.htop))
+		table.concat(p.occ or {"?", "?", "?"}, "/"), table.concat({(shot.occR or {})[1] or "?", (shot.occR or {})[2] or "?", (shot.occR or {})[3] or "?"}, "/"), shot.peak or 0, p.capped and 1 or 0, shot.pushes or 0, tostring(p.blocked), shot.htop, yaw, m and m.head or -1, clear))
+end
+
+-- camera v4: hand keys that name a subject (actor / actors / focus) get the planned shots' checks before they are shown.
+-- Returns the QA stand-in for the shot and, if a key fails, why. Walkers can only be checked where they are now.
+local function checkKeys(c)
+	local size = Framer.effectiveSize(c)
+	local sub = Framer._subject(c, size)
+	if not sub then return nil end
+	local pseudo = {c = c, size = size, angle = "keys", move = "keys", sub0 = sub, vfov = c[1][4] or 50}
+	local why
+	for _, u in ipairs(sub.walking and {0} or {0, 0.5, 1}) do
+		local pos, look, fov = sample(c, u)
+		cam.CFrame = CFrame.lookAt(pos, look); cam.FieldOfView = fov
+		local m = Framer.measure(cam, pseudo)
+		if Framer.inside(pos) then why = "inside"
+		elseif not m or not m.safe916 then why = "cut-off"
+		elseif m.nx < 0.3 or m.nx > 0.7 then why = "off-centre"
+		elseif Framer.seen(cam, pseudo) == "X" then why = "blocked" end
+		if why then break end
+	end
+	return pseudo, why
 end
 
 -- crowd declutter: a walker (W#) inside the lens, or standing in the sight line to the beat's actor, is hidden on this client only (the take records it)
@@ -304,10 +326,11 @@ local function onRender(dt)
 		cur = {key = key, c = c, peak = 0}
 		-- Q1 (2026-11-27): a line's first cut can render before the server's setup has replicated (stale frames at the cut)
 		cur.waitStage = (b.k or 1) == 1 and workspace:GetAttribute("Staged") ~= b.line
-		if c.frame or c.at or c.focus then
+		if not c[1] and (c.frame or c.at or c.focus) then
 			local ctx, bt = choose(b, spec, c)
 			cur.bt, cur.ctx = bt, ctx
 			cur.plan = Framer.plan(ctx.c or c, ctx)
+			cur.c = ctx.c or c   -- what is really filmed (budget downgrade, auto react)
 			-- foreground layer (explicit `fg` on a beat only; see note below)
 			local sz = Framer.effectiveSize(ctx.c or c)
 			if sz ~= "insert" then BUDGET.persons = BUDGET.persons + 1 end
@@ -330,6 +353,8 @@ local function onRender(dt)
 			end
 		else
 			cur.bt = "keys"
+			local a, z = c[1], c[#c]
+			cur.still = not c.hold and point(a[2]) == point(z[2]) and point(a[3]) == point(z[3]) and (a[4] or 50) == (z[4] or 50)
 		end
 	end
 
@@ -346,6 +371,22 @@ local function onRender(dt)
 		log(string.format(staged and "[REPLAN] %s cut=%.3f t=%.3f" or "[STAGELATE] %s cut=%.3f t=%.3f", key, b.start, t))   -- assemble.py freezes REPLAN frames out
 	end
 
+	if cur.bt == "keys" and not cur.keyChecked then
+		cur.keyChecked = true
+		if c.actor or c.actors or c.focus then
+			local pseudo, why = checkKeys(c)
+			if why then   -- fall back to the planner for the same subject
+				local c2 = {frame = c.frame or "medium", actor = c.actor, actors = c.actors, focus = c.focus, react = c.react}
+				local ctx, bt = choose(b, spec, c2)
+				cur.c, cur.bt, cur.ctx = ctx.c or c2, bt, ctx
+				cur.plan = Framer.plan(cur.c, ctx)
+				log(string.format("[KEYFAIL] %s %s", key, why))
+			else
+				cur.pseudo = pseudo
+			end
+		end
+	end
+
 	local pos, look, fov, roll
 	if cur.plan then
 		pos, look, fov, roll = Framer.eval(cur.plan, u, t, dt)
@@ -356,6 +397,7 @@ local function onRender(dt)
 		if cur.plan.jumped then cur.plan.jumped = nil; cur.prev = nil; log(string.format("[JUMP] %s t=%.3f", key, t)) end
 	else
 		pos, look, fov = sample(c, u)
+		if cur.still then pos = pos:Lerp(look, 0.07 * u) end   -- a one-position hand key still pushes in (§5.1)
 	end
 	if not pos then return end
 	local cf = CFrame.lookAt(pos, look)
@@ -370,9 +412,15 @@ local function onRender(dt)
 	local rem = 0
 	local mp = cur.plan
 	if mp and mp.dist and mp.s then   -- rem = how much farther than the closest point of this move the camera is right now
-		if mp.move == "push_in" then rem = mp.dist * mp.s * (1 - Framer.sine(u)) elseif mp.move == "pull_out" then rem = mp.dist * mp.s * Framer.sine(u) end
+		local snap = mp.ctx.snapAt
+		local now = (Framer.moveAt(mp.move, mp.s, u, t, snap))
+		local first = (Framer.moveAt(mp.move, mp.s, 0, 0, snap))
+		local last = (Framer.moveAt(mp.move, mp.s, 1, (snap or t) + 1, snap))
+		rem = mp.dist * math.max(now - math.min(first, last), 0)
+	elseif cur.still then
+		rem = (planned - look).Magnitude * 0.07 * (1 - u)
 	end
-	if cur.c.react then cf, fov = reactFrame(cf, fov, cur.c.actor or cur.c.focus)
+	if cur.c.react then cf, fov = reactFrame(cf, fov, cur.c.actor or cur.c.focus, u)
 	else cf, fov = faceRoom(cf, fov, rem) end
 	cam.CFrame = cf
 	declutter(cf, look, cur.c.actor and not tostring(cur.c.actor):match("^W%d+$") and cur.c.actor or nil)
@@ -412,14 +460,15 @@ local function onRender(dt)
 		if not snapping then cur.peak = math.max(cur.peak, (rel - cur.prev).Magnitude / dt) end
 	end
 	cur.prev = rel
-	if u >= 0.5 and not cur.m and cur.plan then cur.m = Framer.measure(cam, cur.plan); cur.htop = headTop(cur.plan) end
-	if cur.plan then   -- runtime visibility at start / mid / end, from the real camera
-		cur.occR = cur.occR or {}
-		for k, uu in ipairs({0.12, 0.5, 0.88}) do
-			if u >= uu and not cur.occR[k] then
-				cur.occR[k] = Framer.seen(cam, cur.plan)
-				if cur.occR[k] == "X" then log(string.format("[BLOCKER] %s %s.%d by %s", k, tostring(cur.plan.ctx.line), cur.plan.ctx.k or 0, tostring(Framer.blocker))) end
-			end
+	local qp = cur.plan or cur.pseudo
+	if u >= 0.5 and not cur.m and qp then cur.m = Framer.measure(cam, qp); cur.htop = headTop(qp) end
+	cur.occR = cur.occR or {}
+	for k, uu in ipairs({0.12, 0.5, 0.88}) do   -- runtime clearance and visibility at start / mid / end, from the real camera
+		if u >= uu and not cur.occR[k] then
+			cur.occR[k] = qp and Framer.seen(cam, qp) or "ok"
+			local wall = Framer.inside(cf.Position, 0.2)
+			if wall then cur.inside = true; log(string.format("[CLIP] %s inside %s", key, wall:GetFullName())) end
+			if cur.occR[k] == "X" then log(string.format("[BLOCKER] %s %s by %s", key, k, tostring(Framer.blocker))) end
 		end
 	end
 end

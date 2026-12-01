@@ -19,7 +19,7 @@ F.FOV_MIN, F.FOV_MAX = 35, 70
 
 -- frac = subject height / frame height. face = head height / frame height, when set it decides the framing
 -- (user 2026-11-23: match GreenBroRants: close = chest-up, extreme = the face fills the frame, for scares/twist).
-F.SHOT = {   -- every size holds still by default (user 2026-11-27); a move only when a beat asks for it
+F.SHOT = {   -- sizes; the default move comes from DirectorCam (camera v4: every shot moves, WORKFLOW §5.1)
 	extreme = {frac = 0.72, fov = 40, eye = 0.0, move = "static", face = 0.27},
 	close  = {frac = 0.72, fov = 55, eye = 0.0,  move = "static", face = 0.27},
 	medium = {frac = 0.57, fov = 58, eye = -0.3, move = "static"},
@@ -38,9 +38,10 @@ F.ANGLE = {
 	high          = {yaw = 12, h = "high"},
 	ots           = {yaw = 0,  h = "eye"},
 	dutch         = {yaw = 22, h = "eye", roll = 7},
+	profile       = {yaw = 80, h = "eye"},
 	custom        = {yaw = 0,  h = "eye"},
 }
-F.MOVE = {static = 0, push_in = 0.06, pull_out = 0.08, orbit = 10, snap_zoom = 0.12, track = 0, hold = 0, tilt_up = 1.0}
+F.MOVE = {static = 0, push_in = 0.07, pull_out = 0.08, orbit = 10, snap_zoom = 0.12, track = 0, hold = 0, tilt_up = 1.0}
 local LIMIT = {static = {0, 0}, push_in = {0.04, 0.3}, pull_out = {0.04, 0.12}, orbit = {0, 15}, snap_zoom = {0.06, 0.18}, tilt_up = {0.4, 1.0}}
 
 ------------------------------------------------------------------------------------------------ helpers
@@ -299,14 +300,14 @@ end
 
 -- distance scale and extra yaw for a move at shot progress u (pure function); snapAt = timeline seconds
 local function moveAt(move, s, u, tAbs, snapAt)
-	local e = sine(u)
-	if move == "push_in" or move == "static" then return 1 - s * e, 0
-	elseif move == "pull_out" then return 1 + s * e, 0
-	elseif move == "orbit" then return 1, s * (e - 0.5)
-	elseif move == "tilt_up" then return 1 - 0.05 * e, 0   -- a slow push under the tilt, so the end isn't frozen
-	elseif move == "track" then return 1 - 0.08 * e, 0     -- a slow walker alone gives too little motion
+	-- pushes run at constant speed: an eased start froze the first frames after every cut (WORKFLOW §5.1, §5.5)
+	if move == "push_in" or move == "static" then return 1 - s * u, 0
+	elseif move == "pull_out" then return 1 + s * u, 0
+	elseif move == "orbit" then return 1, s * (sine(u) - 0.5)
+	elseif move == "tilt_up" then return 1 - 0.05 * u, 0   -- a slow push under the tilt, so the end isn't frozen
+	elseif move == "track" then return 1 - 0.08 * u, 0     -- a slow walker alone gives too little motion
 	elseif move == "snap_zoom" then
-		local creep = 0.03 * e   -- creeps in before the punch: a dead-still wait read as a frozen frame
+		local creep = 0.03 * u   -- creeps in before the punch: a dead-still wait read as a frozen frame
 		if snapAt and tAbs and tAbs >= snapAt then return 1 - creep - s * sine(math.clamp((tAbs - snapAt) / 0.12, 0, 1)), 0 end
 		return 1 - creep, 0
 	end
@@ -314,14 +315,25 @@ local function moveAt(move, s, u, tAbs, snapAt)
 end
 F.moveAt = moveAt
 
--- average ground velocity of the people in a shot, and the same subject moved by d (for checking where walkers will be)
-local function walkVel(sub)
-	local v, n = Vector3.zero, 0
+-- how far the people in a shot will have walked after t seconds (never past a walk's target, Kit.walk's WalkTo),
+-- and the same subject moved by d (for checking where walkers will be)
+local function walkOffset(sub, t)
+	local d, n = Vector3.zero, 0
 	for _, i in ipairs(sub.infos or {}) do
 		local r = i.model:FindFirstChild("HumanoidRootPart")
-		if r then v += Vector3.new(r.AssemblyLinearVelocity.X, 0, r.AssemblyLinearVelocity.Z); n += 1 end
+		if r then
+			local v = Vector3.new(r.AssemblyLinearVelocity.X, 0, r.AssemblyLinearVelocity.Z)
+			local to = i.model:GetAttribute("Walking") and i.model:GetAttribute("WalkTo")
+			if to then
+				local left = Vector3.new(to.X - r.Position.X, 0, to.Z - r.Position.Z)
+				local hum = i.model:FindFirstChildOfClass("Humanoid")
+				local speed = math.max(v.Magnitude, hum and hum.WalkSpeed or 0)
+				d += left.Magnitude > 0.1 and left.Unit * math.min(speed * t, left.Magnitude) or Vector3.zero
+			else d += v * t end
+			n += 1
+		end
 	end
-	return n > 0 and v / n or Vector3.zero
+	return n > 0 and d / n or Vector3.zero
 end
 
 local function shiftSub(sub, d)
@@ -397,6 +409,42 @@ function F.describe(c)
 	return d
 end
 
+------------------------------------------------------------------------------------------------ clearance
+-- the lens inside (or against) a solid block: many interior walls and ceilings are CanQuery=false, which rays and
+-- spatial queries skip, so this is a plain point-in-box test over the set
+-- shortcut: block Parts only (a mesh's bounding box covers doorways and tree crowns); add shapes if one gets through
+local solids, solidsAt = {}, -10
+function F.inside(pos, pad)
+	if os.clock() - solidsAt > 0.5 then
+		solidsAt = os.clock(); table.clear(solids)
+		local set = workspace:FindFirstChild("Set")
+		for _, p in ipairs(set and set:GetDescendants() or {}) do
+			if p:IsA("Part") and p.Shape == Enum.PartType.Block and p.Transparency < 0.6 and p.LocalTransparencyModifier < 0.6 then table.insert(solids, p) end
+		end
+	end
+	pad = pad or 0.4
+	for _, p in ipairs(solids) do
+		local l, h = p.CFrame:PointToObjectSpace(pos), p.Size / 2
+		if math.abs(l.X) < h.X + pad and math.abs(l.Y) < h.Y + pad and math.abs(l.Z) < h.Z + pad then return p end
+	end
+	return nil
+end
+
+-- studs from the chin to the top of the hat or hair (capped, so a huge one can't push the camera away).
+-- The one head measure: the guard, react framing, the QA line (head=) and cam_gate.py all use it.
+function F.headSpan(m, h)
+	local top = h.Position.Y + h.Size.Y * 0.75
+	for _, a in ipairs(m:GetChildren()) do
+		local p = a:IsA("Accessory") and a:FindFirstChild("Handle") or (a:IsA("BasePart") and (a.Name == "Hair" or a.Name == "Bun") and a)   -- built hair (Mrs. Frost)
+		if p and p.Position.Y > h.Position.Y - 0.2 then
+			local c = p.CFrame
+			local half = (math.abs(c.RightVector.Y) * p.Size.X + math.abs(c.UpVector.Y) * p.Size.Y + math.abs(c.LookVector.Y) * p.Size.Z) / 2
+			top = math.max(top, p.Position.Y + half)
+		end
+	end
+	return math.min(top - (h.Position.Y - h.Size.Y / 2), h.Size.Y * 2.4)
+end
+
 ------------------------------------------------------------------------------------------------ planning (once, at the cut)
 local YAWS = {0, 15, -15, 30, -30, 45, -45, 60, -60, 75, -75, 90, -90}
 F.axes = {}   -- 180-degree rule memory: pair key -> {n = camera-side normal, line = last line seen}
@@ -470,8 +518,8 @@ function F.plan(c, ctx)
 		local rp = rayParams({spk.model, pm})
 		local up = occlusion(sub0, pos, rp)
 		local spread = (spk.head - pi.head).Magnitude
-		if not up and facing and spread >= 2.5 and spread <= 9 then
-			return {c = c, size = size, angle = "ots", A = A, move = move, s = s, vfov = fov, sub0 = sub0,
+		if not up and facing and spread >= 2.5 and spread <= 9 and not F.inside(pos) then
+			return {c = c, size = size, angle = "ots", A = A, move = move, s = s, vfov = fov, sub0 = sub0, dist = dist,
 				center0 = sub0.center, offset = function(sc) return (pos - sub0.center) * sc end, roll = 0,
 				dur = ctx.dur or 1.2, occ = {"ok", "ok", "ok"}, legs = false, blocked = false, partner = pm.Name,
 				dof = dist, t0 = os.clock(), ctx = ctx, peak = 0}
@@ -499,10 +547,11 @@ function F.plan(c, ctx)
 						for k, u in ipairs({0, 0.25, 0.5, 0.75, 1}) do
 							local tA = (move == "snap_zoom" and u >= 1 and ctx.snapAt) and (ctx.snapAt + 1) or nil   -- end state = punched in
 							local ds, dyaw = moveAt(move, sm, u, tA, ctx.snapAt)
-							local d = walkVel(sub) * (ctx.dur or 1.2) * u
+							local d = walkOffset(sub, (ctx.dur or 1.2) * u)
 							local subU = d.Magnitude > 0.3 and shiftSub(sub, d) or sub
 							local pos = camAt(sub, rotY(dirH, dyaw), dist * ds, A, sz, ctx.dy) + d
 							local up, lg, fr = occlusion(subU, pos, rpSub)
+							if F.inside(pos) then up, fr = true, 0 end   -- a camera inside a wall is as bad as a blocked view
 							occ[k] = up and "X" or (lg and "legs" or "ok")
 							anyUpper = anyUpper or up; legsAny = legsAny or lg; freeMin = math.min(freeMin, fr)
 						end
@@ -538,7 +587,7 @@ end
 
 -- offset of the camera from the subject centre at progress u (pure)
 local function offsetAt(plan, u, tAbs)
-	if plan.offset then return plan.offset(plan.move == "push_in" and 1 - plan.s * sine(u) or 1) end
+	if plan.offset then return plan.offset(plan.move == "push_in" and 1 - plan.s * u or 1) end
 	local ds, dyaw = moveAt(plan.move, plan.s, u, tAbs, plan.ctx.snapAt)
 	return camAt(plan.sub0, rotY(plan.dirH, dyaw), plan.dist * ds, plan.A, plan.size, plan.ctx.dy) - plan.sub0.center
 end
@@ -677,6 +726,20 @@ function F.measure(cam, plan)
 		local hd = m:FindFirstChild("Head")
 		local hh = hd and hd.Size.Y / 2 or 0.6
 		local nx, ny = P(i.head)
+		local sumX, nX, big = 0, 0, -1
+		for _, n in ipairs(names) do   -- nx = the middle of everyone in the shot; head = the largest head, hat included
+			local o = actorModel(n)
+			local oh = o and (o:FindFirstChild("ClassicHead") or o:FindFirstChild("Head"))
+			if oh then
+				local chin = oh.Position - Vector3.new(0, oh.Size.Y / 2, 0)
+				local x = P(oh.Position); sumX += x; nX += 1
+				local _, y0 = P(chin)
+				local _, y1 = P(chin + Vector3.new(0, F.headSpan(o, oh), 0))
+				big = math.max(big, math.abs(y0 - y1))
+			end
+		end
+		if nX > 0 then nx = sumX / nX end
+		r.head = big
 		local _, fy = P(i.head + Vector3.new(0, hh, 0))
 		local _, ty = P(Vector3.new(i.head.X, i.top, i.head.Z))
 		local _, by = P(Vector3.new(i.head.X, i.feet, i.head.Z))
