@@ -1,0 +1,660 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.0,
+  "words": "in the birch street hallway"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.0,
+  "stop": 2.59,
+  "words": "never count the lockers past twelve"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.59,
+  "stop": 3.705,
+  "words": "the thirteenth counts you back"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 3.705,
+  "stop": 4.97,
+  "words": "twelve red lockers on the left wall"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 4.97,
+  "stop": 6.232,
+  "words": "i counted them every morning"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 6.232,
+  "stop": 6.98,
+  "words": "friday mrs"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 6.98,
+  "stop": 8.35,
+  "words": "patel held out the hall pass"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 8.35,
+  "stop": 9.655,
+  "words": "a wooden block number twelve"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 9.655,
+  "stop": 11.149,
+  "words": "sam take this to the office"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 11.149,
+  "stop": 12.74,
+  "words": "leo grinned bet you can't walk the hall"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 12.74,
+  "stop": 13.772,
+  "words": "without counting out loud"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 13.772,
+  "stop": 14.89,
+  "words": "juno didn't look up"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 14.89,
+  "stop": 16.063,
+  "words": "twelve stop at twelve"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 16.063,
+  "stop": 18.27,
+  "words": "why the last kid who said thirteen is still counting"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 18.27,
+  "stop": 19.01,
+  "words": "i took the pass"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 19.01,
+  "stop": 20.561,
+  "words": "leo followed safety first buddy"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 20.561,
+  "stop": 21.83,
+  "words": "one a dented door"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 21.83,
+  "stop": 22.943,
+  "words": "two a cat sticker"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 22.943,
+  "stop": 23.79,
+  "words": "three four"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 23.79,
+  "stop": 24.715,
+  "words": "the hall was quiet"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 24.715,
+  "stop": 25.984,
+  "words": "too quiet for a friday"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 25.984,
+  "stop": 27.67,
+  "words": "five six leo whispered behind"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 27.67,
+  "stop": 28.765,
+  "words": "me seven eight"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 28.765,
+  "stop": 30.55,
+  "words": "nine a locker clicked open by itself"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 30.55,
+  "stop": 31.45,
+  "words": "empty it closed"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 31.45,
+  "stop": 32.25,
+  "words": "ten eleven"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 32.25,
+  "stop": 33.195,
+  "words": "the lights buzzed"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 33.195,
+  "stop": 34.043,
+  "words": "twelve i stopped"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 34.043,
+  "stop": 35.989,
+  "words": "the office door was ten steps away"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 35.989,
+  "stop": 37.02,
+  "words": "leo stepped past me"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 37.02,
+  "stop": 38.27,
+  "words": "thirteen he slapped the wall"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 38.27,
+  "stop": 39.037,
+  "words": "see nothing"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 39.037,
+  "stop": 39.97,
+  "words": "the wall answered"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 39.97,
+  "stop": 41.6,
+  "words": "a thirteenth locker slid out of the"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 41.6,
+  "stop": 43.564,
+  "words": "bricks red door number thirteen"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 43.564,
+  "stop": 44.69,
+  "words": "a label on the door"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 44.69,
+  "stop": 45.49,
+  "words": "leo park"
+ },
+ {
+  "line": 17,
+  "k": 3,
+  "start": 45.49,
+  "stop": 46.571,
+  "words": "marker still wet"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 46.571,
+  "stop": 47.67,
+  "words": "leo back away"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 47.67,
+  "stop": 48.439,
+  "words": "it's a bit sam"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 48.439,
+  "stop": 49.25,
+  "words": "the door swung open"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 49.25,
+  "stop": 51.264,
+  "words": "cold dark a grey sleeve reached out"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 51.264,
+  "stop": 52.88,
+  "words": "it pulled leo's sneakers dragged"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 52.88,
+  "stop": 54.101,
+  "words": "the floor sam"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 54.101,
+  "stop": 55.05,
+  "words": "the door slammed"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 55.05,
+  "stop": 55.93,
+  "words": "knocking from inside"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 55.93,
+  "stop": 57.43,
+  "words": "slow thirteen times"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 57.43,
+  "stop": 58.61,
+  "words": "behind me a voice"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 58.61,
+  "stop": 59.58,
+  "words": "someone said thirteen"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 59.58,
+  "stop": 60.564,
+  "words": "a man in a grey"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 60.564,
+  "stop": 61.836,
+  "words": "suit a smile that never moved"
+ },
+ {
+  "line": 23,
+  "k": 3,
+  "start": 61.836,
+  "stop": 62.837,
+  "words": "the hall monitor"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 62.837,
+  "stop": 63.81,
+  "words": "the hall counts twelve"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 63.81,
+  "stop": 65.291,
+  "words": "whoever counts past it gets counted"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 65.291,
+  "stop": 66.066,
+  "words": "give him"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 66.066,
+  "stop": 67.01,
+  "words": "back count him down"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 67.01,
+  "stop": 68.48,
+  "words": "little counter all the way"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 68.48,
+  "stop": 70.14,
+  "words": "twelve locker twelve"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 70.14,
+  "stop": 70.914,
+  "words": "banged open"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 70.914,
+  "stop": 71.674,
+  "words": "eleven ten"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 71.674,
+  "stop": 73.61,
+  "words": "nine doors slammed behind"
+ },
+ {
+  "line": 27,
+  "k": 3,
+  "start": 73.61,
+  "stop": 74.38,
+  "words": "me one by one"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 74.38,
+  "stop": 75.113,
+  "words": "four three"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 75.113,
+  "stop": 77.018,
+  "words": "two the knocking got faster"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 77.018,
+  "stop": 77.987,
+  "words": "one silence"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 77.987,
+  "stop": 79.772,
+  "words": "the thirteenth locker"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 79.772,
+  "stop": 80.84,
+  "words": "creaked"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 80.84,
+  "stop": 82.11,
+  "words": "leo fell out coughing"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 82.11,
+  "stop": 83.03,
+  "words": "i counted in there sam"
+ },
+ {
+  "line": 30,
+  "k": 3,
+  "start": 83.03,
+  "stop": 84.095,
+  "words": "i got to four hundred"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 84.095,
+  "stop": 85.519,
+  "words": "he smiled a little too wide"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 85.519,
+  "stop": 86.51,
+  "words": "the monitor tipped his head"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 86.51,
+  "stop": 87.75,
+  "words": "one back then he was gone"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 87.75,
+  "stop": 89.287,
+  "words": "the thirteenth locker sank into"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 89.287,
+  "stop": 90.49,
+  "words": "the wall twelve red doors"
+ },
+ {
+  "line": 33,
+  "k": 3,
+  "start": 90.49,
+  "stop": 91.428,
+  "words": "like always"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 91.428,
+  "stop": 92.41,
+  "words": "we walked to the office"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 92.41,
+  "stop": 93.19,
+  "words": "leo didn't blink"
+ },
+ {
+  "line": 34,
+  "k": 3,
+  "start": 93.19,
+  "stop": 94.325,
+  "words": "he counted under his breath"
+ },
+ {
+  "line": 34,
+  "k": 4,
+  "start": 94.325,
+  "stop": 95.626,
+  "words": "twelve twelve twelve"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 95.626,
+  "stop": 96.71,
+  "words": "juno met us at the door"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 96.71,
+  "stop": 97.74,
+  "words": "she looked at his sneakers"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 97.74,
+  "stop": 98.71,
+  "words": "grey dusty"
+ },
+ {
+  "line": 35,
+  "k": 4,
+  "start": 98.71,
+  "stop": 99.699,
+  "words": "that's not leo's laugh"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 99.699,
+  "stop": 101.107,
+  "words": "i told myself she was wrong"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 101.107,
+  "stop": 102.63,
+  "words": "that night mom called from the kitchen"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 102.63,
+  "stop": 104.967,
+  "words": "dinner sam i counted the stairs going down twelve"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 104.967,
+  "stop": 106.859,
+  "words": "at the bottom a thirteenth step it creaked"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 106.859,
+  "stop": 108.27,
+  "words": "leo's voice from inside the"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 108.27,
+  "stop": 109.39,
+  "words": "wall soft knocking"
+ },
+ {
+  "line": 39,
+  "k": 3,
+  "start": 109.39,
+  "stop": 110.555,
+  "words": "sam i'm still counting"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 110.555,
+  "stop": 111.65,
+  "words": "never count past twelve"
+ },
+ {
+  "line": 40,
+  "k": 2,
+  "start": 111.65,
+  "stop": 112.77,
+  "words": "not lockers not stairs"
+ },
+ {
+  "line": 40,
+  "k": 3,
+  "start": 112.77,
+  "stop": 115.112,
+  "words": "not friends"
+ }
+]

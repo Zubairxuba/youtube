@@ -1,0 +1,569 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.03,
+  "words": "on birch street"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.03,
+  "stop": 2.67,
+  "words": "if your mailbox flag is up and you didn't raise it"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.67,
+  "stop": 4.35,
+  "words": "never open the box"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 4.35,
+  "stop": 5.59,
+  "words": "the letter inside is in your own handwriting"
+ },
+ {
+  "line": 1,
+  "k": 5,
+  "start": 5.59,
+  "stop": 6.784,
+  "words": "and you must obey it by sunset"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 6.784,
+  "stop": 8.48,
+  "words": "so every kid walks past their mailbox"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 8.48,
+  "stop": 9.824,
+  "words": "with both hands in their pockets"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.824,
+  "stop": 10.64,
+  "words": "even mr hale"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 10.64,
+  "stop": 12.131,
+  "words": "the mailman delivers with tongs"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 12.131,
+  "stop": 13.83,
+  "words": "mrs okafor checks her flag from the"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 13.83,
+  "stop": 14.573,
+  "words": "porch twice a day"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 14.573,
+  "stop": 15.75,
+  "words": "since 1991"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 15.75,
+  "stop": 16.752,
+  "words": "nine kids have opened one"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 16.752,
+  "stop": 18.53,
+  "words": "their mailboxes still stand on birch street"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 18.53,
+  "stop": 20.036,
+  "words": "stamped in red: return to sender"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 20.036,
+  "stop": 21.43,
+  "words": "the houses behind them are empty"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 21.43,
+  "stop": 22.695,
+  "words": "the lawns are always mowed"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 22.695,
+  "stop": 24.405,
+  "words": "my best friend leo thought it was all a joke"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 24.405,
+  "stop": 25.91,
+  "words": "he mailed himself fake letters in his curly"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 25.91,
+  "stop": 26.91,
+  "words": "handwriting"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 26.91,
+  "stop": 28.063,
+  "words": "dear leo you are awesome"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 28.063,
+  "stop": 28.85,
+  "words": "relax sam"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 28.85,
+  "stop": 29.921,
+  "words": "it's probably a coupon"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 29.921,
+  "stop": 31.467,
+  "words": "monday morning leo's flag was"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 31.467,
+  "stop": 32.71,
+  "words": "bright red straight up"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 32.71,
+  "stop": 33.543,
+  "words": "nobody near it"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 33.543,
+  "stop": 34.776,
+  "words": "leo don't touch it"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 34.776,
+  "stop": 35.7,
+  "words": "it's my own handwriting"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 35.7,
+  "stop": 36.842,
+  "words": "sam how bad can it be"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 36.842,
+  "stop": 37.91,
+  "words": "little door squeaked open"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 37.91,
+  "stop": 38.701,
+  "words": "one folded note"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 38.701,
+  "stop": 39.77,
+  "words": "in leo's curly letters:"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 39.77,
+  "stop": 41.009,
+  "words": "raise sam's flag"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 41.009,
+  "stop": 42.01,
+  "words": "leo went pale"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 42.01,
+  "stop": 43.237,
+  "words": "it wants me to raise yours"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 43.237,
+  "stop": 44.237,
+  "words": "then don't"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 44.237,
+  "stop": 45.547,
+  "words": "by sunset"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 45.547,
+  "stop": 47.0,
+  "words": "sam or the box keeps me"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 47.0,
+  "stop": 48.007,
+  "words": "we sat on his curb"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 48.007,
+  "stop": 49.193,
+  "words": "the sun sank four fifteen"
+ },
+ {
+  "line": 20,
+  "k": 3,
+  "start": 49.193,
+  "stop": 50.401,
+  "words": "five thirty six forty"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 50.401,
+  "stop": 52.63,
+  "words": "his hand kept twitching toward my mailbox he sat on it"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 52.63,
+  "stop": 53.567,
+  "words": "at six fifty-two"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 53.567,
+  "stop": 55.344,
+  "words": "the box door swung wide open"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 55.344,
+  "stop": 56.867,
+  "words": "a long pale arm slid out and wrapped"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 56.867,
+  "stop": 58.623,
+  "words": "around leo's sleeve"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 58.623,
+  "stop": 59.623,
+  "words": "sam"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 59.623,
+  "stop": 61.322,
+  "words": "my flag was ten steps away"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 61.322,
+  "stop": 62.705,
+  "words": "one push and he'd be free"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 62.705,
+  "stop": 63.982,
+  "words": "i ran to him instead"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 63.982,
+  "stop": 64.75,
+  "words": "and pulled"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 64.75,
+  "stop": 65.832,
+  "words": "let go"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 65.832,
+  "stop": 66.779,
+  "words": "sam it'll take"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 66.779,
+  "stop": 68.178,
+  "words": ""
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 68.178,
+  "stop": 69.882,
+  "words": "the sun touched the rooftops"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 69.882,
+  "stop": 70.875,
+  "words": "the arm squeezed tighter"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 70.875,
+  "stop": 71.822,
+  "words": "then leo smiled"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 71.822,
+  "stop": 73.7,
+  "words": "the calmest i've ever seen him"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 73.7,
+  "stop": 74.723,
+  "words": "in your pockets sam"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 74.723,
+  "stop": 75.732,
+  "words": "he shoved me back"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 75.732,
+  "stop": 76.592,
+  "words": "the door slammed"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 76.592,
+  "stop": 77.947,
+  "words": "the flag dropped"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 77.947,
+  "stop": 79.402,
+  "words": "a red stamp bloomed on the lid:"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 79.402,
+  "stop": 81.27,
+  "words": "return to sender"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 81.27,
+  "stop": 82.912,
+  "words": "birch street asked where he went"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 82.912,
+  "stop": 83.626,
+  "words": "they already knew"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 83.626,
+  "stop": 85.159,
+  "words": "the next morning my flag was up"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 85.159,
+  "stop": 86.122,
+  "words": "i didn't touch it"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 86.122,
+  "stop": 87.989,
+  "words": "i stood there with both hands in my pockets"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 87.989,
+  "stop": 89.572,
+  "words": "a note slid out under the little door"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 89.572,
+  "stop": 90.567,
+  "words": "curly letters not mine"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 90.567,
+  "stop": 92.002,
+  "words": "dear sam you are awesome"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 92.002,
+  "stop": 92.752,
+  "words": "don't open anything"
+ },
+ {
+  "line": 38,
+  "k": 3,
+  "start": 92.752,
+  "stop": 94.207,
+  "words": "i'm still holding the door leo"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 94.207,
+  "stop": 95.512,
+  "words": "i never opened the box"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 95.512,
+  "stop": 96.93,
+  "words": "a new note comes every morning"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 96.93,
+  "stop": 98.032,
+  "words": "so on birch street"
+ },
+ {
+  "line": 40,
+  "k": 2,
+  "start": 98.032,
+  "stop": 99.162,
+  "words": "never open the box"
+ },
+ {
+  "line": 40,
+  "k": 3,
+  "start": 99.162,
+  "stop": 100.992,
+  "words": "even if the handwriting belongs to your best friend"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 100.992,
+  "stop": 101.742,
+  "words": "especially then"
+ },
+ {
+  "line": 41,
+  "k": 2,
+  "start": 101.742,
+  "stop": 104.482,
+  "words": "hands in your pockets"
+ }
+]

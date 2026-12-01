@@ -1,0 +1,597 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.11,
+  "words": "at birch street hardware"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.11,
+  "stop": 2.67,
+  "words": "if the key machine cuts a key nobody"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.67,
+  "stop": 4.23,
+  "words": "ordered never turn it in your own door"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 4.23,
+  "stop": 5.929,
+  "words": "whoever does is never seen again"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 5.929,
+  "stop": 7.25,
+  "words": "mrs okafor runs the shop"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 7.25,
+  "stop": 8.686,
+  "words": "her machine grinds all day"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 8.686,
+  "stop": 10.31,
+  "words": "behind her counter hangs every house key"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 10.31,
+  "stop": 11.324,
+  "words": "on birch street hook"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 11.324,
+  "stop": 12.377,
+  "words": "one each one tag"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 12.377,
+  "stop": 13.489,
+  "words": "six hooks hang empty"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 13.489,
+  "stop": 14.571,
+  "words": "only a red tag left"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 14.571,
+  "stop": 16.249,
+  "words": "six front doors on birch street still"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 16.249,
+  "stop": 17.351,
+  "words": "have a key sitting in the lock"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 17.351,
+  "stop": 18.736,
+  "words": "nobody touches the tags"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 18.736,
+  "stop": 20.489,
+  "words": "mrs okafor never leaves that machine"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 20.489,
+  "stop": 21.945,
+  "words": "alone not even for lunch"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 21.945,
+  "stop": 23.567,
+  "words": "my best friend juno thought it was a rumor"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 23.567,
+  "stop": 25.079,
+  "words": "saturday she was fixing her bike"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 25.079,
+  "stop": 26.968,
+  "words": "chain in the shop when the machine started grinding"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 26.968,
+  "stop": 28.249,
+  "words": "mrs okafor was in the back"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 28.249,
+  "stop": 29.083,
+  "words": "nobody was near it"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 29.083,
+  "stop": 30.649,
+  "words": "click one shiny key dropped"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 30.649,
+  "stop": 31.535,
+  "words": "in the tray"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 31.535,
+  "stop": 32.859,
+  "words": "the tag in blue marker"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 32.859,
+  "stop": 34.147,
+  "words": "nine birch street juno"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 34.147,
+  "stop": 34.989,
+  "words": "that's my house key sam"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 34.989,
+  "stop": 35.794,
+  "words": "it cut my house key"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 35.794,
+  "stop": 37.138,
+  "words": "put it back juno gently"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 37.138,
+  "stop": 38.029,
+  "words": "from the back room"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 38.029,
+  "stop": 39.409,
+  "words": "mrs okafor shouted don't touch it"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 39.409,
+  "stop": 40.824,
+  "words": "juno shrugged it's my own door"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 40.824,
+  "stop": 42.098,
+  "words": "what's it going to do open"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 42.098,
+  "stop": 42.849,
+  "words": "she pocketed it"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 42.849,
+  "stop": 44.347,
+  "words": "i'll test it then bring it back"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 44.347,
+  "stop": 45.753,
+  "words": "i followed her down birch street"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 45.753,
+  "stop": 46.525,
+  "words": "one step behind"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 46.525,
+  "stop": 47.748,
+  "words": "nine birch yellow door"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 47.748,
+  "stop": 48.878,
+  "words": "her mom's flower pots"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 48.878,
+  "stop": 49.742,
+  "words": "same as always"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 49.742,
+  "stop": 51.594,
+  "words": "juno please let's ask mrs okafor"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 51.594,
+  "stop": 52.927,
+  "words": "it's a key sam it's metal"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 52.927,
+  "stop": 55.045,
+  "words": "the key slid in like it had been waiting years"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 55.045,
+  "stop": 56.978,
+  "words": "click the knob turned itself"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 56.978,
+  "stop": 58.045,
+  "words": "the door swung open"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 58.045,
+  "stop": 59.209,
+  "words": "her hallway her shoes"
+ },
+ {
+  "line": 24,
+  "k": 3,
+  "start": 59.209,
+  "stop": 60.398,
+  "words": "her mom's coat"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 60.398,
+  "stop": 61.979,
+  "words": "but in the family photo on the wall"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 61.979,
+  "stop": 62.804,
+  "words": "juno wasn't there"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 62.804,
+  "stop": 64.73,
+  "words": "something stepped out of the dark hallway"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 64.73,
+  "stop": 65.993,
+  "words": "juno's height juno's braids"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 65.993,
+  "stop": 66.976,
+  "words": "juno's denim jacket"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 66.976,
+  "stop": 68.55,
+  "words": "barefoot smiling too wide"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 68.55,
+  "stop": 69.936,
+  "words": "it looked at the key in juno's hand"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 69.936,
+  "stop": 70.821,
+  "words": "thanks for the swap"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 70.821,
+  "stop": 72.359,
+  "words": "pale fingers wrapped around juno's"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 72.359,
+  "stop": 73.173,
+  "words": "wrist and pulled"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 73.173,
+  "stop": 74.237,
+  "words": "i grabbed her other hand"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 74.237,
+  "stop": 75.119,
+  "words": "sam let go"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 75.119,
+  "stop": 75.868,
+  "words": "please"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 75.868,
+  "stop": 77.467,
+  "words": "no"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 77.467,
+  "stop": 79.064,
+  "words": "her jacket slipped off in my hands"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 79.064,
+  "stop": 80.357,
+  "words": "the door slammed"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 80.357,
+  "stop": 81.727,
+  "words": "the key dropped out of the lock"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 81.727,
+  "stop": 83.069,
+  "words": "the tag swung back and forth"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 83.069,
+  "stop": 83.855,
+  "words": "monday morning"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 83.855,
+  "stop": 85.367,
+  "words": "juno was waiting at the bus stop"
+ },
+ {
+  "line": 36,
+  "k": 3,
+  "start": 85.367,
+  "stop": 86.872,
+  "words": "braids denim jacket smiling"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 86.872,
+  "stop": 87.967,
+  "words": "her jacket was in my backpack"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 87.967,
+  "stop": 88.92,
+  "words": "she was wearing one too"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 88.92,
+  "stop": 89.755,
+  "words": "hi sam she said"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 89.755,
+  "stop": 91.407,
+  "words": "missed me she never blinked"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 91.407,
+  "stop": 93.199,
+  "words": "tuesday a key lay on my doormat"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 93.199,
+  "stop": 94.076,
+  "words": "the tag in blue marker"
+ },
+ {
+  "line": 39,
+  "k": 3,
+  "start": 94.076,
+  "stop": 95.47,
+  "words": "twelve birch street sam"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 95.47,
+  "stop": 97.735,
+  "words": "mrs okafor swears her machine never cut it"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 97.735,
+  "stop": 98.909,
+  "words": "every morning at"
+ },
+ {
+  "line": 41,
+  "k": 2,
+  "start": 98.909,
+  "stop": 99.809,
+  "words": "seven someone knocks"
+ },
+ {
+  "line": 41,
+  "k": 3,
+  "start": 99.809,
+  "stop": 100.767,
+  "words": "very politely sam"
+ },
+ {
+  "line": 41,
+  "k": 4,
+  "start": 100.767,
+  "stop": 101.963,
+  "words": "open up i have a spare"
+ },
+ {
+  "line": 42,
+  "k": 1,
+  "start": 101.963,
+  "stop": 103.211,
+  "words": "so at birch street hardware"
+ },
+ {
+  "line": 42,
+  "k": 2,
+  "start": 103.211,
+  "stop": 104.695,
+  "words": "never take the key nobody ordered"
+ },
+ {
+  "line": 42,
+  "k": 3,
+  "start": 104.695,
+  "stop": 106.337,
+  "words": "and if your best friend smiles at your"
+ },
+ {
+  "line": 42,
+  "k": 4,
+  "start": 106.337,
+  "stop": 107.238,
+  "words": "door holding a spare"
+ },
+ {
+  "line": 42,
+  "k": 5,
+  "start": 107.238,
+  "stop": 108.829,
+  "words": "don't open especially if she knocks"
+ },
+ {
+  "line": 42,
+  "k": 6,
+  "start": 108.829,
+  "stop": 111.101,
+  "words": "politely"
+ }
+]

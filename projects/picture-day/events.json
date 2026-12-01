@@ -1,0 +1,146 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.35
+ },
+ {
+  "id": "rule_boom",
+  "frame": 212,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "count_chime",
+  "frame": 219,
+  "sound": "chime",
+  "gain": 0.15
+ },
+ {
+  "id": "sign_stinger",
+  "frame": 433,
+  "sound": "stinger_soft",
+  "gain": 0.2
+ },
+ {
+  "id": "pale_wall",
+  "frame": 587,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "tripod_set",
+  "frame": 860,
+  "sound": "knock",
+  "gain": 0.3
+ },
+ {
+  "id": "twentyfive",
+  "frame": 1187,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "pale_smile",
+  "frame": 1325,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "leo_grin",
+  "frame": 1500,
+  "sound": "swell",
+  "gain": 0.25
+ },
+ {
+  "id": "tick_one",
+  "frame": 1563,
+  "sound": "tick",
+  "gain": 0.3
+ },
+ {
+  "id": "tick_two",
+  "frame": 1633,
+  "sound": "tick",
+  "gain": 0.3
+ },
+ {
+  "id": "swap_stinger",
+  "frame": 1759,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "flash1_boom",
+  "frame": 1770,
+  "sound": "boom",
+  "gain": 0.6
+ },
+ {
+  "id": "flash1_zap",
+  "frame": 1770,
+  "sound": "revwhoosh",
+  "gain": 0.4
+ },
+ {
+  "id": "glass_hands",
+  "frame": 2237,
+  "sound": "stinger",
+  "gain": 0.3
+ },
+ {
+  "id": "retake_swell",
+  "frame": 2335,
+  "sound": "swell",
+  "gain": 0.3
+ },
+ {
+  "id": "shudder",
+  "frame": 2488,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "flash2_boom",
+  "frame": 2510,
+  "sound": "boom",
+  "gain": 0.6
+ },
+ {
+  "id": "flash2_zap",
+  "frame": 2510,
+  "sound": "revwhoosh",
+  "gain": 0.4
+ },
+ {
+  "id": "pale_scream",
+  "frame": 2546,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "leo_drops",
+  "frame": 2620,
+  "sound": "knock",
+  "gain": 0.3
+ },
+ {
+  "id": "silence_swell",
+  "frame": 2797,
+  "sound": "swell",
+  "gain": 0.2
+ },
+ {
+  "id": "last_chime",
+  "frame": 3026,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "end_swell",
+  "frame": 3036,
+  "sound": "endswell",
+  "gain": 0.3
+ }
+]

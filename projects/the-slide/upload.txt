@@ -1,0 +1,29 @@
+Video: "The Slide" (1:51, 1440x2560, Roblox-made, classic blocky avatars, new playground set, DAYTIME look)
+Files:
+  full_video_with_music.mp4 = SHORT 9:16, READY TO UPLOAD as a YouTube Short
+  full_video.mp4            = same video, voice + sound effects, NO music (for CapCut)
+  voiceover.mp3 / .wav      = narrator voice only, starts at 0:00 so it lines up with the video; voiceover_script.txt = the words
+  background_music.mp3      = our ORIGINAL score (made in code), starts at 0:00
+
+=== A) PotAnimations style ===
+Title (pick one):
+  The Slide 🛝
+  Never ride the red slide twice… 🛝
+Description: (leave empty)
+Tags: (none)
+Category: Gaming  ->  Game title: Roblox (type it in the box that appears; same as GreenBroRants)
+
+=== B) SEO style ===
+Title: The Slide 🛝
+Description:
+He came out ten years older, and he wanted to go again.
+At noon on Birch Street, every ride takes ten birthdays. An animated Roblox horror story with a twist.
+
+#roblox #horror #shorts
+Tags: roblox, robloxstory, robloxanimation, roblox horror, roblox horror story, roblox animation, roblox story, horror animation, animated horror story, scary story animation, horror short, horror shorts, creepy story, scary stories, scary story, horror story, twist ending, roblox scary story, candle animations, shorts, playground horror story, red slide story, growing up story
+Category: Gaming  ->  Game title: Roblox
+Audience: No, it's not made for kids (check after upload that YouTube did not change it)
+
+BEFORE YOU POST: in Studio > Content, make sure Visibility says PUBLIC. One video per day.
+Post time: 6:00 PM Pakistan time (7-10 AM US East).
+AFTER 48 h: send "stayed to watch %" and "average view duration" so they go into channel/retention.csv.

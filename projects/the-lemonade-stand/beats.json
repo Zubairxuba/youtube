@@ -1,0 +1,779 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.51,
+  "words": "in our town the lemonade stand never"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.51,
+  "stop": 3.05,
+  "words": "takes money it takes memories"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 3.05,
+  "stop": 4.137,
+  "words": "and it never gives one back"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 4.137,
+  "stop": 5.22,
+  "words": "every saturday at noon"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 5.22,
+  "stop": 6.875,
+  "words": "a yellow awning pops up at the"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 6.875,
+  "stop": 7.883,
+  "words": "end of birch street"
+ },
+ {
+  "line": 2,
+  "k": 4,
+  "start": 7.883,
+  "stop": 8.7,
+  "words": "the sign says one"
+ },
+ {
+  "line": 2,
+  "k": 5,
+  "start": 8.7,
+  "stop": 9.631,
+  "words": "cup one memory"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.631,
+  "stop": 11.05,
+  "words": "the lemonade is the best in the world"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 11.05,
+  "stop": 11.79,
+  "words": "everyone says so"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 11.79,
+  "stop": 12.806,
+  "words": "nobody remembers why"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 12.806,
+  "stop": 14.299,
+  "words": "leo has one cup every saturday"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 14.299,
+  "stop": 16.224,
+  "words": "he can't remember his own middle name"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 16.224,
+  "stop": 17.46,
+  "words": "the stand belongs to ms"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 17.46,
+  "stop": 18.58,
+  "words": "zest yellow apron"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 18.58,
+  "stop": 20.17,
+  "words": "straw hat not one wrinkle"
+ },
+ {
+  "line": 5,
+  "k": 4,
+  "start": 20.17,
+  "stop": 21.365,
+  "words": "and she served my grandpa"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 21.365,
+  "stop": 23.17,
+  "words": "behind her hangs a clothesline of tiny photos"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 23.17,
+  "stop": 24.53,
+  "words": "one for every memory she's bought"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 24.53,
+  "stop": 25.754,
+  "words": "this morning a hundred and twelve"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 25.754,
+  "stop": 27.27,
+  "words": "my best friend juno had a puppy named"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 27.27,
+  "stop": 28.855,
+  "words": "biscuit he slept on her feet every night"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 28.855,
+  "stop": 30.395,
+  "words": "on monday biscuit died"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 30.395,
+  "stop": 31.27,
+  "words": "juno stopped talking"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 31.27,
+  "stop": 32.79,
+  "words": "at recess she just stared at the fence"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 32.79,
+  "stop": 34.029,
+  "words": "behind it a yellow awning"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 34.029,
+  "stop": 35.539,
+  "words": "i just want it to stop hurting sam"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 35.539,
+  "stop": 37.548,
+  "words": "juno you can't pick which memories it takes"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 37.548,
+  "stop": 38.41,
+  "words": "went anyway"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 38.41,
+  "stop": 40.621,
+  "words": "she told ms zest about the day biscuit ate her shoe"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 40.621,
+  "stop": 41.74,
+  "words": "one cup said ms"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 41.74,
+  "stop": 43.406,
+  "words": "zest cold as the day it happened"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 43.406,
+  "stop": 45.051,
+  "words": "juno drank a new photo went"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 45.051,
+  "stop": 46.034,
+  "words": "up on the line hundred"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 46.034,
+  "stop": 47.663,
+  "words": "a and thirteen"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 47.663,
+  "stop": 48.53,
+  "words": "her eyes went clear"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 48.53,
+  "stop": 49.959,
+  "words": "huh she said i feel lighter"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 49.959,
+  "stop": 50.98,
+  "words": "sunday cup two"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 50.98,
+  "stop": 51.91,
+  "words": "the park monday"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 51.91,
+  "stop": 53.15,
+  "words": "cup three his collar"
+ },
+ {
+  "line": 16,
+  "k": 4,
+  "start": 53.15,
+  "stop": 54.67,
+  "words": "tuesday cup four his bark"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 54.67,
+  "stop": 55.53,
+  "words": "by wednesday"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 55.53,
+  "stop": 57.504,
+  "words": "nine cups nine photos with juno in them"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 57.504,
+  "stop": 58.43,
+  "words": "she stopped crying"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 58.43,
+  "stop": 60.029,
+  "words": "she also stopped remembering her"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 60.029,
+  "stop": 60.88,
+  "words": "locker combo her"
+ },
+ {
+  "line": 18,
+  "k": 4,
+  "start": 60.88,
+  "stop": 61.783,
+  "words": "lunch my birthday"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 61.783,
+  "stop": 62.79,
+  "words": "friday at recess"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 62.79,
+  "stop": 63.93,
+  "words": "she walked right up"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 63.93,
+  "stop": 64.97,
+  "words": "to me hi are you new"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 64.97,
+  "stop": 65.83,
+  "words": "i held up my wrist"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 65.83,
+  "stop": 66.67,
+  "words": "a bracelet"
+ },
+ {
+  "line": 20,
+  "k": 3,
+  "start": 66.67,
+  "stop": 67.518,
+  "words": "four beads j n"
+ },
+ {
+  "line": 20,
+  "k": 4,
+  "start": 67.518,
+  "stop": 69.562,
+  "words": "u o she made it for me in kindergarten"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 69.562,
+  "stop": 70.27,
+  "words": "nice bracelet"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 70.27,
+  "stop": 71.26,
+  "words": "she said politely"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 71.26,
+  "stop": 72.282,
+  "words": "like i was a stranger"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 72.282,
+  "stop": 74.07,
+  "words": "ms zest hadn't taken my memories"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 74.07,
+  "stop": 75.59,
+  "words": "she'd taken hers and every one"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 75.59,
+  "stop": 76.63,
+  "words": "of biscuit was stitched to me"
+ },
+ {
+  "line": 22,
+  "k": 4,
+  "start": 76.63,
+  "stop": 77.904,
+  "words": "i was there for all of them"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 77.904,
+  "stop": 79.09,
+  "words": "i ran to the stand"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 79.09,
+  "stop": 79.837,
+  "words": "give them back"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 79.837,
+  "stop": 80.95,
+  "words": "ms zest wiped a cup"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 80.95,
+  "stop": 82.012,
+  "words": "nothing goes back dear"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 82.012,
+  "stop": 83.628,
+  "words": "she pointed at one photo on the"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 83.628,
+  "stop": 84.54,
+  "words": "line two little kids"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 84.54,
+  "stop": 85.959,
+  "words": "a sandbox a red shovel"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 85.959,
+  "stop": 87.03,
+  "words": "but everything can be traded"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 87.03,
+  "stop": 88.392,
+  "words": "one of yours for one of hers"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 88.392,
+  "stop": 89.62,
+  "words": "i looked at the beads on my"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 89.62,
+  "stop": 91.134,
+  "words": "wrist i knew exactly which day she"
+ },
+ {
+  "line": 27,
+  "k": 3,
+  "start": 91.134,
+  "stop": 92.13,
+  "words": "meant the day we met"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 92.13,
+  "stop": 93.15,
+  "words": "take it i said"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 93.15,
+  "stop": 94.27,
+  "words": "and i told her everything"
+ },
+ {
+  "line": 28,
+  "k": 3,
+  "start": 94.27,
+  "stop": 96.484,
+  "words": "the sandbox the red shovel the bracelet"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 96.484,
+  "stop": 97.37,
+  "words": "a new photo went up"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 97.37,
+  "stop": 98.57,
+  "words": "a boy and a girl laughing"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 98.57,
+  "stop": 99.949,
+  "words": "i had never seen them before"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 99.949,
+  "stop": 101.05,
+  "words": "ms zest slid me a cup"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 101.05,
+  "stop": 102.23,
+  "words": "cold as the day it happened"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 102.23,
+  "stop": 103.11,
+  "words": "i didn't drink it"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 103.11,
+  "stop": 105.349,
+  "words": "i carried it across the street like it was made of glass"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 105.349,
+  "stop": 106.21,
+  "words": "juno looked at the"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 106.21,
+  "stop": 107.624,
+  "words": "cup at me then she drank"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 107.624,
+  "stop": 108.71,
+  "words": "her eyes went wide"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 108.71,
+  "stop": 110.27,
+  "words": "sam the cup dropped"
+ },
+ {
+  "line": 33,
+  "k": 3,
+  "start": 110.27,
+  "stop": 111.465,
+  "words": "it never spilled"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 111.465,
+  "stop": 112.74,
+  "words": "you were standing right there"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 112.74,
+  "stop": 113.921,
+  "words": "and i looked straight through you"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 113.921,
+  "stop": 115.643,
+  "words": "she hugged me so hard i couldn't"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 115.643,
+  "stop": 116.57,
+  "words": "breathe hi i said"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 116.57,
+  "stop": 117.725,
+  "words": "i'm sam i know she said"
+ },
+ {
+  "line": 35,
+  "k": 4,
+  "start": 117.725,
+  "stop": 119.13,
+  "words": "we met in the sandbox"
+ },
+ {
+  "line": 35,
+  "k": 5,
+  "start": 119.13,
+  "stop": 120.112,
+  "words": "you had the red shovel"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 120.112,
+  "stop": 121.11,
+  "words": "i don't remember that day"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 121.11,
+  "stop": 122.393,
+  "words": "she tells me every saturday"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 122.393,
+  "stop": 123.81,
+  "words": "she never got biscuit back"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 123.81,
+  "stop": 125.663,
+  "words": "she says some things are better left in the jar"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 125.663,
+  "stop": 127.23,
+  "words": "now i know why the lemonade is so sweet"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 127.23,
+  "stop": 128.725,
+  "words": "it's made from everyone's best days"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 128.725,
+  "stop": 130.29,
+  "words": "ms zest never drinks a drop"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 130.29,
+  "stop": 131.41,
+  "words": "she just keeps the photos"
+ },
+ {
+  "line": 39,
+  "k": 3,
+  "start": 131.41,
+  "stop": 132.141,
+  "words": "and smiles"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 132.141,
+  "stop": 133.438,
+  "words": "last saturday i counted the line"
+ },
+ {
+  "line": 40,
+  "k": 2,
+  "start": 133.438,
+  "stop": 134.39,
+  "words": "a hundred and thirty-one"
+ },
+ {
+  "line": 40,
+  "k": 3,
+  "start": 134.39,
+  "stop": 136.39,
+  "words": "the newest photo was a boy with a red shovel"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 136.39,
+  "stop": 137.213,
+  "words": "he looked so"
+ },
+ {
+  "line": 41,
+  "k": 2,
+  "start": 137.213,
+  "stop": 138.961,
+  "words": "happy i would give anything to remember him"
+ },
+ {
+  "line": 42,
+  "k": 1,
+  "start": 138.961,
+  "stop": 140.62,
+  "words": "so tell me what's one memory you"
+ },
+ {
+  "line": 42,
+  "k": 2,
+  "start": 140.62,
+  "stop": 143.351,
+  "words": "would never trade"
+ }
+]

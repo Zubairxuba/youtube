@@ -1,0 +1,172 @@
+{
+ "1": {
+  "exaggeration": 0.7
+ },
+ "2": {
+  "exaggeration": 0.5
+ },
+ "3": {
+  "exaggeration": 0.5
+ },
+ "4": {
+  "exaggeration": 0.55
+ },
+ "5": {
+  "exaggeration": 0.6
+ },
+ "6": {
+  "exaggeration": 0.65
+ },
+ "7": {
+  "exaggeration": 0.5
+ },
+ "8": {
+  "exaggeration": 0.45
+ },
+ "9": {
+  "exaggeration": 0.5
+ },
+ "10": {
+  "exaggeration": 0.45
+ },
+ "11": {
+  "exaggeration": 0.5
+ },
+ "12": {
+  "exaggeration": 0.6
+ },
+ "13": {
+  "exaggeration": 0.5
+ },
+ "14": {
+  "exaggeration": 0.55
+ },
+ "15": {
+  "exaggeration": 0.5
+ },
+ "17": {
+  "exaggeration": 0.5
+ },
+ "18": {
+  "exaggeration": 0.55
+ },
+ "19": {
+  "exaggeration": 0.55
+ },
+ "20": {
+  "exaggeration": 0.55
+ },
+ "21": {
+  "exaggeration": 0.45
+ },
+ "22": {
+  "exaggeration": 0.6
+ },
+ "23": {
+  "exaggeration": 0.65
+ },
+ "24": {
+  "exaggeration": 0.7
+ },
+ "25": {
+  "exaggeration": 0.55
+ },
+ "26": {
+  "exaggeration": 0.75
+ },
+ "27": {
+  "exaggeration": 0.75
+ },
+ "28": {
+  "exaggeration": 0.6
+ },
+ "29": {
+  "exaggeration": 0.5
+ },
+ "30": {
+  "exaggeration": 0.55
+ },
+ "31": {
+  "exaggeration": 0.55
+ },
+ "32": {
+  "exaggeration": 0.6
+ },
+ "33": {
+  "exaggeration": 0.55
+ },
+ "35": {
+  "exaggeration": 0.7
+ },
+ "36": {
+  "exaggeration": 0.45
+ },
+ "37": {
+  "exaggeration": 0.55
+ },
+ "39": {
+  "exaggeration": 0.6
+ },
+ "40": {
+  "exaggeration": 0.65
+ },
+ "41": {
+  "exaggeration": 0.6
+ },
+ "42": {
+  "exaggeration": 0.55
+ },
+ "43": {
+  "exaggeration": 0.75
+ },
+ "45": {
+  "exaggeration": 0.6
+ },
+ "46": {
+  "exaggeration": 0.75
+ },
+ "47": {
+  "exaggeration": 0.85
+ },
+ "48": {
+  "exaggeration": 0.9
+ },
+ "49": {
+  "exaggeration": 0.8
+ },
+ "50": {
+  "exaggeration": 0.9
+ },
+ "52": {
+  "exaggeration": 0.9
+ },
+ "16": {
+  "reference": "auditions/K_af_nicole.mp3",
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5
+ },
+ "38": {
+  "reference": "auditions/K_af_nicole.mp3",
+  "exaggeration": 0.75,
+  "cfg_weight": 0.5
+ },
+ "44": {
+  "reference": "auditions/K_af_nicole.mp3",
+  "exaggeration": 0.4,
+  "cfg_weight": 0.5
+ },
+ "51": {
+  "reference": "auditions/K_af_nicole.mp3",
+  "exaggeration": 0.3,
+  "cfg_weight": 0.5
+ },
+ "34": {
+  "reference": "auditions/K_am_onyx.mp3",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5
+ },
+ "pace": {
+  "pause": 0.12,
+  "tempo": 1.18
+ }
+}

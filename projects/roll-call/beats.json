@@ -1,0 +1,597 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 0.9,
+  "words": "in room nine"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 0.9,
+  "stop": 2.537,
+  "words": "when the substitute calls a name nobody"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.537,
+  "stop": 3.529,
+  "words": "knows never say here"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 3.529,
+  "stop": 5.09,
+  "words": "whoever does is never called"
+ },
+ {
+  "line": 1,
+  "k": 5,
+  "start": 5.09,
+  "stop": 6.146,
+  "words": "by their own name again"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 6.146,
+  "stop": 7.72,
+  "words": "room nine is the smallest class at birch"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 7.72,
+  "stop": 9.458,
+  "words": "street three desks three of us"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.458,
+  "stop": 10.79,
+  "words": "mrs patel was out sick"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 10.79,
+  "stop": 11.563,
+  "words": "the sub was mr"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 11.563,
+  "stop": 12.43,
+  "words": "grey grey suit"
+ },
+ {
+  "line": 3,
+  "k": 4,
+  "start": 12.43,
+  "stop": 14.167,
+  "words": "clipboard a smile that never moved"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 14.167,
+  "stop": 15.41,
+  "words": "he took roll slowly"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 15.41,
+  "stop": 16.537,
+  "words": "juno reyes here"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 16.537,
+  "stop": 17.658,
+  "words": "leo park here sir"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 17.658,
+  "stop": 19.082,
+  "words": "sam cole i said here"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 19.082,
+  "stop": 20.338,
+  "words": "then he stopped dana pike"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 20.338,
+  "stop": 21.17,
+  "words": "nobody moved"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 21.17,
+  "stop": 22.532,
+  "words": "there is no dana pike in this school"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 22.532,
+  "stop": 23.51,
+  "words": "he tapped the clipboard"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 23.51,
+  "stop": 25.454,
+  "words": "dana pike someone is always here for dana"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 25.454,
+  "stop": 26.828,
+  "words": "leo don't i whispered"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 26.828,
+  "stop": 28.41,
+  "words": "he wiggled his eyebrows"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 28.41,
+  "stop": 29.327,
+  "words": "leo loves a bit"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 29.327,
+  "stop": 30.327,
+  "words": "here"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 30.327,
+  "stop": 31.51,
+  "words": "the pen scratched a checkmark"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 31.51,
+  "stop": 32.487,
+  "words": "slow like a claw"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 32.487,
+  "stop": 33.487,
+  "words": "thank you dana"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 33.487,
+  "stop": 35.289,
+  "words": "the nameplate on leo's desk flipped"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 35.289,
+  "stop": 36.822,
+  "words": "leo park then dana pike"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 36.822,
+  "stop": 37.732,
+  "words": "leo laughed funny"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 37.732,
+  "stop": 38.465,
+  "words": "sir i'm leo"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 38.465,
+  "stop": 39.542,
+  "words": "sit down dana"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 39.542,
+  "stop": 40.307,
+  "words": "and leo sat"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 40.307,
+  "stop": 41.882,
+  "words": "at lunch juno pointed at him"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 41.882,
+  "stop": 42.651,
+  "words": "who's the new kid"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 42.651,
+  "stop": 43.382,
+  "words": "that's leo"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 43.382,
+  "stop": 44.533,
+  "words": "leo park who's leo"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 44.533,
+  "stop": 45.282,
+  "words": "on the wall"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 45.282,
+  "stop": 46.282,
+  "words": "our class photo"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 46.282,
+  "stop": 48.491,
+  "words": "leo's face the label under it dana pike"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 48.491,
+  "stop": 50.142,
+  "words": "leo stared at his hands like they belonged"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 50.142,
+  "stop": 50.943,
+  "words": "to somebody else"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 50.943,
+  "stop": 52.492,
+  "words": "sam he said how do i know your"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 52.492,
+  "stop": 53.326,
+  "words": "name but not mine"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 53.326,
+  "stop": 55.562,
+  "words": "mr grey's clipboard sat on his desk i grabbed it"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 55.562,
+  "stop": 56.557,
+  "words": "page after page"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 56.557,
+  "stop": 57.374,
+  "words": "the same"
+ },
+ {
+  "line": 23,
+  "k": 3,
+  "start": 57.374,
+  "stop": 59.202,
+  "words": "name dana pike checked present"
+ },
+ {
+  "line": 23,
+  "k": 4,
+  "start": 59.202,
+  "stop": 60.528,
+  "words": "every year every class"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 60.528,
+  "stop": 61.632,
+  "words": "and beside each dana"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 61.632,
+  "stop": 62.702,
+  "words": "a name crossed"
+ },
+ {
+  "line": 24,
+  "k": 3,
+  "start": 62.702,
+  "stop": 63.572,
+  "words": "out tim priya"
+ },
+ {
+  "line": 24,
+  "k": 4,
+  "start": 63.572,
+  "stop": 64.972,
+  "words": "marcus and at the bottom"
+ },
+ {
+  "line": 24,
+  "k": 5,
+  "start": 64.972,
+  "stop": 65.946,
+  "words": "still wet leo"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 65.946,
+  "stop": 67.042,
+  "words": "he doesn't need a kid"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 67.042,
+  "stop": 68.105,
+  "words": "he needs someone to say here"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 68.105,
+  "stop": 69.702,
+  "words": "and a dana only goes home when somebody else"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 69.702,
+  "stop": 70.42,
+  "words": "says it instead"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 70.42,
+  "stop": 71.122,
+  "words": "last bell"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 71.122,
+  "stop": 72.282,
+  "words": "mr grey lifted his pen"
+ },
+ {
+  "line": 27,
+  "k": 3,
+  "start": 72.282,
+  "stop": 73.141,
+  "words": "dana pike"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 73.141,
+  "stop": 74.102,
+  "words": "leo's mouth opened"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 74.102,
+  "stop": 75.034,
+  "words": "nothing came out"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 75.034,
+  "stop": 76.242,
+  "words": "i looked at juno i looked at"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 76.242,
+  "stop": 77.486,
+  "words": "leo i stood up here"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 77.486,
+  "stop": 78.923,
+  "words": "the pen scratched thank you dana"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 78.923,
+  "stop": 80.433,
+  "words": "my nameplate flipped"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 80.433,
+  "stop": 82.455,
+  "words": "sam cole then dana pike"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 82.455,
+  "stop": 83.212,
+  "words": "leo gasped sam"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 83.212,
+  "stop": 84.908,
+  "words": "his nameplate said leo park again"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 84.908,
+  "stop": 85.635,
+  "words": "he remembered"
+ },
+ {
+  "line": 32,
+  "k": 4,
+  "start": 85.635,
+  "stop": 86.482,
+  "words": "juno remembered"
+ },
+ {
+  "line": 32,
+  "k": 5,
+  "start": 86.482,
+  "stop": 87.925,
+  "words": "everybody remembered leo"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 87.925,
+  "stop": 89.148,
+  "words": "nobody remembered me"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 89.148,
+  "stop": 89.892,
+  "words": "for the first time"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 89.892,
+  "stop": 91.428,
+  "words": "mr grey's smile moved"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 91.428,
+  "stop": 92.142,
+  "words": "monday morning"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 92.142,
+  "stop": 93.202,
+  "words": "mom set a bowl in front of me"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 93.202,
+  "stop": 93.927,
+  "words": "eat up dana"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 93.927,
+  "stop": 95.382,
+  "words": "i opened my mouth to correct her"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 95.382,
+  "stop": 97.511,
+  "words": "a small voice that wasn't mine answered first"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 97.511,
+  "stop": 98.511,
+  "words": "here"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 98.511,
+  "stop": 100.197,
+  "words": "so if a substitute calls a name nobody"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 100.197,
+  "stop": 101.507,
+  "words": "knows keep your hand down"
+ },
+ {
+  "line": 38,
+  "k": 3,
+  "start": 101.507,
+  "stop": 103.908,
+  "words": "mine went up"
+ }
+]

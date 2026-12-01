@@ -1,0 +1,436 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.63,
+  "words": "in this world the street slides backward"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.63,
+  "stop": 3.37,
+  "words": "exactly as fast as our town walks"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 3.37,
+  "stop": 5.488,
+  "words": "and the edge eats anyone who falls behind"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 5.488,
+  "stop": 6.36,
+  "words": "we walk everywhere"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 6.36,
+  "stop": 7.25,
+  "words": "four miles an hour"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 7.25,
+  "stop": 8.19,
+  "words": "mom never says goodbye"
+ },
+ {
+  "line": 2,
+  "k": 4,
+  "start": 8.19,
+  "stop": 9.659,
+  "words": "she says keep walking"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.659,
+  "stop": 11.22,
+  "words": "grandpa says the street has never beaten"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 11.22,
+  "stop": 12.598,
+  "words": "us and we have never beaten it"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 12.598,
+  "stop": 13.63,
+  "words": "tonight at midnight"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 13.63,
+  "stop": 14.43,
+  "words": "the street sped up"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 14.43,
+  "stop": 15.45,
+  "words": "six miles an hour"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 15.45,
+  "stop": 16.77,
+  "words": "faster the mayor shouted"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 16.77,
+  "stop": 18.9,
+  "words": "all forty-four of us on birch street broke into a run"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 18.9,
+  "stop": 19.83,
+  "words": "eight miles an hour"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 19.83,
+  "stop": 20.83,
+  "words": "ten behind us"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 20.83,
+  "stop": 21.83,
+  "words": "the edge came closer"
+ },
+ {
+  "line": 6,
+  "k": 4,
+  "start": 21.83,
+  "stop": 22.9,
+  "words": "a black wall of nothing"
+ },
+ {
+  "line": 6,
+  "k": 5,
+  "start": 22.9,
+  "stop": 23.735,
+  "words": "one house away"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 23.735,
+  "stop": 25.13,
+  "words": "then mom's heel caught a crack"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 25.13,
+  "stop": 26.58,
+  "words": "the street dragged her backward"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 26.58,
+  "stop": 27.904,
+  "words": "ten feet twenty"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 27.904,
+  "stop": 28.885,
+  "words": "mom i ran back for her"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 28.885,
+  "stop": 29.835,
+  "words": "twelve miles an hour"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 29.835,
+  "stop": 31.064,
+  "words": "and i noticed something"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 31.064,
+  "stop": 32.55,
+  "words": "every time the neighbors ran faster"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 32.55,
+  "stop": 33.51,
+  "words": "the street did too"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 33.51,
+  "stop": 34.41,
+  "words": "it wasn't chasing us"
+ },
+ {
+  "line": 9,
+  "k": 4,
+  "start": 34.41,
+  "stop": 35.434,
+  "words": "it was copying us"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 35.434,
+  "stop": 36.16,
+  "words": "stop i yelled"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 36.16,
+  "stop": 37.094,
+  "words": "everybody stop nobody did"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 37.094,
+  "stop": 39.476,
+  "words": "forty-four people don't stop with the edge behind them"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 39.476,
+  "stop": 40.975,
+  "words": "so i stopped alone"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 40.975,
+  "stop": 42.545,
+  "words": "the street grabbed me and flung me backward"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 42.545,
+  "stop": 43.742,
+  "words": "past forty neighbors"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 43.742,
+  "stop": 45.018,
+  "words": "past juno screaming my name"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 45.018,
+  "stop": 46.02,
+  "words": "i caught mom's hand"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 46.02,
+  "stop": 47.636,
+  "words": "five feet from the edge four"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 47.636,
+  "stop": 48.66,
+  "words": "juno i yelled"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 48.66,
+  "stop": 49.44,
+  "words": "stop she stared at us"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 49.44,
+  "stop": 50.88,
+  "words": "then she planted her feet"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 50.88,
+  "stop": 51.72,
+  "words": "ten stopped"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 51.72,
+  "stop": 52.69,
+  "words": "nine miles an hour"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 52.69,
+  "stop": 54.27,
+  "words": "leo stopped then the mayor"
+ },
+ {
+  "line": 15,
+  "k": 4,
+  "start": 54.27,
+  "stop": 55.599,
+  "words": "mouth open three"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 55.599,
+  "stop": 57.62,
+  "words": "one by one forty-four people stopped"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 57.62,
+  "stop": 59.17,
+  "words": "the edge took my left shoe"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 59.17,
+  "stop": 60.438,
+  "words": "and nothing else"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 60.438,
+  "stop": 61.77,
+  "words": "zero miles an hour"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 61.77,
+  "stop": 64.217,
+  "words": "nobody in town had ever heard silence"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 64.217,
+  "stop": 65.12,
+  "words": "the street wasn't moving"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 65.12,
+  "stop": 66.593,
+  "words": "it had only ever moved when we did"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 66.593,
+  "stop": 67.92,
+  "words": "and the edge was a dead end sign"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 67.92,
+  "stop": 69.782,
+  "words": "with one daisy growing under it"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 69.782,
+  "stop": 71.35,
+  "words": "grandpa laughed so hard he sat down in the"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 71.35,
+  "stop": 72.563,
+  "words": "road then everyone sat"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 72.563,
+  "stop": 73.775,
+  "words": "now every sunday at noon"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 73.775,
+  "stop": 75.24,
+  "words": "forty-four of us stop for one minute"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 75.24,
+  "stop": 76.79,
+  "words": "and the whole street sleeps"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 76.79,
+  "stop": 78.42,
+  "words": "mom doesn't say keep walking anymore"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 78.42,
+  "stop": 79.62,
+  "words": "she holds my hand and says"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 79.62,
+  "stop": 81.85,
+  "words": "stay"
+ }
+]

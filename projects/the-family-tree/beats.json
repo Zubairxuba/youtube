@@ -1,0 +1,562 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.5,
+  "words": "our tree dropped sixteen leaves last"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.5,
+  "stop": 2.71,
+  "words": "night and on birch street"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.71,
+  "stop": 3.71,
+  "words": "when a tree goes bare"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 3.71,
+  "stop": 5.165,
+  "words": "someone in that house vanishes"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 5.165,
+  "stop": 6.71,
+  "words": "it only drops them when somebody who lives"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 6.71,
+  "stop": 7.81,
+  "words": "there eats dinner alone"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 7.81,
+  "stop": 9.313,
+  "words": "and every night in a row it doubles"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.313,
+  "stop": 11.328,
+  "words": "i haven't eaten alone once this week so who has"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 11.328,
+  "stop": 12.5,
+  "words": "one leaf on monday"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 12.5,
+  "stop": 13.489,
+  "words": "then two then"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 13.489,
+  "stop": 14.341,
+  "words": "four eight sixteen"
+ },
+ {
+  "line": 4,
+  "k": 4,
+  "start": 14.341,
+  "stop": 16.156,
+  "words": "tonight it drops thirty-two"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 16.156,
+  "stop": 17.4,
+  "words": "have thirty left"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 17.4,
+  "stop": 18.39,
+  "words": "i know what bare looks like"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 18.39,
+  "stop": 19.684,
+  "words": "the parkers' tree emptied in may"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 19.684,
+  "stop": 21.49,
+  "words": "they still set four chairs on their porch"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 21.49,
+  "stop": 23.385,
+  "words": "nobody remembers who the fourth one is for"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 23.385,
+  "stop": 24.93,
+  "words": "only two people live at my house"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 24.93,
+  "stop": 25.864,
+  "words": "me and my mom"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 25.864,
+  "stop": 27.49,
+  "words": "mom works nights at rosie's diner"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 27.49,
+  "stop": 28.952,
+  "words": "she says she eats with the whole crew"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 28.952,
+  "stop": 30.19,
+  "words": "so every evening at six"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 30.19,
+  "stop": 31.18,
+  "words": "i eat at juno's"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 31.18,
+  "stop": 31.98,
+  "words": "her house is loud"
+ },
+ {
+  "line": 10,
+  "k": 4,
+  "start": 31.98,
+  "stop": 33.107,
+  "words": "there are always tacos"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 33.107,
+  "stop": 34.85,
+  "words": "mom waves me off from our porch"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 34.85,
+  "stop": 36.61,
+  "words": "go i love how happy you come home"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 36.61,
+  "stop": 37.87,
+  "words": "tonight was juno's birthday"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 37.87,
+  "stop": 39.515,
+  "words": "i promised to light all twelve candles"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 39.515,
+  "stop": 41.193,
+  "words": "but some things never made sense"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 41.193,
+  "stop": 42.87,
+  "words": "one every morning there's one plate"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 42.87,
+  "stop": 44.538,
+  "words": "on our porch step just one"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 44.538,
+  "stop": 46.05,
+  "words": "two the leaf count on our porch board"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 46.05,
+  "stop": 46.77,
+  "words": "keeps changing"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 46.77,
+  "stop": 47.68,
+  "words": "i never touch it"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 47.68,
+  "stop": 49.3,
+  "words": "three leo walks past rosie's"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 49.3,
+  "stop": 50.15,
+  "words": "diner every day"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 50.15,
+  "stop": 51.659,
+  "words": "at five fifty he came running"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 51.659,
+  "stop": 53.546,
+  "words": "sam the diner closed on monday"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 53.546,
+  "stop": 55.498,
+  "words": "monday the first leaf"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 55.498,
+  "stop": 56.69,
+  "words": "juno was holding the candles"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 56.69,
+  "stop": 58.039,
+  "words": "you promised she said"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 58.039,
+  "stop": 59.52,
+  "words": "i know i'm so sorry"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 59.52,
+  "stop": 60.46,
+  "words": "and i ran"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 60.46,
+  "stop": 62.151,
+  "words": "our leaves were coming down like rain"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 62.151,
+  "stop": 63.333,
+  "words": "twenty left twelve five"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 63.333,
+  "stop": 64.75,
+  "words": "sat alone on our porch step"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 64.75,
+  "stop": 66.002,
+  "words": "with one plate on her knees"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 66.002,
+  "stop": 67.61,
+  "words": "i could see our blue front door right"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 67.61,
+  "stop": 68.545,
+  "words": "through her"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 68.545,
+  "stop": 70.383,
+  "words": "six o'clock two leaves"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 70.383,
+  "stop": 71.19,
+  "words": "i grabbed a fork"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 71.19,
+  "stop": 72.13,
+  "words": "sat down against her"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 72.13,
+  "stop": 73.137,
+  "words": "and ate off her plate"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 73.137,
+  "stop": 74.79,
+  "words": "the last leaf stopped halfway down"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 74.79,
+  "stop": 75.63,
+  "words": "it hung there"
+ },
+ {
+  "line": 26,
+  "k": 3,
+  "start": 75.63,
+  "stop": 77.301,
+  "words": "then it floated back up"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 77.301,
+  "stop": 78.57,
+  "words": "mom turned solid and warm"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 78.57,
+  "stop": 79.666,
+  "words": "you're supposed to be at the party"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 79.666,
+  "stop": 80.962,
+  "words": "you're supposed to be at work"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 80.962,
+  "stop": 82.01,
+  "words": "then i saw the count board"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 82.01,
+  "stop": 83.454,
+  "words": "every number was in her handwriting"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 83.454,
+  "stop": 85.08,
+  "words": "knew she counted every single"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 85.08,
+  "stop": 86.5,
+  "words": "leaf and she still let me go"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 86.5,
+  "stop": 87.49,
+  "words": "you missed her party"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 87.49,
+  "stop": 88.25,
+  "words": "mom whispered"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 88.25,
+  "stop": 89.694,
+  "words": "i almost missed you i said"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 89.694,
+  "stop": 90.73,
+  "words": "then someone called my name"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 90.73,
+  "stop": 92.842,
+  "words": "juno holding a whole cake with twelve candles"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 92.842,
+  "stop": 93.72,
+  "words": "we ate on the steps"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 93.72,
+  "stop": 95.358,
+  "words": "and our tree grew three new leaves"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 95.358,
+  "stop": 96.915,
+  "words": "juno laughed with frosting on her nose"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 96.915,
+  "stop": 97.97,
+  "words": "then down the street"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 97.97,
+  "stop": 99.29,
+  "words": "a leaf fell off juno's tree"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 99.29,
+  "stop": 100.04,
+  "words": "her mom was home"
+ },
+ {
+  "line": 35,
+  "k": 4,
+  "start": 100.04,
+  "stop": 101.031,
+  "words": "alone"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 101.031,
+  "stop": 102.01,
+  "words": "juno stopped laughing"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 102.01,
+  "stop": 103.509,
+  "words": "we picked up the cake and ran"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 103.509,
+  "stop": 105.19,
+  "words": "so tell me who is eating alone"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 105.19,
+  "stop": 107.828,
+  "words": "in your house tonight"
+ }
+]

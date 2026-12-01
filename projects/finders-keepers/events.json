@@ -1,0 +1,308 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.3
+ },
+ {
+  "id": "lid_lift",
+  "frame": 5,
+  "sound": "creak",
+  "gain": 0.45
+ },
+ {
+  "id": "sneaker_drop",
+  "frame": 31,
+  "sound": "fthud",
+  "gain": 0.4
+ },
+ {
+  "id": "for_you",
+  "frame": 34,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "chain",
+  "frame": 276,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "never_out",
+  "frame": 408,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "names",
+  "frame": 483,
+  "sound": "swell",
+  "gain": 0.15
+ },
+ {
+  "id": "born",
+  "frame": 591,
+  "sound": "boom",
+  "gain": 0.25
+ },
+ {
+  "id": "knock_a",
+  "frame": 728,
+  "sound": "knock1",
+  "gain": 0.45
+ },
+ {
+  "id": "knock_b",
+  "frame": 738,
+  "sound": "knock1",
+  "gain": 0.4
+ },
+ {
+  "id": "pocket_check",
+  "frame": 834,
+  "sound": "whoosh",
+  "gain": 0.2
+ },
+ {
+  "id": "mine",
+  "frame": 908,
+  "sound": "boom",
+  "gain": 0.2
+ },
+ {
+  "id": "mitten",
+  "frame": 975,
+  "sound": "chime",
+  "gain": 0.2
+ },
+ {
+  "id": "warm1",
+  "frame": 1052,
+  "sound": "swell",
+  "gain": 0.15
+ },
+ {
+  "id": "wren_in",
+  "frame": 1246,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "freezing",
+  "frame": 1347,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "ritual_q",
+  "frame": 1640,
+  "sound": "chime",
+  "gain": 0.2
+ },
+ {
+  "id": "without_looking",
+  "frame": 1856,
+  "sound": "stinger_soft",
+  "gain": 0.2
+ },
+ {
+  "id": "gold_watch",
+  "frame": 1893,
+  "sound": "chime",
+  "gain": 0.15
+ },
+ {
+  "id": "brody",
+  "frame": 2025,
+  "sound": "boom",
+  "gain": 0.25
+ },
+ {
+  "id": "pick",
+  "frame": 2216,
+  "sound": "click",
+  "gain": 0.5
+ },
+ {
+  "id": "took",
+  "frame": 2249,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "knock_n1",
+  "frame": 2430,
+  "sound": "knock1",
+  "gain": 0.5
+ },
+ {
+  "id": "knock_n2",
+  "frame": 2440,
+  "sound": "knock1",
+  "gain": 0.45
+ },
+ {
+  "id": "knock_n3",
+  "frame": 2450,
+  "sound": "knock1",
+  "gain": 0.5
+ },
+ {
+  "id": "empty_seat",
+  "frame": 2498,
+  "sound": "swell",
+  "gain": 0.2
+ },
+ {
+  "id": "new_name",
+  "frame": 2583,
+  "sound": "stinger",
+  "gain": 0.3
+ },
+ {
+  "id": "sneaker",
+  "frame": 2692,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "humming",
+  "frame": 2716,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "noticing",
+  "frame": 2868,
+  "sound": "stinger_soft",
+  "gain": 0.2
+ },
+ {
+  "id": "no_grownup",
+  "frame": 3184,
+  "sound": "boom",
+  "gain": 0.2
+ },
+ {
+  "id": "stop_hum",
+  "frame": 3244,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "looking",
+  "frame": 3375,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "pockets",
+  "frame": 3441,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "friday",
+  "frame": 3543,
+  "sound": "swell",
+  "gain": 0.15
+ },
+ {
+  "id": "paperclip",
+  "frame": 3837,
+  "sound": "click",
+  "gain": 0.5
+ },
+ {
+  "id": "dig",
+  "frame": 3858,
+  "sound": "whoosh",
+  "gain": 0.15
+ },
+ {
+  "id": "no_mitten",
+  "frame": 3984,
+  "sound": "stinger_soft",
+  "gain": 0.2
+ },
+ {
+  "id": "tap",
+  "frame": 4154,
+  "sound": "stinger",
+  "gain": 0.3
+ },
+ {
+  "id": "heart_on",
+  "frame": 4163,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "never_in",
+  "frame": 4296,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "pocket",
+  "frame": 4389,
+  "sound": "riser",
+  "gain": 0.25
+ },
+ {
+  "id": "warm2",
+  "frame": 4462,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "off",
+  "frame": 4563,
+  "sound": "boom",
+  "gain": 0.45
+ },
+ {
+  "id": "for_me",
+  "frame": 4648,
+  "sound": "stinger",
+  "gain": 0.3
+ },
+ {
+  "id": "hand",
+  "frame": 4673,
+  "sound": "riser",
+  "gain": 0.3
+ },
+ {
+  "id": "lid_open",
+  "frame": 4798,
+  "sound": "creak",
+  "gain": 0.5
+ },
+ {
+  "id": "lid_boom",
+  "frame": 4806,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "whisper",
+  "frame": 4831,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "end_swell",
+  "frame": 4883,
+  "sound": "endswell",
+  "gain": 0.3
+ },
+ {
+  "id": "heart_off",
+  "frame": 4914,
+  "sound": null,
+  "gain": 0
+ }
+]

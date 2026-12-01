@@ -1,0 +1,835 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.51,
+  "words": "in our town if your name is on the ice"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.51,
+  "stop": 2.21,
+  "words": "cream truck's menu"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.21,
+  "stop": 3.03,
+  "words": "never order"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 3.03,
+  "stop": 4.15,
+  "words": "the truck doesn't sell ice cream"
+ },
+ {
+  "line": 1,
+  "k": 5,
+  "start": 4.15,
+  "stop": 4.861,
+  "words": "it sells you"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 4.861,
+  "stop": 6.55,
+  "words": "every saturday at noon it comes down"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 6.55,
+  "stop": 7.9,
+  "words": "birch street white and pink"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 7.9,
+  "stop": 9.385,
+  "words": "with a giant plastic cone on the roof"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.385,
+  "stop": 10.607,
+  "words": "its menu lists flavors"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 10.607,
+  "stop": 12.112,
+  "words": "and kids every kid's price is"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 12.112,
+  "stop": 13.979,
+  "words": "exactly the money in their pocket"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 13.979,
+  "stop": 15.85,
+  "words": "that's why mom turns out my pockets"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 15.85,
+  "stop": 17.12,
+  "words": "every morning empty pockets"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 17.12,
+  "stop": 17.886,
+  "words": "empty price"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 17.886,
+  "stop": 18.715,
+  "words": "in september"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 18.715,
+  "stop": 19.69,
+  "words": "thirty names"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 19.69,
+  "stop": 20.87,
+  "words": "by halloween nineteen"
+ },
+ {
+  "line": 5,
+  "k": 4,
+  "start": 20.87,
+  "stop": 21.59,
+  "words": "by christmas"
+ },
+ {
+  "line": 5,
+  "k": 5,
+  "start": 21.59,
+  "stop": 23.09,
+  "words": "eleven each missing name gets"
+ },
+ {
+  "line": 5,
+  "k": 6,
+  "start": 23.09,
+  "stop": 24.519,
+  "words": "a red sticker sold out"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 24.519,
+  "stop": 25.36,
+  "words": "the driver is mr"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 25.36,
+  "stop": 26.27,
+  "words": "whip white shirt"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 26.27,
+  "stop": 27.49,
+  "words": "black vest paper hat"
+ },
+ {
+  "line": 6,
+  "k": 4,
+  "start": 27.49,
+  "stop": 28.605,
+  "words": "a smile that never melted"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 28.605,
+  "stop": 29.6,
+  "words": "my best friend is juno"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 29.6,
+  "stop": 30.415,
+  "words": "since kindergarten"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 30.415,
+  "stop": 31.42,
+  "words": "braids big laugh"
+ },
+ {
+  "line": 7,
+  "k": 4,
+  "start": 31.42,
+  "stop": 32.322,
+  "words": "scared of nothing"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 32.322,
+  "stop": 33.57,
+  "words": "saturday was her birthday"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 33.57,
+  "stop": 34.34,
+  "words": "i'd saved four dollars"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 34.34,
+  "stop": 35.18,
+  "words": "hidden in my sock"
+ },
+ {
+  "line": 8,
+  "k": 4,
+  "start": 35.18,
+  "stop": 36.054,
+  "words": "past mom's check"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 36.054,
+  "stop": 37.03,
+  "words": "happy birthday juno"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 37.03,
+  "stop": 38.03,
+  "words": "go buy yourself something"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 38.03,
+  "stop": 39.713,
+  "words": "she grinned and stuffed it in her pocket"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 39.713,
+  "stop": 40.73,
+  "words": "leo came along"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 40.73,
+  "stop": 42.17,
+  "words": "leo has a coupon for everything"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 42.17,
+  "stop": 43.75,
+  "words": "buy one get one always"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 43.75,
+  "stop": 44.91,
+  "words": "noon ding-ding-ding"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 44.91,
+  "stop": 45.823,
+  "words": "the truck rolled in"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 45.823,
+  "stop": 46.78,
+  "words": "the menu board"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 46.78,
+  "stop": 47.92,
+  "words": "chocolate strawberry"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 47.92,
+  "stop": 49.463,
+  "words": "mint and then names"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 49.463,
+  "stop": 50.49,
+  "words": "mia two dollars"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 50.49,
+  "stop": 51.51,
+  "words": "theo three dollars"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 51.51,
+  "stop": 53.76,
+  "words": "dev one dollar all three with red stickers"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 53.76,
+  "stop": 54.57,
+  "words": "leo laughed"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 54.57,
+  "stop": 55.72,
+  "words": "flavors named after kids"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 55.72,
+  "stop": 56.524,
+  "words": "that's so cool"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 56.524,
+  "stop": 57.43,
+  "words": "i wasn't laughing"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 57.43,
+  "stop": 58.79,
+  "words": "mia got lunch money from a friend"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 58.79,
+  "stop": 59.86,
+  "words": "theo got birthday money"
+ },
+ {
+  "line": 15,
+  "k": 4,
+  "start": 59.86,
+  "stop": 60.613,
+  "words": "dev got a gift"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 60.613,
+  "stop": 61.81,
+  "words": "then i saw the last line"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 61.81,
+  "stop": 63.003,
+  "words": "the sticker was still wet"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 63.003,
+  "stop": 63.97,
+  "words": "juno four dollars"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 63.97,
+  "stop": 65.421,
+  "words": "the four dollars i gave her"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 65.421,
+  "stop": 66.77,
+  "words": "juno your name is on the board"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 66.77,
+  "stop": 67.5,
+  "words": "she read it herself"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 67.5,
+  "stop": 68.361,
+  "words": "and stopped laughing"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 68.361,
+  "stop": 69.67,
+  "words": "mr whip leaned out of the window"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 69.67,
+  "stop": 70.623,
+  "words": "what'll it be sweetheart"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 70.623,
+  "stop": 71.81,
+  "words": "her hand came out of her pocket"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 71.81,
+  "stop": 72.73,
+  "words": "holding the four dollars"
+ },
+ {
+  "line": 20,
+  "k": 3,
+  "start": 72.73,
+  "stop": 73.881,
+  "words": "she walked up like she was sleeping"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 73.881,
+  "stop": 75.596,
+  "words": "juno no i grabbed her backpack"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 75.596,
+  "stop": 76.87,
+  "words": "the song got louder"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 76.87,
+  "stop": 78.403,
+  "words": "every kid in line was swaying"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 78.403,
+  "stop": 79.49,
+  "words": "leo waved his coupon"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 79.49,
+  "stop": 81.29,
+  "words": "can i use this mr whip's smile twitched"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 81.29,
+  "stop": 82.51,
+  "words": "coupons are not on the menu"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 82.51,
+  "stop": 83.43,
+  "words": "not on the menu"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 83.43,
+  "stop": 84.83,
+  "words": "the names were just stickers"
+ },
+ {
+  "line": 23,
+  "k": 3,
+  "start": 84.83,
+  "stop": 85.743,
+  "words": "and stickers come off"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 85.743,
+  "stop": 87.795,
+  "words": "i ran to the board and ripped off juno"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 87.795,
+  "stop": 89.11,
+  "words": "mr whip stopped smiling"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 89.11,
+  "stop": 90.341,
+  "words": "that's not how you order"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 90.341,
+  "stop": 91.78,
+  "words": "but the money was still in her hand"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 91.78,
+  "stop": 93.381,
+  "words": "drop it juno the four dollars hit the street"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 93.381,
+  "stop": 94.107,
+  "words": "she blinked sam"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 94.107,
+  "stop": 95.18,
+  "words": "why are we at the truck"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 95.18,
+  "stop": 96.449,
+  "words": "a name has to stay on the menu"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 96.449,
+  "stop": 97.581,
+  "words": "mr whip said very quietly"
+ },
+ {
+  "line": 28,
+  "k": 3,
+  "start": 97.581,
+  "stop": 99.199,
+  "words": "the truck only serves what's on it"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 99.199,
+  "stop": 100.43,
+  "words": "one blank sticker left"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 100.43,
+  "stop": 101.587,
+  "words": "leo pen he threw it"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 101.587,
+  "stop": 102.725,
+  "words": "i wrote two words"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 102.725,
+  "stop": 103.596,
+  "words": "mr whip price"
+ },
+ {
+  "line": 30,
+  "k": 3,
+  "start": 103.596,
+  "stop": 105.606,
+  "words": "free i slapped it on the board"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 105.606,
+  "stop": 106.533,
+  "words": "the song stopped"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 106.533,
+  "stop": 107.815,
+  "words": "mr whip read his own name"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 107.815,
+  "stop": 109.763,
+  "words": "and his smile finally melted"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 109.763,
+  "stop": 110.669,
+  "words": "the window slammed"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 110.669,
+  "stop": 111.435,
+  "words": "the truck rocked"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 111.435,
+  "stop": 112.748,
+  "words": "something inside went slurp"
+ },
+ {
+  "line": 32,
+  "k": 4,
+  "start": 112.748,
+  "stop": 114.617,
+  "words": "then it drove away by itself"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 114.617,
+  "stop": 115.805,
+  "words": "juno hugged me how did you know"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 115.805,
+  "stop": 116.686,
+  "words": "they're just stickers"
+ },
+ {
+  "line": 33,
+  "k": 3,
+  "start": 116.686,
+  "stop": 117.473,
+  "words": "i didn't say the rest"
+ },
+ {
+  "line": 33,
+  "k": 4,
+  "start": 117.473,
+  "stop": 119.39,
+  "words": "it was my four dollars that put her on that board"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 119.39,
+  "stop": 121.051,
+  "words": "leo sighed i still want ice cream"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 121.051,
+  "stop": 122.561,
+  "words": "we bought vanilla at the store"
+ },
+ {
+  "line": 34,
+  "k": 3,
+  "start": 122.561,
+  "stop": 123.758,
+  "words": "no names just vanilla"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 123.758,
+  "stop": 124.558,
+  "words": "monday morning"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 124.558,
+  "stop": 125.83,
+  "words": "mom turned out my pockets"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 125.83,
+  "stop": 127.335,
+  "words": "empty she kissed my head safe"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 127.335,
+  "stop": 128.177,
+  "words": "saturday noon"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 128.177,
+  "stop": 129.124,
+  "words": "ding-ding-ding"
+ },
+ {
+  "line": 36,
+  "k": 3,
+  "start": 129.124,
+  "stop": 130.612,
+  "words": "a new truck blue and yellow"
+ },
+ {
+  "line": 36,
+  "k": 4,
+  "start": 130.612,
+  "stop": 132.543,
+  "words": "a new driver in a paper hat"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 132.543,
+  "stop": 133.867,
+  "words": "mom stood behind me on the porch"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 133.867,
+  "stop": 135.311,
+  "words": "she turned out my pockets once more"
+ },
+ {
+  "line": 37,
+  "k": 3,
+  "start": 135.311,
+  "stop": 136.516,
+  "words": "then she slid something in"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 136.516,
+  "stop": 138.44,
+  "words": "two dollars honey go buy yourself something sweet"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 138.44,
+  "stop": 139.867,
+  "words": "mom has never given me money"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 139.867,
+  "stop": 141.616,
+  "words": "not once not since kindergarten"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 141.616,
+  "stop": 142.625,
+  "words": "and she was smiling"
+ },
+ {
+  "line": 40,
+  "k": 2,
+  "start": 142.625,
+  "stop": 144.02,
+  "words": "a smile that never melted"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 144.02,
+  "stop": 147.499,
+  "words": "so tell me what's in your pocket right now"
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.35
+ },
+ {
+  "id": "flat_sting",
+  "frame": 51,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "p1",
+  "frame": 253,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "p5",
+  "frame": 269,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "p20",
+  "frame": 284,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "p100",
+  "frame": 303,
+  "sound": "click",
+  "gain": 0.45
+ },
+ {
+  "id": "p500",
+  "frame": 349,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "pell_in",
+  "frame": 465,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "flat_name",
+  "frame": 591,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "rent",
+  "frame": 820,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "one",
+  "frame": 1217,
+  "sound": "click",
+  "gain": 0.3
+ },
+ {
+  "id": "two",
+  "frame": 1296,
+  "sound": "click",
+  "gain": 0.3
+ },
+ {
+  "id": "three",
+  "frame": 1403,
+  "sound": "click",
+  "gain": 0.3
+ },
+ {
+  "id": "any",
+  "frame": 1550,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "env_thu",
+  "frame": 1573,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "apple",
+  "frame": 1695,
+  "sound": "click",
+  "gain": 0.45
+ },
+ {
+  "id": "van_in",
+  "frame": 1770,
+  "sound": "truck",
+  "gain": 0.3
+ },
+ {
+  "id": "ding",
+  "frame": 1974,
+  "sound": "chime",
+  "gain": 0.5
+ },
+ {
+  "id": "glove",
+  "frame": 2017,
+  "sound": "stinger",
+  "gain": 0.3
+ },
+ {
+  "id": "fingers",
+  "frame": 2118,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "wait",
+  "frame": 2135,
+  "sound": "bang",
+  "gain": 0.4
+ },
+ {
+  "id": "pull",
+  "frame": 2230,
+  "sound": "rip",
+  "gain": 0.4
+ },
+ {
+  "id": "pop",
+  "frame": 2258,
+  "sound": "click",
+  "gain": 0.6
+ },
+ {
+  "id": "fairy",
+  "frame": 2378,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "bag",
+  "frame": 2408,
+  "sound": "fthud",
+  "gain": 0.4
+ },
+ {
+  "id": "click",
+  "frame": 2452,
+  "sound": "click",
+  "gain": 0.7
+ },
+ {
+  "id": "mine",
+  "frame": 2503,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "nothing",
+  "frame": 2547,
+  "sound": "boom",
+  "gain": 0.45
+ },
+ {
+  "id": "hug",
+  "frame": 2621,
+  "sound": "fthud",
+  "gain": 0.3
+ },
+ {
+  "id": "cried",
+  "frame": 2889,
+  "sound": "stinger_soft",
+  "gain": 0.35
+ },
+ {
+  "id": "spent",
+  "frame": 3028,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "held",
+  "frame": 3101,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "env_mon",
+  "frame": 3133,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "wider",
+  "frame": 3354,
+  "sound": "stinger",
+  "gain": 0.45
+ },
+ {
+  "id": "end_swell",
+  "frame": 3439,
+  "sound": "endswell",
+  "gain": 0.3
+ }
+]

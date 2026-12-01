@@ -1,0 +1,542 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.3
+ },
+ {
+  "id": "door1",
+  "frame": 46,
+  "sound": "bite",
+  "gain": 0.5
+ },
+ {
+  "id": "trapped",
+  "frame": 76,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "built",
+  "frame": 158,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "windows",
+  "frame": 180,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "chimney",
+  "frame": 216,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "red",
+  "frame": 234,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "copy",
+  "frame": 311,
+  "sound": "riser",
+  "gain": 0.25
+ },
+ {
+  "id": "gone",
+  "frame": 377,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "wall",
+  "frame": 409,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "sam5",
+  "frame": 426,
+  "sound": "knock1",
+  "gain": 0.5
+ },
+ {
+  "id": "pound",
+  "frame": 436,
+  "sound": "knock1",
+  "gain": 0.7
+ },
+ {
+  "id": "pound2",
+  "frame": 461,
+  "sound": "knock1",
+  "gain": 0.6
+ },
+ {
+  "id": "open",
+  "frame": 508,
+  "sound": "stinger_soft",
+  "gain": 0.35
+ },
+ {
+  "id": "chew",
+  "frame": 534,
+  "sound": "bite",
+  "gain": 0.45
+ },
+ {
+  "id": "chin",
+  "frame": 601,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "flick",
+  "frame": 626,
+  "sound": "click",
+  "gain": 0.5
+ },
+ {
+  "id": "pop",
+  "frame": 692,
+  "sound": "bang",
+  "gain": 0.4
+ },
+ {
+  "id": "small",
+  "frame": 751,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "big",
+  "frame": 795,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "newdoor",
+  "frame": 828,
+  "sound": "whoosh",
+  "gain": 0.3
+ },
+ {
+  "id": "slap",
+  "frame": 838,
+  "sound": "fthud",
+  "gain": 0.55
+ },
+ {
+  "id": "slam",
+  "frame": 925,
+  "sound": "bang",
+  "gain": 0.65
+ },
+ {
+  "id": "handle",
+  "frame": 971,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "hinges",
+  "frame": 990,
+  "sound": "creak",
+  "gain": 0.3
+ },
+ {
+  "id": "cold",
+  "frame": 1040,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "snow",
+  "frame": 1077,
+  "sound": "gust",
+  "gain": 0.45
+ },
+ {
+  "id": "box",
+  "frame": 1103,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "dry",
+  "frame": 1152,
+  "sound": "stinger_soft",
+  "gain": 0.45
+ },
+ {
+  "id": "soft",
+  "frame": 1194,
+  "sound": "creak",
+  "gain": 0.3
+ },
+ {
+  "id": "sag",
+  "frame": 1233,
+  "sound": "creak",
+  "gain": 0.55
+ },
+ {
+  "id": "mom14",
+  "frame": 1252,
+  "sound": "knock1",
+  "gain": 0.5
+ },
+ {
+  "id": "ceiling",
+  "frame": 1317,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "take",
+  "frame": 1321,
+  "sound": "whoosh",
+  "gain": 0.3
+ },
+ {
+  "id": "grab",
+  "frame": 1361,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "lift",
+  "frame": 1412,
+  "sound": "creak",
+  "gain": 0.35
+ },
+ {
+  "id": "tilt",
+  "frame": 1462,
+  "sound": "boom",
+  "gain": 0.45
+ },
+ {
+  "id": "slide",
+  "frame": 1491,
+  "sound": "whoosh",
+  "gain": 0.4
+ },
+ {
+  "id": "cover",
+  "frame": 1548,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "rip",
+  "frame": 1566,
+  "sound": "rip",
+  "gain": 0.55
+ },
+ {
+  "id": "held",
+  "frame": 1601,
+  "sound": "whoosh",
+  "gain": 0.3
+ },
+ {
+  "id": "five",
+  "frame": 1656,
+  "sound": "dong",
+  "gain": 0.4
+ },
+ {
+  "id": "bend",
+  "frame": 1731,
+  "sound": "creak",
+  "gain": 0.55
+ },
+ {
+  "id": "nodoor",
+  "frame": 1764,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "make",
+  "frame": 1772,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "mouth",
+  "frame": 1852,
+  "sound": "riser",
+  "gain": 0.35
+ },
+ {
+  "id": "wait",
+  "frame": 1864,
+  "sound": "stinger_soft",
+  "gain": 0.4
+ },
+ {
+  "id": "falls",
+  "frame": 1944,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "bit",
+  "frame": 1970,
+  "sound": "bite",
+  "gain": 0.9
+ },
+ {
+  "id": "huge",
+  "frame": 1980,
+  "sound": "bite",
+  "gain": 0.8
+ },
+ {
+  "id": "crunch",
+  "frame": 2072,
+  "sound": "bang",
+  "gain": 0.5
+ },
+ {
+  "id": "crunch2",
+  "frame": 2076,
+  "sound": "bite",
+  "gain": 0.7
+ },
+ {
+  "id": "teeth",
+  "frame": 2105,
+  "sound": "click",
+  "gain": 0.3
+ },
+ {
+  "id": "crawl",
+  "frame": 2126,
+  "sound": "creak",
+  "gain": 0.3
+ },
+ {
+  "id": "shaped",
+  "frame": 2147,
+  "sound": "swell",
+  "gain": 0.35
+ },
+ {
+  "id": "folded",
+  "frame": 2220,
+  "sound": "creak",
+  "gain": 0.6
+ },
+ {
+  "id": "down",
+  "frame": 2247,
+  "sound": "bang",
+  "gain": 0.55
+ },
+ {
+  "id": "cookie",
+  "frame": 2261,
+  "sound": "fthud",
+  "gain": 0.6
+ },
+ {
+  "id": "bed",
+  "frame": 2295,
+  "sound": "click",
+  "gain": 0.3
+ },
+ {
+  "id": "drawings",
+  "frame": 2297,
+  "sound": "click",
+  "gain": 0.3
+ },
+ {
+  "id": "marks",
+  "frame": 2340,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "hug",
+  "frame": 2390,
+  "sound": "swell",
+  "gain": 0.3
+ },
+ {
+  "id": "another",
+  "frame": 2446,
+  "sound": "stinger_soft",
+  "gain": 0.35
+ },
+ {
+  "id": "bake",
+  "frame": 2466,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "ginger",
+  "frame": 2495,
+  "sound": "stinger",
+  "gain": 0.35
+ },
+ {
+  "id": "sense",
+  "frame": 2602,
+  "sound": "riser",
+  "gain": 0.3
+ },
+ {
+  "id": "heart_on",
+  "frame": 2606,
+  "sound": "",
+  "gain": 0
+ },
+ {
+  "id": "c1",
+  "frame": 2611,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "july",
+  "frame": 2675,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "c2",
+  "frame": 2687,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "breathes",
+  "frame": 2748,
+  "sound": "draft",
+  "gain": 0.6
+ },
+ {
+  "id": "c3",
+  "frame": 2767,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "lick",
+  "frame": 2833,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "heart_off",
+  "frame": 2853,
+  "sound": "",
+  "gain": 0
+ },
+ {
+  "id": "sky",
+  "frame": 2871,
+  "sound": "thunder",
+  "gain": 0.45
+ },
+ {
+  "id": "creaked",
+  "frame": 2875,
+  "sound": "creak",
+  "gain": 0.7
+ },
+ {
+  "id": "lean",
+  "frame": 2901,
+  "sound": "riser",
+  "gain": 0.25
+ },
+ {
+  "id": "thumb",
+  "frame": 2934,
+  "sound": "drop",
+  "gain": 0.5
+ },
+ {
+  "id": "clouds",
+  "frame": 2986,
+  "sound": "boom",
+  "gain": 0.45
+ },
+ {
+  "id": "town",
+  "frame": 3039,
+  "sound": "stinger",
+  "gain": 0.45
+ },
+ {
+  "id": "stopped",
+  "frame": 3087,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "snap",
+  "frame": 3128,
+  "sound": "bolt",
+  "gain": 0.7
+ },
+ {
+  "id": "snapb",
+  "frame": 3130,
+  "sound": "bite",
+  "gain": 0.6
+ },
+ {
+  "id": "off37",
+  "frame": 3161,
+  "sound": "creak",
+  "gain": 0.4
+ },
+ {
+  "id": "white",
+  "frame": 3196,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "knockA",
+  "frame": 3232,
+  "sound": "knock1",
+  "gain": 0.7
+ },
+ {
+  "id": "knockB",
+  "frame": 3255,
+  "sound": "knock1",
+  "gain": 0.65
+ },
+ {
+  "id": "door39",
+  "frame": 3330,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "candy",
+  "frame": 3359,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "end_swell",
+  "frame": 3374,
+  "sound": "endswell",
+  "gain": 0.3
+ }
+]

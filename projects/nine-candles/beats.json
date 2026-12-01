@@ -1,0 +1,443 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.62,
+  "words": "in this world every candle you blow out"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.62,
+  "stop": 3.257,
+  "words": "takes one year from someone in the room"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 3.257,
+  "stop": 6.437,
+  "words": "it splits evenly between everyone there so our birthdays are tiny"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 6.437,
+  "stop": 9.11,
+  "words": "everybody's years are printed on their wrist mom's says forty-one"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 9.11,
+  "stop": 10.251,
+  "words": "mine says seventy-eight"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 10.251,
+  "stop": 11.251,
+  "words": "grandpa's says seven"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 11.251,
+  "stop": 11.982,
+  "words": "on saturday"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 11.982,
+  "stop": 13.413,
+  "words": "i turn nine nine candles"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 13.413,
+  "stop": 16.4,
+  "words": "every birthday grandpa lights them himself go get the ice cream he says"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 16.4,
+  "stop": 17.502,
+  "words": "mom and i always go"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 17.502,
+  "stop": 19.606,
+  "words": "when we come back the candles are out and he's smiling"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 19.606,
+  "stop": 21.925,
+  "words": "this year i checked his wrist before the cake seven"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 21.925,
+  "stop": 23.242,
+  "words": "then i found last year's photo"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 23.242,
+  "stop": 24.455,
+  "words": "his wrist said fifteen"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 24.455,
+  "stop": 25.162,
+  "words": "fifteen"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 25.162,
+  "stop": 26.152,
+  "words": "minus my eight candles"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 26.152,
+  "stop": 26.853,
+  "words": "seven"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 26.853,
+  "stop": 29.161,
+  "words": "i whispered where do my years come from"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 29.161,
+  "stop": 31.849,
+  "words": "mine he said i have plenty go get the ice cream sam"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 31.849,
+  "stop": 34.085,
+  "words": "you have seven i have nine candles"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 34.085,
+  "stop": 36.554,
+  "words": "he just smiled he had never once said no to a birthday"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 36.554,
+  "stop": 37.782,
+  "words": "skip the cake then i said"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 37.782,
+  "stop": 38.508,
+  "words": "mom shook her head"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 38.508,
+  "stop": 39.722,
+  "words": "candles can't be skipped"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 39.722,
+  "stop": 42.517,
+  "words": "at noon they blow themselves out and each one takes two"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 42.517,
+  "stop": 43.542,
+  "words": "eighteen years"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 43.542,
+  "stop": 44.462,
+  "words": "grandpa had seven"
+ },
+ {
+  "line": 17,
+  "k": 3,
+  "start": 44.462,
+  "stop": 45.44,
+  "words": "we had until noon"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 45.44,
+  "stop": 46.802,
+  "words": "i read the rule on our fridge"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 46.802,
+  "stop": 48.615,
+  "words": "splits evenly between everyone in the room"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 48.615,
+  "stop": 50.385,
+  "words": "everyone not family everyone"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 50.385,
+  "stop": 52.065,
+  "words": "how many people fit in a room i asked juno"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 52.065,
+  "stop": 53.279,
+  "words": "depends on the room she said"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 53.279,
+  "stop": 56.501,
+  "words": "three hundred and twelve people live in our town we have one town square"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 56.501,
+  "stop": 59.925,
+  "words": "nine years split three hundred and twelve ways eleven days each"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 59.925,
+  "stop": 63.466,
+  "words": "we ran door to door come to my birthday bring nothing stand close"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 63.466,
+  "stop": 64.542,
+  "words": "mr grey squinted"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 64.542,
+  "stop": 65.367,
+  "words": "how many days"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 65.367,
+  "stop": 66.761,
+  "words": "eleven he went to get his chair"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 66.761,
+  "stop": 68.874,
+  "words": "by eleven fifty the grey square was full"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 68.874,
+  "stop": 70.461,
+  "words": "three hundred and twelve wrists"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 70.461,
+  "stop": 72.664,
+  "words": "grandpa pushed through the crowd sam what did you do"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 72.664,
+  "stop": 74.814,
+  "words": "i read the rule i said everyone in the room"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 74.814,
+  "stop": 76.875,
+  "words": "the cake had nine candles burning down"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 76.875,
+  "stop": 77.689,
+  "words": "eleven fifty-eight"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 77.689,
+  "stop": 78.689,
+  "words": "i blew out the first one"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 78.689,
+  "stop": 80.193,
+  "words": "ow whispered the square"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 80.193,
+  "stop": 82.21,
+  "words": "eleven days gone from everyone"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 82.21,
+  "stop": 83.154,
+  "words": "two three four"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 83.154,
+  "stop": 85.398,
+  "words": "the crowd winced like one big body"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 85.398,
+  "stop": 85.763,
+  "words": "eight"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 85.763,
+  "stop": 87.6,
+  "words": "i looked at grandpa he wasn't smiling anymore"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 87.6,
+  "stop": 90.162,
+  "words": "nine smoke curled up the noon bell rang"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 90.162,
+  "stop": 92.79,
+  "words": "every wrist flickered mine too eleven days less"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 92.79,
+  "stop": 94.275,
+  "words": "grandpa's still said seven"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 94.275,
+  "stop": 98.371,
+  "words": "i knew about the room he said quietly i never wanted anyone paying for my grandson's wish"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 98.371,
+  "stop": 101.575,
+  "words": "then stop sending us for ice cream i said pay with us not for us"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 101.575,
+  "stop": 104.898,
+  "words": "mr grey shrugged eleven days best cake i ever had"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 104.898,
+  "stop": 107.162,
+  "words": "grandpa laughed i had never heard that sound before"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 107.162,
+  "stop": 110.224,
+  "words": "next year i turn ten the invitations are already out"
+ },
+ {
+  "line": 42,
+  "k": 1,
+  "start": 110.224,
+  "stop": 112.463,
+  "words": "and this time when grandpa said go get the ice cream"
+ },
+ {
+  "line": 42,
+  "k": 2,
+  "start": 112.463,
+  "stop": 113.768,
+  "words": "he handed one to every guest"
+ },
+ {
+  "line": 43,
+  "k": 1,
+  "start": 113.768,
+  "stop": 118.468,
+  "words": "so if someone always leaves the room on your birthday ask what's in the cake"
+ }
+]

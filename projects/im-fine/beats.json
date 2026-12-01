@@ -1,0 +1,702 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.1,
+  "words": "in this world anything"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.1,
+  "stop": 1.9,
+  "words": "you hide doubles"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 1.9,
+  "stop": 2.801,
+  "words": "at midnight"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 2.801,
+  "stop": 4.36,
+  "words": "that's why the deadliest words here"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 4.36,
+  "stop": 5.064,
+  "words": "are i'm fine"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 5.064,
+  "stop": 5.79,
+  "words": "hide one dollar"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 5.79,
+  "stop": 6.73,
+  "words": "you wake up with two"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 6.73,
+  "stop": 7.45,
+  "words": "hide a toothache"
+ },
+ {
+  "line": 3,
+  "k": 4,
+  "start": 7.45,
+  "stop": 8.387,
+  "words": "it hurts twice as much"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 8.387,
+  "stop": 9.28,
+  "words": "but say it out loud"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 9.28,
+  "stop": 10.78,
+  "words": "and everyone who answers give"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 10.78,
+  "stop": 12.294,
+  "words": "it here takes an equal piece"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 12.294,
+  "stop": 13.19,
+  "words": "so every night at dinner"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 13.19,
+  "stop": 14.524,
+  "words": "mom asks what are you hiding"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 14.524,
+  "stop": 15.79,
+  "words": "nothing i always say"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 15.79,
+  "stop": 16.812,
+  "words": "i was hiding a gumball"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 16.812,
+  "stop": 17.73,
+  "words": "one became two"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 17.73,
+  "stop": 18.904,
+  "words": "then four by monday"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 18.904,
+  "stop": 20.026,
+  "words": "five hundred and twelve"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 20.026,
+  "stop": 20.676,
+  "words": "that afternoon"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 20.676,
+  "stop": 21.506,
+  "words": "i fell out of a tree and"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 21.506,
+  "stop": 22.307,
+  "words": "snapped my left arm"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 22.307,
+  "stop": 23.63,
+  "words": "at bedtime i kept saying"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 23.63,
+  "stop": 25.549,
+  "words": "it hurts mom kept saying give it here"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 25.549,
+  "stop": 26.79,
+  "words": "i kept half then a quarter"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 26.79,
+  "stop": 27.649,
+  "words": "then almost nothing"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 27.649,
+  "stop": 28.87,
+  "words": "by morning nothing hurt"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 28.87,
+  "stop": 29.736,
+  "words": "best night ever"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 29.736,
+  "stop": 30.56,
+  "words": "that same morning"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 30.56,
+  "stop": 32.108,
+  "words": "mom started wearing long sleeves"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 32.108,
+  "stop": 33.25,
+  "words": "you okay i asked"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 33.25,
+  "stop": 34.048,
+  "words": "i'm fine baby"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 34.048,
+  "stop": 35.098,
+  "words": "tuesday she said it"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 35.098,
+  "stop": 35.868,
+  "words": "wednesday"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 35.868,
+  "stop": 36.998,
+  "words": "quieter friday she couldn't"
+ },
+ {
+  "line": 14,
+  "k": 4,
+  "start": 36.998,
+  "stop": 37.51,
+  "words": "lift a plate"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 37.51,
+  "stop": 39.12,
+  "words": "sunday night i peeked through her door and"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 39.12,
+  "stop": 40.112,
+  "words": "saw her arm"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 40.112,
+  "stop": 40.92,
+  "words": "black and purple"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 40.92,
+  "stop": 41.978,
+  "words": "all the way up to her shoulder"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 41.978,
+  "stop": 42.98,
+  "words": "my stomach dropped"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 42.98,
+  "stop": 43.713,
+  "words": "then i did the math"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 43.713,
+  "stop": 45.08,
+  "words": "she took my broken arm"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 45.08,
+  "stop": 46.087,
+  "words": "then she hid it"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 46.087,
+  "stop": 47.045,
+  "words": "six midnights"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 47.045,
+  "stop": 48.46,
+  "words": "sixty-four broken arms"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 48.46,
+  "stop": 49.54,
+  "words": "one more would kill her"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 49.54,
+  "stop": 50.44,
+  "words": "it was eleven o'clock"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 50.44,
+  "stop": 51.67,
+  "words": "mom i said give it here"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 51.67,
+  "stop": 52.68,
+  "words": "she yanked her sleeve down"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 52.68,
+  "stop": 53.9,
+  "words": "half of this would kill you"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 53.9,
+  "stop": 54.966,
+  "words": "why do you think i hid it"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 54.966,
+  "stop": 56.53,
+  "words": "she was right but the rule never said"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 56.53,
+  "stop": 57.963,
+  "words": "half it said an equal piece"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 57.963,
+  "stop": 59.085,
+  "words": "split three hundred ways"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 59.085,
+  "stop": 60.851,
+  "words": "sixty-four broken arms is just a bruise"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 60.851,
+  "stop": 62.001,
+  "words": "by now i had thirty-two thousand"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 62.001,
+  "stop": 62.781,
+  "words": "gumballs"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 62.781,
+  "stop": 63.781,
+  "words": "i opened every window"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 63.781,
+  "stop": 64.908,
+  "words": "and let them pour into the street"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 64.908,
+  "stop": 66.68,
+  "words": "a rainbow flood rolled down birch street"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 66.68,
+  "stop": 67.766,
+  "words": "and porch lights snapped on"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 67.766,
+  "stop": 68.716,
+  "words": "three hundred neighbors"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 68.716,
+  "stop": 69.525,
+  "words": "came out in pajamas"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 69.525,
+  "stop": 70.56,
+  "words": "mom stumbled to the door"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 70.56,
+  "stop": 71.41,
+  "words": "go home everyone"
+ },
+ {
+  "line": 28,
+  "k": 3,
+  "start": 71.41,
+  "stop": 72.488,
+  "words": "she smiled i'm fine"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 72.488,
+  "stop": 73.7,
+  "words": "eleven fifty-eight"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 73.7,
+  "stop": 75.039,
+  "words": "nobody can take a pain you won't say"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 75.039,
+  "stop": 76.991,
+  "words": "so i used the rule against her"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 76.991,
+  "stop": 78.57,
+  "words": "okay i said then i'm fine"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 78.57,
+  "stop": 79.673,
+  "words": "too i'm not scared at all"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 79.673,
+  "stop": 81.996,
+  "words": "mom froze she knew exactly what that meant"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 81.996,
+  "stop": 83.31,
+  "words": "a hidden fear doubles"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 83.31,
+  "stop": 85.379,
+  "words": "mine would grow every midnight forever"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 85.379,
+  "stop": 86.61,
+  "words": "her chin started to shake"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 86.61,
+  "stop": 87.35,
+  "words": "one minute left"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 87.35,
+  "stop": 88.54,
+  "words": "it hurts she whispered"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 88.54,
+  "stop": 89.951,
+  "words": "oh baby it hurts so much"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 89.951,
+  "stop": 90.971,
+  "words": "give it here i said"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 90.971,
+  "stop": 91.501,
+  "words": "so did leo so did"
+ },
+ {
+  "line": 36,
+  "k": 3,
+  "start": 91.501,
+  "stop": 92.051,
+  "words": "juno so did"
+ },
+ {
+  "line": 36,
+  "k": 4,
+  "start": 92.051,
+  "stop": 92.834,
+  "words": "the whole street"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 92.834,
+  "stop": 94.434,
+  "words": "her arm faded from black to purple"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 94.434,
+  "stop": 94.986,
+  "words": "to pink"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 94.986,
+  "stop": 96.65,
+  "words": "and three hundred people said ow"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 96.65,
+  "stop": 97.847,
+  "words": "at the exact same time"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 97.847,
+  "stop": 98.71,
+  "words": "i lied i told her"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 98.71,
+  "stop": 99.84,
+  "words": "just before midnight"
+ },
+ {
+  "line": 39,
+  "k": 3,
+  "start": 99.84,
+  "stop": 100.888,
+  "words": "i was so scared"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 100.888,
+  "stop": 102.305,
+  "words": "she pulled me close give it here"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 102.305,
+  "stop": 103.58,
+  "words": "now when it rains"
+ },
+ {
+  "line": 41,
+  "k": 2,
+  "start": 103.58,
+  "stop": 104.28,
+  "words": "the whole town says"
+ },
+ {
+  "line": 41,
+  "k": 3,
+  "start": 104.28,
+  "stop": 105.639,
+  "words": "my arm hurts out loud"
+ },
+ {
+  "line": 42,
+  "k": 1,
+  "start": 105.639,
+  "stop": 107.15,
+  "words": "last night i asked mom how"
+ },
+ {
+  "line": 42,
+  "k": 2,
+  "start": 107.15,
+  "stop": 108.651,
+  "words": "she was she really thought about it"
+ },
+ {
+  "line": 43,
+  "k": 1,
+  "start": 108.651,
+  "stop": 109.88,
+  "words": "not great she said smiled"
+ },
+ {
+  "line": 43,
+  "k": 2,
+  "start": 109.88,
+  "stop": 110.713,
+  "words": "i give it here"
+ },
+ {
+  "line": 44,
+  "k": 1,
+  "start": 110.713,
+  "stop": 112.463,
+  "words": "so be honest what are you hiding"
+ },
+ {
+  "line": 44,
+  "k": 2,
+  "start": 112.463,
+  "stop": 114.208,
+  "words": ""
+ }
+]

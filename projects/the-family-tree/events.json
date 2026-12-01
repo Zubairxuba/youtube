@@ -1,0 +1,266 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.35
+ },
+ {
+  "id": "vanish",
+  "frame": 139,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "doubles",
+  "frame": 266,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "who",
+  "frame": 326,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "n1",
+  "frame": 342,
+  "sound": "click",
+  "gain": 0.3
+ },
+ {
+  "id": "n2",
+  "frame": 385,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "n4",
+  "frame": 406,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "n8",
+  "frame": 407,
+  "sound": "click",
+  "gain": 0.45
+ },
+ {
+  "id": "n16",
+  "frame": 418,
+  "sound": "click",
+  "gain": 0.5
+ },
+ {
+  "id": "n32",
+  "frame": 469,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "thirty",
+  "frame": 494,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "bare",
+  "frame": 536,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "fourth",
+  "frame": 677,
+  "sound": "stinger_soft",
+  "gain": 0.35
+ },
+ {
+  "id": "juno_in",
+  "frame": 873,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "candles",
+  "frame": 1174,
+  "sound": "click",
+  "gain": 0.25
+ },
+ {
+  "id": "one",
+  "frame": 1241,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "two",
+  "frame": 1336,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "changing",
+  "frame": 1390,
+  "sound": "click",
+  "gain": 0.45
+ },
+ {
+  "id": "three",
+  "frame": 1434,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "closed",
+  "frame": 1582,
+  "sound": "bang",
+  "gain": 0.35
+ },
+ {
+  "id": "monday",
+  "frame": 1614,
+  "sound": "boom",
+  "gain": 0.45
+ },
+ {
+  "id": "promised",
+  "frame": 1708,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "ran",
+  "frame": 1798,
+  "sound": "whoosh",
+  "gain": 0.35
+ },
+ {
+  "id": "heart_on",
+  "frame": 1815,
+  "sound": "",
+  "gain": 0
+ },
+ {
+  "id": "rain",
+  "frame": 1816,
+  "sound": "gust",
+  "gain": 0.35
+ },
+ {
+  "id": "twelve",
+  "frame": 1876,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "five",
+  "frame": 1888,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "alone_mom",
+  "frame": 1914,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "through",
+  "frame": 2031,
+  "sound": "stinger",
+  "gain": 0.45
+ },
+ {
+  "id": "six",
+  "frame": 2060,
+  "sound": "dong",
+  "gain": 0.4
+ },
+ {
+  "id": "sit",
+  "frame": 2138,
+  "sound": "fthud",
+  "gain": 0.3
+ },
+ {
+  "id": "halfway",
+  "frame": 2226,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "heart_off",
+  "frame": 2279,
+  "sound": "",
+  "gain": 0
+ },
+ {
+  "id": "floated",
+  "frame": 2279,
+  "sound": "chime",
+  "gain": 0.35
+ },
+ {
+  "id": "solid",
+  "frame": 2336,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "handwriting",
+  "frame": 2486,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "knew",
+  "frame": 2512,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "juno_back",
+  "frame": 2724,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "grew",
+  "frame": 2829,
+  "sound": "chime",
+  "gain": 0.35
+ },
+ {
+  "id": "fell",
+  "frame": 2949,
+  "sound": "stinger_soft",
+  "gain": 0.35
+ },
+ {
+  "id": "alone_end",
+  "frame": 3004,
+  "sound": "boom",
+  "gain": 0.45
+ },
+ {
+  "id": "run_end",
+  "frame": 3095,
+  "sound": "whoosh",
+  "gain": 0.35
+ },
+ {
+  "id": "tonight",
+  "frame": 3178,
+  "sound": "stinger",
+  "gain": 0.4
+ },
+ {
+  "id": "end_swell",
+  "frame": 3188,
+  "sound": "endswell",
+  "gain": 0.3
+ }
+]

@@ -1,0 +1,870 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.83,
+  "words": "in our town when the streetlights come on"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.83,
+  "stop": 3.67,
+  "words": "never answer a voice calling from the"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 3.67,
+  "stop": 5.557,
+  "words": "park even if it sounds like your mom"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 5.557,
+  "stop": 6.278,
+  "words": "after dark"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 6.278,
+  "stop": 8.428,
+  "words": "nobody goes near the park at the end of birch street"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 8.428,
+  "stop": 9.898,
+  "words": "not even dogs"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.898,
+  "stop": 11.006,
+  "words": "when the lights come on"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 11.006,
+  "stop": 12.906,
+  "words": "every house rings the bell by its door"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 12.906,
+  "stop": 13.731,
+  "words": "time to come in"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 13.731,
+  "stop": 14.864,
+  "words": "then the doors lock"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 14.864,
+  "stop": 16.064,
+  "words": "and the calling starts"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 16.064,
+  "stop": 17.695,
+  "words": "every voice perfect"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 17.695,
+  "stop": 19.033,
+  "words": "my mom works nights"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 19.033,
+  "stop": 20.613,
+  "words": "so i'm the one who rings our bell"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 20.613,
+  "stop": 21.641,
+  "words": "that summer"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 21.641,
+  "stop": 23.561,
+  "words": "a girl moved into the yellow house across the street"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 23.561,
+  "stop": 24.684,
+  "words": "her name was juno"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 24.684,
+  "stop": 26.59,
+  "words": "she was sitting on my fence when i"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 26.59,
+  "stop": 28.382,
+  "words": "got off the bus eating an apple"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 28.382,
+  "stop": 29.808,
+  "words": "race you home she said"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 29.808,
+  "stop": 31.226,
+  "words": "i said last one's it"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 31.226,
+  "stop": 33.16,
+  "words": "and we ran she let me win"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 33.16,
+  "stop": 34.605,
+  "words": "after that it was our thing"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 34.605,
+  "stop": 35.366,
+  "words": "every day"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 35.366,
+  "stop": 37.199,
+  "words": "race you home"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 37.199,
+  "stop": 38.456,
+  "words": "last one's it"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 38.456,
+  "stop": 39.969,
+  "words": "juno could do any voice"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 39.969,
+  "stop": 40.739,
+  "words": "our teacher"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 40.739,
+  "stop": 41.609,
+  "words": "the mailman"
+ },
+ {
+  "line": 13,
+  "k": 4,
+  "start": 41.609,
+  "stop": 42.933,
+  "words": "my mom perfectly"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 42.933,
+  "stop": 44.147,
+  "words": "i'd never had a friend over"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 44.147,
+  "stop": 44.867,
+  "words": "so i told her"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 44.867,
+  "stop": 45.884,
+  "words": "come in anytime"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 45.884,
+  "stop": 46.975,
+  "words": "she went really quiet"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 46.975,
+  "stop": 47.765,
+  "words": "then she smiled"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 47.765,
+  "stop": 48.531,
+  "words": "anytime"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 48.531,
+  "stop": 49.731,
+  "words": "anytime"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 49.731,
+  "stop": 51.576,
+  "words": "leo okafor lived two doors down"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 51.576,
+  "stop": 53.022,
+  "words": "he said juno was weird"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 53.022,
+  "stop": 54.994,
+  "words": "nobody's lived there since my grandpa was a"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 54.994,
+  "stop": 55.714,
+  "words": "kid he said"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 55.714,
+  "stop": 58.245,
+  "words": "the for sale sign in her yard was faded white"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 58.245,
+  "stop": 59.813,
+  "words": "that tuesday the lights came on"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 59.813,
+  "stop": 60.633,
+  "words": "the bells rang"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 60.633,
+  "stop": 61.783,
+  "words": "then leo heard his mom"
+ },
+ {
+  "line": 19,
+  "k": 4,
+  "start": 61.783,
+  "stop": 62.519,
+  "words": "from the park"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 62.519,
+  "stop": 63.991,
+  "words": "leo"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 63.991,
+  "stop": 65.166,
+  "words": "leo honey i fell i can't get up"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 65.166,
+  "stop": 66.85,
+  "words": "his real mom was right there in the kitchen"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 66.85,
+  "stop": 67.712,
+  "words": "he pulled free"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 67.712,
+  "stop": 68.809,
+  "words": "but that's you"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 68.809,
+  "stop": 70.309,
+  "words": "he said and he ran down birch street"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 70.309,
+  "stop": 71.505,
+  "words": "into the dark"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 71.505,
+  "stop": 72.368,
+  "words": "in the morning"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 72.368,
+  "stop": 73.888,
+  "words": "leo's bike was on top of the slide"
+ },
+ {
+  "line": 23,
+  "k": 3,
+  "start": 73.888,
+  "stop": 75.603,
+  "words": "the wheel was still spinning"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 75.603,
+  "stop": 77.707,
+  "words": "that's when i started noticing things about juno"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 77.707,
+  "stop": 79.404,
+  "words": "she never ate the apple"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 79.404,
+  "stop": 80.694,
+  "words": "same apple every day"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 80.694,
+  "stop": 81.71,
+  "words": "never one bite"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 81.71,
+  "stop": 83.263,
+  "words": "her porch light never came on"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 83.263,
+  "stop": 84.866,
+  "words": "nobody ever called her in nobody"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 84.866,
+  "stop": 86.882,
+  "words": "i asked mom about the yellow house"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 86.882,
+  "stop": 88.123,
+  "words": "she stopped stirring the soup"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 88.123,
+  "stop": 90.16,
+  "words": "nobody's lived there in fifty"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 90.16,
+  "stop": 92.159,
+  "words": "years never let anything in"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 92.159,
+  "stop": 93.992,
+  "words": "i didn't tell her what i'd already said"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 93.992,
+  "stop": 94.946,
+  "words": "on friday"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 94.946,
+  "stop": 96.256,
+  "words": "mom left for work at six"
+ },
+ {
+  "line": 30,
+  "k": 3,
+  "start": 96.256,
+  "stop": 97.995,
+  "words": "ring the bell lock the door don't answer"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 97.995,
+  "stop": 99.274,
+  "words": "the lights came on"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 99.274,
+  "stop": 100.607,
+  "words": "i rang the bell i locked the"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 100.607,
+  "stop": 101.812,
+  "words": "then from the park:"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 101.812,
+  "stop": 103.452,
+  "words": "sam it's mom i forgot my keys"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 103.452,
+  "stop": 104.305,
+  "words": "please let me"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 104.305,
+  "stop": 105.591,
+  "words": "her voice"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 105.591,
+  "stop": 106.591,
+  "words": "exactly her voice"
+ },
+ {
+  "line": 33,
+  "k": 3,
+  "start": 106.591,
+  "stop": 107.591,
+  "words": "i didn't move"
+ },
+ {
+  "line": 33,
+  "k": 4,
+  "start": 107.591,
+  "stop": 108.367,
+  "words": "i didn't answer"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 108.367,
+  "stop": 110.229,
+  "words": "then it stopped"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 110.229,
+  "stop": 110.939,
+  "words": "and behind me in the kitchen"
+ },
+ {
+  "line": 34,
+  "k": 3,
+  "start": 110.939,
+  "stop": 112.058,
+  "words": "someone bit into an apple"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 112.058,
+  "stop": 113.407,
+  "words": "juno was sitting at our table"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 113.407,
+  "stop": 115.104,
+  "words": "the door was still locked"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 115.104,
+  "stop": 115.895,
+  "words": "didn't answer"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 115.895,
+  "stop": 117.105,
+  "words": "she said in my mom's voice"
+ },
+ {
+  "line": 36,
+  "k": 3,
+  "start": 117.105,
+  "stop": 118.105,
+  "words": "you didn't have to"
+ },
+ {
+  "line": 36,
+  "k": 4,
+  "start": 118.105,
+  "stop": 119.175,
+  "words": "you said anytime"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 119.175,
+  "stop": 120.764,
+  "words": "every voice from the park"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 120.764,
+  "stop": 121.764,
+  "words": "every mom"
+ },
+ {
+  "line": 37,
+  "k": 3,
+  "start": 121.764,
+  "stop": 122.764,
+  "words": "every name"
+ },
+ {
+  "line": 37,
+  "k": 4,
+  "start": 122.764,
+  "stop": 123.983,
+  "words": "it had always been her"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 123.983,
+  "stop": 125.082,
+  "words": "where's leo"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 125.082,
+  "stop": 127.24,
+  "words": "i said she looked out the window at the park"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 127.24,
+  "stop": 128.511,
+  "words": "fifty years ago"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 128.511,
+  "stop": 129.521,
+  "words": "nobody called me in"
+ },
+ {
+  "line": 39,
+  "k": 3,
+  "start": 129.521,
+  "stop": 130.904,
+  "words": "she said not once"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 130.904,
+  "stop": 132.679,
+  "words": "so now i call everyone"
+ },
+ {
+  "line": 40,
+  "k": 2,
+  "start": 132.679,
+  "stop": 134.059,
+  "words": "that way nobody's out there alone"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 134.059,
+  "stop": 135.297,
+  "words": "i should have run"
+ },
+ {
+  "line": 41,
+  "k": 2,
+  "start": 135.297,
+  "stop": 136.807,
+  "words": "instead i opened the front door"
+ },
+ {
+  "line": 42,
+  "k": 1,
+  "start": 136.807,
+  "stop": 138.585,
+  "words": "i rang our bell and yelled"
+ },
+ {
+  "line": 42,
+  "k": 2,
+  "start": 138.585,
+  "stop": 140.43,
+  "words": "juno time to come in"
+ },
+ {
+  "line": 43,
+  "k": 1,
+  "start": 140.43,
+  "stop": 141.773,
+  "words": "she dropped the apple"
+ },
+ {
+  "line": 43,
+  "k": 2,
+  "start": 141.773,
+  "stop": 143.68,
+  "words": "nobody had ever said it to her before"
+ },
+ {
+  "line": 44,
+  "k": 1,
+  "start": 143.68,
+  "stop": 144.661,
+  "words": "race you home"
+ },
+ {
+  "line": 44,
+  "k": 2,
+  "start": 144.661,
+  "stop": 145.377,
+  "words": "she whispered"
+ },
+ {
+  "line": 45,
+  "k": 1,
+  "start": 145.377,
+  "stop": 146.849,
+  "words": "last one's it"
+ },
+ {
+  "line": 45,
+  "k": 2,
+  "start": 146.849,
+  "stop": 148.639,
+  "words": "and she was gone just an apple on the floor"
+ },
+ {
+  "line": 45,
+  "k": 3,
+  "start": 148.639,
+  "stop": 149.539,
+  "words": "with one bite"
+ },
+ {
+  "line": 46,
+  "k": 1,
+  "start": 149.539,
+  "stop": 150.527,
+  "words": "in the morning"
+ },
+ {
+  "line": 46,
+  "k": 2,
+  "start": 150.527,
+  "stop": 151.627,
+  "words": "leo walked out of the park"
+ },
+ {
+  "line": 46,
+  "k": 3,
+  "start": 151.627,
+  "stop": 152.627,
+  "words": "muddy shaking"
+ },
+ {
+  "line": 46,
+  "k": 4,
+  "start": 152.627,
+  "stop": 153.469,
+  "words": "home"
+ },
+ {
+  "line": 47,
+  "k": 1,
+  "start": 153.469,
+  "stop": 155.066,
+  "words": "the lights still come on in our town"
+ },
+ {
+  "line": 47,
+  "k": 2,
+  "start": 155.066,
+  "stop": 155.909,
+  "words": "the bells still ring"
+ },
+ {
+  "line": 47,
+  "k": 3,
+  "start": 155.909,
+  "stop": 157.302,
+  "words": "but nobody calls from the park anymore"
+ },
+ {
+  "line": 48,
+  "k": 1,
+  "start": 157.302,
+  "stop": 158.664,
+  "words": "because every night"
+ },
+ {
+  "line": 48,
+  "k": 2,
+  "start": 158.664,
+  "stop": 160.084,
+  "words": "i ring our bell one extra time"
+ },
+ {
+  "line": 48,
+  "k": 3,
+  "start": 160.084,
+  "stop": 161.712,
+  "words": "and i call one extra name"
+ },
+ {
+  "line": 49,
+  "k": 1,
+  "start": 161.712,
+  "stop": 163.233,
+  "words": "and sometimes from the yellow house"
+ },
+ {
+  "line": 49,
+  "k": 2,
+  "start": 163.233,
+  "stop": 164.303,
+  "words": "a little voice calls back"
+ },
+ {
+  "line": 49,
+  "k": 3,
+  "start": 164.303,
+  "stop": 165.439,
+  "words": "race you home"
+ },
+ {
+  "line": 50,
+  "k": 1,
+  "start": 165.439,
+  "stop": 168.241,
+  "words": "last one's it"
+ }
+]

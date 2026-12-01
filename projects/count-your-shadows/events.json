@@ -1,0 +1,182 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.3
+ },
+ {
+  "id": "shadow1",
+  "frame": 89,
+  "sound": "stinger_soft",
+  "gain": 0.2
+ },
+ {
+  "id": "two1",
+  "frame": 159,
+  "sound": "boom",
+  "gain": 0.25
+ },
+ {
+  "id": "stop",
+  "frame": 327,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "look_down",
+  "frame": 421,
+  "sound": "whoosh",
+  "gain": 0.35
+ },
+ {
+  "id": "ritual_q",
+  "frame": 530,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "late",
+  "frame": 826,
+  "sound": "creak",
+  "gain": 0.4
+ },
+ {
+  "id": "lamp",
+  "frame": 899,
+  "sound": "buzz",
+  "gain": 0.3
+ },
+ {
+  "id": "closer",
+  "frame": 1012,
+  "sound": "riser",
+  "gain": 0.3
+ },
+ {
+  "id": "laugh",
+  "frame": 1060,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "stand_up",
+  "frame": 1176,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "stand_hit",
+  "frame": 1176,
+  "sound": "stinger",
+  "gain": 0.2
+ },
+ {
+  "id": "walk_trees",
+  "frame": 1295,
+  "sound": "whoosh",
+  "gain": 0.3
+ },
+ {
+  "id": "wheel",
+  "frame": 1409,
+  "sound": "tick",
+  "gain": 0.35
+ },
+ {
+  "id": "longest",
+  "frame": 1548,
+  "sound": "swell",
+  "gain": 0.25
+ },
+ {
+  "id": "heart_on",
+  "frame": 1548,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "touch_roofs",
+  "frame": 1681,
+  "sound": "riser",
+  "gain": 0.25
+ },
+ {
+  "id": "dont_look",
+  "frame": 1707,
+  "sound": "stinger",
+  "gain": 0.2
+ },
+ {
+  "id": "looked",
+  "frame": 1802,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "two_shadows",
+  "frame": 1837,
+  "sound": "stinger",
+  "gain": 0.25
+ },
+ {
+  "id": "none",
+  "frame": 1901,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "confess",
+  "frame": 1939,
+  "sound": "swell",
+  "gain": 0.15
+ },
+ {
+  "id": "sorry",
+  "frame": 2120,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "hand_out",
+  "frame": 2221,
+  "sound": "riser",
+  "gain": 0.25
+ },
+ {
+  "id": "into_trees",
+  "frame": 2346,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "heart_off",
+  "frame": 2357,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "one_again",
+  "frame": 2460,
+  "sound": "swell",
+  "gain": 0.15
+ },
+ {
+  "id": "street_down",
+  "frame": 2537,
+  "sound": "whoosh",
+  "gain": 0.25
+ },
+ {
+  "id": "end_swell",
+  "frame": 2586,
+  "sound": "endswell",
+  "gain": 0.3
+ },
+ {
+  "id": "whisper",
+  "frame": 2617,
+  "sound": null,
+  "gain": 0
+ }
+]

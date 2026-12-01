@@ -1,0 +1,48 @@
+local function WIN(i) return Y(({-27, -19, -11, 11, 19, 27})[i], -33) + V3(0, 5.2, 0) end
+local WROW = Y(0, -33) + V3(0, 5.0, 0)
+local ROPEMID = Y(-16, -31.5) + V3(0, 4.6, 0)
+local DOORMID = Y(0, -33) + V3(0, 3.8, 0)
+local BELLFR = V3(0.2, -0.3, 1)
+local CAM = {
+	[1] = {ins("SchoolBell", BELLFR, {dist = 7}), insAt(WIN(3), V3(0.15, 0, 1), {dist = 8}), med("Sam", {angle = "low"})},
+	[2] = {ins("Swings", V3(0.2, 0.1, 1), {dist = 12}), ins("Oak", V3(0.3, -0.2, 1), {dist = 18, move = "tilt_up"})},
+	[3] = {med("Juno", {angle = "three_quarter"}), close("Juno", {angle = "eye_level"}), med("Sam", {angle = "high"})},
+	[4] = {close("Leo", {angle = "low"})},
+	[5] = {ins("SchoolBell", BELLFR, {dist = 6}), med("Juno", {angle = "low"})},
+	[6] = {full("Sam", {angle = "three_quarter", move = "track"}), med("Leo", {angle = "high"})},
+	[7] = {med("Sam", {angle = "low"}), med("Leo", {angle = "three_quarter"})},
+	[8] = {{frame = "wide", actor = "Sam", angle = "high"}, med("Mom", {angle = "low"}), close("Mom", {angle = "eye_level"})},
+	[9] = {full("Sam", {angle = "three_quarter", move = "track"})},
+	[10] = {ins("SchoolBell", V3(0.3, -0.3, 1), {dist = 5})},
+	[11] = {med("Mom", {angle = "low"}), {frame = "extreme", actor = "Mom", angle = "eye_level"}},
+	[12] = {close("Mom", {angle = "three_quarter"}), med("Sam", {angle = "high"})},
+	[13] = {insAt(WIN(3), V3(0.1, 0, 1), {dist = 7}), insAt(WIN(4), V3(-0.1, 0, 1), {dist = 7}), insAt(WROW, V3(0, 0.1, 1), {dist = 18, move = "pull_out"})},
+	[14] = {med("Leo", {angle = "three_quarter", move = "track"}), full("Leo", {angle = "low"}), insAt(DOORMID, V3(0.2, 0, 1), {dist = 10})},
+	[15] = {med("Sam", {angle = "three_quarter", move = "track"}), close("Leo", {angle = "eye_level"})},
+	[16] = {med("Juno", {angle = "three_quarter"}), close("Juno", {angle = "low"})},
+	[17] = {med("PaleMan", {angle = "low"}), full("PaleMan", {angle = "three_quarter"}), ins("Held_PaleMan", V3(0.2, 0, 1), {dist = 2.5})},
+	[18] = {ins("Held_PaleMan", V3(0.3, 0.1, 1), {dist = 3}), full("Leo", {angle = "low", move = "track"})},
+	[19] = {close("PaleMan", {angle = "low"})},
+	[20] = {full("Sam", {angle = "three_quarter", move = "track"}), med("Sam", {angle = "high", move = "track"})},
+	[21] = {med("PaleMan", {angle = "low", move = "track"}), ins("Held_PaleMan", V3(0.3, 0.1, 1), {dist = 3}), full("Leo", {angle = "three_quarter", move = "track"})},
+	[22] = {ins("Table2", V3(0.3, 0.2, 1), {dist = 7}), med("Juno", {angle = "low"})},
+	[23] = {ins("SchoolBell", BELLFR, {dist = 14, move = "tilt_up"}), insAt(ROPEMID, V3(0.1, -0.1, 1), {dist = 7, move = "tilt_up"})},
+	[24] = {close("Juno", {angle = "eye_level"}), med("Sam", {angle = "high"})},
+	[25] = {close("Sam", {angle = "three_quarter"}), close("Juno", {angle = "eye_level"})},
+	[26] = {full("Sam", {angle = "three_quarter", move = "track"}), insAt(ROPEMID, V3(0.2, 0, 1), {dist = 12})},
+	[27] = {med("PaleMan", {angle = "low"}), close("PaleMan", {angle = "eye_level"})},
+	[28] = {close("PaleMan", {angle = "low"})},
+	[29] = {med("Leo", {angle = "high"})},
+	[30] = {insAt(ROPEMID + V3(0, 1, 0), V3(0.35, -0.05, 1), {dist = 9, move = "tilt_up"})},
+	[31] = {ins("Held_PaleMan", V3(0.3, 0.1, 1), {dist = 3}), ins("SchoolBell", V3(0.25, -0.3, 1), {dist = 7})},
+	[32] = {insAt(WIN(3), V3(0.1, 0, 1), {dist = 6}), insAt(WIN(4), V3(-0.1, 0, 1), {dist = 7})},
+	[33] = {insAt(ROPEMID, V3(0.35, -0.05, 1), {dist = 6}), ins("SchoolBell", V3(0.2, -0.4, 1), {dist = 5, move = "snap_zoom"})},
+	[34] = {ins("Held_PaleMan", V3(0.3, 0.1, 1), {dist = 2.8}), close("PaleMan", {angle = "three_quarter"}), close("PaleMan", {angle = "low"}), {frame = "extreme", actor = "PaleMan", angle = "eye_level"}},
+	[35] = {insAt(DOORMID, V3(0, 0.1, 1), {dist = 10}), insAt(Y(0, -26) + V3(0, 3, 0), V3(0, 0.15, 1), {dist = 10}), med("Sam", {angle = "eye_level"})},
+	[36] = {close("Leo", {angle = "three_quarter"}), close("Sam", {angle = "low"})},
+	[37] = {med("Juno", {angle = "three_quarter"}), close("Juno", {angle = "eye_level"}), med("Leo", {angle = "high"})},
+	[38] = {med("Sam", {angle = "three_quarter"}), ins("DirtBell", V3(0.3, 0.5, 1), {dist = 3})},
+	[39] = {{frame = "wide", actor = "Sam", angle = "high"}, ins("SchoolBell", BELLFR, {dist = 7}), full("Sam", {angle = "three_quarter", move = "track"}), med("Sam", {angle = "low", move = "hold"})},
+	[40] = {med("Sam", {angle = "high"}), ins("HandBell", V3(0.3, 0.6, 1), {dist = 3.5}), close("Sam", {angle = "dutch"}), ins("BellTag", V3(0, 0.3, 1), {dist = 1.6, move_strength = 0.3})},
+}
+

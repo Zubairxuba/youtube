@@ -1,0 +1,548 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.61,
+  "words": "in this world every door you open snaps"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.61,
+  "stop": 2.57,
+  "words": "a tooth off your key"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.57,
+  "stop": 4.568,
+  "words": "and everyone gets exactly one thousand"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 4.568,
+  "stop": 6.04,
+  "words": "when your last tooth snaps"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 6.04,
+  "stop": 8.06,
+  "words": "every door in the world stays shut to you forever"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 8.06,
+  "stop": 9.053,
+  "words": "only one thing is free"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 9.053,
+  "stop": 10.34,
+  "words": "a door that's already open"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 10.34,
+  "stop": 11.394,
+  "words": "my key says 997"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 11.394,
+  "stop": 12.334,
+  "words": "in nine years"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 12.334,
+  "stop": 14.151,
+  "words": "i've opened three doors"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 14.151,
+  "stop": 14.95,
+  "words": "mom always says"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 14.95,
+  "stop": 16.01,
+  "words": "i'll get it sweetie"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 16.01,
+  "stop": 17.002,
+  "words": "every door every day"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 17.002,
+  "stop": 18.065,
+  "words": "leo's key says 41"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 18.065,
+  "stop": 19.84,
+  "words": "he kicked the school door"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 19.84,
+  "stop": 20.884,
+  "words": "open snap forty"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 20.884,
+  "stop": 21.92,
+  "words": "why open everything"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 21.92,
+  "stop": 23.104,
+  "words": "juno asked doors are fun"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 23.104,
+  "stop": 24.302,
+  "words": "snap thirty-nine"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 24.302,
+  "stop": 26.536,
+  "words": "friday mom's key slid out of her coat pocket"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 26.536,
+  "stop": 27.603,
+  "words": "i held it to the light"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 27.603,
+  "stop": 28.323,
+  "words": "three teeth"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 28.323,
+  "stop": 29.087,
+  "words": "mom what's this"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 29.087,
+  "stop": 29.822,
+  "words": "she snatched it"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 29.822,
+  "stop": 30.836,
+  "words": "a necklace sweetie"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 30.836,
+  "stop": 32.812,
+  "words": "that night she still opened my bedroom"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 32.812,
+  "stop": 33.841,
+  "words": "door snap two"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 33.841,
+  "stop": 34.714,
+  "words": "stop i whispered"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 34.714,
+  "stop": 35.616,
+  "words": "i'll get it myself"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 35.616,
+  "stop": 36.87,
+  "words": "you're nine go to sleep"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 36.87,
+  "stop": 38.499,
+  "words": "saturday she opened the front"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 38.499,
+  "stop": 39.586,
+  "words": "door for the mailman"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 39.586,
+  "stop": 40.444,
+  "words": "snap one"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 40.444,
+  "stop": 42.51,
+  "words": "she stared at her key like it was a bomb"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 42.51,
+  "stop": 44.477,
+  "words": "one more door and she'd be locked out of everything"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 44.477,
+  "stop": 45.604,
+  "words": "no house no store"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 45.604,
+  "stop": 47.046,
+  "words": "no hospital nowhere"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 47.046,
+  "stop": 49.436,
+  "words": "she sat down on the porch steps and wouldn't go inside"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 49.436,
+  "stop": 50.298,
+  "words": "i'll sleep out here"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 50.298,
+  "stop": 51.501,
+  "words": "she said i'm fine sweetie"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 51.501,
+  "stop": 52.462,
+  "words": "that night it got cold"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 52.462,
+  "stop": 53.961,
+  "words": "she shivered under the porch light"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 53.961,
+  "stop": 54.692,
+  "words": "one tooth left"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 54.692,
+  "stop": 55.696,
+  "words": "i stared at our front door"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 55.696,
+  "stop": 56.781,
+  "words": "and i remembered the rule"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 56.781,
+  "stop": 58.635,
+  "words": "a door that's already open costs nothing"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 58.635,
+  "stop": 60.758,
+  "words": "i ran to the garage and grabbed a screwdriver"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 60.758,
+  "stop": 62.123,
+  "words": "sam what are you doing"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 62.123,
+  "stop": 64.758,
+  "words": "getting the door click click click the hinges came out"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 64.758,
+  "stop": 66.3,
+  "words": "i carried it into the yard"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 66.3,
+  "stop": 67.435,
+  "words": "the doorway was just a hole"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 67.435,
+  "stop": 68.992,
+  "words": "it's already open i said come in"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 68.992,
+  "stop": 71.899,
+  "words": "mom touched her key no snap she walked right through"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 71.899,
+  "stop": 74.061,
+  "words": "nothing happened she started to cry"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 74.061,
+  "stop": 76.585,
+  "words": "nine years sam i wanted your thousand to last forever"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 76.585,
+  "stop": 77.642,
+  "words": "then i'll hold them open"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 77.642,
+  "stop": 78.471,
+  "words": "i said every door"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 78.471,
+  "stop": 80.14,
+  "words": "next morning i took off the bedroom"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 80.14,
+  "stop": 80.893,
+  "words": "door the bathroom"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 80.893,
+  "stop": 82.036,
+  "words": "the kitchen the closet"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 82.036,
+  "stop": 83.0,
+  "words": "the neighbors stared"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 83.0,
+  "stop": 84.616,
+  "words": "leo laughed juno asked what it cost"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 84.616,
+  "stop": 86.826,
+  "words": "zero i said everything's already open"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 86.826,
+  "stop": 88.139,
+  "words": "it cost us every secret"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 88.139,
+  "stop": 89.734,
+  "words": "and one very cold bathroom"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 89.734,
+  "stop": 91.045,
+  "words": "tuesday leo's key hit one"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 91.045,
+  "stop": 92.863,
+  "words": "he asked to borrow my screwdriver"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 92.863,
+  "stop": 95.191,
+  "words": "now our whole street has frames and no doors"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 95.191,
+  "stop": 96.913,
+  "words": "mom's last tooth is still on her key"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 96.913,
+  "stop": 97.667,
+  "words": "she still says"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 97.667,
+  "stop": 99.121,
+  "words": "it out of habit i'll get it sweetie"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 99.121,
+  "stop": 100.016,
+  "words": "so i say it first"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 100.016,
+  "stop": 100.924,
+  "words": "i'll get it mom"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 100.924,
+  "stop": 102.85,
+  "words": "our porch light glows through the empty doorway"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 102.85,
+  "stop": 104.447,
+  "words": "she smiles and steps through"
+ },
+ {
+  "line": 41,
+  "k": 2,
+  "start": 104.447,
+  "stop": 105.341,
+  "words": "nothing snaps"
+ },
+ {
+  "line": 42,
+  "k": 1,
+  "start": 105.341,
+  "stop": 106.34,
+  "words": "it's already open"
+ },
+ {
+  "line": 42,
+  "k": 2,
+  "start": 106.34,
+  "stop": 108.416,
+  "words": "i say"
+ }
+]

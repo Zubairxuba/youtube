@@ -1,0 +1,30 @@
+LOOPHOLE: channel setup (renamed from Candle Animations on 2026-11-29)
+
+Name:    Loophole
+Handle:  @Loophole   (claimed 2026-11-29; old handle @CandleAnimations is released after ~14 days)
+
+Bio / description:
+Welcome to Loophole! 🔑
+Animated stories set in worlds with one strange rule, and the one loophole that beats it. 👻
+Eerie mysteries, clever escapes, and endings you won't see coming.
+Help me reach 1K subs! 🧡
+
+Profile picture:  avatar.png  (1024x1024: Sam's sly smirk from Open Doors 0:13, gold ring; INTERIM: frame is soft and the background busy, re-render Sam in Studio on a clean background when Studio is free)
+Banner:           banner.png  (2560x1440: gold 3D LOOPHOLE + 'ONE STRANGE RULE. ONE WAY OUT.' + two video stills, all inside the mobile-safe strip)
+Rebuild:          studio/venv/bin/python channel/compose_loophole.py channel/loophole_src/sam_smirk_open_doors_13s.png channel/loophole_src/card_left_open_doors_85s.png channel/loophole_src/card_right_open_doors_99s.png 0.25 0.46 0.55
+Old Candle art:   avatar_candle.png, banner_candle.png
+
+Channel keywords (Settings > Channel > Basic info):
+loophole, animated horror, horror stories, scary stories, horror shorts, creepy stories, 3d animation, horror animation
+
+Upload defaults (Settings > Upload defaults):
+  Category:     People & Blogs
+  Audience:     No, it's not made for kids
+  Description:  (empty)
+  Tags:         (none)
+  Altered/synthetic content: No (clearly animated)
+
+Posting plan:
+  1. "Still On"            -> new/lights/full_video.mp4  (title options in new/lights/upload.txt)
+  2. "Same Time Tomorrow"  -> new/snow/full_video.mp4    3-4 days later (new/snow/upload.txt)
+  3. then 1-2 new videos a week

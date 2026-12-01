@@ -1,0 +1,618 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.56,
+  "words": "at birch street school the bell rings three"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.56,
+  "stop": 2.59,
+  "words": "times if it rings a fourth"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.59,
+  "stop": 3.433,
+  "words": "don't go inside"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 3.433,
+  "stop": 4.21,
+  "words": "recess swings"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 4.21,
+  "stop": 5.695,
+  "words": "the big oak the lunch tables"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 5.695,
+  "stop": 6.75,
+  "words": "juno grabbed my sleeve"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 6.75,
+  "stop": 7.68,
+  "words": "three means inside"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 7.68,
+  "stop": 8.514,
+  "words": "four means run"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 8.514,
+  "stop": 10.7,
+  "words": "leo laughed my brother says four means pizza"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 10.7,
+  "stop": 11.53,
+  "words": "dong dong"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 11.53,
+  "stop": 13.035,
+  "words": "dong three bells"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 13.035,
+  "stop": 14.49,
+  "words": "everyone sprinted for the doors"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 14.49,
+  "stop": 15.736,
+  "words": "leo stopped to tie his shoe"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 15.736,
+  "stop": 16.641,
+  "words": "leo come"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 16.641,
+  "stop": 18.014,
+  "words": "on two seconds sam"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 18.014,
+  "stop": 18.89,
+  "words": "the yard emptied"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 18.89,
+  "stop": 20.01,
+  "words": "mrs patel held the door"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 20.01,
+  "stop": 20.82,
+  "words": "hurry you three"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 20.82,
+  "stop": 21.897,
+  "words": "we were almost there"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 21.897,
+  "stop": 23.41,
+  "words": "dong a fourth bell"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 23.41,
+  "stop": 24.37,
+  "words": "mrs patel stopped"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 24.37,
+  "stop": 25.722,
+  "words": "she smiled smiled wider"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 25.722,
+  "stop": 26.95,
+  "words": "come in sam fourth bell"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 26.95,
+  "stop": 27.737,
+  "words": "everybody comes in"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 27.737,
+  "stop": 28.65,
+  "words": "every window"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 28.65,
+  "stop": 29.55,
+  "words": "every kid waving"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 29.55,
+  "stop": 30.569,
+  "words": "all at the same time"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 30.569,
+  "stop": 31.34,
+  "words": "leo stood up"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 31.34,
+  "stop": 32.55,
+  "words": "his shoe was still untied"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 32.55,
+  "stop": 33.66,
+  "words": "he walked toward the doors"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 33.66,
+  "stop": 34.49,
+  "words": "leo stop"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 34.49,
+  "stop": 35.237,
+  "words": "he didn't blink"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 35.237,
+  "stop": 36.63,
+  "words": "juno hauled him back by the hood"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 36.63,
+  "stop": 37.419,
+  "words": "that's not our bell"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 37.419,
+  "stop": 38.79,
+  "words": "a man stepped out behind mrs"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 38.79,
+  "stop": 39.77,
+  "words": "patel grey suit"
+ },
+ {
+  "line": 17,
+  "k": 3,
+  "start": 39.77,
+  "stop": 40.655,
+  "words": "a brass handbell"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 40.655,
+  "stop": 41.55,
+  "words": "he rang it once"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 41.55,
+  "stop": 42.727,
+  "words": "leo's feet moved"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 42.727,
+  "stop": 44.22,
+  "words": "fourth bell he said late is late"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 44.22,
+  "stop": 45.4,
+  "words": "we ran past the swings"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 45.4,
+  "stop": 46.2,
+  "words": "around the oak"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 46.2,
+  "stop": 47.61,
+  "words": "behind us the handbell"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 47.61,
+  "stop": 48.404,
+  "words": "ring ring"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 48.404,
+  "stop": 50.286,
+  "words": "every ring made leo slower"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 50.286,
+  "stop": 51.19,
+  "words": "the lunch tables"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 51.19,
+  "stop": 52.587,
+  "words": "over the bench juno pointed up"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 52.587,
+  "stop": 53.72,
+  "words": "the real bell on the wall"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 53.72,
+  "stop": 54.453,
+  "words": "it has a rope"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 54.453,
+  "stop": 55.35,
+  "words": "ring it five times"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 55.35,
+  "stop": 56.654,
+  "words": "five means outside"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 56.654,
+  "stop": 57.45,
+  "words": "who told you that"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 57.45,
+  "stop": 58.787,
+  "words": "my sister she was inside"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 58.787,
+  "stop": 59.655,
+  "words": "i ran for the rope"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 59.655,
+  "stop": 61.29,
+  "words": "twelve steps eleven ten"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 61.29,
+  "stop": 62.28,
+  "words": "the man was there first"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 62.28,
+  "stop": 63.621,
+  "words": "same smile same suit"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 63.621,
+  "stop": 65.252,
+  "words": "nobody rings the school bell i ring it"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 65.252,
+  "stop": 67.046,
+  "words": "leo grabbed his ankle sam go"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 67.046,
+  "stop": 68.931,
+  "words": "i jumped both hands on the rope one"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 68.931,
+  "stop": 69.89,
+  "words": "the man rang faster"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 69.89,
+  "stop": 71.012,
+  "words": "two three"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 71.012,
+  "stop": 71.95,
+  "words": "windows cracked"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 71.95,
+  "stop": 73.556,
+  "words": "the kids stopped waving four"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 73.556,
+  "stop": 75.119,
+  "words": "i pulled with my whole"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 75.119,
+  "stop": 76.211,
+  "words": "body five"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 76.211,
+  "stop": 77.57,
+  "words": "the handbell cracked in his hand"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 77.57,
+  "stop": 78.37,
+  "words": "the man looked at it"
+ },
+ {
+  "line": 34,
+  "k": 3,
+  "start": 78.37,
+  "stop": 79.09,
+  "words": "for the first time"
+ },
+ {
+  "line": 34,
+  "k": 4,
+  "start": 79.09,
+  "stop": 80.19,
+  "words": "he stopped smiling"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 80.19,
+  "stop": 81.31,
+  "words": "the doors flew open"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 81.31,
+  "stop": 82.13,
+  "words": "kids poured out"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 82.13,
+  "stop": 83.821,
+  "words": "blinking squinting at the sun"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 83.821,
+  "stop": 84.77,
+  "words": "what did we miss"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 84.77,
+  "stop": 86.278,
+  "words": "a bell i said a fourth one"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 86.278,
+  "stop": 87.19,
+  "words": "juno hugged leo"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 87.19,
+  "stop": 88.11,
+  "words": "you owe me pizza"
+ },
+ {
+  "line": 37,
+  "k": 3,
+  "start": 88.11,
+  "stop": 89.471,
+  "words": "he tied his shoe twice"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 89.471,
+  "stop": 90.37,
+  "words": "the man was gone"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 90.37,
+  "stop": 92.304,
+  "words": "a brass bell sat in the dirt cracked"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 92.304,
+  "stop": 93.11,
+  "words": "next morning"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 93.11,
+  "stop": 93.82,
+  "words": "three bells"
+ },
+ {
+  "line": 39,
+  "k": 3,
+  "start": 93.82,
+  "stop": 94.67,
+  "words": "we walked in together"
+ },
+ {
+  "line": 39,
+  "k": 4,
+  "start": 94.67,
+  "stop": 95.817,
+  "words": "no fourth we waited"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 95.817,
+  "stop": 96.97,
+  "words": "then i found it on my desk"
+ },
+ {
+  "line": 40,
+  "k": 2,
+  "start": 96.97,
+  "stop": 97.89,
+  "words": "the cracked handbell"
+ },
+ {
+  "line": 40,
+  "k": 3,
+  "start": 97.89,
+  "stop": 98.81,
+  "words": "a tag around the handle"
+ },
+ {
+  "line": 40,
+  "k": 4,
+  "start": 98.81,
+  "stop": 101.666,
+  "words": "fifth bell tomorrow"
+ }
+]

@@ -1,0 +1,625 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 0.72,
+  "words": "in this town"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 0.72,
+  "stop": 2.46,
+  "words": "every lie you tell turns into a red balloon"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.46,
+  "stop": 3.517,
+  "words": "by sunrise"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 3.517,
+  "stop": 4.73,
+  "words": "it ties itself to your hand"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 4.73,
+  "stop": 5.89,
+  "words": "and it lifts you five pounds"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 5.89,
+  "stop": 7.353,
+  "words": "most kids carry two or three"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 7.353,
+  "stop": 8.29,
+  "words": "some grown-ups need"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 8.29,
+  "stop": 9.082,
+  "words": "iron boots"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 9.082,
+  "stop": 10.698,
+  "words": "are only two ways to pop one"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 10.698,
+  "stop": 12.28,
+  "words": "tell the truth to the face you"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 12.28,
+  "stop": 13.526,
+  "words": "lied to or make the lie come true"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 13.526,
+  "stop": 15.11,
+  "words": "the biggest liar in our school is my best"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 15.11,
+  "stop": 15.826,
+  "words": "friend leo"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 15.826,
+  "stop": 16.9,
+  "words": "he has twelve balloons"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 16.9,
+  "stop": 17.998,
+  "words": "at last week's weigh-in"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 17.998,
+  "stop": 19.317,
+  "words": "he was sixty-eight pounds"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 19.317,
+  "stop": 20.63,
+  "words": "two more juno whispered"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 20.63,
+  "stop": 22.068,
+  "words": "and he's never coming down"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 22.068,
+  "stop": 23.46,
+  "words": "nobody knows what he lies about"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 23.46,
+  "stop": 24.461,
+  "words": "i never really asked"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 24.461,
+  "stop": 25.403,
+  "words": "i sit with him anyway"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 25.403,
+  "stop": 27.66,
+  "words": "my lunchbox has been empty since mom lost her job"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 27.66,
+  "stop": 29.384,
+  "words": "take mine said leo i'm not hungry"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 29.384,
+  "stop": 30.993,
+  "words": "lucky me leo's never hungry"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 30.993,
+  "stop": 31.74,
+  "words": "after lunch"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 31.74,
+  "stop": 33.267,
+  "words": "i threw my baseball way too hard"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 33.267,
+  "stop": 34.652,
+  "words": "crash straight through mr"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 34.652,
+  "stop": 35.851,
+  "words": "grey's window"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 35.851,
+  "stop": 36.725,
+  "words": "who did this mr"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 36.725,
+  "stop": 37.522,
+  "words": "grey yelled"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 37.522,
+  "stop": 39.142,
+  "words": "i opened my mouth nothing came out"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 39.142,
+  "stop": 40.492,
+  "words": "i broke a window said leo"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 40.492,
+  "stop": 41.372,
+  "words": "mr grey believed"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 41.372,
+  "stop": 41.982,
+  "words": "him and i let him"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 41.982,
+  "stop": 43.49,
+  "words": "that night i told myself"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 43.49,
+  "stop": 44.73,
+  "words": "it was fine juno said two"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 44.73,
+  "stop": 45.791,
+  "words": "that was only"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 45.791,
+  "stop": 47.347,
+  "words": "at sunrise i went to say sorry"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 47.347,
+  "stop": 49.174,
+  "words": "his bedroom window was wide open"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 49.174,
+  "stop": 50.893,
+  "words": "then a shoelace brushed the top of my head"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 50.893,
+  "stop": 52.27,
+  "words": "leo was floating over the rooftops"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 52.27,
+  "stop": 53.341,
+  "words": "drifting toward our school"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 53.341,
+  "stop": 54.37,
+  "words": "take it back i screamed"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 54.37,
+  "stop": 55.531,
+  "words": "tell him you didn't do it"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 55.531,
+  "stop": 56.583,
+  "words": "tell who he yelled"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 56.583,
+  "stop": 58.534,
+  "words": "mr grey doesn't get in until nine"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 58.534,
+  "stop": 60.074,
+  "words": "by nine leo would be above"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 60.074,
+  "stop": 60.831,
+  "words": "the clouds"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 60.831,
+  "stop": 62.495,
+  "words": "then i remembered his exact words"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 62.495,
+  "stop": 63.207,
+  "words": "he said a window"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 63.207,
+  "stop": 64.315,
+  "words": "he never said which"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 64.315,
+  "stop": 65.84,
+  "words": "i threw my baseball as high as i could"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 65.84,
+  "stop": 66.867,
+  "words": "leo break one"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 66.867,
+  "stop": 67.817,
+  "words": "he caught it right beside"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 67.817,
+  "stop": 68.996,
+  "words": "the very top window"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 68.996,
+  "stop": 69.666,
+  "words": "smash"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 69.666,
+  "stop": 70.434,
+  "words": "pop"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 70.434,
+  "stop": 72.178,
+  "words": "thirteen balloons lift sixty-five"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 72.178,
+  "stop": 73.773,
+  "words": "pounds leo weighs sixty-eight"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 73.773,
+  "stop": 74.845,
+  "words": "he sank slow as a leaf"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 74.845,
+  "stop": 76.855,
+  "words": "until his sneakers touched the grass"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 76.855,
+  "stop": 78.37,
+  "words": "i told mr grey both windows were"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 78.37,
+  "stop": 80.245,
+  "words": "my fault i'm sweeping glass until june"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 80.245,
+  "stop": 81.77,
+  "words": "then i pointed at the balloons in his hand"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 81.77,
+  "stop": 82.625,
+  "words": "what are all the others for"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 82.625,
+  "stop": 83.625,
+  "words": "he looked down at"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 83.625,
+  "stop": 84.283,
+  "words": "my empty lunchbox"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 84.283,
+  "stop": 85.299,
+  "words": "thirteen balloons"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 85.299,
+  "stop": 87.503,
+  "words": "mom lost her job thirteen school days"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 87.503,
+  "stop": 88.79,
+  "words": "you could've popped one up there"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 88.79,
+  "stop": 90.418,
+  "words": "i said i was right under you"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 90.418,
+  "stop": 90.978,
+  "words": "he shrugged"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 90.978,
+  "stop": 92.457,
+  "words": "then you'd stop taking my lunch"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 92.457,
+  "stop": 93.117,
+  "words": "i told my mom"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 93.117,
+  "stop": 94.627,
+  "words": "she didn't say a word she just"
+ },
+ {
+  "line": 39,
+  "k": 3,
+  "start": 94.627,
+  "stop": 95.736,
+  "words": "used the whole loaf"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 95.736,
+  "stop": 96.755,
+  "words": "four sandwiches"
+ },
+ {
+  "line": 40,
+  "k": 2,
+  "start": 96.755,
+  "stop": 97.691,
+  "words": "later leo flopped backward"
+ },
+ {
+  "line": 40,
+  "k": 3,
+  "start": 97.691,
+  "stop": 98.894,
+  "words": "i'm not hungry he groaned"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 98.894,
+  "stop": 99.738,
+  "words": "pop pop pop"
+ },
+ {
+  "line": 41,
+  "k": 2,
+  "start": 99.738,
+  "stop": 100.733,
+  "words": "all thirteen"
+ },
+ {
+  "line": 41,
+  "k": 3,
+  "start": 100.733,
+  "stop": 101.505,
+  "words": "gone"
+ },
+ {
+  "line": 42,
+  "k": 1,
+  "start": 101.505,
+  "stop": 102.431,
+  "words": "same three words"
+ },
+ {
+  "line": 42,
+  "k": 2,
+  "start": 102.431,
+  "stop": 103.82,
+  "words": "this time they were true"
+ },
+ {
+  "line": 43,
+  "k": 1,
+  "start": 103.82,
+  "stop": 105.15,
+  "words": "mom found a job on friday"
+ },
+ {
+  "line": 43,
+  "k": 2,
+  "start": 105.15,
+  "stop": 106.626,
+  "words": "now she packs two lunches"
+ },
+ {
+  "line": 44,
+  "k": 1,
+  "start": 106.626,
+  "stop": 108.006,
+  "words": "so if your friend is never hungry"
+ },
+ {
+  "line": 44,
+  "k": 2,
+  "start": 108.006,
+  "stop": 109.276,
+  "words": "check their hands"
+ },
+ {
+  "line": 44,
+  "k": 3,
+  "start": 109.276,
+  "stop": 110.566,
+  "words": ""
+ }
+]

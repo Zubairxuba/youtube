@@ -1,0 +1,248 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.3
+ },
+ {
+  "id": "wave_back",
+  "frame": 116,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "waving",
+  "frame": 203,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "pockets",
+  "frame": 316,
+  "sound": "whoosh",
+  "gain": 0.25
+ },
+ {
+  "id": "ice_cream",
+  "frame": 393,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "forty_four",
+  "frame": 440,
+  "sound": "boom",
+  "gain": 0.2
+ },
+ {
+  "id": "daylight",
+  "frame": 624,
+  "sound": "swell",
+  "gain": 0.2
+ },
+ {
+  "id": "leo",
+  "frame": 691,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "smack",
+  "frame": 1002,
+  "sound": "knock1",
+  "gain": 0.5
+ },
+ {
+  "id": "june_in",
+  "frame": 1080,
+  "sound": "chime",
+  "gain": 0.2
+ },
+ {
+  "id": "grab",
+  "frame": 1251,
+  "sound": "fthud",
+  "gain": 0.4
+ },
+ {
+  "id": "ritual_q",
+  "frame": 1502,
+  "sound": "chime",
+  "gain": 0.2
+ },
+ {
+  "id": "bus_dad",
+  "frame": 1777,
+  "sound": "riser",
+  "gain": 0.25
+ },
+ {
+  "id": "at_june",
+  "frame": 1817,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "fence_smack",
+  "frame": 1983,
+  "sound": "knock1",
+  "gain": 0.6
+ },
+ {
+  "id": "pairs",
+  "frame": 2187,
+  "sound": "stinger_soft",
+  "gain": 0.2
+ },
+ {
+  "id": "shoo",
+  "frame": 2297,
+  "sound": "whoosh",
+  "gain": 0.25
+ },
+ {
+  "id": "shoulder",
+  "frame": 2367,
+  "sound": "boom",
+  "gain": 0.25
+ },
+ {
+  "id": "pale",
+  "frame": 2560,
+  "sound": "swell",
+  "gain": 0.15
+ },
+ {
+  "id": "turn",
+  "frame": 2655,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "heart_on",
+  "frame": 2910,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "faster",
+  "frame": 3147,
+  "sound": "riser",
+  "gain": 0.25
+ },
+ {
+  "id": "snap",
+  "frame": 3303,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "behind",
+  "frame": 3378,
+  "sound": "stinger",
+  "gain": 0.25
+ },
+ {
+  "id": "tall",
+  "frame": 3420,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "closer",
+  "frame": 3480,
+  "sound": "riser",
+  "gain": 0.3
+ },
+ {
+  "id": "run3",
+  "frame": 3594,
+  "sound": "stinger",
+  "gain": 0.25
+ },
+ {
+  "id": "june_run",
+  "frame": 3608,
+  "sound": "stinger",
+  "gain": 0.3
+ },
+ {
+  "id": "waved_back",
+  "frame": 3692,
+  "sound": "boom",
+  "gain": 0.45
+ },
+ {
+  "id": "cloud",
+  "frame": 3726,
+  "sound": "whoosh",
+  "gain": 0.4
+ },
+ {
+  "id": "gone",
+  "frame": 3847,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "heart_off",
+  "frame": 3869,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "truth",
+  "frame": 3881,
+  "sound": "swell",
+  "gain": 0.2
+ },
+ {
+  "id": "holds_hand",
+  "frame": 4048,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "promise",
+  "frame": 4188,
+  "sound": "stinger_soft",
+  "gain": 0.2
+ },
+ {
+  "id": "june_waver",
+  "frame": 4372,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "no_pell",
+  "frame": 4496,
+  "sound": "swell",
+  "gain": 0.15
+ },
+ {
+  "id": "leo_waves",
+  "frame": 4692,
+  "sound": "riser",
+  "gain": 0.3
+ },
+ {
+  "id": "breath",
+  "frame": 4841,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "end_swell",
+  "frame": 4884,
+  "sound": "endswell",
+  "gain": 0.3
+ },
+ {
+  "id": "whisper",
+  "frame": 4931,
+  "sound": null,
+  "gain": 0
+ }
+]

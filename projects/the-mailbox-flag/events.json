@@ -1,0 +1,170 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.35
+ },
+ {
+  "id": "flag_snap",
+  "frame": 7,
+  "sound": "click",
+  "gain": 0.6
+ },
+ {
+  "id": "box_creak",
+  "frame": 21,
+  "sound": "creak",
+  "gain": 0.4
+ },
+ {
+  "id": "tongs_tick",
+  "frame": 358,
+  "sound": "tick",
+  "gain": 0.3
+ },
+ {
+  "id": "stamp_row",
+  "frame": 599,
+  "sound": "knock",
+  "gain": 0.3
+ },
+ {
+  "id": "leo_flag_up",
+  "frame": 932,
+  "sound": "click",
+  "gain": 0.6
+ },
+ {
+  "id": "leo_flag_boom",
+  "frame": 932,
+  "sound": "boom",
+  "gain": 0.25
+ },
+ {
+  "id": "door_squeak",
+  "frame": 1111,
+  "sound": "creak",
+  "gain": 0.35
+ },
+ {
+  "id": "note_read",
+  "frame": 1214,
+  "sound": "chime",
+  "gain": 0.15
+ },
+ {
+  "id": "clock_415",
+  "frame": 1470,
+  "sound": "tick",
+  "gain": 0.3
+ },
+ {
+  "id": "clock_530",
+  "frame": 1487,
+  "sound": "tick",
+  "gain": 0.3
+ },
+ {
+  "id": "clock_640",
+  "frame": 1504,
+  "sound": "tick",
+  "gain": 0.3
+ },
+ {
+  "id": "box_swings",
+  "frame": 1611,
+  "sound": "creak",
+  "gain": 0.4
+ },
+ {
+  "id": "box_stinger",
+  "frame": 1611,
+  "sound": "stinger",
+  "gain": 0.3
+ },
+ {
+  "id": "arm_slides",
+  "frame": 1664,
+  "sound": "swell",
+  "gain": 0.3
+ },
+ {
+  "id": "sam_scream",
+  "frame": 1760,
+  "sound": "boom",
+  "gain": 0.5
+ },
+ {
+  "id": "pull",
+  "frame": 1929,
+  "sound": "knock",
+  "gain": 0.3
+ },
+ {
+  "id": "tighter",
+  "frame": 2121,
+  "sound": "swell",
+  "gain": 0.3
+ },
+ {
+  "id": "leo_smile",
+  "frame": 2130,
+  "sound": "swell",
+  "gain": 0.2
+ },
+ {
+  "id": "slam_whoosh",
+  "frame": 2271,
+  "sound": "revwhoosh",
+  "gain": 0.4
+ },
+ {
+  "id": "door_slam",
+  "frame": 2274,
+  "sound": "bang",
+  "gain": 0.6
+ },
+ {
+  "id": "flag_drop",
+  "frame": 2301,
+  "sound": "click",
+  "gain": 0.45
+ },
+ {
+  "id": "stamp_bloom",
+  "frame": 2356,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "morning_chime",
+  "frame": 2510,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "morning_flag",
+  "frame": 2525,
+  "sound": "click",
+  "gain": 0.5
+ },
+ {
+  "id": "note_slides",
+  "frame": 2651,
+  "sound": "knock",
+  "gain": 0.2
+ },
+ {
+  "id": "last_chime",
+  "frame": 3069,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "end_swell",
+  "frame": 3087,
+  "sound": "endswell",
+  "gain": 0.3
+ }
+]

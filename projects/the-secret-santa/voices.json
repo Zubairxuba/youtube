@@ -1,0 +1,90 @@
+{
+ "1": {
+  "exaggeration": 0.55
+ },
+ "2": {
+  "exaggeration": 0.7
+ },
+ "3": {
+  "exaggeration": 0.5
+ },
+ "4": {
+  "exaggeration": 0.55
+ },
+ "5": {
+  "exaggeration": 0.6
+ },
+ "6": {
+  "exaggeration": 0.5
+ },
+ "7": {
+  "exaggeration": 0.7,
+  "seed": 11,
+  "cfg_weight": 0.4
+ },
+ "8": {
+  "exaggeration": 0.6
+ },
+ "9": {
+  "exaggeration": 0.65
+ },
+ "10": {
+  "exaggeration": 0.6,
+  "seed": 11,
+  "cfg_weight": 0.4
+ },
+ "11": {
+  "exaggeration": 0.65
+ },
+ "12": {
+  "exaggeration": 0.6
+ },
+ "13": {
+  "exaggeration": 0.7
+ },
+ "14": {
+  "exaggeration": 0.55
+ },
+ "15": {
+  "exaggeration": 0.6
+ },
+ "16": {
+  "exaggeration": 0.65
+ },
+ "17": {
+  "exaggeration": 0.7
+ },
+ "18": {
+  "exaggeration": 0.8
+ },
+ "19": {
+  "exaggeration": 0.85
+ },
+ "20": {
+  "exaggeration": 0.8
+ },
+ "21": {
+  "exaggeration": 0.7
+ },
+ "22": {
+  "exaggeration": 0.65
+ },
+ "23": {
+  "exaggeration": 0.5
+ },
+ "24": {
+  "exaggeration": 0.55
+ },
+ "25": {
+  "exaggeration": 0.75
+ },
+ "26": {
+  "exaggeration": 0.6
+ },
+ "27": {
+  "exaggeration": 0.55
+ },
+ "28": {
+  "exaggeration": 0.5
+ }
+}

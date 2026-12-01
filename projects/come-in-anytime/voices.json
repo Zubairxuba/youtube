@@ -1,0 +1,162 @@
+{
+ "1": {
+  "exaggeration": 0.7
+ },
+ "2": {
+  "exaggeration": 0.5
+ },
+ "3": {
+  "exaggeration": 0.5
+ },
+ "4": {
+  "exaggeration": 0.6
+ },
+ "5": {
+  "exaggeration": 0.45
+ },
+ "6": {
+  "exaggeration": 0.5
+ },
+ "7": {
+  "exaggeration": 0.45
+ },
+ "8": {
+  "exaggeration": 0.5
+ },
+ "9": {
+  "exaggeration": 0.55
+ },
+ "10": {
+  "exaggeration": 0.45
+ },
+ "11": {
+  "exaggeration": 0.55,
+  "reference": "auditions/K_af_bella.mp3",
+  "cfg_weight": 0.5
+ },
+ "12": {
+  "exaggeration": 0.55
+ },
+ "13": {
+  "exaggeration": 0.5
+ },
+ "14": {
+  "exaggeration": 0.5
+ },
+ "15": {
+  "exaggeration": 0.45
+ },
+ "16": {
+  "exaggeration": 0.5
+ },
+ "17": {
+  "exaggeration": 0.5
+ },
+ "18": {
+  "exaggeration": 0.5
+ },
+ "19": {
+  "exaggeration": 0.6
+ },
+ "20": {
+  "exaggeration": 0.75,
+  "reference": "auditions/K_bf_emma.mp3",
+  "cfg_weight": 0.5
+ },
+ "21": {
+  "exaggeration": 0.65
+ },
+ "22": {
+  "exaggeration": 0.75
+ },
+ "23": {
+  "exaggeration": 0.65
+ },
+ "24": {
+  "exaggeration": 0.5
+ },
+ "25": {
+  "exaggeration": 0.55
+ },
+ "26": {
+  "exaggeration": 0.6
+ },
+ "27": {
+  "exaggeration": 0.5
+ },
+ "28": {
+  "exaggeration": 0.5,
+  "reference": "auditions/K_af_heart.mp3",
+  "cfg_weight": 0.5
+ },
+ "29": {
+  "exaggeration": 0.55
+ },
+ "30": {
+  "exaggeration": 0.5
+ },
+ "31": {
+  "exaggeration": 0.6
+ },
+ "32": {
+  "exaggeration": 0.6
+ },
+ "33": {
+  "exaggeration": 0.7
+ },
+ "34": {
+  "exaggeration": 0.8
+ },
+ "35": {
+  "exaggeration": 0.75
+ },
+ "36": {
+  "exaggeration": 0.6
+ },
+ "37": {
+  "exaggeration": 0.75
+ },
+ "38": {
+  "exaggeration": 0.6
+ },
+ "39": {
+  "exaggeration": 0.5
+ },
+ "40": {
+  "exaggeration": 0.5
+ },
+ "41": {
+  "exaggeration": 0.6
+ },
+ "42": {
+  "exaggeration": 0.95
+ },
+ "43": {
+  "exaggeration": 0.55
+ },
+ "44": {
+  "exaggeration": 0.4
+ },
+ "45": {
+  "exaggeration": 0.6
+ },
+ "46": {
+  "exaggeration": 0.55
+ },
+ "47": {
+  "exaggeration": 0.5
+ },
+ "48": {
+  "exaggeration": 0.5
+ },
+ "49": {
+  "exaggeration": 0.5
+ },
+ "50": {
+  "exaggeration": 0.45
+ },
+ "pace": {
+  "pause": 0.12,
+  "tempo": 1.18
+ }
+}

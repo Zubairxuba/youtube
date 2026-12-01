@@ -1,0 +1,29 @@
+Video: "Finders Keepers" (2:44, 1080x1920, Roblox-made, GreenBroRants-style cutting, bright daytime look)
+Files:
+  full_video_with_music.mp4       = SHORT 9:16 (1080x1920), READY TO UPLOAD as a YouTube Short
+  full_video_16x9_with_music.mp4  = LONG 16:9 (1920x1080), READY TO UPLOAD as a regular YouTube video
+  full_video.mp4 / full_video_16x9.mp4 = same two videos, voice + sound effects, NO music (for CapCut)
+  background_music.mp3      = our ORIGINAL score (made in code, nothing to copyright-claim), 2:44, starts at 0:00
+
+=== A) PotAnimations style ===
+Title (pick one):
+  Never keep what you find… 🧤
+  Finders keepers… 🧤
+  Something comes looking… 🧤
+Description: (leave empty)
+Tags: (none)
+Category: People & Blogs
+
+=== B) SEO style ===
+Title: Finders Keepers 🧤
+Description:
+In our town, anything you find goes in the Lost and Found. Keep it, and something comes looking. For you.
+An animated Roblox horror story about a lonely kid, a new friend with one red mitten, and the trunk that knocks at night.
+
+#horror #animation #shorts
+Tags: roblox horror, roblox animation, roblox story, horror animation, animated horror story, scary story animation, horror short, creepy story, finders keepers, lost and found, twist ending, scary stories, horror story, candle animations
+Category: Film & Animation
+Audience: No, it's not made for kids
+
+Post time: 6:00 PM Pakistan time (7-10 AM US East), see the posting plan.
+Note: made with Roblox Studio; Roblox's video monetization terms are still unconfirmed, so post without ads until checked.

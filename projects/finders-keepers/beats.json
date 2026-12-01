@@ -1,0 +1,884 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 2.03,
+  "words": "in our town anything you find goes in the lost"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 2.03,
+  "stop": 2.96,
+  "words": "and found keep it"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.96,
+  "stop": 3.95,
+  "words": "and something comes looking"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 3.95,
+  "stop": 4.95,
+  "words": "not for the thing"
+ },
+ {
+  "line": 1,
+  "k": 5,
+  "start": 4.95,
+  "stop": 5.76,
+  "words": "for you"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 5.76,
+  "stop": 7.738,
+  "words": "the lost and found is an old green"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 7.738,
+  "stop": 9.458,
+  "words": "trunk chained to the school gate"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.458,
+  "stop": 10.207,
+  "words": "gloves"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 10.207,
+  "stop": 10.987,
+  "words": "lunchboxes"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 10.987,
+  "stop": 12.367,
+  "words": "a teddy bear with one eye"
+ },
+ {
+  "line": 3,
+  "k": 4,
+  "start": 12.367,
+  "stop": 13.834,
+  "words": "nobody ever takes anything out"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 13.834,
+  "stop": 15.865,
+  "words": "every kid who did is painted on the lid"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 15.865,
+  "stop": 16.684,
+  "words": "in white"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 16.684,
+  "stop": 17.883,
+  "words": "thirty-one names"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 17.883,
+  "stop": 20.308,
+  "words": "the first one's from before my mom was born"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 20.308,
+  "stop": 21.061,
+  "words": "mr dunn"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 21.061,
+  "stop": 22.841,
+  "words": "the janitor locks it every night"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 22.841,
+  "stop": 25.05,
+  "words": "he hums so he doesn't have to hear it knocking"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 25.05,
+  "stop": 26.98,
+  "words": "our parents check our pockets at the door"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 26.98,
+  "stop": 28.138,
+  "words": "every single day"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 28.138,
+  "stop": 29.439,
+  "words": "my mom works nights"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 29.439,
+  "stop": 30.548,
+  "words": "nobody checks mine"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 30.548,
+  "stop": 31.817,
+  "words": "on the first day of fourth grade"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 31.817,
+  "stop": 33.697,
+  "words": "i found a red mitten by the swings"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 33.697,
+  "stop": 34.437,
+  "words": "tiny"
+ },
+ {
+  "line": 9,
+  "k": 4,
+  "start": 34.437,
+  "stop": 35.935,
+  "words": "soft warm"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 35.935,
+  "stop": 37.335,
+  "words": "i meant to put it in the trunk"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 37.335,
+  "stop": 38.175,
+  "words": "i really did"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 38.175,
+  "stop": 39.173,
+  "words": "that afternoon"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 39.173,
+  "stop": 40.873,
+  "words": "a new girl sat on the swing next to me"
+ },
+ {
+  "line": 11,
+  "k": 3,
+  "start": 40.873,
+  "stop": 41.872,
+  "words": "her name was wren"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 41.872,
+  "stop": 43.171,
+  "words": "wore one red mitten"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 43.171,
+  "stop": 44.531,
+  "words": "her other hand was bare"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 44.531,
+  "stop": 45.739,
+  "words": "and freezing"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 45.739,
+  "stop": 46.909,
+  "words": "she didn't ask my name"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 46.909,
+  "stop": 48.521,
+  "words": "she asked finders keepers"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 48.521,
+  "stop": 49.237,
+  "words": "i said"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 49.237,
+  "stop": 50.287,
+  "words": "losers weepers"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 50.287,
+  "stop": 52.049,
+  "words": "she laughed like she'd waited years to hear it"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 52.049,
+  "stop": 52.775,
+  "words": "after that"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 52.775,
+  "stop": 53.505,
+  "words": "it was our thing"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 53.505,
+  "stop": 54.628,
+  "words": "every morning at the gate"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 54.628,
+  "stop": 56.754,
+  "words": ""
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 56.754,
+  "stop": 58.156,
+  "words": "finders keepers"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 58.156,
+  "stop": 59.854,
+  "words": "losers weepers"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 59.854,
+  "stop": 61.431,
+  "words": "knew everything in the trunk"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 61.431,
+  "stop": 62.298,
+  "words": "without looking"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 62.298,
+  "stop": 63.79,
+  "words": "there's a gold watch at the bottom"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 63.79,
+  "stop": 65.691,
+  "words": "she'd say nobody's claimed it in years"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 65.691,
+  "stop": 66.878,
+  "words": "brody kemp heard her"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 66.878,
+  "stop": 68.1,
+  "words": "brody heard everything"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 68.1,
+  "stop": 69.056,
+  "words": "that week"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 69.056,
+  "stop": 70.216,
+  "words": "wren sat with brody at lunch"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 70.216,
+  "stop": 71.899,
+  "words": "every day i was kind of jealous"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 71.899,
+  "stop": 72.694,
+  "words": "on thursday"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 72.694,
+  "stop": 74.274,
+  "words": "brody picked the lock with a paperclip"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 74.274,
+  "stop": 75.727,
+  "words": "and took the watch"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 75.727,
+  "stop": 76.562,
+  "words": "finders keepers"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 76.562,
+  "stop": 78.238,
+  "words": "he said and wore it to class"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 78.238,
+  "stop": 79.53,
+  "words": "that night i couldn't sleep"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 79.53,
+  "stop": 80.37,
+  "words": "somewhere across town"
+ },
+ {
+  "line": 24,
+  "k": 3,
+  "start": 80.37,
+  "stop": 81.893,
+  "words": "something was knocking"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 81.893,
+  "stop": 82.628,
+  "words": "in the morning"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 82.628,
+  "stop": 84.166,
+  "words": "brody's seat was empty"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 84.166,
+  "stop": 85.626,
+  "words": "was a new name on the trunk"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 85.626,
+  "stop": 86.466,
+  "words": "still wet"
+ },
+ {
+  "line": 26,
+  "k": 3,
+  "start": 86.466,
+  "stop": 87.452,
+  "words": "brody k"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 87.452,
+  "stop": 88.154,
+  "words": "on the lid"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 88.154,
+  "stop": 88.904,
+  "words": "one sneaker"
+ },
+ {
+  "line": 27,
+  "k": 3,
+  "start": 88.904,
+  "stop": 90.497,
+  "words": "laces still tied"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 90.497,
+  "stop": 91.783,
+  "words": "wren was on the swings"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 91.783,
+  "stop": 93.003,
+  "words": "humming the song mr"
+ },
+ {
+  "line": 28,
+  "k": 3,
+  "start": 93.003,
+  "stop": 93.72,
+  "words": "dunn hums"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 93.72,
+  "stop": 95.757,
+  "words": "that's when i started noticing things about wren"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 95.757,
+  "stop": 97.82,
+  "words": "her lunchbox was from 1987"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 97.82,
+  "stop": 99.997,
+  "words": "her shoes were the kind nobody's sold in years"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 99.997,
+  "stop": 101.238,
+  "words": "she never walked home"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 101.238,
+  "stop": 102.78,
+  "words": "she said she was getting picked up"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 102.78,
+  "stop": 104.537,
+  "words": "and no grown-up ever said hi to her"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 104.537,
+  "stop": 105.277,
+  "words": "not once"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 105.277,
+  "stop": 106.308,
+  "words": "not even mr dunn"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 106.308,
+  "stop": 107.515,
+  "words": "i asked him about her"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 107.515,
+  "stop": 108.582,
+  "words": "he stopped humming"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 108.582,
+  "stop": 109.973,
+  "words": "kid he said"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 109.973,
+  "stop": 111.453,
+  "words": "things don't get lost by themselves"
+ },
+ {
+  "line": 34,
+  "k": 3,
+  "start": 111.453,
+  "stop": 112.822,
+  "words": "something always comes looking"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 112.822,
+  "stop": 114.032,
+  "words": "then he looked at my hoodie"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 114.032,
+  "stop": 115.564,
+  "words": "empty your pockets"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 115.564,
+  "stop": 116.31,
+  "words": "i didn't"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 116.31,
+  "stop": 118.075,
+  "words": "i was nine i thought he meant candy"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 118.075,
+  "stop": 118.843,
+  "words": "on friday"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 118.843,
+  "stop": 120.518,
+  "words": "wren was crying at the gate"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 120.518,
+  "stop": 122.236,
+  "words": "i lost my other mitten"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 122.236,
+  "stop": 123.006,
+  "words": "she said"
+ },
+ {
+  "line": 38,
+  "k": 3,
+  "start": 123.006,
+  "stop": 124.995,
+  "words": "i have to find it before i get picked up"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 124.995,
+  "stop": 126.104,
+  "words": "it might be in the trunk"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 126.104,
+  "stop": 127.824,
+  "words": "i said i knew how to open it now"
+ },
+ {
+  "line": 39,
+  "k": 3,
+  "start": 127.824,
+  "stop": 128.557,
+  "words": "paperclip"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 128.557,
+  "stop": 130.803,
+  "words": "we dug through thirty years of lost things"
+ },
+ {
+  "line": 40,
+  "k": 2,
+  "start": 130.803,
+  "stop": 131.543,
+  "words": "gloves"
+ },
+ {
+  "line": 40,
+  "k": 3,
+  "start": 131.543,
+  "stop": 132.764,
+  "words": "yo-yos shoes"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 132.764,
+  "stop": 134.252,
+  "words": "no red mitten"
+ },
+ {
+  "line": 42,
+  "k": 1,
+  "start": 134.252,
+  "stop": 135.645,
+  "words": "it's not here i said"
+ },
+ {
+  "line": 43,
+  "k": 1,
+  "start": 135.645,
+  "stop": 136.839,
+  "words": "wren stopped crying"
+ },
+ {
+  "line": 43,
+  "k": 2,
+  "start": 136.839,
+  "stop": 137.599,
+  "words": "all at once"
+ },
+ {
+  "line": 43,
+  "k": 3,
+  "start": 137.599,
+  "stop": 139.096,
+  "words": "like turning off a tap"
+ },
+ {
+  "line": 44,
+  "k": 1,
+  "start": 139.096,
+  "stop": 140.437,
+  "words": "i know"
+ },
+ {
+  "line": 44,
+  "k": 2,
+  "start": 140.437,
+  "stop": 141.977,
+  "words": "she said"
+ },
+ {
+  "line": 44,
+  "k": 3,
+  "start": 141.977,
+  "stop": 144.312,
+  "words": "it was never in there"
+ },
+ {
+  "line": 45,
+  "k": 1,
+  "start": 144.312,
+  "stop": 145.255,
+  "words": "my hand got cold"
+ },
+ {
+  "line": 45,
+  "k": 2,
+  "start": 145.255,
+  "stop": 146.857,
+  "words": "so i put it in my hoodie pocket"
+ },
+ {
+  "line": 46,
+  "k": 1,
+  "start": 146.857,
+  "stop": 148.243,
+  "words": "something soft"
+ },
+ {
+  "line": 46,
+  "k": 2,
+  "start": 148.243,
+  "stop": 149.165,
+  "words": "tiny warm"
+ },
+ {
+  "line": 47,
+  "k": 1,
+  "start": 149.165,
+  "stop": 150.102,
+  "words": "a red mitten"
+ },
+ {
+  "line": 47,
+  "k": 2,
+  "start": 150.102,
+  "stop": 150.952,
+  "words": "still warm"
+ },
+ {
+  "line": 47,
+  "k": 3,
+  "start": 150.952,
+  "stop": 152.888,
+  "words": "like someone had just taken it off"
+ },
+ {
+  "line": 48,
+  "k": 1,
+  "start": 152.888,
+  "stop": 153.99,
+  "words": "wren never lost it"
+ },
+ {
+  "line": 48,
+  "k": 2,
+  "start": 153.99,
+  "stop": 154.73,
+  "words": "she left it"
+ },
+ {
+  "line": 48,
+  "k": 3,
+  "start": 154.73,
+  "stop": 155.732,
+  "words": "for me"
+ },
+ {
+  "line": 49,
+  "k": 1,
+  "start": 155.732,
+  "stop": 156.909,
+  "words": "she held out her bare"
+ },
+ {
+  "line": 49,
+  "k": 2,
+  "start": 156.909,
+  "stop": 157.938,
+  "words": "freezing hand"
+ },
+ {
+  "line": 50,
+  "k": 1,
+  "start": 157.938,
+  "stop": 158.767,
+  "words": "behind her"
+ },
+ {
+  "line": 50,
+  "k": 2,
+  "start": 158.767,
+  "stop": 161.012,
+  "words": "the trunk lid creaked open"
+ },
+ {
+  "line": 51,
+  "k": 1,
+  "start": 161.012,
+  "stop": 162.885,
+  "words": "finders keepers"
+ },
+ {
+  "line": 51,
+  "k": 2,
+  "start": 162.885,
+  "stop": 163.794,
+  "words": "she whispered"
+ },
+ {
+  "line": 52,
+  "k": 1,
+  "start": 163.794,
+  "stop": 164.333,
+  "words": "losers weepers"
+ }
+]

@@ -1,0 +1,590 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.835,
+  "words": "my best friend went down the red slide"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.835,
+  "stop": 3.759,
+  "words": "at noon and he came out nineteen"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 3.759,
+  "stop": 5.318,
+  "words": "every ride takes ten birthdays"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 5.318,
+  "stop": 6.201,
+  "words": "no cake no candles"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 6.201,
+  "stop": 7.193,
+  "words": "they're just gone"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 7.193,
+  "stop": 8.73,
+  "words": "nobody ever told us how to get them"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 8.73,
+  "stop": 10.537,
+  "words": "back and leo was climbing the ladder again"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 10.537,
+  "stop": 11.391,
+  "words": "leo and i are nine"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 11.391,
+  "stop": 12.216,
+  "words": "born the same day"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 12.216,
+  "stop": 13.51,
+  "words": "he's one inch shorter"
+ },
+ {
+  "line": 4,
+  "k": 4,
+  "start": 13.51,
+  "stop": 14.445,
+  "words": "and he hates that inch"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 14.445,
+  "stop": 15.258,
+  "words": "we used to be three"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 15.258,
+  "stop": 16.46,
+  "words": "then in april we got busy"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 16.46,
+  "stop": 17.98,
+  "words": "and dottie stopped coming to school"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 17.98,
+  "stop": 19.49,
+  "words": "today the city is taking the slide"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 19.49,
+  "stop": 21.157,
+  "words": "away the sign says one o'clock"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 21.157,
+  "stop": 22.45,
+  "words": "last chance to be tall"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 22.45,
+  "stop": 23.954,
+  "words": "leo yelled leo stop"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 23.954,
+  "stop": 25.055,
+  "words": "ride two twenty-nine"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 25.055,
+  "stop": 26.594,
+  "words": "his sneakers split wide open"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 26.594,
+  "stop": 27.561,
+  "words": "ride three thirty-nine"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 27.561,
+  "stop": 28.265,
+  "words": "his knees cracked"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 28.265,
+  "stop": 29.612,
+  "words": "and his hair turned grey"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 29.612,
+  "stop": 30.55,
+  "words": "he sat in the sand"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 30.55,
+  "stop": 32.05,
+  "words": "staring at his big hands"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 32.05,
+  "stop": 33.19,
+  "words": "sam he said i want my mom"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 33.19,
+  "stop": 34.772,
+  "words": "that's when the old lady on the bench stood up"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 34.772,
+  "stop": 35.906,
+  "words": "at one the slide"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 35.906,
+  "stop": 37.14,
+  "words": "goes she shouted after that"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 37.14,
+  "stop": 38.484,
+  "words": "those birthdays stick"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 38.484,
+  "stop": 39.87,
+  "words": "we never talk to the bench lady"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 39.87,
+  "stop": 41.42,
+  "words": "but some things never made sense"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 41.42,
+  "stop": 43.505,
+  "words": "one she wears pink light-up sneakers"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 43.505,
+  "stop": 45.047,
+  "words": "two she eats animal crackers"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 45.047,
+  "stop": 45.787,
+  "words": "heads first"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 45.787,
+  "stop": 47.055,
+  "words": "three she calls me sammy"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 47.055,
+  "stop": 48.704,
+  "words": "only one person ever did"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 48.704,
+  "stop": 50.015,
+  "words": "how do we fix him i asked"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 50.015,
+  "stop": 50.753,
+  "words": "down is easy up"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 50.753,
+  "stop": 51.756,
+  "words": "somebody has to push"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 51.756,
+  "stop": 53.046,
+  "words": "and whoever pushes pays"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 53.046,
+  "stop": 55.068,
+  "words": "pays what one birthday for every one he gets back"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 55.068,
+  "stop": 56.429,
+  "words": "leo shook his grey head"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 56.429,
+  "stop": 58.01,
+  "words": "no way you're nine go home"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 58.01,
+  "stop": 58.85,
+  "words": "twelve fifty-four"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 58.85,
+  "stop": 60.42,
+  "words": "i put both hands on his back and pushed"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 60.42,
+  "stop": 61.388,
+  "words": "him up the slide"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 61.388,
+  "stop": 62.308,
+  "words": "he turned thirty-eight"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 62.308,
+  "stop": 63.665,
+  "words": "i turned ten and my shirt got tight"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 63.665,
+  "stop": 64.843,
+  "words": "thirty-five i was thirteen"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 64.843,
+  "stop": 65.801,
+  "words": "and my voice cracked"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 65.801,
+  "stop": 66.934,
+  "words": "thirty i was eighteen"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 66.934,
+  "stop": 68.409,
+  "words": "and my shoes popped off"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 68.409,
+  "stop": 69.924,
+  "words": "stop leo said it was my mistake"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 69.924,
+  "stop": 71.222,
+  "words": "why are you paying for it"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 71.222,
+  "stop": 72.637,
+  "words": "because we have the same birthday"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 72.637,
+  "stop": 74.182,
+  "words": "i said and we're keeping it that way"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 74.182,
+  "stop": 75.248,
+  "words": "twenty-seven twenty-one"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 75.248,
+  "stop": 76.284,
+  "words": "one more push twenty-four"
+ },
+ {
+  "line": 27,
+  "k": 3,
+  "start": 76.284,
+  "stop": 77.053,
+  "words": "and twenty-four"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 77.053,
+  "stop": 78.096,
+  "words": "i let go we matched"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 78.096,
+  "stop": 80.398,
+  "words": "and leo was still one inch shorter"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 80.398,
+  "stop": 81.923,
+  "words": "we'll never turn ten together"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 81.923,
+  "stop": 82.641,
+  "words": "no sleepovers"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 82.641,
+  "stop": 83.768,
+  "words": "no last day of school"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 83.768,
+  "stop": 84.639,
+  "words": "leo cried about that"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 84.639,
+  "stop": 86.234,
+  "words": "i couldn't i was looking at the bench"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 86.234,
+  "stop": 87.735,
+  "words": "the bench lady was holding"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 87.735,
+  "stop": 89.334,
+  "words": "a photo three kids on the swings"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 89.334,
+  "stop": 90.147,
+  "words": "leo me and her"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 90.147,
+  "stop": 91.481,
+  "words": "i went down six times"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 91.481,
+  "stop": 92.742,
+  "words": "she said i was nine"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 92.742,
+  "stop": 93.961,
+  "words": "it was dottie our dottie"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 93.961,
+  "stop": 96.176,
+  "words": "waiting by the slide since april"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 96.176,
+  "stop": 97.92,
+  "words": "why didn't anyone push you i asked"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 97.92,
+  "stop": 99.197,
+  "words": "she looked at me for a long time"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 99.197,
+  "stop": 99.946,
+  "words": "i asked you to come"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 99.946,
+  "stop": 101.454,
+  "words": "she said you were busy"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 101.454,
+  "stop": 102.717,
+  "words": "a big truck backed into the park"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 102.717,
+  "stop": 103.633,
+  "words": "twelve fifty-eight"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 103.633,
+  "stop": 104.925,
+  "words": "dottie needed sixty birthdays"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 104.925,
+  "stop": 106.589,
+  "words": "leo was already rolling up his sleeves"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 106.589,
+  "stop": 107.861,
+  "words": "so tell me standing at that slide"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 107.861,
+  "stop": 111.137,
+  "words": "how many birthdays would you give her"
+ }
+]

@@ -1,0 +1,188 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.35
+ },
+ {
+  "id": "rule_sting",
+  "frame": 138,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "truck_in",
+  "frame": 147,
+  "sound": "truck",
+  "gain": 0.25
+ },
+ {
+  "id": "ding_a",
+  "frame": 1322,
+  "sound": "chime",
+  "gain": 0.35
+ },
+ {
+  "id": "names_sting",
+  "frame": 1473,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "sold_sting",
+  "frame": 1602,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "wet",
+  "frame": 1882,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "juno_sting",
+  "frame": 1895,
+  "sound": "stinger",
+  "gain": 0.35
+ },
+ {
+  "id": "board_sting",
+  "frame": 1994,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "sleep_sting",
+  "frame": 2206,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "twitch",
+  "frame": 2429,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "rip",
+  "frame": 2603,
+  "sound": "rip",
+  "gain": 0.6
+ },
+ {
+  "id": "nothorder",
+  "frame": 2699,
+  "sound": "stinger",
+  "gain": 0.3
+ },
+ {
+  "id": "drop",
+  "frame": 2787,
+  "sound": "fthud",
+  "gain": 0.4
+ },
+ {
+  "id": "quiet_sting",
+  "frame": 2919,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "throw",
+  "frame": 3033,
+  "sound": "click",
+  "gain": 0.5
+ },
+ {
+  "id": "slap",
+  "frame": 3122,
+  "sound": "fthud",
+  "gain": 0.45
+ },
+ {
+  "id": "song_stop",
+  "frame": 3169,
+  "sound": null,
+  "gain": 0.0
+ },
+ {
+  "id": "melt",
+  "frame": 3272,
+  "sound": "stinger",
+  "gain": 0.35
+ },
+ {
+  "id": "slam",
+  "frame": 3311,
+  "sound": "bang",
+  "gain": 0.5
+ },
+ {
+  "id": "slurp",
+  "frame": 3377,
+  "sound": "slurp",
+  "gain": 0.5
+ },
+ {
+  "id": "drive",
+  "frame": 3395,
+  "sound": "truck",
+  "gain": 0.35
+ },
+ {
+  "id": "safe",
+  "frame": 3812,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "truck2",
+  "frame": 3821,
+  "sound": "truck",
+  "gain": 0.25
+ },
+ {
+  "id": "ding_b",
+  "frame": 3848,
+  "sound": "chime",
+  "gain": 0.35
+ },
+ {
+  "id": "slide",
+  "frame": 4072,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "two",
+  "frame": 4099,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "kinder",
+  "frame": 4226,
+  "sound": "stinger",
+  "gain": 0.35
+ },
+ {
+  "id": "smiling",
+  "frame": 4268,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "tag_boom",
+  "frame": 4352,
+  "sound": "boom",
+  "gain": 0.45
+ },
+ {
+  "id": "end_swell",
+  "frame": 4378,
+  "sound": "endswell",
+  "gain": 0.3
+ }
+]

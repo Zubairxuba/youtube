@@ -1,0 +1,184 @@
+{
+ "1": {
+  "exaggeration": 0.55
+ },
+ "2": {
+  "exaggeration": 0.55
+ },
+ "3": {
+  "exaggeration": 0.6
+ },
+ "4": {
+  "exaggeration": 0.6
+ },
+ "5": {
+  "exaggeration": 0.6
+ },
+ "6": {
+  "exaggeration": 0.55
+ },
+ "7": {
+  "exaggeration": 0.65
+ },
+ "8": {
+  "exaggeration": 0.6
+ },
+ "9": {
+  "exaggeration": 0.6
+ },
+ "10": {
+  "exaggeration": 0.5
+ },
+ "12": {
+  "exaggeration": 0.5
+ },
+ "13": {
+  "exaggeration": 0.55
+ },
+ "14": {
+  "exaggeration": 0.6
+ },
+ "15": {
+  "exaggeration": 0.55
+ },
+ "16": {
+  "exaggeration": 0.6
+ },
+ "17": {
+  "exaggeration": 0.65
+ },
+ "18": {
+  "exaggeration": 0.6
+ },
+ "19": {
+  "exaggeration": 0.55
+ },
+ "20": {
+  "exaggeration": 0.55
+ },
+ "21": {
+  "exaggeration": 0.6
+ },
+ "22": {
+  "exaggeration": 0.55
+ },
+ "23": {
+  "exaggeration": 0.6
+ },
+ "24": {
+  "exaggeration": 0.65
+ },
+ "25": {
+  "exaggeration": 0.55
+ },
+ "26": {
+  "exaggeration": 0.85
+ },
+ "27": {
+  "exaggeration": 0.75
+ },
+ "28": {
+  "exaggeration": 0.65
+ },
+ "29": {
+  "exaggeration": 0.7
+ },
+ "30": {
+  "exaggeration": 0.6
+ },
+ "31": {
+  "exaggeration": 0.6
+ },
+ "32": {
+  "exaggeration": 0.6
+ },
+ "33": {
+  "exaggeration": 0.7
+ },
+ "34": {
+  "exaggeration": 0.6
+ },
+ "35": {
+  "exaggeration": 0.55
+ },
+ "36": {
+  "exaggeration": 0.6
+ },
+ "37": {
+  "exaggeration": 0.65
+ },
+ "38": {
+  "exaggeration": 0.6
+ },
+ "39": {
+  "exaggeration": 0.75
+ },
+ "40": {
+  "exaggeration": 0.9
+ },
+ "41": {
+  "exaggeration": 0.85
+ },
+ "42": {
+  "exaggeration": 0.75
+ },
+ "43": {
+  "exaggeration": 0.95
+ },
+ "44": {
+  "exaggeration": 0.6
+ },
+ "48": {
+  "exaggeration": 0.6
+ },
+ "49": {
+  "exaggeration": 0.55
+ },
+ "50": {
+  "exaggeration": 0.5
+ },
+ "51": {
+  "exaggeration": 0.8
+ },
+ "52": {
+  "exaggeration": 0.55
+ },
+ "53": {
+  "exaggeration": 0.5
+ },
+ "54": {
+  "exaggeration": 0.6
+ },
+ "55": {
+  "exaggeration": 0.55
+ },
+ "11": {
+  "reference": "auditions/K_am_liam.mp3",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.5
+ },
+ "45": {
+  "reference": "auditions/K_am_liam.mp3",
+  "exaggeration": 0.55,
+  "cfg_weight": 0.5
+ },
+ "46": {
+  "reference": "auditions/K_am_liam.mp3",
+  "exaggeration": 0.9,
+  "cfg_weight": 0.5
+ },
+ "47": {
+  "reference": "auditions/K_am_liam.mp3",
+  "exaggeration": 0.45,
+  "cfg_weight": 0.5
+ },
+ "56": {
+  "reference": "auditions/K_am_liam.mp3",
+  "exaggeration": 0.3,
+  "cfg_weight": 0.5
+ },
+ "pace": {
+  "pause": 0.12,
+  "tempo": 1.18
+ }
+}

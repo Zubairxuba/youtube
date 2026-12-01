@@ -1,0 +1,290 @@
+[
+ {
+  "id": "intro_drop",
+  "frame": 1,
+  "sound": "drop",
+  "gain": 0.3
+ },
+ {
+  "id": "shadow1",
+  "frame": 63,
+  "sound": "stinger_soft",
+  "gain": 0.2
+ },
+ {
+  "id": "two1",
+  "frame": 126,
+  "sound": "boom",
+  "gain": 0.25
+ },
+ {
+  "id": "clock",
+  "frame": 210,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "stop",
+  "frame": 280,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "look_down",
+  "frame": 409,
+  "sound": "whoosh",
+  "gain": 0.35
+ },
+ {
+  "id": "sign",
+  "frame": 434,
+  "sound": "creak",
+  "gain": 0.25
+ },
+ {
+  "id": "tower",
+  "frame": 667,
+  "sound": "swell",
+  "gain": 0.2
+ },
+ {
+  "id": "dries",
+  "frame": 697,
+  "sound": "stinger_soft",
+  "gain": 0.2
+ },
+ {
+  "id": "drill",
+  "frame": 959,
+  "sound": "boom",
+  "gain": 0.2
+ },
+ {
+  "id": "ritual_q",
+  "frame": 1051,
+  "sound": "chime",
+  "gain": 0.2
+ },
+ {
+  "id": "beanie",
+  "frame": 1298,
+  "sound": "chime",
+  "gain": 0.15
+ },
+ {
+  "id": "late",
+  "frame": 1584,
+  "sound": "creak",
+  "gain": 0.35
+ },
+ {
+  "id": "lamp",
+  "frame": 1636,
+  "sound": "buzz",
+  "gain": 0.3
+ },
+ {
+  "id": "hale_light",
+  "frame": 2027,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "closer",
+  "frame": 2254,
+  "sound": "riser",
+  "gain": 0.3
+ },
+ {
+  "id": "laugh",
+  "frame": 2298,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "stand_up",
+  "frame": 2440,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "stand_hit",
+  "frame": 2440,
+  "sound": "stinger",
+  "gain": 0.2
+ },
+ {
+  "id": "walk_trees",
+  "frame": 2533,
+  "sound": "whoosh",
+  "gain": 0.3
+ },
+ {
+  "id": "wheel",
+  "frame": 2620,
+  "sound": "tick",
+  "gain": 0.35
+ },
+ {
+  "id": "num32",
+  "frame": 2758,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "photo",
+  "frame": 3047,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "dark",
+  "frame": 3141,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "longest",
+  "frame": 3249,
+  "sound": "swell",
+  "gain": 0.25
+ },
+ {
+  "id": "p1",
+  "frame": 3381,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "p2",
+  "frame": 3402,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "p3",
+  "frame": 3428,
+  "sound": "click",
+  "gain": 0.35
+ },
+ {
+  "id": "heart_on",
+  "frame": 3578,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "roofs",
+  "frame": 3686,
+  "sound": "riser",
+  "gain": 0.3
+ },
+ {
+  "id": "click_on",
+  "frame": 3727,
+  "sound": "click",
+  "gain": 0.5
+ },
+ {
+  "id": "lights_on",
+  "frame": 3729,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "none",
+  "frame": 3788,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "dont_look",
+  "frame": 3832,
+  "sound": "stinger",
+  "gain": 0.2
+ },
+ {
+  "id": "looked",
+  "frame": 3933,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "two_shadows",
+  "frame": 3957,
+  "sound": "stinger",
+  "gain": 0.25
+ },
+ {
+  "id": "confess",
+  "frame": 4010,
+  "sound": "swell",
+  "gain": 0.15
+ },
+ {
+  "id": "sorry",
+  "frame": 4221,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "hand_out",
+  "frame": 4316,
+  "sound": "riser",
+  "gain": 0.25
+ },
+ {
+  "id": "into_trees",
+  "frame": 4418,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "heart_off",
+  "frame": 4438,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "one_again",
+  "frame": 4501,
+  "sound": "swell",
+  "gain": 0.15
+ },
+ {
+  "id": "num33",
+  "frame": 4618,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "keep",
+  "frame": 4659,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "street_down",
+  "frame": 4809,
+  "sound": "whoosh",
+  "gain": 0.25
+ },
+ {
+  "id": "tug",
+  "frame": 4841,
+  "sound": "stinger_soft",
+  "gain": 0.25
+ },
+ {
+  "id": "end_swell",
+  "frame": 4931,
+  "sound": "endswell",
+  "gain": 0.3
+ },
+ {
+  "id": "whisper",
+  "frame": 4954,
+  "sound": null,
+  "gain": 0
+ }
+]

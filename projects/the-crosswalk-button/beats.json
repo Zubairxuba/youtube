@@ -1,0 +1,541 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.22,
+  "words": "at the birch street crosswalk"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.22,
+  "stop": 2.71,
+  "words": "if the yellow button clicks before you touch it"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.71,
+  "stop": 4.19,
+  "words": "never step off the curb"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 4.19,
+  "stop": 6.625,
+  "words": "whoever crosses during the phantom walk signal never reaches the other side"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 6.625,
+  "stop": 8.22,
+  "words": "so before every crossing"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 8.22,
+  "stop": 10.485,
+  "words": "we check hands deep in our pockets eyes on the light"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 10.485,
+  "stop": 11.91,
+  "words": "screwed to the steel pole"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 11.91,
+  "stop": 13.09,
+  "words": "a dented yellow box reads:"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 13.09,
+  "stop": 14.31,
+  "words": "wait for audible chirp"
+ },
+ {
+  "line": 3,
+  "k": 4,
+  "start": 14.31,
+  "stop": 15.288,
+  "words": "never cross on zero"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 15.288,
+  "stop": 17.212,
+  "words": "mrs okafor warned us when we were seven"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 17.212,
+  "stop": 18.19,
+  "words": "since 1994"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 18.19,
+  "stop": 20.288,
+  "words": "four kids have stepped down when the button clicked alone"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 20.288,
+  "stop": 21.635,
+  "words": "their sneakers were left behind"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 21.635,
+  "stop": 22.954,
+  "words": "neat on the white crosswalk stripe"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 22.954,
+  "stop": 25.09,
+  "words": "my best friend leo never believed town rules"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 25.09,
+  "stop": 27.52,
+  "words": "he wore worn red high-tops and always ran ahead"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 27.52,
+  "stop": 29.348,
+  "words": "it is just a sticky relay sam watch"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 29.348,
+  "stop": 30.36,
+  "words": "before every street"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 30.36,
+  "stop": 31.09,
+  "words": "we had a pact:"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 31.09,
+  "stop": 32.489,
+  "words": "count the stripes eyes on"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 32.489,
+  "stop": 34.34,
+  "words": "last tuesday at 3:15"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 34.34,
+  "stop": 35.835,
+  "words": "the sun beat down behind the hardware store"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 35.835,
+  "stop": 37.323,
+  "words": "we were heading home past the bus stop"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 37.323,
+  "stop": 40.069,
+  "words": "the crosswalk pole stood ten yards ahead nobody was"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 40.069,
+  "stop": 41.268,
+  "words": "clack"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 41.268,
+  "stop": 43.21,
+  "words": "the heavy yellow button punched"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 43.21,
+  "stop": 44.223,
+  "words": "inward with a violent metallic snap"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 44.223,
+  "stop": 46.02,
+  "words": "the speaker on the pole gave three sharp"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 46.02,
+  "stop": 46.951,
+  "words": "broken chirps"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 46.951,
+  "stop": 48.09,
+  "words": "across the empty road"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 48.09,
+  "stop": 49.446,
+  "words": "the streetlight flickered"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 49.446,
+  "stop": 50.16,
+  "words": "under the lamp"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 50.16,
+  "stop": 52.334,
+  "words": "a tall figure in a red jacket stood on the far curb"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 52.334,
+  "stop": 53.5,
+  "words": "leo froze"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 53.5,
+  "stop": 54.828,
+  "words": "sam why is he wearing my jacket"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 54.828,
+  "stop": 56.6,
+  "words": "the signal flipped to the walking white man"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 56.6,
+  "stop": 58.082,
+  "words": "the digital timer started at ten"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 58.082,
+  "stop": 59.28,
+  "words": "leo stay on the curb"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 59.28,
+  "stop": 60.223,
+  "words": "do not look at him"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 60.223,
+  "stop": 61.91,
+  "words": "leo was already stepping down"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 61.91,
+  "stop": 63.314,
+  "words": "like a sleepwalker pulled by a wire"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 63.314,
+  "stop": 64.702,
+  "words": "nine eight"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 64.702,
+  "stop": 66.74,
+  "words": ""
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 66.74,
+  "stop": 67.988,
+  "words": "the figure across the street stepped onto the asphalt at the exact same second"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 67.988,
+  "stop": 69.397,
+  "words": "six five"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 69.397,
+  "stop": 71.38,
+  "words": "with"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 71.38,
+  "stop": 72.459,
+  "words": "every step leo took his shoes left dusty"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 72.459,
+  "stop": 74.58,
+  "words": "and the stranger walking toward him grew solid"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 74.58,
+  "stop": 75.973,
+  "words": "heavy boots striking the tarmac"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 75.973,
+  "stop": 77.167,
+  "words": "three"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 77.167,
+  "stop": 79.18,
+  "words": "leo stopped dead in the center stripe"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 79.18,
+  "stop": 80.0,
+  "words": "his face turned toward"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 80.0,
+  "stop": 80.803,
+  "words": "me pale and terrified"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 80.803,
+  "stop": 82.295,
+  "words": "sam i cannot lift my feet"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 82.295,
+  "stop": 83.38,
+  "words": "the timer hit zero"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 83.38,
+  "stop": 85.2,
+  "words": "the asphalt beneath leo turned black and liquid"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 85.2,
+  "stop": 86.359,
+  "words": "like deep water"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 86.359,
+  "stop": 88.541,
+  "words": "i lunged at the pole and slammed both palms onto the yellow button"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 88.541,
+  "stop": 89.807,
+  "words": "clack"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 89.807,
+  "stop": 91.09,
+  "words": "the countdown buzzer shrieked"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 91.09,
+  "stop": 92.633,
+  "words": "sparks flew from the metal box"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 92.633,
+  "stop": 93.56,
+  "words": "i threw myself forward"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 93.56,
+  "stop": 94.55,
+  "words": "grabbed leo by the jacket"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 94.55,
+  "stop": 95.974,
+  "words": "and hauled him back over the curb"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 95.974,
+  "stop": 97.31,
+  "words": "the asphalt snapped solid"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 97.31,
+  "stop": 98.31,
+  "words": "the streetlight died"
+ },
+ {
+  "line": 36,
+  "k": 3,
+  "start": 98.31,
+  "stop": 99.057,
+  "words": "the figure was gone"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 99.057,
+  "stop": 100.21,
+  "words": "in the center of the road"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 100.21,
+  "stop": 101.85,
+  "words": "leo's red sneakers sat empty on the white stripe"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 101.85,
+  "stop": 103.59,
+  "words": "now leo walks in silence"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 103.59,
+  "stop": 104.625,
+  "words": "and he never runs ahead"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 104.625,
+  "stop": 105.52,
+  "words": "every afternoon"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 105.52,
+  "stop": 106.9,
+  "words": "we stop ten feet back from birch street"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 106.9,
+  "stop": 108.756,
+  "words": "count the stripes eyes on the"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 108.756,
+  "stop": 110.09,
+  "words": "and if the button clicks first"
+ },
+ {
+  "line": 41,
+  "k": 2,
+  "start": 110.09,
+  "stop": 112.765,
+  "words": "we take the long way home"
+ }
+]

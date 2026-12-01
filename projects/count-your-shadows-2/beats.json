@@ -1,0 +1,835 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 0.84,
+  "words": "in our town"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 0.84,
+  "stop": 2.443,
+  "words": "at sunset you count your shadow"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 2.443,
+  "stop": 3.308,
+  "words": "one shadow"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 3.308,
+  "stop": 4.128,
+  "words": "you're fine"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 4.128,
+  "stop": 5.708,
+  "words": "two means something is standing behind you"
+ },
+ {
+  "line": 2,
+  "k": 4,
+  "start": 5.708,
+  "stop": 6.853,
+  "words": "waiting for its turn"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 6.853,
+  "stop": 8.717,
+  "words": "at 7:42 every evening"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 8.717,
+  "stop": 10.275,
+  "words": "the whole street stops"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 10.275,
+  "stop": 11.446,
+  "words": "bikes lawnmowers"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 11.446,
+  "stop": 12.866,
+  "words": "mrs okafor's sprinklers"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 12.866,
+  "stop": 14.007,
+  "words": "everybody looks down"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 14.007,
+  "stop": 15.524,
+  "words": "there's a sign at the end of birch street"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 15.524,
+  "stop": 17.162,
+  "words": "count to one then go inside"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 17.162,
+  "stop": 18.083,
+  "words": "since 1971"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 18.083,
+  "stop": 20.153,
+  "words": "the town has lost 31 people to their second"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 20.153,
+  "stop": 20.962,
+  "words": "shadow"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 20.962,
+  "stop": 22.541,
+  "words": "their names are painted on the water tower"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 22.541,
+  "stop": 24.585,
+  "words": "the paint never dries"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 24.585,
+  "stop": 26.86,
+  "words": "learn to count shadows before they learn to read"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 26.86,
+  "stop": 28.486,
+  "words": "my first word was one"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 28.486,
+  "stop": 29.468,
+  "words": "every friday at school"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 29.468,
+  "stop": 30.358,
+  "words": "we have shadow drills"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 30.358,
+  "stop": 31.158,
+  "words": "face the window"
+ },
+ {
+  "line": 9,
+  "k": 4,
+  "start": 31.158,
+  "stop": 32.523,
+  "words": "count don't blink"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 32.523,
+  "stop": 34.007,
+  "words": "my best friend milo checked mine"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 34.007,
+  "stop": 35.001,
+  "words": "i checked his"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 35.001,
+  "stop": 36.201,
+  "words": "just one"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 36.201,
+  "stop": 37.492,
+  "words": "just one"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 37.492,
+  "stop": 39.527,
+  "words": "we did it 2,000 times"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 39.527,
+  "stop": 41.258,
+  "words": "every sunset since we were six"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 41.258,
+  "stop": 43.196,
+  "words": "on my sixth birthday he gave me this orange"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 43.196,
+  "stop": 45.186,
+  "words": "beanie so i can always find you"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 45.186,
+  "stop": 45.939,
+  "words": "he said"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 45.939,
+  "stop": 48.043,
+  "words": "but milo was weird about sunsets"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 48.043,
+  "stop": 50.102,
+  "words": "he always stood with the sun at his back"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 50.102,
+  "stop": 51.029,
+  "words": "always"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 51.029,
+  "stop": 53.371,
+  "words": "when he walked his shadow moved a second late"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 53.371,
+  "stop": 55.099,
+  "words": "never stood under a streetlight"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 55.099,
+  "stop": 56.153,
+  "words": "not once"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 56.153,
+  "stop": 57.557,
+  "words": "never came to sleepovers"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 57.557,
+  "stop": 58.687,
+  "words": "my mom's strict he said"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 58.687,
+  "stop": 59.884,
+  "words": "i never met his mom"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 59.884,
+  "stop": 61.695,
+  "words": "old mr hale runs the hardware store"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 61.695,
+  "stop": 62.455,
+  "words": "flashlights"
+ },
+ {
+  "line": 20,
+  "k": 3,
+  "start": 62.455,
+  "stop": 63.446,
+  "words": "three for a dollar"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 63.446,
+  "stop": 64.273,
+  "words": "every evening"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 64.273,
+  "stop": 66.503,
+  "words": "he sits on his porch and shines one at the kids walking"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 66.503,
+  "stop": 67.991,
+  "words": "home right at our feet"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 67.991,
+  "stop": 69.52,
+  "words": "everybody said he was creepy"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 69.52,
+  "stop": 71.151,
+  "words": "he only ever said one thing to me"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 71.151,
+  "stop": 73.279,
+  "words": "watch the kid who never needs a flashlight"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 73.279,
+  "stop": 74.039,
+  "words": "this summer"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 74.039,
+  "stop": 75.654,
+  "words": "the second shadows got closer"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 75.654,
+  "stop": 77.817,
+  "words": "ava from my class laughed about it at the park"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 77.817,
+  "stop": 78.787,
+  "words": "it's just a story"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 78.787,
+  "stop": 79.521,
+  "words": "she said"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 79.521,
+  "stop": 80.485,
+  "words": "at 7:42"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 80.485,
+  "stop": 82.327,
+  "words": "her shadow stood up"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 82.327,
+  "stop": 83.403,
+  "words": "her hand like a friend"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 83.403,
+  "stop": 85.239,
+  "words": "and walked her into the trees"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 85.239,
+  "stop": 86.421,
+  "words": "all we found was her bike"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 86.421,
+  "stop": 88.454,
+  "words": "the back wheel still spinning"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 88.454,
+  "stop": 89.35,
+  "words": "the next morning"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 89.35,
+  "stop": 90.82,
+  "words": "her name was on the water tower"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 90.82,
+  "stop": 92.483,
+  "words": "number 32"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 92.483,
+  "stop": 94.316,
+  "words": "that i started watching milo"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 94.316,
+  "stop": 96.397,
+  "words": "his sneakers never left footprints in the sprinkler"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 96.397,
+  "stop": 97.166,
+  "words": "puddles"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 97.166,
+  "stop": 99.075,
+  "words": "my dog biscuit barked at him"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 99.075,
+  "stop": 99.815,
+  "words": "every single day"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 99.815,
+  "stop": 100.999,
+  "words": "only at him"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 100.999,
+  "stop": 102.113,
+  "words": "and in every photo of us"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 102.113,
+  "stop": 103.773,
+  "words": "i'm squinting into the sun"
+ },
+ {
+  "line": 33,
+  "k": 3,
+  "start": 103.773,
+  "stop": 104.623,
+  "words": "milo is just"
+ },
+ {
+  "line": 33,
+  "k": 4,
+  "start": 104.623,
+  "stop": 105.671,
+  "words": "dark"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 105.671,
+  "stop": 107.631,
+  "words": "i made a plan for the longest day of the year"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 107.631,
+  "stop": 108.962,
+  "words": "the longest sunset"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 108.962,
+  "stop": 110.24,
+  "words": "i bought three of mr"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 110.24,
+  "stop": 111.304,
+  "words": "hale's flashlights"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 111.304,
+  "stop": 112.468,
+  "words": "a week i practiced"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 112.468,
+  "stop": 113.798,
+  "words": "on biscuit on the mailbox"
+ },
+ {
+  "line": 36,
+  "k": 3,
+  "start": 113.798,
+  "stop": 114.998,
+  "words": "on my own feet in the"
+ },
+ {
+  "line": 36,
+  "k": 4,
+  "start": 114.998,
+  "stop": 116.086,
+  "words": "garage with the door shut"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 116.086,
+  "stop": 117.606,
+  "words": "i'd point all three at milo's feet"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 117.606,
+  "stop": 119.241,
+  "words": "and finally count his shadow"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 119.241,
+  "stop": 120.674,
+  "words": "milo came over early that day"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 120.674,
+  "stop": 122.023,
+  "words": "he kept staring at my feet"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 122.023,
+  "stop": 123.232,
+  "words": "the sun touched the roofs"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 123.232,
+  "stop": 124.968,
+  "words": "i clicked the flashlights on"
+ },
+ {
+  "line": 40,
+  "k": 1,
+  "start": 124.968,
+  "stop": 126.18,
+  "words": "milo had no shadow"
+ },
+ {
+  "line": 40,
+  "k": 2,
+  "start": 126.18,
+  "stop": 127.708,
+  "words": "none"
+ },
+ {
+  "line": 41,
+  "k": 1,
+  "start": 127.708,
+  "stop": 128.729,
+  "words": "he whispered"
+ },
+ {
+  "line": 41,
+  "k": 2,
+  "start": 128.729,
+  "stop": 129.881,
+  "words": "and don't look down"
+ },
+ {
+  "line": 42,
+  "k": 1,
+  "start": 129.881,
+  "stop": 131.503,
+  "words": "so of course i did"
+ },
+ {
+  "line": 43,
+  "k": 1,
+  "start": 131.503,
+  "stop": 133.63,
+  "words": "had two shadows"
+ },
+ {
+  "line": 44,
+  "k": 1,
+  "start": 133.63,
+  "stop": 134.816,
+  "words": "sunset i stood on it"
+ },
+ {
+  "line": 44,
+  "k": 2,
+  "start": 134.816,
+  "stop": 137.057,
+  "words": "milo said so it couldn't reach you"
+ },
+ {
+  "line": 45,
+  "k": 1,
+  "start": 137.057,
+  "stop": 138.652,
+  "words": "your light moved me off it"
+ },
+ {
+  "line": 46,
+  "k": 1,
+  "start": 138.652,
+  "stop": 139.892,
+  "words": "someone's second shadow once"
+ },
+ {
+  "line": 46,
+  "k": 2,
+  "start": 139.892,
+  "stop": 141.197,
+  "words": "i took him i'm sorry"
+ },
+ {
+  "line": 47,
+  "k": 1,
+  "start": 141.197,
+  "stop": 143.057,
+  "words": "not letting it take you"
+ },
+ {
+  "line": 48,
+  "k": 1,
+  "start": 143.057,
+  "stop": 145.038,
+  "words": "he held out his hand to my second shadow"
+ },
+ {
+  "line": 48,
+  "k": 2,
+  "start": 145.038,
+  "stop": 146.043,
+  "words": "like a friend"
+ },
+ {
+  "line": 49,
+  "k": 1,
+  "start": 146.043,
+  "stop": 148.307,
+  "words": "and walked it into the trees"
+ },
+ {
+  "line": 50,
+  "k": 1,
+  "start": 148.307,
+  "stop": 149.305,
+  "words": "when the sun went down"
+ },
+ {
+  "line": 50,
+  "k": 2,
+  "start": 149.305,
+  "stop": 150.581,
+  "words": "i had one shadow again"
+ },
+ {
+  "line": 51,
+  "k": 1,
+  "start": 150.581,
+  "stop": 151.324,
+  "words": "the next morning"
+ },
+ {
+  "line": 51,
+  "k": 2,
+  "start": 151.324,
+  "stop": 152.944,
+  "words": "there was a new name on the water tower"
+ },
+ {
+  "line": 51,
+  "k": 3,
+  "start": 152.944,
+  "stop": 153.854,
+  "words": "number 33"
+ },
+ {
+  "line": 51,
+  "k": 4,
+  "start": 153.854,
+  "stop": 155.252,
+  "words": "milo"
+ },
+ {
+  "line": 52,
+  "k": 1,
+  "start": 155.252,
+  "stop": 156.782,
+  "words": "hale gave me a flashlight"
+ },
+ {
+  "line": 52,
+  "k": 2,
+  "start": 156.782,
+  "stop": 157.662,
+  "words": "keep it he said"
+ },
+ {
+  "line": 52,
+  "k": 3,
+  "start": 157.662,
+  "stop": 158.678,
+  "words": "you'll need it now"
+ },
+ {
+  "line": 53,
+  "k": 1,
+  "start": 158.678,
+  "stop": 160.647,
+  "words": "tonight the whole street looked down"
+ },
+ {
+  "line": 54,
+  "k": 1,
+  "start": 160.647,
+  "stop": 162.259,
+  "words": "something tugged my orange beanie"
+ },
+ {
+  "line": 54,
+  "k": 2,
+  "start": 162.259,
+  "stop": 163.253,
+  "words": "gently"
+ },
+ {
+  "line": 55,
+  "k": 1,
+  "start": 163.253,
+  "stop": 164.057,
+  "words": "and behind me"
+ },
+ {
+  "line": 55,
+  "k": 2,
+  "start": 164.057,
+  "stop": 165.086,
+  "words": "someone whispered"
+ },
+ {
+  "line": 56,
+  "k": 1,
+  "start": 165.086,
+  "stop": 165.935,
+  "words": "just one"
+ }
+]
