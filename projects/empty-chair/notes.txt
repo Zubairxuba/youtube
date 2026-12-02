@@ -1,0 +1,8 @@
+TITLE: An Empty Chair Gets Filled At Six 🪑   ALT: In This Town, Empty Chairs Get Filled 🪑
+FRAME 1 (hero + threat + rule text): kitchen table at one minute to six; Mom and Dad and little Juno eating; the Guest in Sam's chair wearing Sam's sweater and face; Sam standing beside the table waving, nobody looking; a cross-stitch above the table "AN EMPTY CHAIR GETS FILLED AT SIX"; the wall clock reads 5:59.
+PERSONAL FEAR: replaced (Mom smiles at the copy the way she never smiled at him). RULE: an empty chair at 6:00 is filled by the Guest; after three dinners nobody remembers you.
+VILLAIN LOOK: the Guest, Sam's face and sweater, a smile with too many teeth, copies every move half a second late.
+CAST: Sam (hero), Mom, Dad, Juno (little sister, regular), the Guest (a second Sam with a wide smile).
+SETS: RC kitchen (dinner table, stove clock, back door), IF bedroom/doorway for night one, MN Birch Street back yard for the step outside. No new set.
+PLANT: "it copies me half a second late". TWIST: Sam walks out, the Guest copies and leaves the chair, Sam runs back and sits first; a chair that is full cannot be filled. PLAN BACKFIRE: pulling the chair out makes Mom love the Guest more (it wanted the fight).
+STING: Mom sets one extra place; the extra chair pulls itself out. 499 words ~122 s, 32 lines. Open: ItsBaseplate "The Clone" is close (copy takes your place); check the kit can offset the copy animation by 0.5 s.
