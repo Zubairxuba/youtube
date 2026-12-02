@@ -28,7 +28,7 @@ Read this only while building, rehearsing, filming or assembling. The rules are 
 - **No floating counters or name tags above heads:** numbers live on world objects (a paper, screen or sign).
 - **Shadows on** (`GlobalShadows`, `CastShadow`); no shadow blob on a face.
 - **Warm, dim, contrasted light** indoors; night for the threat. Overcast = `K.LOOKS` grey cloud cover, soft shadows. Vary the look between videos (user 2026-11-28), **but hold it within a test block (§G)**. Every light has a visible source. One look per story time, no theme jump inside a scene. Faces always readable (camera face fill).
-- Brightness on the finished video (v3): indoor day 80-100, night 55-85. Bloom threshold >= 2.0. The screen take reads darker than the rehearsal: set the assembly gamma from the measured take (1.0-1.22).
+- Brightness on the finished video (v3): indoor day 60-80, night 35-60 (user 2026-12-02; was 80-100 and 55-85). Bloom threshold >= 2.0. The screen take reads darker than the rehearsal: set the assembly gamma from the measured take (1.0-1.22).
 - `sunOff()` and hidden Humanoid name tags in every stage.
 - Interiors: walls 34 studs with a ceiling above every camera (`CanQuery=false`); never a low ceiling. Test a new set with stills before writing the lines.
 - Existing sets: `MN`+`LM` Birch Street, `RC` Room Nine + kitchen, `IF` bedroom/doorway/night street, `YD` school yard, `SL` playground, `FT` family tree/diner, `CR` fairground, `GB` winter street, `CAL` town square, `KEY`, `PD`, `LK`, `TF`.

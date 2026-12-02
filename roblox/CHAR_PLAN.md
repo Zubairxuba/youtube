@@ -17,3 +17,8 @@ B1 now = v3 package + camera v4 + this upgrade, judged against the baseline (WOR
 
 ## Test (per WORKFLOW §G, B1 proof)
 Stills side by side with `reference/first_frames` and the old Most Coins frames; `cam_gate.py`; HEAD >= 30% on >= 20% of beats; `zoom_rate.py` and frozen % on a capture; Opus frame review; never ship a face that fails on a phone-size crop.
+
+## D. Skin, outfits and looks (user 2026-12-02)
+- **Skin:** lighten the darkest tones one or two steps, still clearly brown, before/after lineup first: Leo (92,60,42) -> about (140,98,72), Mom (160,110,80) -> about (190,140,106), Dad (141,95,69) -> about (176,126,95); Sam, Juno, Hale, Ava stay. Apply to every skin-coloured part (head, ClassicHead, limbs) of each Cast actor; keep a copy of the old values.
+- **Outfits:** each story's hero and best friend get a distinct bold two-colour outfit with one signature item (PLAN.md §3); the regulars keep a base look.
+- **Looks:** moodier, darker (WORKFLOW §4.5 and §5.0 numbers lowered). New darker `K.LOOKS` presets are tuned on stills in a lab before the B1 builds; faces stay readable through CamFill. Watch the first-seconds drop in B1.
