@@ -24,6 +24,8 @@ M.PRESETS = {
 	sad       = {eye = {w = 62, h = 76, pupil = 30, lid = 0.25}, brow = {ang = -26, y = 32, len = 78}, mouth = {kind = "N", w = 90, h = 46}},
 	cry       = {eye = {w = 66, h = 70, pupil = 30, lid = 0.3, tears = true}, brow = {ang = -30, y = 30, len = 82}, mouth = {kind = "N", w = 110, h = 62}},
 	blank     = {eye = {w = 58, h = 62, pupil = 12, lid = 0.2},  brow = {ang = 0, y = 36, len = 64},  mouth = {kind = "L", w = 56, h = 8}},
+	worried   = {eye = {w = 70, h = 82, pupil = 22, lid = 0},    brow = {ang = -24, y = 26, len = 76}, mouth = {kind = "N", w = 70, h = 30}},
+	suspicious = {eye = {w = 64, h = 60, pupil = 30, lid = 0.5}, brow = {ang = 14, y = 34, len = 84, one = true}, mouth = {kind = "L", w = 80, h = 12}},
 	creepy    = {eye = {w = 70, h = 70, pupil = 10, lid = 0},    brow = {ang = 14, y = 30, len = 84}, mouth = {kind = "D", w = 190, h = 100, teeth = true}},
 }
 
@@ -36,23 +38,50 @@ local function box(parent, name, x, y, w, h, color, rot, corner)
 	return f
 end
 
+local function drawMouth(g, m, open, skin)
+	local MOUTH = {Mouth = true, Teeth = true, TeethGap = true, Cover = true}
+	for _, x in ipairs(g:GetChildren()) do if MOUTH[x.Name] then x:Destroy() end end   -- all of them: the server's copy and the client's can both be there
+	local mh = m.h + (open or 0) * 50
+	local cy = 158
+	if m.kind == "O" then
+		local o = box(g, "Mouth", 200, cy, m.w, mh, INK, 0, 0.5)
+	elseif m.kind == "L" then
+		box(g, "Mouth", 200, cy, m.w, math.max(10, m.h + (open or 0) * 40), INK, 0, 0.5)
+	elseif m.kind == "G" then
+		local o = box(g, "Mouth", 200, cy, m.w, mh, INK, 0, 0.25)
+		box(g, "Teeth", 200, cy - 2, m.w - 14, mh - 20, TEETH, 0, 0.18)
+		box(g, "TeethGap", 200, cy - 2, 5, mh - 20, INK, 0, nil)
+	elseif m.kind == "D" or m.kind == "N" then
+		local up = m.kind == "D"
+		local y0 = up and (cy - 12) or (cy + 12)   -- ellipse centre; the skin-coloured cover hides its far half
+		box(g, "Mouth", 200, y0, m.w, mh * 2, INK, 0, 0.5)
+		box(g, "Cover", 200, up and (y0 - mh / 2 - 2) or (y0 + mh / 2 + 2), m.w + 24, mh + 4, skin, 0, nil)
+		if m.teeth then box(g, "Teeth", 200, up and (y0 + mh * 0.16) or (y0 - mh * 0.16), m.w * 0.8, mh * 0.24, TEETH, 0, 0.3) end
+	end
+end
+
 function M.apply(head, preset, open)
 	local p = M.PRESETS[preset] or M.PRESETS.neutral
 	-- the Head mesh is drawn 1.25x its part, so a SurfaceGui on the part sits inside the mesh: use a plate in front of it
-	local old = head:FindFirstChild("BoldPlate"); if old then old:Destroy() end
-	local K = M.FIT   -- fit numbers measured on the lab (width share of Size.X, forward offset share of Size.Z)
-	local plate = Instance.new("Part"); plate.Name = "BoldPlate"; plate.Transparency = 0.95   -- 1 and 0.98 hide the SurfaceGui; 0.95 draws it and the plate is invisible
-	 plate.Color = head.Color; plate.CanCollide = false; plate.CanQuery = false
-	plate.CanTouch = false; plate.Massless = true; plate.CastShadow = false
-	plate.Size = Vector3.new(head.Size.X * K.w, head.Size.X * K.w * 0.7, 0.05)
-	plate.CFrame = head.CFrame * CFrame.new(0, K.dy * head.Size.Y, -(head.Size.Z * 0.5 * K.fwd))   -- position BEFORE the weld: a welded part drags the whole rig
-	plate.Parent = head
-	local w = Instance.new("WeldConstraint"); w.Part0 = head; w.Part1 = plate; w.Parent = plate
-	local g = plate:FindFirstChild("Bold"); if g then g:Destroy() end
+	-- the plate and SurfaceGui are made once and reused: a NEW SurfaceGui can take seconds to draw, so a face change only redraws the frames
+	local plate = head:FindFirstChild("BoldPlate")
+	local g = plate and plate:FindFirstChild("Bold")
+	if g then g:ClearAllChildren() else
+		if plate then plate:Destroy() end
+		local K = M.FIT   -- fit numbers measured on the lab (width share of Size.X, forward offset share of Size.Z)
+		plate = Instance.new("Part"); plate.Name = "BoldPlate"; plate.Transparency = 0.95   -- 1 and 0.98 hide the SurfaceGui; 0.95 draws it and the plate is invisible
+		plate.Color = head.Color; plate.CanCollide = false; plate.CanQuery = false
+		plate.CanTouch = false; plate.Massless = true; plate.CastShadow = false
+		plate.Size = Vector3.new(head.Size.X * K.w, head.Size.X * K.w * 0.7, 0.05)
+		plate.CFrame = head.CFrame * CFrame.new(0, K.dy * head.Size.Y, -(head.Size.Z * 0.5 * K.fwd))   -- position BEFORE the weld: a welded part drags the whole rig
+		plate.Parent = head
+		local w = Instance.new("WeldConstraint"); w.Part0 = head; w.Part1 = plate; w.Parent = plate
+		g = Instance.new("SurfaceGui"); g.Name = "Bold"; g.Face = Enum.NormalId.Front; g.Adornee = plate
+		g.SizingMode = Enum.SurfaceGuiSizingMode.FixedSize; g.CanvasSize = Vector2.new(400, 280)
+		g.LightInfluence = 1;   -- lit like the head, else the skin-coloured lids and mouth covers glow as patches in dim rooms
+		 g.Brightness = 1; g.ClipsDescendants = true; g.Parent = plate
+	end
 	local face = head:FindFirstChild("face"); if face then face.Transparency = 1 end
-	g = Instance.new("SurfaceGui"); g.Name = "Bold"; g.Face = Enum.NormalId.Front; g.Adornee = plate
-	g.SizingMode = Enum.SurfaceGuiSizingMode.FixedSize; g.CanvasSize = Vector2.new(400, 280)
-	g.LightInfluence = 0.15; g.Brightness = 1; g.ClipsDescendants = true; g.Parent = plate
 	local skin = head.Color
 	local e = p.eye
 	for i, sx in ipairs({-1, 1}) do
@@ -74,25 +103,22 @@ function M.apply(head, preset, open)
 			box(g, "Brow" .. i, cx - sx * 4, b.y - 16, b.len, 14, INK, -rot * 0.4, 0.5)
 		end
 	end
-	local m = p.mouth
-	local mh = m.h + (open or 0) * 50
-	local cy = 158
-	if m.kind == "O" then
-		local o = box(g, "Mouth", 200, cy, m.w, mh, INK, 0, 0.5)
-	elseif m.kind == "L" then
-		box(g, "Mouth", 200, cy, m.w, math.max(10, m.h + (open or 0) * 40), INK, 0, 0.5)
-	elseif m.kind == "G" then
-		local o = box(g, "Mouth", 200, cy, m.w, mh, INK, 0, 0.25)
-		box(g, "Teeth", 200, cy - 2, m.w - 14, mh - 20, TEETH, 0, 0.18)
-		box(g, "TeethGap", 200, cy - 2, 5, mh - 20, INK, 0, nil)
-	elseif m.kind == "D" or m.kind == "N" then
-		local up = m.kind == "D"
-		local y0 = up and (cy - 12) or (cy + 12)   -- ellipse centre; the skin-coloured cover hides its far half
-		box(g, "Mouth", 200, y0, m.w, mh * 2, INK, 0, 0.5)
-		box(g, "Cover", 200, up and (y0 - mh / 2 - 2) or (y0 + mh / 2 + 2), m.w + 24, mh + 4, skin, 0, nil)
-		if m.teeth then box(g, "Teeth", 200, up and (y0 + mh * 0.16) or (y0 - mh * 0.16), m.w * 0.8, mh * 0.24, TEETH, 0, 0.3) end
-	end
+	drawMouth(g, p.mouth, open, skin)
+	g:SetAttribute("Preset", preset)
 	return g
 end
+
+-- talking flap: redraw only the mouth (cheap; called on the client when the mouth opens or closes)
+function M.setOpen(head, open)
+	local pl = head:FindFirstChild("BoldPlate"); local g = pl and pl:FindFirstChild("Bold")
+	if not g then return end
+	local p = M.PRESETS[g:GetAttribute("Preset")] or M.PRESETS.neutral
+	drawMouth(g, p.mouth, open, head.Color)
+end
+
+-- the kit's old face names -> bold presets
+M.MAP = {neutral = "neutral", smile = "grin", laugh = "grin", glee = "grin", scared = "scared", shocked = "shocked", worried = "worried",
+	uhoh = "worried", sad = "sad", cry = "cry", stare = "blank", suspicious = "suspicious", smirk = "sly", awkward = "worried",
+	grimace = "angry", angry = "angry", sleepy = "blank", creepy = "creepy", hypno = "blank"}
 
 return M

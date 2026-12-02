@@ -20,6 +20,12 @@ for k, v in pairs({ss_talk = {84220243443631, 1.97}, ss_whisper = {1189580753960
 	ss_wrap = {106780995183413, 2.47}, ss_tear_sit = {76395750809282, 1.97}, ss_write_sit = {85881478138987, 1.97}, ss_wrap_sit = {113877314108339, 2.47}}) do
 	K.ANIM[k], K.CLIPLEN[k] = v[1], v[2]
 end
+-- ANIM round 3 (2026-12-02, CHAR upgrade for B1): action clips caused by the words. generate_animation on Workspace.Cast.Sam.
+-- climb = steps up about one table height in the clip: put the actor at the table edge, then K.place on the top when it ends.
+for k, v in pairs({b1_carry = {103774988975724, 5.97}, b1_shove = {133343109031143, 5.97}, b1_grab = {84983412228360, 5.97},
+	b1_offer = {125718091371428, 5.97}, b1_scream = {92605501622007, 5.97}, b1_climb = {105553138641847, 5.97}, b1_backoff = {136641733029997, 3.97}}) do
+	K.ANIM[k], K.CLIPLEN[k] = v[1], v[2]
+end
 -- held poses loop (they would otherwise end in the rest pose mid-shot)
 K.LOOP = {idle = true, walk = true, run = true, sit = true, cower = true, sad = true, sleep = true, zombie = true, shy = true, bored = true, confused = true, sneaky = true, dizzy = true}
 K.FACES = {
@@ -435,11 +441,38 @@ function K.together(a, b, mid, cam, dry)
 	return {a = {pa, la}, b = {pb, lb}}
 end
 
+-- BOLD FACES v2 (CHAR upgrade, user 2026-12-02): thick drawn faces from ReplicatedStorage.BoldFace on every classic head.
+-- K.BOLD = false brings back the old decal faces. A preset may be an old face name (smile, uhoh...) or a BoldFace preset (grin, worried...).
+K.BOLD = true
+local BF
+function K.boldFace(ch, preset)
+	if not K.BOLD then return false end
+	if BF == nil then local mod = game:GetService("ReplicatedStorage"):FindFirstChild("BoldFace"); BF = mod and require(mod) or false end
+	if not BF then return false end
+	local p = BF.PRESETS[preset] and preset or BF.MAP[preset]
+	if not p then return false end
+	BF.apply(ch, p, 0); ch:SetAttribute("Bold", p); ch:SetAttribute("BoldStamp", (ch:GetAttribute("BoldStamp") or 0) + 1)   -- stamp: the client redraws its mouth even when the same face is set again
+	return true
+end
+-- BIG HEADS (CHAR upgrade 2026-12-02): head scale x1.35 reads far better on a phone. Humanoid HeadScale scales Head, hair and hats
+-- but not the ClassicHead part, so it is sized by hand. Done once in Edit for the whole Cast and saved; runs once per actor (attribute BigHead).
+K.HEAD_SCALE = 1.35
+function K.bigHead(m, s)
+	if m:GetAttribute("BigHead") then return end
+	local hum = m:FindFirstChildOfClass("Humanoid"); local v = hum and hum:FindFirstChild("HeadScale")
+	local ch = m:FindFirstChild("ClassicHead"); local o = ch and ch:FindFirstChild("OriginalSize")
+	if not (v and o) then return end
+	v.Value = v.Value * (s or K.HEAD_SCALE)
+	ch.Size = o.Value * v.Value * 0.95
+	local pl = ch:FindFirstChild("BoldPlate"); if pl then pl:Destroy() end   -- refit on the next face
+	m:SetAttribute("BigHead", v.Value)
+end
 -- Faces are animated on the CLIENT (FaceControls don't replicate): the server only sets attributes.
 function K.face(name, preset, dur)
 	local m = K.actor(name)
 	if not m then return end
 	local ch = m:FindFirstChild("ClassicHead") -- drawn face: a server-side Decal swap replicates, no client work
+	if ch and K.boldFace(ch, preset) then return end
 	if ch then if K.FACE_IMG[preset] then ch.face.Texture = "rbxassetid://" .. K.FACE_IMG[preset]; ch:SetAttribute("Base", K.FACE_IMG[preset]) end return end
 	if RunService:IsServer() then
 		m:SetAttribute("FaceDur", dur or 0.3); m:SetAttribute("Face", preset)
@@ -492,7 +525,24 @@ function K.clientFaces()
 			local head = m:FindFirstChild("Head")
 			local fc = head and head:FindFirstChildOfClass("FaceControls")
 			local ch = m:FindFirstChild("ClassicHead")
-			if ch and untilT then
+			if ch and untilT and ch:GetAttribute("Bold") then
+				-- BOLD faces: the mouth opens with the voice (lip-sync loudness, else a sine); only the mouth frames are redrawn
+				local open = 0
+				if now < untilT then
+					local clip = LIPS[m:GetAttribute("TalkClip") or ""]
+					if clip then
+						local i = math.clamp(math.floor((now - m:GetAttribute("TalkStart")) * clip.fps) + 1, 1, #clip.v)
+						open = clip.v[i] > 0.16 and math.min(1, clip.v[i] * 1.6) or 0
+					else open = math.sin(now * 11) * math.sin(now * 4.3) > 0 and 0.7 or 0 end
+				end
+				open = math.floor(open * 3 + 0.5) / 3   -- 4 mouth steps: redraw only when the step changes
+				local key = ch:GetAttribute("Bold") .. (ch:GetAttribute("BoldStamp") or 0) .. ":" .. open
+				if ch:GetAttribute("Shown") ~= key then
+					if BF == nil then local mod = game:GetService("ReplicatedStorage"):FindFirstChild("BoldFace"); BF = mod and require(mod) or false end
+					if BF then BF.setOpen(ch, open) end
+					ch:SetAttribute("Shown", key)
+				end
+			elseif ch and untilT then
 				-- CLASSIC avatars (2026-11-24): the drawn face flaps between its base face and an open mouth while talking (lip-sync clip loudness, else a sine)
 				local base = ch:GetAttribute("Base") or K.FACE_IMG.neutral
 				local open = false
@@ -877,8 +927,20 @@ K.LOOKS.sp_pipe    = {clock = 0.5, bright = 1.6, exp = 0.15, amb = {92, 96, 112}
 K.LOOKS.sp_pond    = {clock = 19.8, bright = 2.0, exp = 0.15, amb = {104, 112, 142}, out = {118, 128, 158}, atm = {0.45, 2.0, {126, 136, 158}, {86, 94, 120}}, cc = {0.14, -0.2, {228, 236, 255}}, bloom = {0.12, 2.5}, soft = 0.4, clouds = 0, lift = 0.02, fill = 0.7}
 K.LOOKS.sp_morning = {clock = 9.5, bright = 1.9, exp = -0.04, amb = {132, 134, 140}, out = {148, 150, 158}, atm = {0.35, 1.6, {190, 198, 210}, {160, 168, 182}}, cc = {0.1, -0.12, {248, 248, 250}}, bloom = {0.05, 2.8}, soft = 1.0, clouds = 1, cloudColor = {160, 166, 178}, lift = 0.03, fill = 0.55}
 local function rgb(t) return Color3.fromRGB(t[1], t[2], t[3]) end
+-- MOOD LAYER (user 2026-12-02: "our videos are too light and bright"): every look is darkened by these factors at apply time,
+-- so all old presets get moodier at once. The face fill (fill) is NOT darkened: faces stay readable. K.MOOD = nil turns it off.
+K.MOOD = {bright = 0.86, exp = -0.14, amb = 0.88, lift = -0.015, contrast = 0.06, sat = -0.03}
+local function moody(L)
+	local M = K.MOOD; if not L or not M then return L end
+	local c = table.clone(L)
+	local function dim(t) return {math.floor(t[1] * M.amb), math.floor(t[2] * M.amb), math.floor(t[3] * M.amb)} end
+	c.bright = L.bright * M.bright; c.exp = L.exp + M.exp; c.amb = dim(L.amb); c.out = dim(L.out)
+	c.lift = (L.lift or 0) + M.lift; c.cc = {L.cc[1] + M.contrast, L.cc[2] + M.sat, L.cc[3]}
+	return c
+end
+K.moody = moody
 function K.lookNow(name)
-	local L = K.LOOKS[name]; if not L then return end
+	local L = moody(K.LOOKS[name]); if not L then return end
 	Lighting.ClockTime = L.clock; Lighting.Brightness = L.bright; Lighting.ExposureCompensation = L.exp
 	-- NOTE 2026-11-24: the docs say OutdoorAmbient is ignored with GlobalShadows off; an A/B in our place proved it is NOT (huge effect). Keep both.
 	Lighting.Ambient = rgb(L.amb); Lighting.OutdoorAmbient = rgb(L.out)
@@ -899,7 +961,7 @@ end
 local lookToken = 0
 function K.cancelLook() lookToken = lookToken + 1 end   -- a blend must not fight clock/interior/cloud set by a line
 function K.look(name, dur)
-	local L = K.LOOKS[name]; if not L then return end
+	local L = moody(K.LOOKS[name]); if not L then return end
 	lookToken = lookToken + 1
 	if not dur or dur <= 0 then return K.lookNow(name) end
 	local my = lookToken
