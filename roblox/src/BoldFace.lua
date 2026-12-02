@@ -58,6 +58,7 @@ local function drawMouth(g, m, open, skin)
 		box(g, "Cover", 200, up and (y0 - mh / 2 - 2) or (y0 + mh / 2 + 2), m.w + 24, mh + 4, skin, 0, nil)
 		if m.teeth then box(g, "Teeth", 200, up and (y0 + mh * 0.16) or (y0 - mh * 0.16), m.w * 0.8, mh * 0.24, TEETH, 0, 0.3) end
 	end
+	for _, x in ipairs(g:GetChildren()) do if MOUTH[x.Name] then x.ZIndex = 0 end end   -- below the eyes (ZIndex 1): a mouth redrawn on talk must not paint its skin cover over eyes and brows
 end
 
 function M.apply(head, preset, open)

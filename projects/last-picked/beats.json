@@ -1,0 +1,660 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 0.72,
+  "words": "in this town"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 0.72,
+  "stop": 2.27,
+  "words": "whoever is picked last gets kept"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.27,
+  "stop": 3.851,
+  "words": "and today nobody wants to pick me"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 3.851,
+  "stop": 4.85,
+  "words": "every friday at three"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 4.85,
+  "stop": 6.58,
+  "words": "coach stands in the school yard with two ticking"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 6.58,
+  "stop": 7.533,
+  "words": "stopwatches for eyes"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 7.533,
+  "stop": 8.67,
+  "words": "two captains pick teams"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 8.67,
+  "stop": 10.23,
+  "words": "and the last kid left walks to the bench"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 10.23,
+  "stop": 11.186,
+  "words": "and never walks back"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 11.186,
+  "stop": 12.59,
+  "words": "there used to be thirty kids in this town"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 12.59,
+  "stop": 13.763,
+  "words": "now there are nineteen"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 13.763,
+  "stop": 15.0,
+  "words": "eleven of them sit on that bench"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 15.0,
+  "stop": 16.928,
+  "words": "perfectly still still wearing their team numbers"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 16.928,
+  "stop": 18.34,
+  "words": "coach only ever says one sentence"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 18.34,
+  "stop": 19.96,
+  "words": "whoever is picked last i keep"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 19.96,
+  "stop": 20.7,
+  "words": "my name is juno"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 20.7,
+  "stop": 22.12,
+  "words": "and i have never been picked last"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 22.12,
+  "stop": 23.701,
+  "words": "because leo always picks me first"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 23.701,
+  "stop": 24.94,
+  "words": "eleven fridays in a row"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 24.94,
+  "stop": 26.465,
+  "words": "he pointed at me before anyone else"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 26.465,
+  "stop": 28.08,
+  "words": "but today leo was home with a fever"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 28.08,
+  "stop": 29.502,
+  "words": "and the captains were dez and rina"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 29.502,
+  "stop": 31.34,
+  "words": "dez looked me up and down and laughed"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 31.34,
+  "stop": 32.929,
+  "words": "not her she can't even catch"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 32.929,
+  "stop": 34.6,
+  "words": "sixteen kids stood against the fence"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 34.6,
+  "stop": 36.619,
+  "words": "and i knew exactly who would be the last one left"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 36.619,
+  "stop": 37.78,
+  "words": "so i carried the whole ball bag"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 37.78,
+  "stop": 38.82,
+  "words": "all by myself pick me"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 38.82,
+  "stop": 39.887,
+  "words": "i'll carry everything"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 39.887,
+  "stop": 41.04,
+  "words": "that's what the last pick does"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 41.04,
+  "stop": 42.482,
+  "words": "dez said and rina snorted"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 42.482,
+  "stop": 43.585,
+  "words": "the fence got emptier"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 43.585,
+  "stop": 44.35,
+  "words": "twelve kids"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 44.35,
+  "stop": 45.173,
+  "words": "eight five"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 45.173,
+  "stop": 45.93,
+  "words": "at three left"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 45.93,
+  "stop": 46.709,
+  "words": "i held out my lunch"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 46.709,
+  "stop": 47.71,
+  "words": "box chocolate pudding"
+ },
+ {
+  "line": 15,
+  "k": 4,
+  "start": 47.71,
+  "stop": 48.948,
+  "words": "i whispered pick me before him"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 48.948,
+  "stop": 50.211,
+  "words": "dez grabbed the pudding"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 50.211,
+  "stop": 52.479,
+  "words": "juno he said i ran over so fast i nearly fell"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 52.479,
+  "stop": 54.2,
+  "words": "that left one kid against the fence"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 54.2,
+  "stop": 54.936,
+  "words": "tobias who is"
+ },
+ {
+  "line": 17,
+  "k": 3,
+  "start": 54.936,
+  "stop": 56.88,
+  "words": "seven and holds his own elbows when he's scared"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 56.88,
+  "stop": 58.602,
+  "words": "coach's stopwatches ticked faster"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 58.602,
+  "stop": 60.125,
+  "words": "almost happy and he looked right"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 60.125,
+  "stop": 61.025,
+  "words": "at me last he said"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 61.025,
+  "stop": 62.14,
+  "words": "rina sighed tobias"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 62.14,
+  "stop": 63.8,
+  "words": "and he started the long walk to the bench"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 63.8,
+  "stop": 65.054,
+  "words": "with one shoelace untied"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 65.054,
+  "stop": 66.265,
+  "words": "i did this i bought my way"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 66.265,
+  "stop": 68.019,
+  "words": "out and a seven-year-old was paying for it"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 68.019,
+  "stop": 69.7,
+  "words": "all eleven kids on the bench slowly turned"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 69.7,
+  "stop": 70.816,
+  "words": "their heads and looked at"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 70.816,
+  "stop": 71.98,
+  "words": "that's when i really heard it"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 71.98,
+  "stop": 73.26,
+  "words": "i had heard coach say it for eleven fridays"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 73.26,
+  "stop": 74.213,
+  "words": "whoever is picked last"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 74.213,
+  "stop": 75.4,
+  "words": "coach never says kid"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 75.4,
+  "stop": 76.317,
+  "words": "he says whoever"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 76.317,
+  "stop": 77.3,
+  "words": "wait i yelled"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 77.3,
+  "stop": 78.57,
+  "words": "dez you still get one pick"
+ },
+ {
+  "line": 24,
+  "k": 3,
+  "start": 78.57,
+  "stop": 80.129,
+  "words": "rina frowned there's nobody left"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 80.129,
+  "stop": 82.0,
+  "words": "i pointed straight at those stopwatches"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 82.0,
+  "stop": 83.124,
+  "words": "you ate my pudding pick"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 83.124,
+  "stop": 84.12,
+  "words": "dez him dez gulped"
+ },
+ {
+  "line": 25,
+  "k": 4,
+  "start": 84.12,
+  "stop": 84.989,
+  "words": "i pick coach"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 84.989,
+  "stop": 86.26,
+  "words": "the whole yard went silent"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 86.26,
+  "stop": 87.592,
+  "words": "the ticking stopped"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 87.592,
+  "stop": 88.85,
+  "words": "i don't play coach said"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 88.85,
+  "stop": 89.61,
+  "words": "you said whoever"
+ },
+ {
+  "line": 27,
+  "k": 3,
+  "start": 89.61,
+  "stop": 91.66,
+  "words": "i said whoever is picked last you keep"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 91.66,
+  "stop": 93.42,
+  "words": "the whistle around his neck shrieked"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 93.42,
+  "stop": 95.06,
+  "words": "and both stopwatches cracked"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 95.06,
+  "stop": 96.81,
+  "words": "he walked to the bench like something was dragging"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 96.81,
+  "stop": 97.77,
+  "words": "him sat down at the end"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 97.77,
+  "stop": 99.008,
+  "words": "and went completely still"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 99.008,
+  "stop": 100.84,
+  "words": "number twelve appeared on his chest"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 100.84,
+  "stop": 102.36,
+  "words": "tobias ran over and grabbed"
+ },
+ {
+  "line": 30,
+  "k": 3,
+  "start": 102.36,
+  "stop": 103.316,
+  "words": "my sleeve"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 103.316,
+  "stop": 105.06,
+  "words": "one by one the eleven kids on the bench"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 105.06,
+  "stop": 106.14,
+  "words": "blinked and stood up"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 106.14,
+  "stop": 107.26,
+  "words": "is it still friday"
+ },
+ {
+  "line": 31,
+  "k": 4,
+  "start": 107.26,
+  "stop": 107.966,
+  "words": "a girl whispered"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 107.966,
+  "stop": 108.72,
+  "words": "the next friday"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 108.72,
+  "stop": 109.8,
+  "words": "leo's fever was gone"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 109.8,
+  "stop": 111.48,
+  "words": "and the whole town played with no captains"
+ },
+ {
+  "line": 32,
+  "k": 4,
+  "start": 111.48,
+  "stop": 112.8,
+  "words": "and nobody against the fence"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 112.8,
+  "stop": 113.98,
+  "words": "leo asked how i did it"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 113.98,
+  "stop": 114.94,
+  "words": "i held up coach's whistle"
+ },
+ {
+  "line": 33,
+  "k": 3,
+  "start": 114.94,
+  "stop": 115.999,
+  "words": "now hanging around my neck"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 115.999,
+  "stop": 117.52,
+  "words": "coach still sits at the end of that bench"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 117.52,
+  "stop": 118.324,
+  "words": "wearing number twelve"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 118.324,
+  "stop": 120.12,
+  "words": "and every friday at three o'clock"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 120.12,
+  "stop": 121.68,
+  "words": "i could swear his stopwatches are ticking"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 121.68,
+  "stop": 123.885,
+  "words": "again"
+ }
+]

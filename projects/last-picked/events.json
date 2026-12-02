@@ -1,0 +1,98 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "tick2",
+  "frame": 120,
+  "sound": "tick",
+  "gain": 0.3
+ },
+ {
+  "id": "count4",
+  "frame": 399,
+  "sound": "boom",
+  "gain": 0.2
+ },
+ {
+  "id": "coach6",
+  "frame": 587,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "pudding15",
+  "frame": 1424,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "last18",
+  "frame": 1806,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "walk19",
+  "frame": 1838,
+  "sound": "slide",
+  "gain": 0.25
+ },
+ {
+  "id": "turn21",
+  "frame": 2079,
+  "sound": "creak",
+  "gain": 0.3
+ },
+ {
+  "id": "whoever23",
+  "frame": 2277,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "quiet26",
+  "frame": 2551,
+  "sound": "drop",
+  "gain": 0.3
+ },
+ {
+  "id": "whistle28",
+  "frame": 2793,
+  "sound": "bang",
+  "gain": 0.5
+ },
+ {
+  "id": "crack28",
+  "frame": 2830,
+  "sound": "boom",
+  "gain": 0.35
+ },
+ {
+  "id": "twelve30",
+  "frame": 2986,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "stand31",
+  "frame": 3238,
+  "sound": "swell",
+  "gain": 0.2
+ },
+ {
+  "id": "tick35",
+  "frame": 3648,
+  "sound": "tick",
+  "gain": 0.35
+ },
+ {
+  "id": "end_swell",
+  "frame": 3670,
+  "sound": "endswell",
+  "gain": 0.25
+ }
+]

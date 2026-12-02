@@ -291,7 +291,11 @@ local function declutter(cf, look, who)
 			local hide = d.Magnitude < 6 or (who ~= nil and along > 0 and along < L - 1 and (d - dir * along).Magnitude < 2.6)
 			if hidden[m] ~= hide then
 				hidden[m] = hide
-				for _, p in ipairs(m:GetDescendants()) do if p:IsA("BasePart") then p.LocalTransparencyModifier = hide and 1 or 0 end end
+				for _, p in ipairs(m:GetDescendants()) do
+					if p:IsA("BasePart") then p.LocalTransparencyModifier = hide and 1 or 0 end
+					if p:IsA("Decal") then p.Transparency = (hide or p.Parent:FindFirstChild("BoldPlate")) and 1 or 0 end   -- a hidden walker's drawn face floated in the sky (take 3)
+					if p:IsA("SurfaceGui") then p.Enabled = not hide end   -- same for the bold face plate
+				end
 			end
 		end
 	end
