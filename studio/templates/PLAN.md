@@ -15,10 +15,11 @@
 - Props (which ones carry text, which get an FM_ focus mark):
 
 ## 4. Shot list (one row per script line; the first 10 s in most detail)
-| Line | Who does what (to whom / which prop) | Shot size + angle | Insert? | One shot (force)? |
-|------|--------------------------------------|-------------------|---------|-------------------|
-- Inserts share (target 25-35%):
-- Shot 1 shows the rule as text:
+| Line | Who does what (to whom / which prop) | Shot size + angle | HEAD target % | Insert? | One shot (force)? |
+|------|--------------------------------------|-------------------|---------------|---------|-------------------|
+- Close-ups (HEAD >= 30): count and share (target >= 20% of shots; every reaction, scare and twist at 35-55, talk lines 15-30):
+- Inserts share (target <= 10%, none repeated); crowd wides (<= 1 per act, a named front face >= 15):
+- Shot 1 shows the rule as text; no tag or prop over a face:
 
 ## 5. Risk check (each known fault, how this plan avoids it)
 - KIT2 small rooms / text inserts cropped:

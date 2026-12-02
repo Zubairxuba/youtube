@@ -15,7 +15,7 @@ CSV = Path(__file__).with_name("retention.csv")
 PKT = timezone(timedelta(hours=5))
 PER_ARM = 6
 # Set to "" when IMPROVEMENTS phase 3C (camera v4) is DONE.
-HOLD = "HOLD: no B1 build until camera v4 (IMPROVEMENTS phase 3C) is DONE; write scripts only, post the delivered buffer as singles"
+HOLD = ""   # lifted 2026-12-02 (user chose A): the Last Picked rehearsal is the camera v4 proof, see WORKFLOW §4
 # The test agenda (§G). Change only when a block closes or the user asks.
 BLOCKS = [
     ("B1", "v3 package + 3 posts a day (one arm, vs baseline)", False),

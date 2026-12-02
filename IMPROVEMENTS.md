@@ -15,7 +15,7 @@ Goal: **pass the Shorts feed's test batch**: stayed-to-watch 70%+ and views at 4
 | 1 | `channel/gate.py` + new CSV columns; the user's Studio backfill | gate DONE; backfill waiting on the user's paste |
 | 2 | A/B blocks, agenda B1-B4, freeze and pivot rules (WORKFLOW §G) | DONE 2026-12-01 |
 | 6 | Lean docs: WORKFLOW v4, `roblox/KIT.md`, this file, memory down to 3 entries | DONE 2026-12-01 |
-| 3C | Camera v4: compare with the references (`reference/camera_grammar.md`), moves by beat type, checked hand keys, a clearance check, the face guard, `cam_gate.py` | steps 1-6 run 2026-12-02 on Most Coins; **not DONE**: Opus side-by-side says gaps 2 and 4 PARTLY closed, gap 3 OPEN; HOLD stays until a rehearsal shows HEAD>=30 on >=20% of beats with no cut-off, empty or face-covered frame |
+| 3C | Camera v4: compare with the references (`reference/camera_grammar.md`), moves by beat type, checked hand keys, a clearance check, the face guard, `cam_gate.py` | steps 1-6 run 2026-12-02; **HOLD lifted** (user, option A): proof = first B1 video's rehearsal (head >= 30% on >= 20% of beats, no cut-off, empty or face-covered beat); gaps 2, 4 partly closed and 3 open on Most Coins |
 | 3 | Fewer fix loops: `PartKit.lua` + `part.json` + `part_lint.py`, `roblox/SETS.md`, the shared `studio/pipeline/` + `run.py`, `score.py` from `events.json` | after 3C |
 | 4 | `first2s.py`, the automated opening gate | after 3 |
 | 5 | `run.py take --batch` (rules already in WORKFLOW §7) | after 4 |
