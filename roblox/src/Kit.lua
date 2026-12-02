@@ -446,7 +446,7 @@ end
 K.BOLD = true
 local BF
 function K.boldFace(ch, preset)
-	if not K.BOLD then return false end
+	if not K.BOLD or not ch.Parent:GetAttribute("BigHead") then return false end   -- extras keep the decal face
 	if BF == nil then local mod = game:GetService("ReplicatedStorage"):FindFirstChild("BoldFace"); BF = mod and require(mod) or false end
 	if not BF then return false end
 	local p = BF.PRESETS[preset] and preset or BF.MAP[preset]
@@ -466,6 +466,24 @@ function K.bigHead(m, s)
 	ch.Size = o.Value * v.Value * 0.95
 	local pl = ch:FindFirstChild("BoldPlate"); if pl then pl:Destroy() end   -- refit on the next face
 	m:SetAttribute("BigHead", v.Value)
+end
+-- Back to a normal head (extras): undo bigHead and show the old decal face again.
+function K.smallHead(m)
+	local f = m:GetAttribute("BigHead"); if not f then return end
+	local hum = m:FindFirstChildOfClass("Humanoid"); local v = hum and hum:FindFirstChild("HeadScale")
+	local ch = m:FindFirstChild("ClassicHead"); local o = ch and ch:FindFirstChild("OriginalSize")
+	if not (v and o) then return end
+	v.Value = v.Value / f
+	ch.Size = o.Value * v.Value * 0.95
+	local pl = ch:FindFirstChild("BoldPlate"); if pl then pl:Destroy() end
+	local fc = ch:FindFirstChild("face"); if fc then fc.Transparency = 0 end
+	m:SetAttribute("BigHead", nil)
+end
+-- Big heads only for speaking and foreground actors (user 2026-12-02): `names` = set of actor names the video's beats show.
+function K.setHeads(names)
+	for _, m in ipairs(workspace.Cast:GetChildren()) do
+		if names[m.Name] then K.bigHead(m) else K.smallHead(m) end
+	end
 end
 -- Faces are animated on the CLIENT (FaceControls don't replicate): the server only sets attributes.
 function K.face(name, preset, dur)

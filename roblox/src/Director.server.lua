@@ -51,6 +51,15 @@ for line, spec in pairs(SPEC) do
 	end
 end
 
+local shown = {}   -- actors named in a beat = speaking or foreground: big head and bold face; the rest keep normal heads
+for line, spec in pairs(SPEC) do
+	for _, b in ipairs(type(line) == "number" and spec.beats or {}) do
+		if b.actor then shown[b.actor] = true end
+		for _, n in ipairs(b.actors or {}) do shown[n] = true end
+	end
+end
+K.setHeads(shown)
+
 if SPEC.SET_KEEP then K.declutter(SPEC.SET_KEEP) end   -- story-first set: only what this video needs
 
 for _, m in ipairs(workspace.Cast:GetChildren()) do
