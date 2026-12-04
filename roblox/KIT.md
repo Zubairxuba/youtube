@@ -7,6 +7,7 @@ Read this only while building, rehearsing, filming or assembling. The rules are 
 - Check every line with `qa_voice.py`; Chatterbox drops words. Re-voice a bad line with a new `seed` and `cfg_weight: 0.4`.
 - `timeline.py` (LEAD 0.08, GAP 0.06, MIN_SHOT 1.0; at most ~6 `EXTRA` pauses of 0.35 s or less) -> `make_timeline_lua.py` (~1.2 s beats; `force.json` forces cuts where an action needs its own shot) -> `quotes.py` (lip-sync clips, `studio/lips.py`).
 - Word times are proportional inside each line (Whisper drifts).
+- Write clock times and big numbers as words ('five fifty-eight'): Chatterbox misreads '5:58' and `qa_voice.py` can pass it (2026-12-04).
 
 ## K2. Studio
 - Place `roblox/Stage_v1.rbxl`. Back it up first (`Stage_v1_before_<slug>_<date>.rbxl`). From the shell: `RobloxStudio -task EditFile -localPlaceFile <path>`.
@@ -67,7 +68,7 @@ Read this only while building, rehearsing, filming or assembling. The rules are 
 
 ## K7. Record
 - **Ask first** (one "ready" covers the day's batch of up to 3 takes, WORKFLOW §7). Only after the user says ready: Studio in Play (restart Play before every take), then `READY=yes ./auto_take.sh final/take.mp4 <length + 6> 0` in the background. It waits for 60 s idle and deletes the take if the microphone is in use, the screen locks or Studio loses focus. Never open a take it did not call VALID.
-- Pre-flight: login works (`GetProductInfo(376548738)`; if it fails, ask the user to save, log out and in, and reopen), not locked, auto-lock off, graphics quality 21, `record.sh VIEW` matches `[CAMVP]` x2 within 4 px (4096:1934:8:470 on 2026-11-27; the H.264 encoder fails above 4096 px wide), one still shows only Studio's viewport.
+- Pre-flight: login works (`GetProductInfo(376548738)`; if it fails, ask the user to save, log out and in, and reopen), not locked, auto-lock off, graphics quality 21, `record.sh VIEW` matches `[CAMVP]` x2 within 4 px (4096:2008:8:470 on 2026-12-04, ending above the always-visible Dock; the H.264 encoder fails above 4096 px wide), one still shows only Studio's viewport.
 - **Delete `roblox/go.txt` before every Play restart** (a stale one starts the story at once and the take records the ending; 2026-11-30). Do not stop Play in the same step as the take command. Afterwards: no "403" in the output; copy `qa/camlog.txt` to `camlog_take1.txt`.
 
 ## K8. Assemble and check

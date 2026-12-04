@@ -1,4 +1,4 @@
-"""Swap re-voiced lines into the timed narration without moving anything (lines 15 "Today" and 42 "Twelve bells" came out unclear).
+"""Swap re-voiced lines into the timed narration without moving anything (clock times were read wrong on lines 11 and 22).
 Run after timeline.py, before assemble.py audio:  studio/venv/bin/python splice.py   -> final/narration_raw.mp3"""
 import json, subprocess
 from pathlib import Path
@@ -7,7 +7,7 @@ import soundfile as sf
 
 HERE = Path(__file__).parent
 SR, LEAD, PRE = 44100, 0.08, 0.03
-TAKES = {15: "retakes/l15_s23.wav", 42: "retakes/l42_s11.wav"}
+TAKES = {n: f"retakes/l{n}.wav" for n in (11, 17, 19, 22)}
 
 
 def load(f):
