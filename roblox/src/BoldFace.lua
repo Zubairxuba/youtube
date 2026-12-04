@@ -1,9 +1,9 @@
 -- BoldFace (CHAR upgrade, 2026-12-02): thick, exaggerated faces drawn in a SurfaceGui on the classic head.
 -- BoldFace.apply(classicHead, preset, open)  preset = key of PRESETS, open = 0..1 extra mouth opening (talking).
--- Canvas is 400 x 200 (head front is 2:1). Shapes are Frames with UICorner; no images, no uploads.
+-- Canvas is 400 x 280. Shapes are Frames with UICorner; no images, no uploads.
 local M = {}
-M.FIT = {w = 0.66, dy = 0.12, fwd = 1.3}   -- plate width = share of the part's Size.X (the visible head is about 1.2 studs wide at scale 1)
-local SC = 1.3    -- the whole face is drawn this much bigger than the 400x200 layout, around its centre (200, 100)
+M.FIT = {w = 0.66, dy = 0.04, fwd = 1.265, sc = 1.02}   -- 2026-12-04: face inside the head, almost on its surface (it hung past the cheeks and brows)   -- plate width = share of the part's Size.X (the visible head is about 1.2 studs wide at scale 1)
+-- FIT.sc: the whole face is drawn this much bigger than the 400x200 layout, around its centre (200, 100)
 local YOFF = 40   -- the canvas is 400x280; the face layout (drawn for 200 rows) sits YOFF lower
 
 local INK = Color3.fromRGB(20, 14, 12)
@@ -26,20 +26,20 @@ M.PRESETS = {
 	blank     = {eye = {w = 58, h = 62, pupil = 12, lid = 0.2},  brow = {ang = 0, y = 36, len = 64},  mouth = {kind = "L", w = 56, h = 8}},
 	worried   = {eye = {w = 70, h = 82, pupil = 22, lid = 0},    brow = {ang = -24, y = 26, len = 76}, mouth = {kind = "N", w = 70, h = 30}},
 	suspicious = {eye = {w = 64, h = 60, pupil = 30, lid = 0.5}, brow = {ang = 14, y = 34, len = 84, one = true}, mouth = {kind = "L", w = 80, h = 12}},
-	creepy    = {eye = {w = 70, h = 70, pupil = 10, lid = 0},    brow = {ang = 14, y = 30, len = 84}, mouth = {kind = "D", w = 190, h = 100, teeth = true}},
+	creepy    = {eye = {w = 70, h = 70, pupil = 10, lid = 0},    brow = {ang = 14, y = 30, len = 84}, mouth = {kind = "D", w = 190, h = 100, teeth = true, gaps = 9}},
 }
 
 local function box(parent, name, x, y, w, h, color, rot, corner)
 	local f = Instance.new("Frame"); f.Name = name; f.AnchorPoint = Vector2.new(0.5, 0.5)
-	f.Position = UDim2.fromOffset(200 + (x - 200) * SC, 100 + (y - 100) * SC + YOFF); f.Size = UDim2.fromOffset(w * SC, h * SC); f.BackgroundColor3 = color
+	f.Position = UDim2.fromOffset(200 + (x - 200) * M.FIT.sc, 100 + (y - 100) * M.FIT.sc + YOFF); f.Size = UDim2.fromOffset(w * M.FIT.sc, h * M.FIT.sc); f.BackgroundColor3 = color
 	f.BorderSizePixel = 0; f.Rotation = rot or 0
 	if corner then local c = Instance.new("UICorner"); c.CornerRadius = UDim.new(corner, 0); c.Parent = f end
 	f.Parent = parent
 	return f
 end
 
-local function drawMouth(g, m, open, skin)
-	local MOUTH = {Mouth = true, Teeth = true, TeethGap = true, Cover = true}
+local function drawMouth(g, m, open)
+	local MOUTH = {Mouth = true, Teeth = true, TeethGap = true, Cover = true}   -- Cover: faces saved before 2026-12-04
 	for _, x in ipairs(g:GetChildren()) do if MOUTH[x.Name] then x:Destroy() end end   -- all of them: the server's copy and the client's can both be there
 	local mh = m.h + (open or 0) * 50
 	local cy = 158
@@ -52,13 +52,20 @@ local function drawMouth(g, m, open, skin)
 		box(g, "Teeth", 200, cy - 2, m.w - 14, mh - 20, TEETH, 0, 0.18)
 		box(g, "TeethGap", 200, cy - 2, 5, mh - 20, INK, 0, nil)
 	elseif m.kind == "D" or m.kind == "N" then
+		-- half an ellipse inside a clipping frame: a skin-coloured cover never matched the lit head (a rectangle across the Guest's face, 2026-12-04)
 		local up = m.kind == "D"
-		local y0 = up and (cy - 12) or (cy + 12)   -- ellipse centre; the skin-coloured cover hides its far half
-		box(g, "Mouth", 200, y0, m.w, mh * 2, INK, 0, 0.5)
-		box(g, "Cover", 200, up and (y0 - mh / 2 - 2) or (y0 + mh / 2 + 2), m.w + 24, mh + 4, skin, 0, nil)
-		if m.teeth then box(g, "Teeth", 200, up and (y0 + mh * 0.16) or (y0 - mh * 0.16), m.w * 0.8, mh * 0.24, TEETH, 0, 0.3) end
+		local y0 = up and (cy - 12) or (cy + 12)   -- ellipse centre
+		local half = box(g, "Mouth", 200, up and (y0 + mh / 2) or (y0 - mh / 2), m.w, mh, INK, 0, nil)
+		half.BackgroundTransparency = 1; half.ClipsDescendants = true
+		local e = Instance.new("Frame"); e.BorderSizePixel = 0; e.BackgroundColor3 = INK; e.Size = UDim2.fromScale(1, 2); e.Position = UDim2.fromScale(0, up and -1 or 0)
+		local c = Instance.new("UICorner"); c.CornerRadius = UDim.new(0.5, 0); c.Parent = e; e.Parent = half
+		if m.teeth then
+			local ty = up and (y0 + mh * 0.16) or (y0 - mh * 0.16)
+			box(g, "Teeth", 200, ty, m.w * 0.8, mh * 0.24, TEETH, 0, 0.3).ZIndex = 1
+			for i = 1, (m.gaps or 0) do box(g, "TeethGap", 200 - m.w * 0.4 + i * m.w * 0.8 / (m.gaps + 1), ty, 4, mh * 0.24, INK, 0, nil).ZIndex = 2 end
+		end
 	end
-	for _, x in ipairs(g:GetChildren()) do if MOUTH[x.Name] then x.ZIndex = 0 end end   -- below the eyes (ZIndex 1): a mouth redrawn on talk must not paint its skin cover over eyes and brows
+	for _, x in ipairs(g:GetChildren()) do if x.Name == "Mouth" then x.ZIndex = 0 end end   -- mouth under its teeth (equal ZIndex siblings have no fixed order)
 end
 
 function M.apply(head, preset, open)
@@ -79,22 +86,27 @@ function M.apply(head, preset, open)
 		local w = Instance.new("WeldConstraint"); w.Part0 = head; w.Part1 = plate; w.Parent = plate
 		g = Instance.new("SurfaceGui"); g.Name = "Bold"; g.Face = Enum.NormalId.Front; g.Adornee = plate
 		g.SizingMode = Enum.SurfaceGuiSizingMode.FixedSize; g.CanvasSize = Vector2.new(400, 280)
-		g.LightInfluence = 1;   -- lit like the head, else the skin-coloured lids and mouth covers glow as patches in dim rooms
+		g.LightInfluence = 1;   -- lit like the head, else the face glows in dim rooms
 		 g.Brightness = 1; g.ClipsDescendants = true; g.Parent = plate
 	end
 	local face = head:FindFirstChild("face"); if face then face.Transparency = 1 end
-	local skin = head.Color
 	local e = p.eye
 	for i, sx in ipairs({-1, 1}) do
 		local cx = 200 + sx * 62
-		local white = box(g, "Eye" .. i, cx, 92, e.w, e.h, WHITE, 0, 0.5)
+		local lh = e.h * e.lid
+		local white
+		if e.lid > 0 then   -- the eye is clipped from the top (a skin-coloured lid showed as a patch on the head, 2026-12-04)
+			local clip = box(g, "Eye" .. i, cx, 92 + lh / 2, e.w + 14, e.h - lh + 7, WHITE, 0, nil)
+			clip.BackgroundTransparency = 1; clip.ClipsDescendants = true
+			white = Instance.new("Frame"); white.BorderSizePixel = 0; white.BackgroundColor3 = WHITE; white.AnchorPoint = Vector2.new(0.5, 1)
+			white.Position = UDim2.new(0.5, 0, 1, -7 * M.FIT.sc); white.Size = UDim2.fromOffset(e.w * M.FIT.sc, e.h * M.FIT.sc); white.Parent = clip
+			local c = Instance.new("UICorner"); c.CornerRadius = UDim.new(0.5, 0); c.Parent = white
+		else
+			white = box(g, "Eye" .. i, cx, 92, e.w, e.h, WHITE, 0, 0.5)
+		end
 		local stroke = Instance.new("UIStroke"); stroke.Thickness = 6; stroke.Color = INK; stroke.Parent = white
 		if e.pupil > 0 then box(g, "Pupil" .. i, cx, 96 + (e.lid > 0 and e.h * e.lid * 0.15 or 0), e.pupil, e.pupil, INK, 0, 0.5) end
-		if e.lid > 0 then   -- skin-coloured lid covers the top share of the eye, edge drawn as ink
-			local lh = e.h * e.lid
-			local lid = box(g, "Lid" .. i, cx, 92 - e.h / 2 + lh / 2, e.w + 12, lh + 4, skin, 0, nil)
-			box(g, "LidLine" .. i, cx, 92 - e.h / 2 + lh, e.w + 10, 7, INK, 0, 0.5)
-		end
+		if e.lid > 0 then box(g, "LidLine" .. i, cx, 92 - e.h / 2 + lh, e.w + 10, 7, INK, 0, 0.5) end
 		if e.tears then box(g, "Tear" .. i, cx + sx * 8, 92 + e.h / 2 + 12, 14, 26, TEAR, 0, 0.5) end
 		local b = p.brow
 		local rot = b.ang * -sx   -- positive ang: inner ends go down (angry V)
@@ -104,7 +116,7 @@ function M.apply(head, preset, open)
 			box(g, "Brow" .. i, cx - sx * 4, b.y - 16, b.len, 14, INK, -rot * 0.4, 0.5)
 		end
 	end
-	drawMouth(g, p.mouth, open, skin)
+	drawMouth(g, p.mouth, open)
 	g:SetAttribute("Preset", preset)
 	return g
 end
@@ -114,7 +126,7 @@ function M.setOpen(head, open)
 	local pl = head:FindFirstChild("BoldPlate"); local g = pl and pl:FindFirstChild("Bold")
 	if not g then return end
 	local p = M.PRESETS[g:GetAttribute("Preset")] or M.PRESETS.neutral
-	drawMouth(g, p.mouth, open, head.Color)
+	drawMouth(g, p.mouth, open)
 end
 
 -- the kit's old face names -> bold presets

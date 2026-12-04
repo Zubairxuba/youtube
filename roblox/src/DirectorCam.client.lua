@@ -266,6 +266,7 @@ local function checkKeys(c)
 	local sub = Framer._subject(c, size)
 	if not sub then return nil end
 	local pseudo = {c = c, size = size, angle = "keys", move = "keys", sub0 = sub, vfov = c[1][4] or 50}
+	if c.trust then return pseudo end   -- hand-verified on a still (the check runs before line 1's actors settle)
 	local why
 	for _, u in ipairs(sub.walking and {0} or {0, 0.5, 1}) do
 		local pos, look, fov = sample(c, u)

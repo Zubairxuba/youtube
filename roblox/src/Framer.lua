@@ -759,7 +759,7 @@ function F.measure(cam, plan)
 			if o then
 				local oi = F.info(o)
 				table.insert(pts, Vector3.new(oi.head.X, oi.top, oi.head.Z)); table.insert(pts, oi.head + right * 0.7); table.insert(pts, oi.head - right * 0.7)
-				for _, a in ipairs(ARMS) do
+				for _, a in ipairs(plan.c.tight and {} or ARMS) do   -- tight = a head-and-shoulders hand key: arms are meant to be cropped
 					local p = o:FindFirstChild(a)
 					if p then local w = halfAlong(p, right); table.insert(pts, p.Position + right * w); table.insert(pts, p.Position - right * w) end
 				end

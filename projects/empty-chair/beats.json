@@ -1,0 +1,730 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 0.97,
+  "words": "in this town an empty"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 0.97,
+  "stop": 1.79,
+  "words": "chair gets filled"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 1.79,
+  "stop": 2.87,
+  "words": "at six and last night"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 2.87,
+  "stop": 3.754,
+  "words": "mine was empty"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 3.754,
+  "stop": 4.53,
+  "words": "last night i'd yelled"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 4.53,
+  "stop": 5.55,
+  "words": "i'm not hungry and slammed"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 5.55,
+  "stop": 6.259,
+  "words": "my door"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 6.259,
+  "stop": 7.58,
+  "words": "the time i came back downstairs the"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 7.58,
+  "stop": 8.79,
+  "words": "guest was sitting in it wearing"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 8.79,
+  "stop": 10.076,
+  "words": "my sweater and my face"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 10.076,
+  "stop": 10.96,
+  "words": "knows about the guest"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 10.96,
+  "stop": 12.113,
+  "words": "it has filled forty-one"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 12.113,
+  "stop": 12.9,
+  "words": "chairs on our street those"
+ },
+ {
+  "line": 4,
+  "k": 4,
+  "start": 12.9,
+  "stop": 13.86,
+  "words": "kids still stand beside"
+ },
+ {
+  "line": 4,
+  "k": 5,
+  "start": 13.86,
+  "stop": 14.798,
+  "words": "their tables waving"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 14.798,
+  "stop": 15.72,
+  "words": "every night at six whoever"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 15.72,
+  "stop": 16.86,
+  "words": "is in the chair is the kid"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 16.86,
+  "stop": 17.88,
+  "words": "after three nights nobody"
+ },
+ {
+  "line": 5,
+  "k": 4,
+  "start": 17.88,
+  "stop": 18.976,
+  "words": "remembers the real one"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 18.976,
+  "stop": 20.13,
+  "words": "smiled at it the way she"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 20.13,
+  "stop": 21.15,
+  "words": "has never smiled at me"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 21.15,
+  "stop": 22.045,
+  "words": "eat up sweetheart"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 22.045,
+  "stop": 23.32,
+  "words": "i stood right beside the table"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 23.32,
+  "stop": 24.79,
+  "words": "and waved dad kept chewing"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 24.79,
+  "stop": 25.956,
+  "words": "nobody turned around"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 25.956,
+  "stop": 26.9,
+  "words": "my little sister juno"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 26.9,
+  "stop": 27.94,
+  "words": "could see me she stared"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 27.94,
+  "stop": 28.92,
+  "words": "at the guest and wouldn't"
+ },
+ {
+  "line": 8,
+  "k": 4,
+  "start": 28.92,
+  "stop": 29.773,
+  "words": "touch her peas"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 29.773,
+  "stop": 31.18,
+  "words": "the guest looked up tilted"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 31.18,
+  "stop": 32.71,
+  "words": "its head exactly the way i do and smiled"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 32.71,
+  "stop": 34.209,
+  "words": "with too many teeth"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 34.209,
+  "stop": 35.27,
+  "words": "the second night i had a plan"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 35.27,
+  "stop": 36.41,
+  "words": "if i pulled out its chair it would"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 36.41,
+  "stop": 37.403,
+  "words": "have nowhere to sit"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 37.403,
+  "stop": 38.48,
+  "words": "at 5:58 i yanked the"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 38.48,
+  "stop": 39.35,
+  "words": "chair out from under it the"
+ },
+ {
+  "line": 11,
+  "k": 3,
+  "start": 39.35,
+  "stop": 40.44,
+  "words": "guest hit the floor and screamed"
+ },
+ {
+  "line": 11,
+  "k": 4,
+  "start": 40.44,
+  "stop": 41.394,
+  "words": "in my voice"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 41.394,
+  "stop": 42.37,
+  "words": "mom dropped the soup sat"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 42.37,
+  "stop": 43.48,
+  "words": "it back in my chair and held"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 43.48,
+  "stop": 44.524,
+  "words": "it there past six"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 44.524,
+  "stop": 45.64,
+  "words": "held it for an hour"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 45.64,
+  "stop": 46.59,
+  "words": "i had never seen her hold"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 46.59,
+  "stop": 47.732,
+  "words": "anyone like that"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 47.732,
+  "stop": 48.938,
+  "words": "more i fought it the more"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 48.938,
+  "stop": 50.04,
+  "words": "she loved it over her shoulder"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 50.04,
+  "stop": 51.248,
+  "words": "the guest winked at me"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 51.248,
+  "stop": 52.29,
+  "words": "i sat in the dark kitchen"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 52.29,
+  "stop": 53.24,
+  "words": "and watched it eat"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 53.24,
+  "stop": 54.14,
+  "words": "my dessert that's"
+ },
+ {
+  "line": 15,
+  "k": 4,
+  "start": 54.14,
+  "stop": 55.144,
+  "words": "when i noticed something"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 55.144,
+  "stop": 56.47,
+  "words": "when i waved it waved when"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 56.47,
+  "stop": 57.87,
+  "words": "i rubbed my eyes it rubbed its eyes"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 57.87,
+  "stop": 59.304,
+  "words": "always half a second after me"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 59.304,
+  "stop": 60.339,
+  "words": "third night was"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 60.339,
+  "stop": 61.3,
+  "words": "my last at 6:01"
+ },
+ {
+  "line": 17,
+  "k": 3,
+  "start": 61.3,
+  "stop": 62.459,
+  "words": "mom would forget my name"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 62.459,
+  "stop": 63.57,
+  "words": "had already stopped"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 63.57,
+  "stop": 64.84,
+  "words": "saying it now she called"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 64.84,
+  "stop": 65.963,
+  "words": "the guest my boy"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 65.963,
+  "stop": 67.401,
+  "words": "5:57 i took one step back"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 67.401,
+  "stop": 68.65,
+  "words": "from my chair half"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 68.65,
+  "stop": 70.045,
+  "words": "a second later it stood up"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 70.045,
+  "stop": 71.09,
+  "words": "are you going sweetheart"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 71.09,
+  "stop": 72.27,
+  "words": "mom asked it because i was walking"
+ },
+ {
+  "line": 20,
+  "k": 3,
+  "start": 72.27,
+  "stop": 73.272,
+  "words": "toward the back door"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 73.272,
+  "stop": 74.8,
+  "words": "it followed me step for step i opened"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 74.8,
+  "stop": 76.168,
+  "words": "the door and so did it"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 76.168,
+  "stop": 77.135,
+  "words": "5:59 i stepped out"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 77.135,
+  "stop": 78.01,
+  "words": "into the yard and"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 78.01,
+  "stop": 79.29,
+  "words": "it stepped out too copying"
+ },
+ {
+  "line": 22,
+  "k": 4,
+  "start": 79.29,
+  "stop": 80.181,
+  "words": "me perfectly"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 80.181,
+  "stop": 81.02,
+  "words": "i spun around and"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 81.02,
+  "stop": 81.91,
+  "words": "ran back in it spun half"
+ },
+ {
+  "line": 23,
+  "k": 3,
+  "start": 81.91,
+  "stop": 82.779,
+  "words": "a second behind"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 82.779,
+  "stop": 84.01,
+  "words": "i slid across the tiles"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 84.01,
+  "stop": 85.68,
+  "words": "five fifty-nine and fifty-eight"
+ },
+ {
+  "line": 24,
+  "k": 3,
+  "start": 85.68,
+  "stop": 86.946,
+  "words": "i dropped into my chair"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 86.946,
+  "stop": 88.1,
+  "words": "six o'clock the chair was full"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 88.1,
+  "stop": 89.1,
+  "words": "and the guest stood behind"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 89.1,
+  "stop": 90.142,
+  "words": "me with nowhere to sit"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 90.142,
+  "stop": 91.074,
+  "words": "smile slipped for"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 91.074,
+  "stop": 92.0,
+  "words": "the first time you can't"
+ },
+ {
+  "line": 26,
+  "k": 3,
+  "start": 92.0,
+  "stop": 93.01,
+  "words": "fill a chair that's already"
+ },
+ {
+  "line": 26,
+  "k": 4,
+  "start": 93.01,
+  "stop": 93.789,
+  "words": "full i said"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 93.789,
+  "stop": 94.76,
+  "words": "burst into steam like it"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 94.76,
+  "stop": 96.127,
+  "words": "had never been there"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 96.127,
+  "stop": 97.1,
+  "words": "mom dropped her spoon sam"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 97.1,
+  "stop": 97.95,
+  "words": "where have you been your"
+ },
+ {
+  "line": 28,
+  "k": 3,
+  "start": 97.95,
+  "stop": 98.882,
+  "words": "soup's gone cold"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 98.882,
+  "stop": 100.24,
+  "words": "hugged me so hard i couldn't"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 100.24,
+  "stop": 101.33,
+  "words": "breathe and she smiled at"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 101.33,
+  "stop": 102.523,
+  "words": "me the way she had smiled at it"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 102.523,
+  "stop": 103.31,
+  "words": "now we never leave"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 103.31,
+  "stop": 104.32,
+  "words": "a chair empty not"
+ },
+ {
+  "line": 30,
+  "k": 3,
+  "start": 104.32,
+  "stop": 105.232,
+  "words": "even for a minute"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 105.232,
+  "stop": 106.22,
+  "words": "every night mom sets one"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 106.22,
+  "stop": 107.02,
+  "words": "extra place and she"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 107.02,
+  "stop": 108.044,
+  "words": "doesn't know why"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 108.044,
+  "stop": 109.33,
+  "words": "tonight at six the extra"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 109.33,
+  "stop": 110.847,
+  "words": "chair pulled itself"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 110.847,
+  "stop": 111.703,
+  "words": "out"
+ },
+ {
+  "line": 32,
+  "k": 4,
+  "start": 111.703,
+  "stop": 112.922,
+  "words": ""
+ }
+]
