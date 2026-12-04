@@ -172,9 +172,9 @@ local TALK = {
 --</TIMING>
 
 local CAM = {
-	[1] = {{{0, W(10.68, 8.96, -11.49), W(4.74, 5.27, 4.0), 30}, {1, W(10.2, 8.66, -10.25), W(4.74, 5.27, 4.0), 30}, actors = {"Sam", "Guest"}, tight = true, trust = true, linear = true},
-		hk("Sam", 6.4, 4.56, -1.0, -0.25, -1, 7.4), clk(), guest(RE)},
-	[2] = {close("Sam", 5), fk("Sam", {-3.2, 3.6, -3.5}, {0, 4.4, 4.4}, 40, {conv = hall}), fk("Sam", {9.5, 5.6, 6.5}, {0, 4.0, 2.6}, 46, {conv = hall})},
+	[1] = {{{0, W(10.07, 6.24, -13.55), W(5.17, 5.08, 4.0), 34}, {1, W(9.68, 6.15, -12.15), W(5.17, 5.08, 4.0), 34}, actors = {"Sam", "Guest"}, tight = true, trust = true, linear = true},
+		hk("Sam", 7.4, 4.56, -1.9, 0.15, -1, 7.4), clk(), guest(RE)},
+	[2] = {fk("Sam", {0, 5.0, -3.6}, {0, 4.6, 4.4}, 38, {conv = hall}), fk("Sam", {-3.2, 3.6, -3.5}, {0, 4.4, 4.4}, 40, {conv = hall}), fk("Sam", {9.5, 5.6, 6.5}, {0, 4.0, 2.6}, 46, {conv = hall})},
 	[3] = {med("Sam", 10), guest(RE, {dx = 0.2}), close("Sam", 0)},
 	[4] = {hk("Kid1", 0, 4.4, 23, 0.05, -1, 24, {conv = stc, lift = 2.4, fov = 50}), kid("Kid2", -6, 24, MD, {dx = 0.2}), kid("Kid4", 6, 24.5, CU, {dx = -0.2}),
 		{{0, stc(-3, 2.6, 9), stc(-3, 2.0, 17), 36}, {1, stc(-3, 2.55, 9.6), stc(-3, 2.0, 17), 36}, focus = "EC_41", linear = true}, kid("Kid1", 0, 22, MD, {dx = -0.3, dist = 10})},
@@ -221,7 +221,7 @@ local function line(n, setup, run, look) SPEC[n] = {setup = setup, run = run, be
 ---------------------------------------------------------------------------------------------------------- 1-3: replaced
 local function opening(K, o)
 	o = o or {}
-	stage(K, {sit = fam({Guest = "sam"}), at = {Sam = at(6.4, -1.0, 5.0, -12)}, clock = o.clock or "5:59", faces = {Sam = "scared", Mom = "glee", Dad = "neutral", Juno = "stare"}})
+	stage(K, {sit = fam({Guest = "sam"}), at = {Sam = at(7.4, -1.9, 9.8, -13)}, clock = o.clock or "5:59", faces = {Sam = "scared", Mom = "glee", Dad = "neutral", Juno = "stare"}})
 end
 line(1, function(K) opening(K) end, function(K, S_)
 	fx(S_, 0.05, function() K.wave("Sam", 2.6) end)
