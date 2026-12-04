@@ -85,4 +85,10 @@ Script `script.txt` (32 lines, 499 words, ~122 s, user approved 2026-12-02).
 - Approved after the one round (WORKFLOW §1).
 
 ## Open issues
--
+- Opus frame review (2026-12-04): not approved; fix round done (faces front-on, win two-shot, yank, door slam, extra chair), then one small patch for shots still broken. Not re-reviewed.
+- cam_gate still fails about 20 of 104 beats (cut-off / blocked, mostly hand keys trusted from stills or wide fallbacks); close-up share by the gate is 0% (hand keys measure as medium).
+- Frame 1: Sam's head with the beanie is about 37% of frame height, the bare face about 16% (the reviewer counted the face only).
+- Line 11.3: a hat edge covers the left of the frame. Line 2.3: Sam half hidden by the door. Some wide table shots (5.2, 6.2) are planner fallbacks.
+- The half-second lag is visible only in motion; not yet checked on video.
+- Faces: BoldFace refitted inside the head (user complaint: eyes and mouth hung off); Last Picked shipped with the old fit.
+- New kit changes under the freeze, all fixes for broken shots: BoldFace fit / no skin patches / teeth; Framer `tight` (head-only check); DirectorCam `trust` (hand-verified key).

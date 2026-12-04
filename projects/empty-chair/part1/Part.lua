@@ -135,6 +135,15 @@ end
 local function CU(subj, x, y, z, dx, dz, o) return hk(subj, x, y, z, dx, dz, 9.6, o) end                 -- head about 30%
 local function RE(subj, x, y, z, dx, dz, o) return hk(subj, x, y, z, dx, dz, 7.4, o) end                 -- face-filling react
 local function MD(subj, x, y, z, dx, dz, o) o = o or {}; o.dy = o.dy or -1.0; return hk(subj, x, y, z, dx, dz, o.dist or 13, o) end
+local function fk(subj, a, l, fov, o)   -- verified on stills: from a to look point l, 8% push, never replaced by the planner
+	local conv = (o and o.conv) or W
+	local from, look = conv(a[1], a[2], a[3]), conv(l[1], l[2], l[3])
+	local k = {{0, from, look, fov}, {1, from:Lerp(look, 0.08), look, fov}, linear = true, trust = true}
+	if type(subj) == "table" then k.actors = subj else k.actor = subj end
+	return k
+end
+local function mg(dx, d) return fk({"Mom", "Guest"}, {3.4 + dx * d, 6.8, 6.8 - d}, {3.4, 4.9, 6.8}, 42) end   -- Mom holding the Guest, always from the front
+local function hall(x, y, z) return IF.Hl(x, y, z) end
 -- the family at the table, and Sam beside it (front, screen-left of the Guest)
 local function guest(f, o) return f("Guest", 2.2, 5.15, 6.6, (o and o.dx) or -0.12, -1, o) end
 local function sam(f, o) return f("Sam", 4.8, 4.56, -1.0, (o and o.dx) or -0.3, -0.95, o) end
@@ -165,43 +174,44 @@ local TALK = {
 local CAM = {
 	[1] = {{{0, W(10.68, 8.96, -11.49), W(4.74, 5.27, 4.0), 30}, {1, W(10.2, 8.66, -10.25), W(4.74, 5.27, 4.0), 30}, actors = {"Sam", "Guest"}, tight = true, trust = true, linear = true},
 		hk("Sam", 6.4, 4.56, -1.0, -0.25, -1, 7.4), clk(), guest(RE)},
-	[2] = {close("Sam", 5), med("Sam", -20), med("Sam", 0, {dist = 1.3})},
+	[2] = {close("Sam", 5), fk("Sam", {-3.2, 3.6, -3.5}, {0, 4.4, 4.4}, 40, {conv = hall}), fk("Sam", {9.5, 5.6, 6.5}, {0, 4.0, 2.6}, 46, {conv = hall})},
 	[3] = {med("Sam", 10), guest(RE, {dx = 0.2}), close("Sam", 0)},
 	[4] = {hk("Kid1", 0, 4.4, 23, 0.05, -1, 24, {conv = stc, lift = 2.4, fov = 50}), kid("Kid2", -6, 24, MD, {dx = 0.2}), kid("Kid4", 6, 24.5, CU, {dx = -0.2}),
 		{{0, stc(-3, 2.6, 9), stc(-3, 2.0, 17), 36}, {1, stc(-3, 2.55, 9.6), stc(-3, 2.0, 17), 36}, focus = "EC_41", linear = true}, kid("Kid1", 0, 22, MD, {dx = -0.3, dist = 10})},
 	[5] = {juno(CU), table_(), sam(CU, {dx = 0.1}), dad(MD)},
-	[6] = {mom(CU), hk({"Mom", "Guest"}, 4.6, 5.2, 5.0, -0.2, -1, 17, {lift = 2.6, fov = 46}), sam(RE)},
+	[6] = {mom(CU), hk({"Mom", "Guest"}, 4.6, 5.2, 5.0, -0.2, -1, 17, {lift = 2.6, fov = 46}), hk("Sam", 4.8, 4.56, -1.0, -0.3, -0.95, 7.4, {lift = -0.6})},
 	[7] = {hk({"Dad", "Sam"}, -5.6, 4.8, 1.2, 0.1, -1, 15, {lift = 1.4, fov = 44}), dad(CU, {dx = 0.9}), hk({"Dad", "Sam"}, -5.6, 4.8, 1.2, 0.4, -1, 14, {lift = 1.0, fov = 44})},
 	[8] = {juno(CU), ins("FM_ECPeas", 0.2, 0.7, -1), hk({"Juno", "Guest"}, -0.4, 5.0, 6.6, 0, -1, 15, {lift = 1.6, fov = 44}), juno(MD, {dx = 0.4})},
 	[9] = {guest(MD), guest(CU, {dx = 0.15}), guest(RE)},
 	[10] = {sam(CU), sam(MD, {dx = 0.25}), guest(MD, {dx = -0.35})},
-	[11] = {clk(-0.4), hk({"Sam", "Guest"}, 4.6, 3.8, 8.8, 0.25, -1, 15, {lift = 6.0, fov = 44}), hk("Guest", 4.8, 3.2, 8.8, 0.45, -1, 10, {lift = 6.5, fov = 40}),
+	[11] = {clk(-0.4), fk({"Sam", "Guest"}, {6.5, 11.5, -5.0}, {2.8, 3.8, 9.0}, 36), fk("Guest", {7.5, 10.0, -2.5}, {4.6, 3.0, 8.8}, 30),
 		hk("Guest", 4.8, 3.2, 8.6, -0.3, -1, 13, {lift = 6.5, fov = 40})},
-	[12] = {hk("Mom", 4.7, 5.27, 7.4, -0.5, -0.87, 11, {lift = 1.4}), hk({"Mom", "Guest"}, 3.4, 5.0, 6.8, -0.1, -1, 13, {lift = 1.8, fov = 44}), hk("Mom", 4.7, 5.27, 7.4, -1, -0.45, 8.5, {lift = 1.2})},
-	[13] = {hk({"Mom", "Guest"}, 3.4, 5.0, 6.8, 0.1, -1, 15, {lift = 1.8, fov = 44}), hk("Sam", -4.4, 4.56, -1.0, 0.25, -0.97, 7.4), hk("Mom", 4.7, 5.27, 7.4, -1, -0.45, 8.5, {lift = 1.2})},
+	[12] = {hk("Mom", 4.7, 5.27, 7.4, -0.5, -0.87, 11, {lift = 1.4}), hk({"Mom", "Guest"}, 3.4, 5.0, 6.8, -0.1, -1, 13, {lift = 1.8, fov = 44}), mg(-0.3, 11)},
+	[13] = {hk({"Mom", "Guest"}, 3.4, 5.0, 6.8, 0.1, -1, 15, {lift = 1.8, fov = 44}), hk("Sam", -4.4, 4.56, -1.0, 0.25, -0.97, 7.4), mg(0.25, 10.5)},
 	[14] = {hk("Sam", -4.4, 4.56, -1.0, 0.1, -1, 12, {dy = -1.0}), hk({"Mom", "Guest"}, 3.4, 5.0, 6.8, -0.1, -1, 12, {lift = 1.8, fov = 44}), guest(RE)},
 	[15] = {hk("Sam", 9.5, 3.0, 9.5, -0.35, -0.94, 11, {lift = 5.5}), guest(MD), hk("Sam", 9.5, 3.0, 9.5, -0.2, -1, 8, {lift = 4.4}),
-		ins("SamPlace", 0.2, 0.7, -1)},
+		guest(CU, {dx = 0.3})},
 	[16] = {hk({"Sam", "Guest"}, 4.1, 4.0, -1.5, 0, -1, 13.5, {lift = 1.0, fov = 54}), hk({"Sam", "Guest"}, 4.1, 4.2, -1.5, -0.2, -1, 13, {lift = 0.8, fov = 54}),
 		hk("Sam", 6.2, 4.56, -1.5, -0.1, -1, 9)},
-	[17] = {sam(CU), mom(CU, {dx = -0.9}), sam(MD, {dx = 0.2})},
-	[18] = {hk({"Mom", "Guest"}, 3.4, 5.0, 6.8, -0.1, -1, 14, {lift = 1.8, fov = 44}), hk("Mom", 4.7, 5.27, 7.4, -1, -0.45, 8.5, {lift = 1.2}), hk("Sam", -4.4, 4.56, -1.0, 0.2, -1, 7.4)},
+	[17] = {hk("Sam", 4.8, 4.56, -1.0, -0.3, -0.95, 9.6, {lift = -0.6}), mom(CU, {dx = -0.9}), sam(MD, {dx = 0.2})},
+	[18] = {hk({"Mom", "Guest"}, 3.4, 5.0, 6.8, -0.1, -1, 14, {lift = 1.8, fov = 44}), mg(-0.28, 10), hk("Sam", -4.4, 4.56, -1.0, 0.2, -1, 7.4, {lift = -0.6})},
 	[19] = {clk(), hk("Sam", 5.2, 4.56, 8.4, -0.1, -1, 12, {lift = 1.8, dy = -0.6}), hk({"Sam", "Guest"}, 3.9, 4.6, 9.0, 0, -1, 17, {lift = 2.8, fov = 44})},
-	[20] = {mom(CU), med("Sam", 40), two("Sam", "Guest", {dist = 1.2})},
+	[20] = {mom(CU), med("Sam", 40), fk({"Sam", "Guest"}, {11.5, 6.8, -8.0}, {11.0, 3.8, 6.0}, 48)},
 	[21] = {two("Sam", "Guest", {dist = 1.25}), two("Sam", "Guest", {dist = 1.1, pad = 2})},
 	[22] = {hand({actor = "Sam"}, {31, 4.2, 1.5}, {22, 4.6, 3.6}, 55, {30, 4.3, 1.8}, {22, 4.8, 3.6}),   -- from the yard: Sam in the lit doorway
 		two("Sam", "Guest", {side = V3(0, 0, -1)}), close("Guest", 70), med("Sam", 70)},
-	[23] = {med("Sam", 50), two("Sam", "Guest", {dist = 1.2}), {{0, W(34, 6, 14), W(21, 4.4, 6), 44}, {1, W(33, 5.8, 13.4), W(21, 4.4, 6), 44}, actor = "Guest", tight = true, linear = true}},
-	[24] = {{{0, W(6, 8.4, -6), W(8.0, 3.4, 9.3), 46}, {1, W(5.6, 8.0, -4.8), W(5.6, 3.6, 9.2), 46}, actor = "Sam", trust = true, linear = true}, clk(), seat(CU, {dx = -0.05})},
-	[25] = {clk(-0.5), hk({"Sam", "Guest"}, 3.2, 5.2, 7.5, 0, -1, 14, {lift = 1.8, fov = 44}), hk("Sam", 2.2, 5.15, 6.6, 0.3, -0.95, 11, {dy = -0.4, lift = 1.2})},
-	[26] = {hk("Guest", 4.6, 4.7, 9.2, 0.1, -1, 9, {lift = 3.4}), seat(CU, {dx = -0.1}), hk("Guest", 4.6, 4.7, 9.2, 0.1, -1, 12, {lift = 4.4}), hk("Guest", 4.6, 4.7, 9.2, 0.1, -1, 7.4, {lift = 2.8})},
+	[23] = {fk("Sam", {19.2, 5.6, 3.0}, {25.0, 4.3, 3.0}, 46), fk({"Sam", "Guest"}, {9.0, 6.5, 1.0}, {20.0, 4.0, 4.6}, 44),
+		{{0, W(34, 6, 14), W(21, 4.4, 6), 44}, {1, W(33, 5.8, 13.4), W(21, 4.4, 6), 44}, actor = "Guest", tight = true, linear = true}},
+	[24] = {fk("Sam", {-1.0, 10.0, -3.0}, {7.5, 3.4, 9.4}, 46), clk(), seat(CU, {dx = -0.05})},
+	[25] = {clk(-0.5), fk({"Sam", "Guest"}, {4.3, 6.6, -3.2}, {3.3, 4.8, 7.6}, 46), seat(CU, {dx = 0.3})},
+	[26] = {fk("Guest", {5.0, 6.4, 0.0}, {4.6, 4.8, 9.2}, 34), seat(CU, {dx = -0.1}), fk("Guest", {5.0, 7.4, -2.5}, {4.6, 4.8, 9.2}, 36), fk("Guest", {5.0, 6.0, 2.2}, {4.6, 4.8, 9.2}, 32)},
 	[27] = {hk("Sam", 3.4, 4.8, 8.0, 0.05, -1, 13, {lift = 3.4, fov = 44}), seat(CU)},
 	[28] = {hk("Mom", 6.8, 5.27, 6.6, -0.45, -0.9, 9.6), hk({"Mom", "Sam"}, 4.5, 5.0, 6.6, -0.1, -1, 14, {lift = 1.6, fov = 44}),
 		hk("Mom", 6.8, 5.27, 6.6, -0.6, -0.8, 7.4)},
 	[29] = {hk({"Mom", "Sam"}, 3.6, 5.0, 6.7, 0, -1, 14, {lift = 1.6, fov = 44}), hk("Mom", 5.0, 5.27, 6.9, -0.4, -0.92, 9, {lift = 1.4}), seat(CU, {dx = -0.25})},
 	[30] = {hk({"Sam", "Juno"}, -0.4, 5.0, 6.6, 0, -1, 17, {lift = 3.0, fov = 46}), juno(CU), seat(MD, {dx = -0.3})},
 	[31] = {hk("Mom", -6.8, 5.27, -1.6, 0.7, -0.7, 11, {lift = 2.2, dy = -1.0}), ins("FM_ECPlate", 0.2, 0.8, -1), hk("Mom", -6.8, 5.27, -1.6, 0.9, -0.45, 8.5)},
-	[32] = {clk(), ins("Chair_extra", 0.5, 0.35, -1), seat(RE), seat(MD, {dx = 0.2})},
+	[32] = {clk(), fk("Sam", {-9.8, 8.6, -9.0}, {-3.4, 2.4, -0.6}, 44), seat(RE), fk("Sam", {-3.0, 9.5, -12.5}, {-3.5, 2.6, 0.0}, 40)},
 }
 -- END CAM
 
@@ -260,12 +270,12 @@ end
 line(5, function(K) dinner(K, {clock = "6:00"}) end, function(K, S_)
 	eat(K, S_, "Dad", 0.2, 1.3); eat(K, S_, "Guest", 0.7, 1.5); eat(K, S_, "Mom", 1.1, 1.8)
 	cue(K, S_, "Sam", S_.beat(3) - 0.1, nil, "scared", "reach")
-	cue(K, S_, "Sam", S_.beat(4), nil, "sad", "headdown")
+	cue(K, S_, "Sam", S_.beat(4), nil, "sad", nil)
 end)
 line(6, function(K) dinner(K) end, function(K, S_)
 	cue(K, S_, "Mom", 0.1, nil, "glee", "reach")                             -- serves it
 	eat(K, S_, "Guest", 0.8, 1.2)
-	cue(K, S_, "Sam", S_.beat(3) - 0.1, nil, "sad", "headdown")
+	cue(K, S_, "Sam", S_.beat(3) - 0.1, nil, "sad", nil)
 end)
 line(7, function(K)
 	stage(K, {sit = fam({Guest = "sam"}), at = {Sam = at(-4.4, -0.6, -7, -6)}, clock = "6:00", faces = {Sam = "scared", Mom = "glee", Dad = "neutral", Juno = "stare"}})
@@ -323,7 +333,7 @@ end, function(K, S_)
 end)
 line(13, function(K) onChair(K, {Mom = "sad", Sam = "sad", Juno = "stare"}); K.pose("Mom", "carry", 0) end, function(K, S_)
 	cue(K, S_, "Mom", S_.beat(2) - 0.1, nil, "glee", nil)
-	cue(K, S_, "Sam", S_.beat(3) - 0.1, nil, "cry", "headdown")
+	cue(K, S_, "Sam", S_.beat(3) - 0.1, nil, "cry", nil)
 end)
 line(14, function(K) onChair(K, {Mom = "glee", Sam = "angry", Juno = "worried"}); K.pose("Mom", "carry", 0) end, function(K, S_)
 	cue(K, S_, "Sam", 0.1, "point", "angry", nil)
@@ -349,12 +359,12 @@ end, function(K, S_)
 	cue(K, S_, "Sam", S_.beat(4) - 0.1, nil, "shocked", nil)
 end)
 line(17, function(K) dinner(K, {clock = "6:00", sam = "sad", mom = "neutral"}) end, function(K, S_)
-	cue(K, S_, "Sam", 0.2, nil, "cry", "headdown")
+	cue(K, S_, "Sam", 0.2, nil, "cry", nil)
 	fx(S_, S_.beat(3), function() K.turn("Mom", R(12, 12)) end)              -- looks right past him
 end)
 line(18, function(K) onChair(K, {Mom = "glee", Sam = "cry", Juno = "sad"}) end, function(K, S_)
 	cue(K, S_, "Mom", 0.3, nil, "glee", "carry")
-	cue(K, S_, "Sam", S_.beat(3) - 0.1, nil, "sad", "headdown")
+	cue(K, S_, "Sam", S_.beat(3) - 0.1, nil, "sad", nil)
 end)
 
 ---------------------------------------------------------------------------------------------------------- 19-23: lead it out
@@ -411,23 +421,23 @@ end, function(K, S_)
 	fx(S_, math.max(b2, b3 - 0.1), function() sitAt(K, "Sam", "sam"); K.face("Sam", "scared", 0) end)
 end)
 local function full(K, faces, from)   -- Sam in the chair, the Guest behind it with nowhere to sit
-	stage(K, {sit = fam({Sam = "sam"}), at = {Guest = from or at(4.6, 9.2, 3.0, -6)}, clock = "6:00", faces = faces})
+	stage(K, {sit = fam({Sam = "sam"}), at = {Guest = from or at(4.6, 9.2, 4.8, -10)}, clock = "6:00", faces = faces})
 end
-line(25, function(K) full(K, {Sam = "worried", Mom = "shocked", Juno = "glee"}, at(11, 9.6, 4.6, 9.2)) end, function(K, S_)
+line(25, function(K) full(K, {Sam = "worried", Mom = "shocked", Juno = "shocked"}, at(11, 9.6, 4.6, 9.2)) end, function(K, S_)
 	go(K, S_, 0.1, "Guest", R(4.6, 9.2), 9)                                 -- it arrives too late
 	cue(K, S_, "Guest", S_.beat(2), nil, nil, "reach")                       -- reaches for a seat that is taken
-	cue(K, S_, "Sam", S_.beat(3) - 0.1, nil, "glee", nil)
+	cue(K, S_, "Sam", S_.beat(3) - 0.1, nil, "angry", nil)
 end)
-line(26, function(K) full(K, {Sam = "angry", Juno = "glee"}) end, function(K, S_)
+line(26, function(K) full(K, {Sam = "angry", Juno = "shocked"}) end, function(K, S_)
 	local b2 = S_.beat(2)
 	cue(K, S_, "Guest", 0.35, nil, "shocked", nil)                           -- the smile slips
-	cue(K, S_, "Sam", b2, nil, "smirk", nil)
+	cue(K, S_, "Sam", b2, nil, "angry", nil)
 	cue(K, S_, "Guest", S_.beat(3), nil, "worried", "flinch")
 end)
 line(27, function(K) full(K, {Sam = "shocked", Guest = "shocked", Juno = "shocked"}) end, function(K, S_)
 	fx(S_, 0.35, function() steam(W(4.6, 3.6, 9.2)) end)
 	fx(S_, 0.55, function() K.offstage("Guest") end)
-	cue(K, S_, "Sam", S_.beat(2), nil, "glee", nil)
+	cue(K, S_, "Sam", S_.beat(2), nil, "worried", nil)
 end)
 
 ---------------------------------------------------------------------------------------------------------- 28-32: home, and the sting
