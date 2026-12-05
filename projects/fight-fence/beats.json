@@ -1,0 +1,723 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 0.9,
+  "words": "every fight in this"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 0.9,
+  "stop": 1.8,
+  "words": "town builds a"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 1.8,
+  "stop": 2.7,
+  "words": "fence and today"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 2.7,
+  "stop": 4.562,
+  "words": "i called my best friend a thief"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 4.562,
+  "stop": 5.562,
+  "words": "my red bike was gone"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 5.562,
+  "stop": 6.562,
+  "words": "and juno had asked to"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 6.562,
+  "stop": 7.705,
+  "words": "borrow it yesterday"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 7.705,
+  "stop": 8.689,
+  "words": "you took it i yelled"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 8.689,
+  "stop": 10.205,
+  "words": "and one wooden board shot out"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 10.205,
+  "stop": 11.96,
+  "words": "up of the sidewalk between our feet"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 11.96,
+  "stop": 13.401,
+  "words": "i did not juno shouted"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 13.401,
+  "stop": 15.02,
+  "words": "back and a second board slammed up"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 15.02,
+  "stop": 15.883,
+  "words": "right beside it"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 15.883,
+  "stop": 17.6,
+  "words": "any fence with ten boards at sunset"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 17.6,
+  "stop": 18.47,
+  "words": "stays forever"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 18.47,
+  "stop": 20.18,
+  "words": "and you never see that person again"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 20.18,
+  "stop": 21.78,
+  "words": "mom has one across her backyard"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 21.78,
+  "stop": 22.73,
+  "words": "nine years old"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 22.73,
+  "stop": 24.56,
+  "words": "she says three words take a board down"
+ },
+ {
+  "line": 6,
+  "k": 4,
+  "start": 24.56,
+  "stop": 26.331,
+  "words": "and she never said them to her sister"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 26.331,
+  "stop": 27.54,
+  "words": "juno stamped her foot"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 27.54,
+  "stop": 28.73,
+  "words": "you always blame"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 28.73,
+  "stop": 29.6,
+  "words": "me three boards"
+ },
+ {
+  "line": 7,
+  "k": 4,
+  "start": 29.6,
+  "stop": 31.702,
+  "words": "because you always cheat four"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 31.702,
+  "stop": 32.57,
+  "words": "i heard hammering"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 32.57,
+  "stop": 34.482,
+  "words": "the carpenter was walking up birch street"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 34.482,
+  "stop": 35.63,
+  "words": "ducked under a streetlight"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 35.63,
+  "stop": 36.67,
+  "words": "tied on a leather apron"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 36.67,
+  "stop": 38.587,
+  "words": "and grinned with a mouth full of nails"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 38.587,
+  "stop": 39.75,
+  "words": "good fight he said"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 39.75,
+  "stop": 41.252,
+  "words": "spitting a nail into his"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 41.252,
+  "stop": 42.566,
+  "words": "hand don't stop now"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 42.566,
+  "stop": 43.413,
+  "words": "at the playground"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 43.413,
+  "stop": 44.71,
+  "words": "i told everyone she was a thief"
+ },
+ {
+  "line": 11,
+  "k": 3,
+  "start": 44.71,
+  "stop": 46.302,
+  "words": "a fifth board followed me there"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 46.302,
+  "stop": 47.93,
+  "words": "at school juno told everyone"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 47.93,
+  "stop": 50.474,
+  "words": "i still sleep with a night light six seven"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 50.474,
+  "stop": 51.95,
+  "words": "now i couldn't see her face"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 51.95,
+  "stop": 52.98,
+  "words": "only her sneakers"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 52.98,
+  "stop": 54.35,
+  "words": "under the bottom board"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 54.35,
+  "stop": 55.49,
+  "words": "two hours until sunset"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 55.49,
+  "stop": 57.2,
+  "words": "i kicked the fence as hard as i could"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 57.2,
+  "stop": 58.768,
+  "words": "and my toe nearly broke"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 58.768,
+  "stop": 60.497,
+  "words": "the carpenter knelt down and held"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 60.497,
+  "stop": 61.408,
+  "words": "out his own hammer"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 61.408,
+  "stop": 62.428,
+  "words": "want it gone hit it"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 62.428,
+  "stop": 64.31,
+  "words": "i swung with everything i had"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 64.31,
+  "stop": 66.155,
+  "words": "bang the hammer didn't break a thing"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 66.155,
+  "stop": 67.31,
+  "words": "it drove a nail in"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 67.31,
+  "stop": 68.73,
+  "words": "because hitting is fighting too"
+ },
+ {
+  "line": 17,
+  "k": 3,
+  "start": 68.73,
+  "stop": 70.09,
+  "words": "a brand new board jumped up"
+ },
+ {
+  "line": 17,
+  "k": 4,
+  "start": 70.09,
+  "stop": 70.957,
+  "words": "eight"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 70.957,
+  "stop": 71.93,
+  "words": "sam please"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 71.93,
+  "stop": 73.45,
+  "words": "juno said very small"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 73.45,
+  "stop": 74.42,
+  "words": "you started it"
+ },
+ {
+  "line": 18,
+  "k": 4,
+  "start": 74.42,
+  "stop": 75.699,
+  "words": "i yelled nine"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 75.699,
+  "stop": 76.75,
+  "words": "carpenter smiled"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 76.75,
+  "stop": 78.979,
+  "words": "and every nail in his mouth clicked together"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 78.979,
+  "stop": 80.37,
+  "words": "sun touched the roofs"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 80.37,
+  "stop": 81.109,
+  "words": "nine boards"
+ },
+ {
+  "line": 20,
+  "k": 3,
+  "start": 81.109,
+  "stop": 82.69,
+  "words": "the carpenter held up one last"
+ },
+ {
+  "line": 20,
+  "k": 4,
+  "start": 82.69,
+  "stop": 85.08,
+  "words": "nail and waited for one more angry word"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 85.08,
+  "stop": 85.8,
+  "words": "i ran home for rope"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 85.8,
+  "stop": 87.19,
+  "words": "to pull the whole thing down"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 87.19,
+  "stop": 88.21,
+  "words": "and there was my red bike"
+ },
+ {
+  "line": 21,
+  "k": 4,
+  "start": 88.21,
+  "stop": 89.382,
+  "words": "behind our garage"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 89.382,
+  "stop": 90.914,
+  "words": "i had ridden it home myself last"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 90.914,
+  "stop": 92.179,
+  "words": "night juno never took it"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 92.179,
+  "stop": 93.8,
+  "words": "i raced back the carpenter was"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 93.8,
+  "stop": 94.73,
+  "words": "crouched at the fence"
+ },
+ {
+  "line": 23,
+  "k": 3,
+  "start": 94.73,
+  "stop": 96.504,
+  "words": "whispering to juno through the cracks"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 96.504,
+  "stop": 97.73,
+  "words": "was one knothole"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 97.73,
+  "stop": 98.61,
+  "words": "left i knocked on the"
+ },
+ {
+  "line": 24,
+  "k": 3,
+  "start": 98.61,
+  "stop": 99.81,
+  "words": "wood two taps then one"
+ },
+ {
+  "line": 24,
+  "k": 4,
+  "start": 99.81,
+  "stop": 101.967,
+  "words": "our secret knock since we were five"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 101.967,
+  "stop": 103.47,
+  "words": "nothing the carpenter whispered"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 103.47,
+  "stop": 105.106,
+  "words": "faster into her side of the fence"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 105.106,
+  "stop": 105.95,
+  "words": "was wrong"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 105.95,
+  "stop": 107.07,
+  "words": "i said into the hole"
+ },
+ {
+  "line": 26,
+  "k": 3,
+  "start": 107.07,
+  "stop": 108.639,
+  "words": "you didn't take my bike"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 108.639,
+  "stop": 110.18,
+  "words": "crack one board fell flat"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 110.18,
+  "stop": 111.081,
+  "words": "on the sidewalk"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 111.081,
+  "stop": 112.15,
+  "words": "i was wrong that you"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 112.15,
+  "stop": 112.95,
+  "words": "cheat i was wrong"
+ },
+ {
+  "line": 28,
+  "k": 3,
+  "start": 112.95,
+  "stop": 114.567,
+  "words": "your drawing of me did not look"
+ },
+ {
+  "line": 28,
+  "k": 4,
+  "start": 114.567,
+  "stop": 116.06,
+  "words": "like a potato two more fell"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 116.06,
+  "stop": 117.721,
+  "words": "carpenter grabbed at the falling"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 117.721,
+  "stop": 118.89,
+  "words": "boards stop that he roared"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 118.89,
+  "stop": 120.409,
+  "words": "remember what she said about you"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 120.409,
+  "stop": 121.79,
+  "words": "then came a tiny knock"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 121.79,
+  "stop": 123.577,
+  "words": "two taps then one"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 123.577,
+  "stop": 124.36,
+  "words": "was wrong too"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 124.36,
+  "stop": 125.31,
+  "words": "juno whispered"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 125.31,
+  "stop": 126.827,
+  "words": "i told them about your night light"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 126.827,
+  "stop": 128.37,
+  "words": "both sides had said it now"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 128.37,
+  "stop": 130.04,
+  "words": "the whole fence came down at once"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 130.04,
+  "stop": 132.468,
+  "words": "and the carpenter's hammer snapped in half"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 132.468,
+  "stop": 134.31,
+  "words": "mom had watched all of it from our porch"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 134.31,
+  "stop": 135.9,
+  "words": "she walked to the backyard and knocked on"
+ },
+ {
+  "line": 33,
+  "k": 3,
+  "start": 135.9,
+  "stop": 136.866,
+  "words": "nine years of wood"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 136.866,
+  "stop": 137.93,
+  "words": "it's me she said"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 137.93,
+  "stop": 139.79,
+  "words": "i was wrong and after nine years"
+ },
+ {
+  "line": 34,
+  "k": 3,
+  "start": 139.79,
+  "stop": 142.744,
+  "words": "somebody knocked back"
+ }
+]

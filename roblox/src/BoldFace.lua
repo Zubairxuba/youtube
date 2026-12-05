@@ -28,6 +28,18 @@ M.PRESETS = {
 	determined = {eye = {w = 66, h = 66, pupil = 42, lid = 0},    brow = {ang = 18, y = 46, len = 82},  mouth = {"S", 1}},
 	creepy     = {eye = {w = 70, h = 70, pupil = 10, lid = 0},    brow = {ang = 14, y = 30, len = 84}, mouth = {"X", 1}},
 }
+-- HERO faces (user 2026-12-06: "too innocent, some attitude, a gentleman"): a blend of the A attitude / B gentleman / C cool mockups
+-- (reference/char_upgrade/12_hero_face_options.jpg): half-lidded eyes, one raised brow, a small confident smirk. Used for heads of models named Sam*.
+-- Big reactions (scared, shocked, cry) stay wide-eyed so the story still reads; the calm and angry faces get the attitude.
+M.HERO = {
+	determined = {eye = {w = 64, h = 58, pupil = 38, lid = 0.28}, brow = {ang = 8, y = 36, len = 82, one = true}, mouth = {"S", 0.95}},
+	neutral    = {eye = {w = 62, h = 60, pupil = 36, lid = 0.25}, brow = {ang = 5, y = 35, len = 76, one = true}, mouth = {"S", 0.8}},
+	stare      = {eye = {w = 62, h = 60, pupil = 36, lid = 0.3},  brow = {ang = 6, y = 35, len = 78, one = true}, mouth = {"L", 1}},
+	angry      = {eye = {w = 64, h = 52, pupil = 36, lid = 0.42}, brow = {ang = 18, y = 40, len = 90, one = true}, mouth = {"G", 1}},
+	worried    = {eye = {w = 64, h = 68, pupil = 36, lid = 0.12}, brow = {ang = -14, y = 30, len = 74, one = true}, mouth = {"N", 0.7}},
+	sad        = {eye = {w = 62, h = 66, pupil = 38, lid = 0.3},  brow = {ang = -20, y = 33, len = 76, one = true}, mouth = {"N", 0.85}},
+	grin       = {eye = {w = 62, h = 60, pupil = 36, lid = 0.3},  brow = {ang = 4, y = 34, len = 76, one = true}, mouth = {"S", 1.05}},
+}
 -- uploaded atlases (roblox/faces/make.py): 2x2 cells of 512x320 = talk steps 0, 1/3, 2/3, 1
 M.MOUTHS = {O = 111059688123345, D = 80077003910115, N = 97242307123161, G = 132505437413897, L = 101919294642119, S = 85039773150494, X = 87595702161067}
 local MOUTH_TOP = 142   -- layout y every mouth hangs from
@@ -57,7 +69,9 @@ local function drawMouth(g, m, open)
 end
 
 function M.apply(head, preset, open)
-	local p = M.PRESETS[preset] or M.PRESETS.neutral
+	local model = head:FindFirstAncestorOfClass("Model")
+	local hero = model and model.Name:sub(1, 3) == "Sam" and M.HERO[preset]
+	local p = hero or M.PRESETS[preset] or M.PRESETS.neutral
 	-- the Head mesh is drawn 1.25x its part, so a SurfaceGui on the part sits inside the mesh: use a plate in front of it
 	-- the plate and SurfaceGui are made once and reused: a NEW SurfaceGui can take seconds to draw, so a face change only redraws the frames
 	local plate = head:FindFirstChild("BoldPlate")
