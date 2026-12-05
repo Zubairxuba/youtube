@@ -103,4 +103,5 @@ Script `script.txt`: 35 lines, 565 words, ~138 s. Approved 2026-12-05 (outdoor b
 
 ## Open issues
 - 48 h numbers due: I Believe You, Whoever Is Picked Last Gets Kept.
-- Faint face-plate box beside Sam's head against sky.
+- Faint face-plate box beside Sam's head against sky: visible in the delivered video's close-ups (e.g. 8.9 s).
+- Face stills shown to the user only after the take (`qa/delivered_faces.jpg`).

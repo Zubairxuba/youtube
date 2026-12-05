@@ -3,7 +3,7 @@
 # Records Studio's WHOLE viewport (landscape) once; assemble.py cuts the 9:16 Short and the 16:9 long video from it.
 # Hides Warp, parks the mouse pointer in the screen corner (it showed in the video), brings Studio forward.
 DIR="$(cd "$(dirname "$0")" && pwd)"
-VIEW="3534:2014:574:390"   # Studio viewport on the 4112x2658 screen (re-measure if the Studio window layout changes)
+VIEW="4096:1954:8:470"   # viewport = [CAMVP] x2 (2026-12-06); re-measure if the Studio window layout changes
 "$DIR/warp.sh" hide >/dev/null; sleep 0.8; open -a RobloxStudio; sleep 1.2
 /Users/macbookm1max/Desktop/youtube/studio/bin/parkmouse
 ( ffmpeg -v error -y -f avfoundation -pixel_format nv12 -framerate 30 -capture_cursor 0 -i "Capture screen 0:none" -t "$2" \
