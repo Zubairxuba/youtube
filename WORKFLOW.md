@@ -47,7 +47,7 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 3. **A visible villain** with one frightening look.
 4. **Says itself in a title** of at most 45 characters a 10-year-old understands ("In This Town, ...", "Everyone ...", "Never ...").
 5. **A deadline or a number.** 6. **Frame 1 can show the hero and the threat together.** 7. **A plan the hero tries that can backfire.** 8. **Not a premise the references already used.**
-### 3b. Structure (110-160 s, 455-655 words, 30-45 lines; 4.1 words/s incl. pauses)
+### 3b. Structure (110-160 s, 405-585 words, 30-45 lines; narration 220 words a minute incl. pauses, user 2026-12-06)
 - **Line 1 = the hero's problem inside the rule**, over frame 1 showing it, with the rule as world text (a sign, paper or screen).
 - **Rule explained and an event hitting the hero by 0:10**; after that every line is an event or an action, never explanation. The hero and the person they love are clear by ~20 s.
 - **Middle:** the villain wins ground in short shown beats, 2-3 dialogue exchanges; plant the line that explains the twist.

@@ -3,7 +3,7 @@
 Read this only while building, rehearsing, filming or assembling. The rules are in `WORKFLOW.md`; this file holds the commands and kit facts behind them (moved from WORKFLOW v3 on 2026-12-01). When a fact here is wrong, fix it here.
 
 ## K1. Voice and timeline
-- `studio/voice.py` (Chatterbox, the channel voice **Puck**, one narrator for every line). `voices.json` = per-line `exaggeration` at the held setting (§G Block 2): default 0.75, per line 0.45-0.85 (calm low, scared high), `cfg_weight` 0.4, temperature 0.8; only Block 2's test videos differ. No `pace` key (measured 4.1 words/s incl. pauses, 2026-11-30).
+- `studio/voice.py` (Chatterbox, the channel voice **Puck**, one narrator for every line). `voices.json` = per-line `exaggeration` at the held setting (§G Block 2): default 0.75, per line 0.45-0.85 (calm low, scared high), `cfg_weight` 0.4, temperature 0.8; only Block 2's test videos differ. No `pace` key. Narration target 220 words a minute incl. pauses (user 2026-12-06): the kit narrator's own pace, so do not speed it up.
 - Check every line with `qa_voice.py`; Chatterbox drops words. Re-voice a bad line with a new `seed` and `cfg_weight: 0.4`.
 - `timeline.py` (LEAD 0.08, GAP 0.06, MIN_SHOT 1.0; at most ~6 `EXTRA` pauses of 0.35 s or less) -> `make_timeline_lua.py` (~1.2 s beats; `force.json` forces cuts where an action needs its own shot) -> `quotes.py` (lip-sync clips, `studio/lips.py`).
 - Word times are proportional inside each line (Whisper drifts).

@@ -13,8 +13,8 @@ sil = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(d / "narration.mp3"), 
 gaps = [float(x) for x in re.findall(r"silence_duration: ([\d.]+)", sil)]
 
 rows = [  # (name, value, ok-range, kit gold)
-    ("words per minute", len(words) / end * 60, (255, 280), "255-280"),
-    ("words in first 15 s", sum(1 for s in words if s < 15), (68, 75), "68-75"),
+    ("words per minute", len(words) / end * 60, (210, 230), "210-230"),   # target 220 (user 2026-12-06)
+    ("words in first 15 s", sum(1 for s in words if s < 15), (50, 60), "50-60"),
     ("cuts per minute", len(beats) / end * 60, (50, 60), "50-60"),
     ("average shot (s)", end / len(beats), (0.9, 1.3), "0.9-1.3"),
     ("pauses over 0.3 s", sum(1 for g in gaps if g > 0.3), (0, 5), "under 6"),
