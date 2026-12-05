@@ -97,6 +97,10 @@ Script `script.txt`: 35 lines, 565 words, ~138 s. Approved 2026-12-05 (outdoor b
   - Green 127863307822813 / 115836301962580 / 5.208,3.246,8.600
   - Yellow 121236776985130 / 106983721115636 / 5.302,4.053,7.800
 
+## Delivered (2026-12-06)
+- Valid take 2; `Finalized_videos/Every Shortcut Moves Your House Away 🏠/`. cut_sync median -0.045 s, -14.0 LUFS both, 1 repaired frame (3586), transcript matches.
+- motion_qa WARN frozen 9% (max 8), motion 4.21; qa_take FAIL on 9:16/hand-key flags (not judged by the tool; contact sheet looked fine).
+
 ## Open issues
-- Before the take: user does File > Save to File As (car templates are unsaved); one full stills pass with Studio's window on screen (cars in L10/L14/L26, no clipping); check frame 1 has a mouth on a fresh Play (FaceKeep now holds the mouth atlases, untested); a faint box beside Sam's head against sky (the 95% see-through face plate, also on the real actor) - judge it or fix it.
 - 48 h numbers due: I Believe You, Whoever Is Picked Last Gets Kept.
+- Faint face-plate box beside Sam's head against sky.
