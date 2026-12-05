@@ -98,5 +98,5 @@ Script `script.txt`: 35 lines, 565 words, ~138 s. Approved 2026-12-05 (outdoor b
   - Yellow 121236776985130 / 106983721115636 / 5.302,4.053,7.800
 
 ## Open issues
-- Before the take: user does File > Save to File As (car templates are unsaved); one full stills pass with Studio's window on screen (cars in L10/L14/L26, no clipping); check frame 1 has a mouth on a fresh Play (FaceKeep now holds the mouth atlases, untested).
+- Before the take: user does File > Save to File As (car templates are unsaved); one full stills pass with Studio's window on screen (cars in L10/L14/L26, no clipping); check frame 1 has a mouth on a fresh Play (FaceKeep now holds the mouth atlases, untested); a faint box beside Sam's head against sky (the 95% see-through face plate, also on the real actor) - judge it or fix it.
 - 48 h numbers due: I Believe You, Whoever Is Picked Last Gets Kept.
