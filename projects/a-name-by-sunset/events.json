@@ -1,0 +1,116 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "glass",
+  "gain": 0.5
+ },
+ {
+  "id": "vase2",
+  "frame": 218,
+  "sound": "glass",
+  "gain": 0.55
+ },
+ {
+  "id": "card3",
+  "frame": 273,
+  "sound": "bang",
+  "gain": 0.2
+ },
+ {
+  "id": "collector4",
+  "frame": 387,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "flag13",
+  "frame": 1534,
+  "sound": "chime",
+  "gain": 0.25
+ },
+ {
+  "id": "bell14",
+  "frame": 1611,
+  "sound": "dong",
+  "gain": 0.4
+ },
+ {
+  "id": "rise15",
+  "frame": 1683,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "knock17a",
+  "frame": 1949,
+  "sound": "bang",
+  "gain": 0.4
+ },
+ {
+  "id": "knock17b",
+  "frame": 1962,
+  "sound": "bang",
+  "gain": 0.4
+ },
+ {
+  "id": "knock17c",
+  "frame": 1976,
+  "sound": "bang",
+  "gain": 0.4
+ },
+ {
+  "id": "turn19",
+  "frame": 2246,
+  "sound": "creak",
+  "gain": 0.3
+ },
+ {
+  "id": "seal23",
+  "frame": 2718,
+  "sound": "bang",
+  "gain": 0.35
+ },
+ {
+  "id": "scream24",
+  "frame": 2763,
+  "sound": "boom",
+  "gain": 0.3
+ },
+ {
+  "id": "truth26",
+  "frame": 2945,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "smile27",
+  "frame": 3104,
+  "sound": "stinger_soft",
+  "gain": 0.3
+ },
+ {
+  "id": "click29",
+  "frame": 3244,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "stiff29",
+  "frame": 3317,
+  "sound": "creak",
+  "gain": 0.4
+ },
+ {
+  "id": "shelf30",
+  "frame": 3412,
+  "sound": "bang",
+  "gain": 0.2
+ },
+ {
+  "id": "end_swell",
+  "frame": 3611,
+  "sound": "endswell",
+  "gain": 0.25
+ }
+]

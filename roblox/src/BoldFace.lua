@@ -106,6 +106,9 @@ function M.apply(head, preset, open)
 		end
 		if e.lid > 0 then box(g, "LidLine" .. i, cx, 92 - e.h / 2 + lh, e.w + 10, 7, INK, 0, 0.5).ZIndex = 4 end
 		if e.tears then box(g, "Tear" .. i, cx + sx * 8, 92 + e.h / 2 + 12, 14, 26, TEAR, 0, 0.5) end
+		-- BLINK (kit idea E, 2026-12-05): a closed-eye line, hidden until M.setBlink hides the eye frames
+		-- (a skin-coloured lid frame read as a darker disc on the head: the SurfaceGui is lit differently)
+		local lineF = box(g, "BlinkLine" .. i, cx, 98, e.w + 4, 9, INK, sx * -4, 0.5); lineF.ZIndex = 9; lineF.Visible = false
 		local b = p.brow
 		local rot = b.ang * -sx   -- positive ang: inner ends go down (angry V)
 		if not (b.one and sx > 0) then
@@ -124,6 +127,17 @@ function M.setOpen(head, open)
 	local pl = head:FindFirstChild("BoldPlate"); local g = pl and pl:FindFirstChild("Bold")
 	if not g then return end
 	for _, x in ipairs(g:GetChildren()) do if x.Name == "Mouth" then mouthStep(x, open) end end   -- server and client copies
+end
+
+-- eyes shut (true) or open: toggles the BlinkLid/BlinkLine frames drawn by apply; nothing is rebuilt
+function M.setBlink(head, shut)
+	local pl = head:FindFirstChild("BoldPlate"); local g = pl and pl:FindFirstChild("Bold")
+	if not g then return end
+	for _, x in ipairs(g:GetChildren()) do
+		local n = x.Name
+		if n:sub(1, 5) == "Blink" then x.Visible = shut
+		elseif n:match("^Eye%d") or n:match("^Pupil%d") or n:match("^Glint%d") or n:match("^LidLine%d") then x.Visible = not shut end
+	end
 end
 
 function M.preload()

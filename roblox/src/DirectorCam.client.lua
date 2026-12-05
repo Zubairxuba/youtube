@@ -90,6 +90,12 @@ local SCARY = {boom = true, stinger = true, drop = true}
 local scares = {}
 for _, e in ipairs(T.evs or {}) do if SCARY[e.sound] then table.insert(scares, e.t) end end
 local function scareIn(a, b) for _, x in ipairs(scares) do if x >= a and x < b then return x end end end
+-- KIT IDEAS A1 (docs/KIT_IDEAS.md, 2026-12-05): the reference kit crash-zooms on ~25% of shots, on every hit word. Ours only punched
+-- on boom/stinger/drop (2 of 19 hits in A Name By Sunset). Every hit sound now gets the existing snap_zoom; beat TYPES are unchanged.
+local HIT = {boom = true, stinger = true, drop = true, stinger_soft = true, bang = true, glass = true, dong = true, creak = true, knock1 = true, thud = true}
+local hits = {}
+for _, e in ipairs(T.evs or {}) do if HIT[e.sound] and e.t > 0.3 then table.insert(hits, e.t) end end
+local function hitIn(a, b) for _, x in ipairs(hits) do if x >= a and x < b then return x end end end
 local NLINES = #T.shots
 
 local function beatType(b, spec, c)
@@ -132,15 +138,16 @@ local function choose(b, spec, c)
 	local move, s = c.move, c.move_strength
 	if not move and type(c.push) == "number" and c.push > 0 then move, s = "push_in", c.push end
 	if move == "static" then move = "hold" end
-	if not move then move = (bt == "scare" and scareIn(b.start + 0.15, b.stop)) and "snap_zoom" or "push_in" end
+	if not move then move = ((bt == "scare" and scareIn(b.start + 0.15, b.stop)) or (c.frame ~= "insert" and hitIn(b.start + 0.15, b.stop - 0.1))) and "snap_zoom" or "push_in" end   -- inserts aim at fixed marks: a prop that falls on the hit leaves them empty
 	if (bt == "scare" or bt == "twist") and not c.actors and not c.react then   -- §5.4: scare and twist close-ups fill the frame
 		local sz = Framer.effectiveSize(c)
 		if sz == "close" or sz == "extreme" then c = table.clone(c); c.react = true; ctx.c = c end
 	end
-	if move == "snap_zoom" then ctx.snapAt = scareIn(b.start + 0.15, b.stop) or (b.start + (b.stop - b.start) * 0.5) end
+	if move == "snap_zoom" then ctx.snapAt = scareIn(b.start + 0.15, b.stop) or (c.frame ~= "insert" and hitIn(b.start + 0.15, b.stop - 0.1)) or (b.start + (b.stop - b.start) * 0.5) end
 	if move == "push_in" and not s then s = math.clamp(0.07 * ctx.dur, 0.05, 0.10) end   -- about 7% closer a second, 5-10% a shot (camera_grammar.md §0)
 	ctx.move, ctx.s = move, s
-	ctx.handheld = c.handheld or (c.shake and true) or false
+	-- KIT IDEAS A4: every planned shot gets the (small, deterministic) handheld sway unless a beat says handheld = false
+	ctx.handheld = c.handheld ~= false
 	return ctx, bt
 end
 
@@ -414,7 +421,7 @@ local function onRender(dt)
 	local cf = CFrame.lookAt(pos, look)
 	if roll and roll ~= 0 then cf = cf * CFrame.Angles(0, 0, math.rad(roll)) end
 	if cur.plan and cur.plan.ctx.handheld then   -- optional handheld sway (deterministic: noise of the timeline clock)
-		local a = (type(c.shake) == "number" and c.shake) or 0.002   -- a third less sway (backlog Y: picture too busy)
+		local a = (type(c.shake) == "number" and c.shake) or (c.react and 0.0035) or 0.002   -- a third less sway (backlog Y: picture too busy); reactions shake a bit more
 		cf = cf * CFrame.Angles(math.noise(t * 1.7, 1.3) * a, math.noise(t * 1.7, 7.1) * a, 0)
 	end
 	local planned = cf.Position

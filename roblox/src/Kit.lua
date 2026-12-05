@@ -480,9 +480,105 @@ function K.smallHead(m)
 	m:SetAttribute("BigHead", nil)
 end
 -- Big heads only for speaking and foreground actors (user 2026-12-02): `names` = set of actor names the video's beats show.
+-- NECK FILL (user 2026-12-05: the head floated above the torso on close-ups): a skin-coloured stub from the torso top up into the
+-- visible head, welded to Head so it turns with the Neck joint. Rebuilt per call, so it follows any head size.
+function K.neckFill(m)
+	local ch, h, ut = m:FindFirstChild("ClassicHead"), m:FindFirstChild("Head"), m:FindFirstChild("UpperTorso")
+	if not (ch and h and ut) then return end
+	local old = m:FindFirstChild("NeckFill"); if old then old:Destroy() end
+	local lo, hi = ut.Position.Y + ut.Size.Y / 2 - 0.12, ch.Position.Y - ch.Size.Y / 2 + 0.12
+	if hi - lo < 0.05 then return end
+	local p = Instance.new("Part"); p.Name = "NeckFill"; p.Size = Vector3.new(0.62, hi - lo, 0.5)
+	p.CFrame = h.CFrame * CFrame.new(0, (lo + hi) / 2 - h.Position.Y, 0)
+	p.Color = ch.Color; p.Material = Enum.Material.SmoothPlastic; p.CanCollide = false; p.CanQuery = false; p.CanTouch = false; p.Massless = true
+	p.Parent = m
+	local w = Instance.new("WeldConstraint"); w.Part0 = h; w.Part1 = p; w.Parent = p
+end
+-- HEAD FIT (user 2026-12-05: hats floated over a small head): the visible ClassicHead had drifted back to ~0.9x its original size
+-- while Head, hats and hair stayed at HeadScale 1.35, so hats were ~1.9x the face. Re-apply the size from CHAR_PLAN every video.
+function K.fitHead(m)
+	local hum = m:FindFirstChildOfClass("Humanoid"); local v = hum and hum:FindFirstChild("HeadScale")
+	local ch = m:FindFirstChild("ClassicHead"); local o = ch and ch:FindFirstChild("OriginalSize")
+	if not (v and o) then return end
+	local want = o.Value * v.Value * 0.95
+	if (ch.Size - want).Magnitude < 0.01 then return end
+	ch.Size = want
+	local pl = ch:FindFirstChild("BoldPlate"); if pl then pl:Destroy() end   -- the face plate is sized from the head: redraw it
+	local f = m:GetAttribute("Face"); if f then pcall(K.face, m.Name, f, 0) end
+end
+-- HERO LOOK (user 2026-12-05): Sam's standard outfit = white T-shirt under an open yellow shirt, and a hero hairstyle instead of
+-- the beanie and goggles. Built from parts (a shirt texture can't be split into two garments). Runs once per actor (attribute HeroLook).
+K.HERO = {yellow = Color3.fromRGB(246, 204, 46), trim = Color3.fromRGB(206, 152, 18), tee = Color3.fromRGB(246, 246, 240),
+	hair = {"Kid6", "MessyHair"}}   -- hair source: an accessory already in the Cast (actor, accessory name)
+local function shell(part, color, front)
+	local W, H, D = part.Size.X, part.Size.Y, part.Size.Z
+	local function piece(name, size, off, col)
+		local q = Instance.new("Part"); q.Name = name; q.Size = size; q.Color = col or color; q.Material = Enum.Material.SmoothPlastic
+		q.CanCollide = false; q.CanQuery = false; q.CanTouch = false; q.Massless = true; q.CastShadow = true
+		q.CFrame = part.CFrame * CFrame.new(off); q.Parent = part.Parent:FindFirstChild("HeroJacket")
+		local w = Instance.new("WeldConstraint"); w.Part0 = part; w.Part1 = q; w.Parent = q
+	end
+	local t = 0.06
+	piece("Back", Vector3.new(W + 2 * t, H, t), Vector3.new(0, 0, D / 2 + t / 2))
+	piece("SideL", Vector3.new(t, H, D + 2 * t), Vector3.new(-(W / 2 + t / 2), 0, 0))
+	piece("SideR", Vector3.new(t, H, D + 2 * t), Vector3.new(W / 2 + t / 2, 0, 0))
+	if front == "tee" then   -- shoulder cap: the trousers texture also paints the top of the bare torso (a striped neckline)
+		piece("Top", Vector3.new(W + 2 * t, t, D + 2 * t), Vector3.new(0, H / 2 + t / 2 - 0.01, 0))
+	end
+	if front == "tee" then   -- the white T-shirt front: the trousers texture paints the bare torso black once the old shirt is gone
+		piece("Tee", Vector3.new(W * 0.44, H, t * 0.6), Vector3.new(0, 0, -(D / 2 + t * 0.3)), K.HERO.tee)
+	end
+	if front then
+		for _, sx in ipairs({-1, 1}) do
+			piece("Front" .. sx, Vector3.new(W * 0.3, H, t), Vector3.new(sx * (W / 2 - W * 0.15 + t / 2), 0, -(D / 2 + t / 2)))
+			piece("Edge" .. sx, Vector3.new(0.08, H, t + 0.01), Vector3.new(sx * (W / 2 - W * 0.3 + 0.04), 0, -(D / 2 + t / 2 + 0.005)), K.HERO.trim)
+		end
+	end
+end
+function K.heroLook(m)
+	if m:GetAttribute("HeroLook") then return end
+	local ut, lt, hum = m:FindFirstChild("UpperTorso"), m:FindFirstChild("LowerTorso"), m:FindFirstChildOfClass("Humanoid")
+	if not (ut and hum) then return end
+	-- outfit: drop the old shirt, white torso, yellow sleeves (hands keep the skin colour), open yellow shirt panels
+	for _, x in ipairs(m:GetChildren()) do if x:IsA("Shirt") or x:IsA("ShirtGraphic") or x:IsA("BodyColors") then x:Destroy() end end
+	ut.Color = K.HERO.tee
+	for _, n in ipairs({"LeftUpperArm", "LeftLowerArm", "RightUpperArm", "RightLowerArm"}) do local q = m:FindFirstChild(n); if q then q.Color = K.HERO.yellow end end
+	local old = m:FindFirstChild("HeroJacket"); if old then old:Destroy() end
+	local f = Instance.new("Folder"); f.Name = "HeroJacket"; f.Parent = m
+	shell(ut, K.HERO.yellow, "tee")
+	if lt then shell(lt, K.HERO.yellow, true) end
+	-- hair: remove hats and hair, add the hero hair scaled to this head
+	local src = workspace.Cast:FindFirstChild(K.HERO.hair[1]); src = src and src:FindFirstChild(K.HERO.hair[2])
+	if src then
+		for _, a in ipairs(m:GetChildren()) do
+			if a:IsA("Accessory") and (a.AccessoryType == Enum.AccessoryType.Hat or a.AccessoryType == Enum.AccessoryType.Hair) then a:Destroy() end
+		end
+		local function hs(x) local h = x:FindFirstChildOfClass("Humanoid"); local v = h and h:FindFirstChild("HeadScale"); return v and v.Value or 1 end
+		local a = src:Clone(); local k = hs(m) / hs(src.Parent); local h = a:FindFirstChild("Handle")
+		if h then
+			-- every joint or constraint in the clone still points at the SOURCE actor's head (a RigidConstraint kept Sam chained to Kid6)
+			for _, x in ipairs(a:GetDescendants()) do
+				if x:IsA("JointInstance") or x:IsA("WeldConstraint") or x:IsA("Constraint") then x:Destroy() end
+			end
+			h.Anchored = false
+			for _, x in ipairs(h:GetChildren()) do
+				if x:IsA("Attachment") then x.Position *= k elseif x:IsA("SpecialMesh") then x.Scale *= k end
+			end
+			h.Size *= k; h.CFrame = m.Head.CFrame   -- start at the head: a far-away handle drags the whole rig to it when welded
+			hum:AddAccessory(a)
+			if not h:FindFirstChildWhichIsA("JointInstance") and not h:FindFirstChildWhichIsA("Constraint") then   -- AddAccessory found no matching attachment
+				local w = Instance.new("WeldConstraint"); w.Part0 = m.Head; w.Part1 = h; w.Parent = h
+			end
+		end
+	end
+	m:SetAttribute("HeroLook", true)
+end
 function K.setHeads(names)
 	for _, m in ipairs(workspace.Cast:GetChildren()) do
 		if names[m.Name] then K.bigHead(m) else K.smallHead(m) end
+		if m.Name:match("^Sam") then K.heroLook(m) end   -- Sam and his copies (SamStatue, Sam13...)
+		K.fitHead(m)
+		K.neckFill(m)
 	end
 end
 -- Faces are animated on the CLIENT (FaceControls don't replicate): the server only sets attributes.
@@ -538,9 +634,25 @@ function K.clientFaces()
 	local LIPS = lipsMod and require(lipsMod) or {}
 	local boldMod = game:GetService("ReplicatedStorage"):FindFirstChild("BoldFace")
 	if boldMod then task.spawn(require(boldMod).preload) end   -- a mouth image that loads mid-take shows blank
+	local NOBLINK = {creepy = true, blank = true}
 	RunService.RenderStepped:Connect(function()
 		local now = workspace:GetServerTimeNow()
 		for _, m in ipairs(workspace.Cast:GetChildren()) do
+			-- BLINKS (kit idea E, 2026-12-05): every bold face blinks for 0.13 s every 2.2-3.8 s, timed from the server clock and the
+			-- actor's name so retakes match. Not on creepy/blank faces, or models with NoBlink (statues, mannequins).
+			local chB = m:FindFirstChild("ClassicHead")
+			local preset = chB and chB:GetAttribute("Bold")
+			if preset and not m:GetAttribute("NoBlink") then
+				local seed = 0; for i = 1, #m.Name do seed += m.Name:byte(i) * i end
+				local period = 2.2 + (seed % 17) / 10
+				local shut = not NOBLINK[preset] and ((now + seed * 0.37) % period) < 0.13
+				local bk = tostring(shut) .. (chB:GetAttribute("BoldStamp") or 0)   -- a face redraw makes new (hidden) lids
+				if chB:GetAttribute("Blinked") ~= bk then
+					if BF == nil then local mod = game:GetService("ReplicatedStorage"):FindFirstChild("BoldFace"); BF = mod and require(mod) or false end
+					if BF then BF.setBlink(chB, shut) end
+					chB:SetAttribute("Blinked", bk)
+				end
+			end
 			local untilT = m:GetAttribute("TalkUntil")
 			local head = m:FindFirstChild("Head")
 			local fc = head and head:FindFirstChildOfClass("FaceControls")

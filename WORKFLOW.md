@@ -83,6 +83,7 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 - **Ask first. One "ready" covers the day's batch of up to 3 takes** (user-approved 2026-12-01; about 3 x (length + 2 min) of an idle Mac). For each video: swap its Part in, set `workspace.Project`, delete `roblox/go.txt`, compare sources, restart Play, run `auto_take.sh` (its idle, lock and focus checks stay), stop Play, copy the camlog. Every set in the batch must already be built and saved in the place (backup first). Stop at the first invalid take and report it. Pre-flight and commands: `roblox/KIT.md` K7.
 
 ## 8. Assemble, check, sound
+- After `timeline.py`, run `python3 studio/templates/pace.py <project>` (kit pace numbers; a report, not a gate).
 - Assemble, music, cut sync, flashes, `qa_take.py`, `motion_qa.py`, -14 LUFS on both versions, a transcript checked against the script: `roblox/KIT.md` K8. Repair bad frames before asking for a retake. Report a missed target plainly; it is not by itself a reason for a retake.
 - Sound (`roblox/KIT.md` K9): Sonniss GDC and Freesound CC0 only (Pixabay to fill gaps; never BBC, Roblox audio or IndexTTS2); every visible action has a sound; an original score keyed to `events.json`; sound from frame 1.
 
