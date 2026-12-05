@@ -5,3 +5,13 @@ SETS (outdoor, reuse): MN Birch Street + backyard, SL playground, YD school yard
 TWIST: the hero was wrong; "I was wrong" + their secret knock. BACKFIRE: hitting the fence adds a board. PLANT: Mom's three words, the knock.
 RISK: needs a bike prop (check Scenery), boards as simple parts.
 BATCH 2026-12-05 (approved): outdoor, post order 1 of 3. Log at build: outdoor breaks WORKFLOW §4.5 'most shots indoors' (user request), B1 look deviation.
+
+BUILD HANDOFF (2026-12-05, written in the script chat; nothing built yet)
+- Camera vs fence: boards between Sam and Juno block the far actor. Two-shots in profile along the fence, singles from the speaker's side. Boards CanQuery=false AND confirm with a client raycast (KIT K5). "Sneakers under the bottom board" = hand key with `focus`.
+- Settle in PLAN §4 before the Opus round: where the fence stands. Lines 11-12 add boards at the playground and school, line 23 races back to one fence. E.g. one fence on Birch Street, away-boards as pop-ups, then cut back to the count.
+- Check with stills before the shot list: backyard with Mom's old fence (lines 6, 33-34), garage with the bike behind it (line 21), porch, a bike in ServerStorage.Scenery.
+- Carpenter: reuse the Collector restyle pattern (scaled, recoloured Cast extra) on a different extra; `Grey` is the Collector.
+- Sam: first video with the hero look + neck fill. Show face stills (front and three-quarter, mouth closed and open) before asking "ready". Keep Kid6 in the Cast. The hero-look request replaces KIT K3's smiley shirt.
+- Voice: Channel Voice/reference.wav is now the kit narrator (voice/README.txt), not Puck as KIT K1 says. Log it in the retention.csv voice column.
+- Copy code from projects/a-name-by-sunset only; write voices.json, force.json, events.json, repairs.json and quotes fresh.
+- Studio was left in Play: stop it before any push. The last delivery noted the place needs Save As: save first, then copy the backup.
