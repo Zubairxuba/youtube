@@ -23,6 +23,8 @@ mic && { echo "NOT FILMING: microphone in use (a call?)"; exit 1; }
 { mic || locked; } && { echo "NOT FILMING: microphone in use or screen locked"; exit 1; }
 ./show_studio.sh; sleep 2
 why=$(bad) && { echo "NOT FILMING: $why"; exit 1; }
+# activate does not always switch desktop spaces (2026-12-06): without this the take would film another app's screen
+[ "$(swift ../../studio/bin/winid.swift)" != 0 ] || { echo "NOT FILMING: Studio window is not on screen"; exit 1; }
 ./record.sh "$1" "$2"
 ( sleep 1; echo "go ${3:-0}" > "$GO" ) &
 for _ in $(seq 1 $(( $2 + 2 ))); do why=$(bad) && drop "$1" "$why"; sleep 1; done
