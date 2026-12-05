@@ -1,6 +1,6 @@
 TITLE: Every Shortcut Moves Your House Away 🏠   ALT: In This Town, Shortcuts Move Your House 🏠
-FRAME 1: Juno on a hedge shortcut in the foreground, her yellow house sliding away behind with Mom waving on the porch; sign "EVERY SHORTCUT MOVES YOUR HOUSE AWAY".
-CAST: Juno (hero), Leo, Mom, the Surveyor (new villain: scaled, compass legs, tape belt).
+FRAME 1: Sam on a hedge shortcut in the foreground, her yellow house sliding away behind with Mom waving on the porch; sign "EVERY SHORTCUT MOVES YOUR HOUSE AWAY".
+CAST: Sam (hero, user 2026-12-06: Juno swapped for Sam), Leo, Mom, the Surveyor (new villain: scaled, compass legs, tape belt).
 SETS (outdoor, reuse): MN Birch Street + house porch, YD school yard fence, SL playground, CAL town square (check fountain), CR fairground.
 TWIST: to get home faster she has to go the long way. BACKFIRE: every shortcut to catch the house pushes it farther. PLANT: "Take your time!" and Leo is never late.
 RISK: the house sliding (move a house model), villain's long legs.

@@ -165,6 +165,8 @@ local function addTile(tex)
 	tiles[tex] = p
 end
 for _, id in pairs(KitC.FACE_IMG) do addTile("rbxassetid://" .. id) end
+local boldC = game:GetService("ReplicatedStorage"):FindFirstChild("BoldFace")   -- the mouth atlases too: a first use showed no mouth
+for _, id in pairs(boldC and require(boldC).MOUTHS or {}) do addTile("rbxassetid://" .. id) end
 local function placeRack(cf, fov)
 	local vs = cam.ViewportSize
 	local aspect = vs.X / math.max(vs.Y, 1)
