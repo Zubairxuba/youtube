@@ -536,6 +536,8 @@ function K.clientFaces()
 	workspace.Cast.ChildAdded:Connect(hook)
 	local lipsMod = game:GetService("ReplicatedStorage"):FindFirstChild("Lips")
 	local LIPS = lipsMod and require(lipsMod) or {}
+	local boldMod = game:GetService("ReplicatedStorage"):FindFirstChild("BoldFace")
+	if boldMod then task.spawn(require(boldMod).preload) end   -- a mouth image that loads mid-take shows blank
 	RunService.RenderStepped:Connect(function()
 		local now = workspace:GetServerTimeNow()
 		for _, m in ipairs(workspace.Cast:GetChildren()) do

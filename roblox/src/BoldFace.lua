@@ -1,6 +1,6 @@
 -- BoldFace (CHAR upgrade, 2026-12-02): thick, exaggerated faces drawn in a SurfaceGui on the classic head.
 -- BoldFace.apply(classicHead, preset, open)  preset = key of PRESETS, open = 0..1 extra mouth opening (talking).
--- Canvas is 400 x 280. Shapes are Frames with UICorner; no images, no uploads.
+-- Canvas is 400 x 280. Eyes and brows are Frames with UICorner; mouths are uploaded atlases (2026-12-05).
 local M = {}
 M.FIT = {w = 0.66, dy = 0.04, fwd = 1.265, sc = 1.02}   -- 2026-12-04: face inside the head, almost on its surface (it hung past the cheeks and brows)   -- plate width = share of the part's Size.X (the visible head is about 1.2 studs wide at scale 1)
 -- FIT.sc: the whole face is drawn this much bigger than the 400x200 layout, around its centre (200, 100)
@@ -8,26 +8,29 @@ local YOFF = 40   -- the canvas is 400x280; the face layout (drawn for 200 rows)
 
 local INK = Color3.fromRGB(20, 14, 12)
 local WHITE = Color3.fromRGB(252, 250, 246)
-local TEETH = Color3.fromRGB(246, 244, 236)
 local TEAR = Color3.fromRGB(120, 190, 250)
 
 -- eye: w,h = eye white size; pupil = pupil diameter (0 = none); lid = share of the eye covered from the top (0..1);
 -- brow: ang = degrees (positive tilts the inner end down = angry), y = brow centre y, len;
--- mouth: kind O (oval), D (smile half-disc), N (frown half-disc), G (gritted teeth), L (line); w,h; teeth = show a teeth band
+-- mouth: {shape, scale}; shape = atlas in M.MOUTHS (O round, D smile, N frown, G gritted, L line, S one corner up, X too many teeth)
 M.PRESETS = {
-	neutral   = {eye = {w = 62, h = 70, pupil = 28, lid = 0},    brow = {ang = 0, y = 34, len = 70},  mouth = {kind = "L", w = 70, h = 10}},
-	scared    = {eye = {w = 84, h = 96, pupil = 18, lid = 0},    brow = {ang = -22, y = 20, len = 80}, mouth = {kind = "O", w = 54, h = 74}},
-	shocked   = {eye = {w = 92, h = 104, pupil = 14, lid = 0},   brow = {ang = -12, y = 14, len = 84}, mouth = {kind = "O", w = 80, h = 96}},
-	angry     = {eye = {w = 66, h = 56, pupil = 30, lid = 0.38}, brow = {ang = 26, y = 40, len = 92},  mouth = {kind = "G", w = 120, h = 44}},
-	sly       = {eye = {w = 64, h = 62, pupil = 30, lid = 0.45}, brow = {ang = 10, y = 34, len = 80, one = true}, mouth = {kind = "D", w = 150, h = 78, teeth = true}},
-	grin      = {eye = {w = 62, h = 66, pupil = 28, lid = 0.2},  brow = {ang = -10, y = 28, len = 76}, mouth = {kind = "D", w = 160, h = 86, teeth = true}},
-	sad       = {eye = {w = 62, h = 76, pupil = 30, lid = 0.25}, brow = {ang = -26, y = 32, len = 78}, mouth = {kind = "N", w = 90, h = 46}},
-	cry       = {eye = {w = 66, h = 70, pupil = 30, lid = 0.3, tears = true}, brow = {ang = -30, y = 30, len = 82}, mouth = {kind = "N", w = 110, h = 62}},
-	blank     = {eye = {w = 58, h = 62, pupil = 12, lid = 0.2},  brow = {ang = 0, y = 36, len = 64},  mouth = {kind = "L", w = 56, h = 8}},
-	worried   = {eye = {w = 70, h = 82, pupil = 22, lid = 0},    brow = {ang = -24, y = 26, len = 76}, mouth = {kind = "N", w = 70, h = 30}},
-	suspicious = {eye = {w = 64, h = 60, pupil = 30, lid = 0.5}, brow = {ang = 14, y = 34, len = 84, one = true}, mouth = {kind = "L", w = 80, h = 12}},
-	creepy    = {eye = {w = 70, h = 70, pupil = 10, lid = 0},    brow = {ang = 14, y = 30, len = 84}, mouth = {kind = "D", w = 190, h = 100, teeth = true, gaps = 9}},
+	neutral    = {eye = {w = 62, h = 70, pupil = 34, lid = 0},    brow = {ang = 0, y = 34, len = 70},  mouth = {"L", 1}},
+	scared     = {eye = {w = 80, h = 90, pupil = 32, lid = 0},    brow = {ang = -22, y = 22, len = 80}, mouth = {"O", 0.95}},
+	shocked    = {eye = {w = 86, h = 96, pupil = 28, lid = 0},    brow = {ang = -12, y = 18, len = 84}, mouth = {"O", 1.1}},
+	angry      = {eye = {w = 66, h = 56, pupil = 34, lid = 0.38}, brow = {ang = 26, y = 40, len = 92},  mouth = {"G", 1}},
+	sly        = {eye = {w = 64, h = 62, pupil = 34, lid = 0.45}, brow = {ang = 10, y = 34, len = 80, one = true}, mouth = {"D", 0.9}},
+	grin       = {eye = {w = 62, h = 66, pupil = 36, lid = 0.2},  brow = {ang = -10, y = 28, len = 76}, mouth = {"D", 1}},
+	sad        = {eye = {w = 62, h = 76, pupil = 38, lid = 0.25}, brow = {ang = -26, y = 32, len = 78}, mouth = {"N", 0.9}},
+	cry        = {eye = {w = 66, h = 70, pupil = 38, lid = 0.3, tears = true}, brow = {ang = -30, y = 30, len = 82}, mouth = {"N", 1.05}},
+	blank      = {eye = {w = 58, h = 62, pupil = 12, lid = 0.2},  brow = {ang = 0, y = 36, len = 64},  mouth = {"L", 0.75}},
+	worried    = {eye = {w = 70, h = 82, pupil = 34, lid = 0},    brow = {ang = -24, y = 26, len = 76}, mouth = {"N", 0.7}},
+	suspicious = {eye = {w = 64, h = 60, pupil = 34, lid = 0.5},  brow = {ang = 14, y = 34, len = 84, one = true}, mouth = {"L", 1.05}},
+	determined = {eye = {w = 66, h = 66, pupil = 42, lid = 0},    brow = {ang = 18, y = 46, len = 82},  mouth = {"S", 1}},
+	creepy     = {eye = {w = 70, h = 70, pupil = 10, lid = 0},    brow = {ang = 14, y = 30, len = 84}, mouth = {"X", 1}},
 }
+-- uploaded atlases (roblox/faces/make.py): 2x2 cells of 512x320 = talk steps 0, 1/3, 2/3, 1
+M.MOUTHS = {O = 0, D = 0, N = 0, G = 0, L = 0, S = 0, X = 0}
+local MOUTH_TOP = 142   -- layout y every mouth hangs from
 
 local function box(parent, name, x, y, w, h, color, rot, corner)
 	local f = Instance.new("Frame"); f.Name = name; f.AnchorPoint = Vector2.new(0.5, 0.5)
@@ -38,34 +41,19 @@ local function box(parent, name, x, y, w, h, color, rot, corner)
 	return f
 end
 
+local function mouthStep(img, open)
+	local i = math.clamp(math.floor((open or 0) * 3 + 0.5), 0, 3)
+	img.ImageRectOffset = Vector2.new((i % 2) * 512, math.floor(i / 2) * 320)
+end
+
 local function drawMouth(g, m, open)
-	local MOUTH = {Mouth = true, Teeth = true, TeethGap = true, Cover = true}   -- Cover: faces saved before 2026-12-04
-	for _, x in ipairs(g:GetChildren()) do if MOUTH[x.Name] then x:Destroy() end end   -- all of them: the server's copy and the client's can both be there
-	local mh = m.h + (open or 0) * 50
-	local cy = 158
-	if m.kind == "O" then
-		local o = box(g, "Mouth", 200, cy, m.w, mh, INK, 0, 0.5)
-	elseif m.kind == "L" then
-		box(g, "Mouth", 200, cy, m.w, math.max(10, m.h + (open or 0) * 40), INK, 0, 0.5)
-	elseif m.kind == "G" then
-		local o = box(g, "Mouth", 200, cy, m.w, mh, INK, 0, 0.25)
-		box(g, "Teeth", 200, cy - 2, m.w - 14, mh - 20, TEETH, 0, 0.18)
-		box(g, "TeethGap", 200, cy - 2, 5, mh - 20, INK, 0, nil)
-	elseif m.kind == "D" or m.kind == "N" then
-		-- half an ellipse inside a clipping frame: a skin-coloured cover never matched the lit head (a rectangle across the Guest's face, 2026-12-04)
-		local up = m.kind == "D"
-		local y0 = up and (cy - 12) or (cy + 12)   -- ellipse centre
-		local half = box(g, "Mouth", 200, up and (y0 + mh / 2) or (y0 - mh / 2), m.w, mh, INK, 0, nil)
-		half.BackgroundTransparency = 1; half.ClipsDescendants = true
-		local e = Instance.new("Frame"); e.BorderSizePixel = 0; e.BackgroundColor3 = INK; e.Size = UDim2.fromScale(1, 2); e.Position = UDim2.fromScale(0, up and -1 or 0)
-		local c = Instance.new("UICorner"); c.CornerRadius = UDim.new(0.5, 0); c.Parent = e; e.Parent = half
-		if m.teeth then
-			local ty = up and (y0 + mh * 0.16) or (y0 - mh * 0.16)
-			box(g, "Teeth", 200, ty, m.w * 0.8, mh * 0.24, TEETH, 0, 0.3).ZIndex = 1
-			for i = 1, (m.gaps or 0) do box(g, "TeethGap", 200 - m.w * 0.4 + i * m.w * 0.8 / (m.gaps + 1), ty, 4, mh * 0.24, INK, 0, nil).ZIndex = 2 end
-		end
-	end
-	for _, x in ipairs(g:GetChildren()) do if x.Name == "Mouth" then x.ZIndex = 0 end end   -- mouth under its teeth (equal ZIndex siblings have no fixed order)
+	local s = m[2] * M.FIT.sc
+	local img = Instance.new("ImageLabel"); img.Name = "Mouth"; img.BackgroundTransparency = 1
+	img.Image = "rbxassetid://" .. M.MOUTHS[m[1]]; img.ImageRectSize = Vector2.new(512, 320)
+	img.AnchorPoint = Vector2.new(0.5, 0)
+	img.Position = UDim2.fromOffset(200, 100 + (MOUTH_TOP - 100) * M.FIT.sc - 10 * s + YOFF)   -- 10 = the margin above the mouth in a cell
+	img.Size = UDim2.fromOffset(200 * s, 125 * s)
+	mouthStep(img, open); img.Parent = g
 end
 
 function M.apply(head, preset, open)
@@ -104,8 +92,12 @@ function M.apply(head, preset, open)
 		else
 			white = box(g, "Eye" .. i, cx, 92, e.w, e.h, WHITE, 0, 0.5)
 		end
-		local stroke = Instance.new("UIStroke"); stroke.Thickness = 6; stroke.Color = INK; stroke.Parent = white
-		if e.pupil > 0 then box(g, "Pupil" .. i, cx, 96 + (e.lid > 0 and e.h * e.lid * 0.15 or 0), e.pupil, e.pupil, INK, 0, 0.5) end
+		local stroke = Instance.new("UIStroke"); stroke.Thickness = 8; stroke.Color = INK; stroke.Parent = white
+		if e.pupil > 0 then
+			local py = 96 + (e.lid > 0 and e.h * e.lid * 0.15 or 0)
+			box(g, "Pupil" .. i, cx, py, e.pupil, e.pupil, INK, 0, 0.5).ZIndex = 2
+			if e.pupil >= 24 then box(g, "Glint" .. i, cx + e.pupil * 0.2, py - e.pupil * 0.22, e.pupil * 0.3, e.pupil * 0.3, WHITE, 0, 0.5).ZIndex = 3 end   -- catch light; pin pupils stay dead
+		end
 		if e.lid > 0 then box(g, "LidLine" .. i, cx, 92 - e.h / 2 + lh, e.w + 10, 7, INK, 0, 0.5) end
 		if e.tears then box(g, "Tear" .. i, cx + sx * 8, 92 + e.h / 2 + 12, 14, 26, TEAR, 0, 0.5) end
 		local b = p.brow
@@ -121,17 +113,22 @@ function M.apply(head, preset, open)
 	return g
 end
 
--- talking flap: redraw only the mouth (cheap; called on the client when the mouth opens or closes)
+-- talking flap: move to another cell of the same image (nothing reloads, so no blank frame)
 function M.setOpen(head, open)
 	local pl = head:FindFirstChild("BoldPlate"); local g = pl and pl:FindFirstChild("Bold")
 	if not g then return end
-	local p = M.PRESETS[g:GetAttribute("Preset")] or M.PRESETS.neutral
-	drawMouth(g, p.mouth, open)
+	for _, x in ipairs(g:GetChildren()) do if x.Name == "Mouth" then mouthStep(x, open) end end   -- server and client copies
+end
+
+function M.preload()
+	local list = {}
+	for _, id in pairs(M.MOUTHS) do local i = Instance.new("ImageLabel"); i.Image = "rbxassetid://" .. id; table.insert(list, i) end
+	game:GetService("ContentProvider"):PreloadAsync(list)
 end
 
 -- the kit's old face names -> bold presets
 M.MAP = {neutral = "neutral", smile = "grin", laugh = "grin", glee = "grin", scared = "scared", shocked = "shocked", worried = "worried",
 	uhoh = "worried", sad = "sad", cry = "cry", stare = "blank", suspicious = "suspicious", smirk = "sly", awkward = "worried",
-	grimace = "angry", angry = "angry", sleepy = "blank", creepy = "creepy", hypno = "blank"}
+	grimace = "angry", angry = "angry", sleepy = "blank", creepy = "creepy", hypno = "blank", determined = "determined"}
 
 return M
