@@ -401,7 +401,7 @@ end, "golden", {
 	med("Sam", -35),
 	clockKey(1),
 	road(3, {subj = "Mom", back = 24, y = 5.5, fov = 36}),
-	react("Sam", -20),
+	react("Sam", -6),
 })
 line(3, function(K)
 	street(K, {n = 3, at = {Sam = {-1, -1, 30, -1}}, faces = {Sam = "worried", Mom = "grin"}})

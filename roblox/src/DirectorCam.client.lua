@@ -34,7 +34,11 @@ end)
 do
 	local g = Instance.new("ScreenGui"); g.Name = "FaceKeep"; g.IgnoreGuiInset = true; g.ResetOnSpawn = false
 	local i = 0
-	for _, id in pairs(KitC.FACE_IMG) do
+	local keep = {}
+	for _, id in pairs(KitC.FACE_IMG) do keep[#keep + 1] = id end
+	local bf = RS:FindFirstChild("BoldFace")   -- mouth atlases too: frame 1 showed no mouth on a fresh Play
+	for _, id in pairs(bf and require(bf).MOUTHS or {}) do keep[#keep + 1] = id end
+	for _, id in ipairs(keep) do
 		local im = Instance.new("ImageLabel"); im.Size = UDim2.fromOffset(2, 2); im.Position = UDim2.new(0, 0, 1, -3 - i * 3); im.BackgroundTransparency = 1
 		im.ImageTransparency = 0.97; im.Image = "rbxassetid://" .. id; im.Parent = g; i += 1
 	end

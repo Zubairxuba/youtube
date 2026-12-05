@@ -184,20 +184,17 @@ function SC.build()
 	pud.Transparency = 0.2; pud.Reflectance = 0.25
 
 	square(m, MN)
-	-- parked cars (the man steps over the first one)
-	local function car(nm, x, z, col)
+	-- parked cars (the man steps over the first one, so it is the low coupe). Templates: ServerStorage.CarAssets (Studio generate_mesh, no logos)
+	local cars = game:GetService("ServerStorage"):WaitForChild("CarAssets")
+	local function car(nm, x, z, kind)
 		local c = model(m, nm)
-		box(c, "Body", 8.6, 1.6, 4.2, x, FLOOR + 1.5, z, col)
-		box(c, "Cab", 4.6, 1.5, 3.9, x + 0.5, FLOOR + 3.0, z, col)
-		box(c, "Win", 4.0, 1.0, 4.0, x + 0.5, FLOOR + 3.05, z, C3(150, 196, 220), Enum.Material.Glass)
-		for _, dx in ipairs({-2.9, 2.9}) do
-			for _, dz in ipairs({-2.0, 2.0}) do part(c, "Wheel", V3(0.7, 1.7, 1.7), CFrame.new(W(x + dx, FLOOR + 0.85, z + dz)) * CFrame.Angles(0, math.rad(90), 0), C3(28, 28, 32), nil, Enum.PartType.Cylinder) end
-		end
+		local p = cars[kind]:Clone(); p.Name = "Body"; p.Parent = c
+		p.CFrame = CFrame.new(W(x, FLOOR + p.Size.Y / 2, z)) * p.CFrame.Rotation
 	end
-	car("CarA", 30, 6.6, C3(190, 50, 48))
-	car("CarB", 74, -6.6, C3(60, 100, 170))
-	car("CarC", SC.SQ - 6, -12, C3(60, 130, 90))
-	car("CarD", SC.SQ + 6, -12, C3(220, 170, 50))
+	car("CarA", 30, 6.6, "Red")
+	car("CarB", 74, -6.6, "Blue")
+	car("CarC", SC.SQ - 6, -12, "Green")
+	car("CarD", SC.SQ + 6, -12, "Yellow")
 
 	-- street counter sign by the near end: faces -x (the camera looking down the road)
 	local ct = model(m, "Counter")

@@ -75,7 +75,7 @@ Script `script.txt`: 35 lines, 565 words, ~138 s. Approved 2026-12-05 (outdoor b
 - Hero stills (front, three-quarter, mouth closed/open) before "ready".
 
 ## 6. Length and take
-- ~138 s; take ~140 s + 2 min.
+- Real timeline: 154.21 s (4626 frames). Take with `auto_take.sh final/take.mp4 160 0`.
 
 ## Review log
 - Round 1 (Opus): NOT APPROVED, 8 fixes, all applied above (frame 1, lurch on landing, no double counter, house comes back after each countdown group, house hidden at 12, booth moved to SC, loop shots, count beats).
@@ -84,9 +84,19 @@ Script `script.txt`: 35 lines, 565 words, ~138 s. Approved 2026-12-05 (outdoor b
 ## Rehearsal log (2026-12-06)
 - Voice 35/35 lines checked, 154.2 s, 156 beats.
 - One Opus frame review: NOT APPROVED, 14 fixes. Fix round: frame-1 sign above Sam, old clock-dial discs removed from the Surveyor's face, street counter flips at the groan, jump no longer overrides the next placement, one house slide at a time, ~30 cameras re-aimed. Re-stilled until the changed shots read.
-- Still weak (accepted): 8.3 Sam small over the sandbox; 18.3 post at the left edge; 27.3 playground loop seen from far; 32.2 porch-hits-shoes reads as Sam at the step.
+- Still weak (accepted): 8.3 Sam small over the sandbox; 18.3 post at the left edge; 27.3 playground loop seen from far; 32.2 porch-hits-shoes reads as Sam at the step; 31.2 Sam half out at the left edge.
+- Ran about three fix/re-still passes beyond the §1 cap.
 - cam_gate/qa_log flags are mostly hand-keyed shots it cannot judge; checked by eye on stills instead.
 - DirectorCam: mouth atlases added to the face rack (a first use sometimes showed no mouth). Let Play settle 25 s before a take.
 
+## Parked cars (user 2026-12-06: "cars look too cheap")
+- Four cars made with Studio's generate_mesh (AI, no logos), templates in ServerStorage.CarAssets, used by SC.build. Store packs rejected: brand copies, or meshes that look ripped from a paid pack.
+- Rebuild if the templates are lost (CreateMeshPartAsync; mesh / texture / size x,y,z; rotate 90 deg about Y):
+  - Red 123940816008441 / 88986596627673 / 5.225,2.832,8.800
+  - Blue 139699415774570 / 91296762523240 / 4.824,4.398,8.000
+  - Green 127863307822813 / 115836301962580 / 5.208,3.246,8.600
+  - Yellow 121236776985130 / 106983721115636 / 5.302,4.053,7.800
+
 ## Open issues
+- Before the take: user does File > Save to File As (car templates are unsaved); one full stills pass with Studio's window on screen (cars in L10/L14/L26, no clipping); check frame 1 has a mouth on a fresh Play (FaceKeep now holds the mouth atlases, untested).
 - 48 h numbers due: I Believe You, Whoever Is Picked Last Gets Kept.
