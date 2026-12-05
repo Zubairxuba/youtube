@@ -29,7 +29,7 @@ M.PRESETS = {
 	creepy     = {eye = {w = 70, h = 70, pupil = 10, lid = 0},    brow = {ang = 14, y = 30, len = 84}, mouth = {"X", 1}},
 }
 -- uploaded atlases (roblox/faces/make.py): 2x2 cells of 512x320 = talk steps 0, 1/3, 2/3, 1
-M.MOUTHS = {O = 0, D = 0, N = 0, G = 0, L = 0, S = 0, X = 0}
+M.MOUTHS = {O = 111059688123345, D = 80077003910115, N = 97242307123161, G = 132505437413897, L = 101919294642119, S = 85039773150494, X = 87595702161067}
 local MOUTH_TOP = 142   -- layout y every mouth hangs from
 
 local function box(parent, name, x, y, w, h, color, rot, corner)
