@@ -16,7 +16,7 @@ local TEAR = Color3.fromRGB(120, 190, 250)
 M.PRESETS = {
 	neutral    = {eye = {w = 62, h = 70, pupil = 34, lid = 0},    brow = {ang = 0, y = 34, len = 70},  mouth = {"L", 1}},
 	scared     = {eye = {w = 80, h = 90, pupil = 32, lid = 0},    brow = {ang = -22, y = 22, len = 80}, mouth = {"O", 0.95}},
-	shocked    = {eye = {w = 86, h = 96, pupil = 28, lid = 0},    brow = {ang = -12, y = 18, len = 84}, mouth = {"O", 1.1}},
+	shocked    = {eye = {w = 86, h = 96, pupil = 28, lid = 0},    brow = {ang = -12, y = 18, len = 84}, mouth = {"O", 1}},
 	angry      = {eye = {w = 66, h = 56, pupil = 34, lid = 0.38}, brow = {ang = 26, y = 40, len = 92},  mouth = {"G", 1}},
 	sly        = {eye = {w = 64, h = 62, pupil = 34, lid = 0.45}, brow = {ang = 10, y = 34, len = 80, one = true}, mouth = {"D", 0.9}},
 	grin       = {eye = {w = 62, h = 66, pupil = 36, lid = 0.2},  brow = {ang = -10, y = 28, len = 76}, mouth = {"D", 1}},
@@ -82,9 +82,9 @@ function M.apply(head, preset, open)
 	for i, sx in ipairs({-1, 1}) do
 		local cx = 200 + sx * 62
 		local lh = e.h * e.lid
-		local white
+		local white, clip
 		if e.lid > 0 then   -- the eye is clipped from the top (a skin-coloured lid showed as a patch on the head, 2026-12-04)
-			local clip = box(g, "Eye" .. i, cx, 92 + lh / 2, e.w + 14, e.h - lh + 7, WHITE, 0, nil)
+			clip = box(g, "Eye" .. i, cx, 92 + lh / 2, e.w + 14, e.h - lh + 7, WHITE, 0, nil)
 			clip.BackgroundTransparency = 1; clip.ClipsDescendants = true
 			white = Instance.new("Frame"); white.BorderSizePixel = 0; white.BackgroundColor3 = WHITE; white.AnchorPoint = Vector2.new(0.5, 1)
 			white.Position = UDim2.new(0.5, 0, 1, -7 * M.FIT.sc); white.Size = UDim2.fromOffset(e.w * M.FIT.sc, e.h * M.FIT.sc); white.Parent = clip
@@ -95,10 +95,16 @@ function M.apply(head, preset, open)
 		local stroke = Instance.new("UIStroke"); stroke.Thickness = 8; stroke.Color = INK; stroke.Parent = white
 		if e.pupil > 0 then
 			local py = 96 + (e.lid > 0 and e.h * e.lid * 0.15 or 0)
-			box(g, "Pupil" .. i, cx, py, e.pupil, e.pupil, INK, 0, 0.5).ZIndex = 2
-			if e.pupil >= 24 then box(g, "Glint" .. i, cx + e.pupil * 0.2, py - e.pupil * 0.22, e.pupil * 0.3, e.pupil * 0.3, WHITE, 0, 0.5).ZIndex = 3 end   -- catch light; pin pupils stay dead
+			local dots = {box(g, "Pupil" .. i, cx, py, e.pupil, e.pupil, INK, 0, 0.5)}
+			if e.pupil >= 24 then dots[2] = box(g, "Glint" .. i, cx + e.pupil * 0.2, py - e.pupil * 0.22, e.pupil * 0.3, e.pupil * 0.3, WHITE, 0, 0.5) end   -- catch light; pin pupils stay dead
+			for n, d in ipairs(dots) do
+				d.ZIndex = n + 1
+				if clip then   -- inside the lid clip, else pupil and glint poke out over the eyelid
+					d.Position -= clip.Position - UDim2.fromOffset(clip.Size.X.Offset / 2, clip.Size.Y.Offset / 2); d.Parent = clip
+				end
+			end
 		end
-		if e.lid > 0 then box(g, "LidLine" .. i, cx, 92 - e.h / 2 + lh, e.w + 10, 7, INK, 0, 0.5) end
+		if e.lid > 0 then box(g, "LidLine" .. i, cx, 92 - e.h / 2 + lh, e.w + 10, 7, INK, 0, 0.5).ZIndex = 4 end
 		if e.tears then box(g, "Tear" .. i, cx + sx * 8, 92 + e.h / 2 + 12, 14, 26, TEAR, 0, 0.5) end
 		local b = p.brow
 		local rot = b.ang * -sx   -- positive ang: inner ends go down (angry V)
