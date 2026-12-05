@@ -22,6 +22,7 @@ Read this only while building, rehearsing, filming or assembling. The rules are 
 - **One hero per video** in a bold outfit nobody else wears, filling the frame; most shots hold 1-3 characters; crowds only where the story needs them.
 - `ShirtTemplate` needs the texture id (`InsertService:LoadAsset(catalogId)`), not the catalog id. Layered clothing shows as a black tank top. Look at every new outfit: some textures never load.
 - Faces: every person shot has a face that matches the words; biggest face on the scare and twist. `smile` and `sleepy` are blank. Serious faces need a `K.OPEN_FACE` partner. `K.place` hides the dynamic head.
+- **Mouths (user 2026-12-05, flat black shapes looked cheap):** curved drawn mouths from `roblox/faces/make.py` (one atlas per shape, ids in `BoldFace.M.MOUTHS`; upload through the bridge URL). The hero uses `determined` on action lines. Sam's smiley shirt stays (user). Show the user face stills (front and three-quarter, mouth closed and open) before the first take after any face change. The first capture after a change is blank.
 - Every actor does something in at least 2 of every 3 shots (walk, turn, gesture, pose). **Body actions must be caused by the words** (user 2026-11-28: video felt dead, but idle gestures read as overacting): the script draft lists one action per line (who does what to whom or to which prop), it plays on the word, and it is checked on frames for arms through bodies and props. Idle motion stays off (`K.noFidget`).
 
 ## K4. Sets and light
