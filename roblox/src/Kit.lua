@@ -297,6 +297,10 @@ K.POSES = {
 	bitedown = {Waist = A(-34), Neck = A(-6), LeftShoulder = A(62, 0, -6), RightShoulder = A(62, 0, 6), LeftElbow = A(40), RightElbow = A(40)},
 	knockA   = {RightShoulder = A(112, 0, -6), RightElbow = A(96), LeftShoulder = A(86, 0, 8), LeftElbow = A(60), Waist = A(-6)},
 	knockB   = {RightShoulder = A(86, 0, -6), RightElbow = A(40), LeftShoulder = A(112, 0, 8), LeftElbow = A(96), Waist = A(-10)},                                                     -- right arm straight up: "here!" / a raised hand  [added 2026-11-24, Roll Call]                                                                         -- turns to look over the shoulder
+	-- Ten Fingers (2026-12-06): a locked pointing right arm at set angles (pt<angle>, m = minus) and the free left hand tugging the elbow
+	pt4 = {RightShoulder = A(4, 0, 6), Neck = A(-3)}, pt40 = {RightShoulder = A(40, 0, 2), Neck = A(-3)}, pt60 = {RightShoulder = A(60, 0, 0), Neck = A(-3)},
+	pt88 = {RightShoulder = A(88, 0, 0), RightElbow = A(0), Neck = A(-3)}, ptm80 = {RightShoulder = A(-80, 0, 8), Neck = A(-3)},
+	pt88tug = {RightShoulder = A(88, 0, 0), RightElbow = A(0), LeftShoulder = A(52, 0, -26), LeftElbow = A(104), Waist = A(-6), Neck = A(-8)},
 }
 -- server: K.pose("Sam", "pockets", 0.3); K.pose("Sam") releases. A pose stops the idle fidget (it would fight the arms).
 function K.pose(name, pose, fade)
@@ -1028,6 +1032,9 @@ K.LOOKS.if_street  = {clock = 20.8, bright = 1.8, exp = -0.04, amb = {96, 100, 1
 -- NINE CANDLES (2026-11-28, user: not every video light; cloudy, NO extra lights): one flat grey overcast day. Haze + cloud cover make the
 -- sky a grey lid, wide soft shadows, low saturation. Noon, so the story clock (11:50 > 12:00) matches the sky.
 K.LOOKS.nc_grey    = {clock = 12.0, bright = 1.9, exp = -0.05, amb = {132, 134, 142}, out = {146, 148, 156}, atm = {0.45, 2.2, {172, 178, 190}, {150, 156, 168}}, cc = {0.1, -0.2, {242, 246, 252}}, bloom = {0.05, 2.8}, soft = 1.0, clouds = 1, cloudColor = {150, 156, 168}, lift = 0.03, fill = 0.55}
+-- Ten Fingers (2026-12-06, user: "the theme is too bright, a sunny day"): grey overcast by day (nc_grey), darker red sunset and blue dusk
+K.LOOKS.tf_sunset  = {clock = 17.5, bright = 1.5, exp = -0.15, amb = {104, 86, 92}, out = {138, 108, 110}, atm = {0.32, 1.4, {232, 150, 118}, {150, 86, 100}}, cc = {0.1, 0.1, {255, 228, 210}}, bloom = {0.15, 2.6}, soft = 1.0, clouds = 1, cloudColor = {140, 96, 96}, lift = 0.05, fill = 0.5}
+K.LOOKS.tf_dusk    = {clock = 18.0, bright = 1.1, exp = -0.2, amb = {88, 90, 124}, out = {112, 116, 158}, atm = {0.34, 1.0, {120, 130, 185}, {70, 80, 130}}, cc = {0.1, 0.0, {226, 232, 255}}, bloom = {0.12, 2.7}, soft = 1.0, clouds = 1, cloudColor = {90, 96, 130}, lift = 0.07, fill = 0.55}
 -- OPEN DOORS (2026-11-29, user: characters glow at night): same night looks with a weak face fill, no lift and a higher bloom threshold.
 K.LOOKS.od_night = {clock = 20.8, bright = 2.8, exp = 0.3, amb = {112, 116, 164}, out = {124, 132, 188}, atm = {0.24, 0.6, {52, 62, 118}, {22, 28, 64}}, cc = {0.12, 0.06, {236, 240, 255}}, bloom = {0.15, 2.7}, soft = 0.25, clouds = 0, lift = 0.03, fill = 0.45}
 K.LOOKS.od_bed   = {clock = 20.5, bright = 2.1, exp = 0.05, amb = {96, 92, 130}, out = {92, 92, 134}, atm = {0.05, 0.0, {90, 90, 140}, {40, 40, 80}}, cc = {0.14, 0.04, {240, 236, 255}}, bloom = {0.15, 2.7}, soft = 0.25, clouds = 0, lift = 0.02, fill = 0.4}

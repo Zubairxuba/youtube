@@ -1,0 +1,695 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 0.87,
+  "words": "in this town"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 0.87,
+  "stop": 2.52,
+  "words": "never let ten fingers point at you by"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.52,
+  "stop": 4.794,
+  "words": "sunset and before breakfast i had six"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 4.794,
+  "stop": 5.95,
+  "words": "somebody smashed mrs"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 5.95,
+  "stop": 7.52,
+  "words": "hale's greenhouse last night"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 7.52,
+  "stop": 9.305,
+  "words": "and my soccer ball was lying in the glass"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.305,
+  "stop": 11.05,
+  "words": "mrs hale pointed at me first"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 11.05,
+  "stop": 12.02,
+  "words": "her arm went stiff"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 12.02,
+  "stop": 13.286,
+  "words": "and it could not come down"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 13.286,
+  "stop": 15.02,
+  "words": "five neighbors in bathrobes pointed"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 15.02,
+  "stop": 17.223,
+  "words": "too and their arms locked like street signs"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 17.223,
+  "stop": 18.25,
+  "words": "i didn't do it"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 18.25,
+  "stop": 19.95,
+  "words": "i said all six fingers followed"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 19.95,
+  "stop": 20.871,
+  "words": "me down the steps"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 20.871,
+  "stop": 22.48,
+  "words": "at sunset the counter takes"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 22.48,
+  "stop": 23.68,
+  "words": "whoever has ten"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 23.68,
+  "stop": 25.626,
+  "words": "nobody has ever come back to say where"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 25.626,
+  "stop": 27.521,
+  "words": "i saw him at the end of birch street"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 27.521,
+  "stop": 29.119,
+  "words": "thin as a pole with a black hat"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 29.119,
+  "stop": 29.828,
+  "words": "and no eyes"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 29.828,
+  "stop": 31.33,
+  "words": "raised one arm twice as long"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 31.33,
+  "stop": 32.95,
+  "words": "as the other and its one long finger"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 32.95,
+  "stop": 33.66,
+  "words": "tapped the air"
+ },
+ {
+  "line": 8,
+  "k": 4,
+  "start": 33.66,
+  "stop": 34.452,
+  "words": "counting"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 34.452,
+  "stop": 36.03,
+  "words": "mom yanked me behind our mailbox"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 36.03,
+  "stop": 37.75,
+  "words": "and all six fingers clanged against the metal"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 37.75,
+  "stop": 38.882,
+  "words": "instead of me"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 38.882,
+  "stop": 40.47,
+  "words": "a finger counts whatever it hits first"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 40.47,
+  "stop": 41.19,
+  "words": "the counter said"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 41.19,
+  "stop": 42.972,
+  "words": "and a mailbox can't follow you to school"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 42.972,
+  "stop": 44.69,
+  "words": "at school a girl saw all those arms"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 44.69,
+  "stop": 47.226,
+  "words": "outside the fence and pointed too seven"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 47.226,
+  "stop": 48.04,
+  "words": "the playground"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 48.04,
+  "stop": 49.889,
+  "words": "two dads pointed from the benches"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 49.889,
+  "stop": 51.469,
+  "words": "without even asking why nine"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 51.469,
+  "stop": 53.03,
+  "words": "one more i hid inside the tube"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 53.03,
+  "stop": 54.884,
+  "words": "slide with my knees against my chin"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 54.884,
+  "stop": 56.397,
+  "words": "my best friend leo crawled in"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 56.397,
+  "stop": 57.36,
+  "words": "with me i believe you"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 57.36,
+  "stop": 59.103,
+  "words": "he said i'll stay until sunset"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 59.103,
+  "stop": 60.239,
+  "words": "then i saw his shoes"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 60.239,
+  "stop": 61.92,
+  "words": "tiny green pieces of glass"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 61.92,
+  "stop": 63.253,
+  "words": "were stuck in the bottom"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 63.253,
+  "stop": 63.96,
+  "words": "you did it"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 63.96,
+  "stop": 64.67,
+  "words": "i whispered"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 64.67,
+  "stop": 65.55,
+  "words": "leo went pale"
+ },
+ {
+  "line": 16,
+  "k": 4,
+  "start": 65.55,
+  "stop": 66.811,
+  "words": "i never said i didn't"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 66.811,
+  "stop": 68.412,
+  "words": "counter's face filled the end"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 68.412,
+  "stop": 69.18,
+  "words": "of the tube point"
+ },
+ {
+  "line": 17,
+  "k": 3,
+  "start": 69.18,
+  "stop": 71.346,
+  "words": "at him he said they'll all point at him"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 71.346,
+  "stop": 73.25,
+  "words": "i was so angry and so scared that"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 73.25,
+  "stop": 74.91,
+  "words": "i scrambled out into the square and"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 74.91,
+  "stop": 75.919,
+  "words": "yelled it was leo"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 75.919,
+  "stop": 77.27,
+  "words": "pointed straight at"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 77.27,
+  "stop": 79.11,
+  "words": "him and my arm locked"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 79.11,
+  "stop": 79.93,
+  "words": "it worked by"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 79.93,
+  "stop": 81.9,
+  "words": "one one the neighbors' fingers swung"
+ },
+ {
+  "line": 20,
+  "k": 3,
+  "start": 81.9,
+  "stop": 83.258,
+  "words": "away from me and landed on leo"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 83.258,
+  "stop": 84.16,
+  "words": "nine fingers"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 84.16,
+  "stop": 85.354,
+  "words": "mine made ten"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 85.354,
+  "stop": 86.53,
+  "words": "sun was almost down"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 86.53,
+  "stop": 87.73,
+  "words": "the counter walked toward leo"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 87.73,
+  "stop": 89.047,
+  "words": "reaching out his long arm"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 89.047,
+  "stop": 90.803,
+  "words": "i pulled at my own elbow with my other"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 90.803,
+  "stop": 92.294,
+  "words": "hand it would not move an inch"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 92.294,
+  "stop": 93.091,
+  "words": "sam leo said"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 93.091,
+  "stop": 93.935,
+  "words": "he didn't run"
+ },
+ {
+  "line": 24,
+  "k": 3,
+  "start": 93.935,
+  "stop": 95.622,
+  "words": "he just stood there crying"
+ },
+ {
+  "line": 24,
+  "k": 4,
+  "start": 95.622,
+  "stop": 97.16,
+  "words": "glass still crunching"
+ },
+ {
+  "line": 24,
+  "k": 5,
+  "start": 97.16,
+  "stop": 97.956,
+  "words": "in his shoes"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 97.956,
+  "stop": 99.229,
+  "words": "my finger would not come down"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 99.229,
+  "stop": 100.624,
+  "words": "but my feet still worked"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 100.624,
+  "stop": 102.169,
+  "words": "i walked right up to leo and stood in"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 102.169,
+  "stop": 104.159,
+  "words": "front of him with my arm out behind me"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 104.159,
+  "stop": 105.723,
+  "words": "nine fingers hit me in the"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 105.723,
+  "stop": 106.939,
+  "words": "chest now leo had one"
+ },
+ {
+  "line": 27,
+  "k": 3,
+  "start": 106.939,
+  "stop": 108.278,
+  "words": "and i had nine"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 108.278,
+  "stop": 109.369,
+  "words": "the counter stopped"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 109.369,
+  "stop": 110.329,
+  "words": "move he hissed"
+ },
+ {
+  "line": 28,
+  "k": 3,
+  "start": 110.329,
+  "stop": 111.809,
+  "words": "one more and you're mine"
+ },
+ {
+  "line": 28,
+  "k": 4,
+  "start": 111.809,
+  "stop": 112.639,
+  "words": "i know i said"
+ },
+ {
+  "line": 28,
+  "k": 5,
+  "start": 112.639,
+  "stop": 113.552,
+  "words": "i'm not moving"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 113.552,
+  "stop": 115.069,
+  "words": "then mom ran into the square and stepped"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 115.069,
+  "stop": 116.519,
+  "words": "in front of four of the neighbors"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 116.519,
+  "stop": 117.999,
+  "words": "four fingers hit her instead of me"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 117.999,
+  "stop": 119.569,
+  "words": "mrs hale looked at leo crying"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 119.569,
+  "stop": 120.429,
+  "words": "she walked"
+ },
+ {
+  "line": 30,
+  "k": 3,
+  "start": 120.429,
+  "stop": 121.797,
+  "words": "over slow and took two"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 121.797,
+  "stop": 123.029,
+  "words": "girl from school took"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 123.029,
+  "stop": 124.069,
+  "words": "one a dad took two"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 124.069,
+  "stop": 125.645,
+  "words": "soon nobody had more than four"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 125.645,
+  "stop": 127.449,
+  "words": "counter counted every one of us twice"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 127.449,
+  "stop": 128.708,
+  "words": "his long finger shook"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 128.708,
+  "stop": 129.669,
+  "words": "the sun went down"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 129.669,
+  "stop": 130.989,
+  "words": "and all the arms fell"
+ },
+ {
+  "line": 33,
+  "k": 3,
+  "start": 130.989,
+  "stop": 133.104,
+  "words": "leo said he was sorry about the greenhouse"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 133.104,
+  "stop": 134.769,
+  "words": "then we heard glass breaking again"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 134.769,
+  "stop": 136.539,
+  "words": "mrs hale's cat walked out with a flower"
+ },
+ {
+  "line": 34,
+  "k": 3,
+  "start": 136.539,
+  "stop": 139.957,
+  "words": "pot and not one of us pointed"
+ }
+]
