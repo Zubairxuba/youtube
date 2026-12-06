@@ -168,7 +168,9 @@ def flash_time(take):
                        capture_output=True, text=True).stderr
     import re
     ys = [float(x) for x in re.findall(r"YAVG=([\d.]+)", r)]
-    i = next(k for k, y in enumerate(ys) if y > 200)
+    i = next((k for k, y in enumerate(ys) if y > 200), None)
+    if i is None:   # the flash frame was dropped (2026-12-06 take): the story starts at the first non-black frame
+        i = next(k for k, y in enumerate(ys) if y > 40) - round((0.5 + 0.224) * FPS)
     return i / FPS
 
 
@@ -248,7 +250,7 @@ def video():
     import re
     cap = captions() if CAPTIONS else None
     take = FIN / "take.mp4"
-    t0 = flash_time(take) + 0.5 + 0.224   # picture lag differs per take: check with cut_sync.py (0.332 left the picture 0.108 s early on take 1)
+    t0 = flash_time(take) + 0.5 + 0.354   # picture lag differs per take: check with cut_sync.py (0.332 left the picture 0.108 s early on take 1)
     end = END_F / FPS
     look = "vignette=PI/10,eq=contrast=1.04:saturation=1.07:gamma=1.18:brightness=0.03,format=yuv420p"   # set the gamma from the measured take (KIT K4)
     # BLINK FIX: DirectorCam logs "[REPLAN] key cut=<s> t=<s>" when a shot's first frames aimed at a stale spot.

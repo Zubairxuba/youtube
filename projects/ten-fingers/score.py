@@ -1,200 +1,33 @@
-"""Original background score for "Never Let Ten Fingers Point At You", synthesized from scratch (numpy): nothing to copyright-claim.
-Run: python score.py   -> final/score.wav + final/score.mp3 (full length, hard cut on the last frame)
-A hurrying pulse while the house slides, a low drone for the Surveyor, silence before the porch, a warm major once Sam takes their time.
-Every hit is read from shots.json / events.json.
-"""
+"""Original score for "Never Let Ten Fingers Point At You": synthesized (numpy), nothing to copyright-claim.
+Run: python score.py -> final/score.wav + final/score.mp3. A low drone that rises with the count, a pulse under every lock/hit
+in events.json, a thinner bed for the Counter scenes, and a warm major chord on the ending.  Hits are read from events.json."""
 import json
 from pathlib import Path
-
 import numpy as np
 import soundfile as sf
 
 HERE = Path(__file__).resolve().parent
 SR = 44100
-SHOTS = json.loads((HERE / "shots.json").read_text())
-EV = {e["id"]: (e["frame"] - 1) / 30 for e in json.loads((HERE / "events.json").read_text())}
-END = round(SHOTS[-1]["end"] * 30) / 30
+END = json.loads((HERE / "shots.json").read_text())[-1]["end"]
+EV = {e["id"]: e["frame"] / 30 for e in json.loads((HERE / "events.json").read_text())}
 N = int(END * SR)
-rng = np.random.default_rng(7)
-
-
-def line(n):  # start of a script line's shot (s)
-    return SHOTS[n - 1]["start"]
-
-
-def hz(note):  # "D5", "C#4", "Bb3" -> Hz
-    names = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
-    s = names[note[0]] + (1 if "#" in note else -1 if "b" in note[1:-1] else 0)
-    return 440.0 * 2 ** ((s + 12 * (int(note[-1]) + 1) - 69) / 12)
-
-
-def add(bus, t0, sig):
-    i = int(t0 * SR)
-    if i >= N:
-        return
-    sig = sig[: N - i]
-    bus[i:i + len(sig)] += sig
-
-
-def bell(f, amp=0.25, dur=2.6, detune=0.0):
-    """Music box tine: bright attack, inharmonic partials, long ring."""
-    t = np.arange(int(dur * SR)) / SR
-    f = f * (1 + detune)
-    x = (np.sin(2 * np.pi * f * t) * np.exp(-t * 2.2)
-         + 0.35 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 5)
-         + 0.18 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 9)
-         + 0.08 * np.sin(2 * np.pi * f * 8.9 * t) * np.exp(-t * 16))
-    return amp * x * np.minimum(t / 0.003, 1)
-
-
-def piano(f, amp=0.4, dur=4.0):
-    """Soft low piano-ish note for hits."""
-    t = np.arange(int(dur * SR)) / SR
-    x = sum(np.sin(2 * np.pi * f * k * t) * np.exp(-t * (0.9 + 0.8 * k)) / k for k in range(1, 6))
-    return amp * x * np.minimum(t / 0.006, 1)
-
-
-def pad(notes, dur, amp=0.08, att=2.0, rel=2.0):
-    """Slow string-like pad: detuned sines + a little 2nd/3rd harmonic, breathing LFO."""
-    t = np.arange(int(dur * SR)) / SR
-    x = np.zeros_like(t)
-    for n in notes:
-        f = hz(n)
-        for d in (-0.004, 0.0, 0.0043):
-            ph = rng.uniform(0, 6.28)
-            x += np.sin(2 * np.pi * f * (1 + d) * t + ph) + 0.25 * np.sin(4 * np.pi * f * (1 + d) * t + ph) + 0.08 * np.sin(6 * np.pi * f * (1 + d) * t)
-    x *= (1 + 0.15 * np.sin(2 * np.pi * 0.17 * t)) / (3 * len(notes))
-    env = np.minimum(1, t / att) * np.minimum(1, (dur - t) / rel)
-    return amp * x * np.clip(env, 0, 1)
-
-
-def thump(amp=0.35):
-    """Low heartbeat-like pulse (D2 + sub), audible on phone speakers through its 2nd harmonic."""
-    t = np.arange(int(0.6 * SR)) / SR
-    f = 73.4 * (1 + 0.6 * np.exp(-t * 40))
-    return amp * (np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.4 * np.sin(4 * np.pi * np.cumsum(f) / SR)) * np.exp(-t * 9) * np.minimum(t / 0.004, 1)
-
-
-def tension(dur, amp=0.05):
-    """Two high tones a semitone apart (E6/F6): beating dread, fades in over the whole span."""
-    t = np.arange(int(dur * SR)) / SR
-    trem = 0.7 + 0.3 * np.sin(2 * np.pi * 5.5 * t)
-    x = (np.sin(2 * np.pi * hz("E6") * t) + np.sin(2 * np.pi * hz("F6") * t)) * trem
-    return amp * x * (t / dur) ** 1.5 * np.minimum(1, (dur - t) / 0.08)
-
-
-def reverb(x, secs=2.8, wet=0.35):
-    t = np.arange(int(secs * SR)) / SR
-    ir = rng.standard_normal(len(t)) * np.exp(-t / 0.7)
-    ir = np.convolve(ir, np.ones(24) / 24, mode="same")  # darker tail
-    ir /= np.sqrt(np.sum(ir ** 2))
-    n = 1 << int(np.ceil(np.log2(len(x) + len(ir))))
-    y = np.fft.irfft(np.fft.rfft(x, n) * np.fft.rfft(ir, n), n)[: len(x)]
-    return (1 - wet) * x + wet * y * 0.6
-
-
-def cut(env, a, b, fade=0.05):
-    """Silence env between a and b with short fades (a hard horror cut, not a drift)."""
-    i, j, f = int(a * SR), int(b * SR), int(fade * SR)
-    env[i:j] = 0
-    env[max(0, i - f):i] *= np.linspace(1, 0, i - max(0, i - f))
-    env[j:j + f] *= np.linspace(0, 1, len(env[j:j + f]))
-
-
-
-def ev(i, default=None):
-    return EV.get(i, default if default is not None else 0.0)
-
-
-def bell_w(f, amp=0.2, dur=1.6, wob=0.0, rate=5.0):
-    """Music-box tine with a pitch wobble (wob = fraction, e.g. 0.02): the sour, drunk version of the tune."""
-    t = np.arange(int(dur * SR)) / SR
-    ph = 2 * np.pi * np.cumsum(f * (1 + wob * np.sin(2 * np.pi * rate * t))) / SR
-    x = (np.sin(ph) * np.exp(-t * 2.4) + 0.35 * np.sin(ph * 2.76) * np.exp(-t * 6) + 0.15 * np.sin(ph * 5.4) * np.exp(-t * 11))
-    return amp * x * np.minimum(t / 0.003, 1)
-
-
-def pluck(f, amp=0.2, dur=0.5):
-    t = np.arange(int(dur * SR)) / SR
-    x = (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 9)
-    return amp * x * np.minimum(t / 0.004, 1)
-
-
-# THE COIN TUNE (original): minor = the rule, major = enough for everybody.
-MINOR = [("D5", 0), ("A4", 1), ("F5", 2), ("E5", 3), ("D5", 4), ("A4", 6), ("Bb4", 8), ("A4", 9), ("F4", 10), ("G4", 11), ("A4", 12), ("C#5", 14)]
-MAJOR = [("D5", 0), ("A4", 1), ("F#5", 2), ("E5", 3), ("D5", 4), ("B4", 6), ("G4", 8), ("A4", 9), ("B4", 10), ("D5", 11), ("E5", 12), ("D5", 14)]
-
-
-def jingle(t0, t1, tune=MAJOR, beat=0.3, amp=0.1, detune=0.0, wob=0.0, dur=1.4):
-    t = t0
-    while t < t1 - beat:
-        for n, b in tune:
-            if t + b * beat >= t1:
-                return
-            f = hz(n) * (1 + detune)
-            add(bus, t + b * beat, bell_w(f, amp, dur, wob) if wob else bell(f, amp, dur))
-        t += (tune[-1][1] + 2) * beat
-
-
-def bounce(t0, t1, notes=("C3", "G3", "A3", "G3"), gap=0.45, amp=0.12):
-    k, t = 0, t0
-    while t < t1:
-        add(dry, t, pluck(hz(notes[k % len(notes)]), amp, 0.4)); t += gap; k += 1
-
-
-def ticks(t0, t1, gap=0.5, amp=0.08):
-    k, t = 0, t0
-    while t < t1:
-        add(dry, t, pluck(hz("A5" if k % 2 == 0 else "E5"), amp, 0.25)); t += gap; k += 1
-
-
-def hit(i, note, amp=0.4, dur=3.0):
-    add(dry, ev(i), piano(hz(note), amp, dur))
-
-
-def hush(i, before=0.4):
-    cut(env, ev(i) - before, ev(i), fade=0.02)
-
-
-bus = np.zeros(N)   # reverbed music
-dry = np.zeros(N)   # hits and drones that must stay tight
-env = np.ones(N)
-
-# arrangement: hurry (1-9), the Surveyor (10-12), running his lines (13-18), the empty street (19-21), the answer (22-23),
-# the long way in a bright walking tune (24-28), the doorway (29-31), silence, the porch, the sting in the morning
-add(dry, 0.0, piano(hz("D2"), 0.3, 2.4))
-add(bus, 0.0, pad(["D2", "A2", "F3"], line(10) + 0.2, 0.055, att=0.3))
-bounce(0.3, line(9), ("D3", "A3", "F3", "A3"), 0.36, 0.09)
-add(bus, line(10), pad(["G2", "D3", "Bb3"], line(13) - line(10) + 0.2, 0.07, att=0.5))
-hit("step10", "Eb2", 0.3, 2.2)
-add(bus, line(13), pad(["D2", "A2", "F3"], line(19) - line(13) + 0.2, 0.055, att=0.4))
-ticks(line(13), line(18), 0.3, 0.07); bounce(line(13), line(18), ("D3", "A3", "Bb3", "A3"), 0.3, 0.09)
-hit("twelve18", "D1", 0.45, 3.0)
-add(bus, line(19), pad(["A2", "E3", "C4"], line(22) - line(19) + 0.2, 0.05, att=0.8))
-jingle(line(22), line(24) - 0.2, MAJOR, 0.45, 0.06, dur=1.8)
-hit("groan24", "D2", 0.26, 1.8)
-jingle(line(24), line(25), MAJOR, 0.3, 0.07)
-add(bus, line(25), tension(line(26) - line(25), 0.05))
-jingle(line(26), ev("ring28") - 0.2, MAJOR, 0.27, 0.085)
-bounce(line(26), ev("ring28") - 0.2, ("D3", "A3", "B3", "A3"), 0.27, 0.09)
-add(bus, line(29), tension(line(31) - line(29), 0.07))
-add(bus, line(31), pad(["D2", "A2"], ev("slam32") - line(31), 0.07, att=0.4))
-ticks(line(31), ev("slam32") - 0.5, 0.75, 0.09)
-hush("slam32", 0.35)
-hit("slam32", "D1", 0.45, 3.0)
-add(bus, line(33), pad(["G2", "D3", "B3"], line(34) - line(33) + 0.4, 0.065, att=0.5))
-jingle(line(34), ev("slid34") - 0.1, MAJOR, 0.36, 0.07)
-hit("slid34", "Ab1", 0.36, 2.6)
-add(bus, ev("slid34"), tension(max(0.4, END - ev("slid34")), 0.06))
-hit("end_swell", "D2", 0.3, 1.6)
-
-mix = reverb(bus) * env + dry * np.where(env > 0, 1, 0.0)
-mix[-int(0.004 * SR):] *= np.linspace(1, 0, int(0.004 * SR))
-mix *= 10 ** (-1.0 / 20) / np.max(np.abs(mix))
-st = np.stack([mix, np.roll(mix, int(0.011 * SR))], 1)
-out = HERE / "final" / "score.wav"
-out.parent.mkdir(exist_ok=True)
-sf.write(out, st.astype(np.float32), SR, subtype="PCM_24")
-import subprocess  # noqa: E402
-subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(out), "-b:a", "320k", str(out.with_suffix(".mp3"))], check=True)
-print(f"{out}  {END:.2f}s")
+t = np.arange(N) / SR
+rise = np.clip(t / (EV["ten21"] + 1), 0, 1)
+x = 0.10 * np.sin(2 * np.pi * 55 * t) * (0.5 + 0.5 * rise) + 0.05 * np.sin(2 * np.pi * 82.4 * t + 0.4 * np.sin(2 * np.pi * 0.2 * t)) * rise
+x *= np.where(t > EV["break34"], np.clip(1 - (t - EV["break34"]) / 3, 0.15, 1), 1)
+def hit(at, f=70, amp=0.5, dec=6):
+    i = int(at * SR); tt = np.arange(min(int(1.2 * SR), N - i)) / SR
+    x[i:i + len(tt)] += amp * np.sin(2 * np.pi * f * tt * np.exp(-tt * 3)) * np.exp(-tt * dec)
+for k, f, a in [("lock3", 90, 0.35), ("lock4", 90, 0.35), ("tap8", 110, 0.3), ("clang9", 140, 0.45), ("scare17", 48, 0.9), ("lock19", 90, 0.4),
+                ("swing20", 100, 0.4), ("ten21", 52, 0.8), ("hit27", 70, 0.55), ("hit29", 70, 0.55), ("take30", 80, 0.5), ("shake32", 130, 0.3), ("fall33", 60, 0.5)]:
+    hit(EV[k], f, a)
+for k in ("open",):
+    hit(EV[k], 60, 0.6)
+i0 = int(EV["end_swell"] * SR); tt = np.arange(N - i0) / SR   # warm major chord: C E G
+env = np.clip(tt / 1.5, 0, 1) * np.clip((END - EV["end_swell"] - tt) / 0.8, 0, 1)
+x[i0:] += 0.12 * env * (np.sin(2 * np.pi * 261.6 * tt) + np.sin(2 * np.pi * 329.6 * tt) + np.sin(2 * np.pi * 392 * tt)) / 3
+x = x / max(1e-6, np.abs(x).max()) * 0.8
+(HERE / "final").mkdir(exist_ok=True)
+sf.write(HERE / "final" / "score.wav", x, SR)
+import subprocess; subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(HERE / "final" / "score.wav"), str(HERE / "final" / "score.mp3")], check=True)
+print("score", round(END, 1), "s")
