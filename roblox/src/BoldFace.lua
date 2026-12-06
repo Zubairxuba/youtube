@@ -40,6 +40,18 @@ M.HERO = {
 	sad        = {eye = {w = 62, h = 66, pupil = 38, lid = 0.3},  brow = {ang = -20, y = 33, len = 76, one = true}, mouth = {"N", 0.85}},
 	grin       = {eye = {w = 62, h = 60, pupil = 36, lid = 0.3},  brow = {ang = 4, y = 34, len = 76, one = true}, mouth = {"S", 1.05}},
 }
+-- One face style for Sam (user 2026-12-07: the hero flipped between the old round innocent eyes/brows and the gentleman face): every PRESET without a
+-- hand-made HERO face gets a derived one (half lids, one raised brow, eyes a little smaller; the mood and the mouth stay), so no mood falls back to the old look.
+for k, p in pairs(M.PRESETS) do
+	if not M.HERO[k] then
+		local e, b = {}, {}
+		for kk, v in pairs(p.eye) do e[kk] = v end
+		for kk, v in pairs(p.brow) do b[kk] = v end
+		e.w, e.h, e.lid = e.w * 0.92, e.h * 0.9, math.max(e.lid, 0.14)
+		b.one, b.ang = true, b.ang * 0.7
+		M.HERO[k] = {eye = e, brow = b, mouth = p.mouth}
+	end
+end
 -- uploaded atlases (roblox/faces/make.py): 2x2 cells of 512x320 = talk steps 0, 1/3, 2/3, 1
 M.MOUTHS = {O = 111059688123345, D = 80077003910115, N = 97242307123161, G = 132505437413897, L = 101919294642119, S = 85039773150494, X = 87595702161067}
 local MOUTH_TOP = 142   -- layout y every mouth hangs from

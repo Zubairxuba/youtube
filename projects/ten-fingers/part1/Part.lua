@@ -505,8 +505,8 @@ end, function(K, S_)
 	fx(S_, 0.02, function() K.pose("Sam", "flinch", 0.12) end); fx(S_, 0.7, function() K.pose("Sam", nil, 0.3) end)   -- flinches on frame 1 (the arc turned his back to the lens)
 	armTo(S_, 0.0, "Hale", 88, 0.5)                           -- Hale's finger comes into frame
 end, "nc_grey", {
-	kk("Sam", "st", {26.4, 5.4, 19.8}, {22.2, 6.7, 27.4}, 54),   -- Sam on the steps, the 3-line sign over his hair (board 9.9-12), Hale's finger from the lower left
-	kk({"Hale", "OK4"}, "st", {25.0, 8.0, 28.4}, {25.0, 4.6, 20.0}, 62),   -- behind and above Sam's shoulder: Hale's arm nearest, OK4 beyond
+	tt(kk("Sam", "st", {22.0, 4.6, 13.0}, {22.0, 6.9, 27.4}, 48, 0.15)),   -- Sam on the steps, the 3-line sign over his hair (board 9.9-12), Hale's finger from the lower left
+	tt(kk("Sam", "st", {22.0, 10.0, 11.0}, {22.0, 5.0, 25.0}, 56, 0.1)),   -- behind and above Sam's shoulder: Hale's arm nearest, OK4 beyond
 	react("Sam", 10),
 	kk("FM_Tally", "st", {36, 4.2, 14}, {36, 4.2, 22}, 30),
 })
@@ -624,7 +624,7 @@ end, function(K, S_)
 	cue(K, S_, "Sam", 1.6, nil, "shocked")
 end, "nc_grey", {
 	kk({"Mom", "Sam"}, "st", {34, 5.8, 26.5}, {22, 5.0, 25.6}, 40),   -- side view down the street: Mom yanks Sam behind the box, her face to us
-	kk("FM_Mailbox", "st", {31, 6.4, 21.6}, {22.6, 5.0, 23.4}, 32, 0.1),   -- high over the pointers: fingertips hit the box front, it rocks, the flag jumps
+	tt(kk("FM_Mailbox", "st", {26.5, 7.0, 29.5}, {22.6, 5.0, 20.0}, 40, 0.1)),   -- high over the pointers: fingertips hit the box front, it rocks, the flag jumps
 	react("Sam", -15),
 })
 line(10, function(K)
@@ -747,7 +747,7 @@ end, function(K, S_)
 	cue(K, S_, "Leo", 0.15, "cower", "scared")
 	cnIdle(S_, 0.1, 4)
 end, "nc_grey", {
-	kk("FM_CFace", "sl", {-3, 2.8, -9}, {5.3, 2.8, 0}, 50, 0.1),   -- the Counter's head in the tube mouth, from the side clear of Sam and Leo
+	key("FM_CFace", V3(ENV.sl.R(16, 0).X - 3.0, ENV.sl.fl + 3.0, ENV.sl.R(16, 0).Z - 6.8), V3(ENV.sl.R(16, 0).X - 10.7, ENV.sl.fl + 2.8, ENV.sl.R(16, 0).Z), 40, 0.1),   -- measured: his head is at feet-10.7, face pointing +x (hat toward the tube)   -- the Counter's head in the tube mouth, from the side clear of Sam and Leo
 	react("Sam", -15),
 })
 
@@ -925,7 +925,7 @@ end, function(K, S_)
 	for _, q in ipairs(FOUR) do turn(S_, 1.9, K, q[1], ENV.sq.R(MOMP[1], MOMP[2]), 0.4) end                 -- four fingers hit her instead
 end, "tf_sunset", {
 	med("Mom", -30),   -- auto: follows Mom running in
-	kk({"Mom", "OK1", "OK2", "OK3", "OK4"}, "sq", {-6.8, 10.5, 13.5}, {-6.8, 3.6, 1.3}, 48, 0.1),   -- high behind the four, over the row: their arms reach Mom
+	tt(kk({"Mom", "OK2", "OK3"}, "sq", {-1.5, 4.8, -6}, {-6.8, 4.2, 2.0}, 54, 0.1)),   -- high behind the four, over the row: their arms reach Mom
 	close("Mom", 24, {dist = 0.85}),
 })
 line(30, function(K)
