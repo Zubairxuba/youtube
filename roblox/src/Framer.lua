@@ -42,7 +42,7 @@ F.ANGLE = {
 	custom        = {yaw = 0,  h = "eye"},
 }
 F.MOVE = {static = 0, push_in = 0.07, pull_out = 0.08, orbit = 10, snap_zoom = 0.12, track = 0, hold = 0, tilt_up = 1.0}
-local LIMIT = {static = {0, 0}, push_in = {0.04, 0.3}, pull_out = {0.04, 0.12}, orbit = {0, 15}, snap_zoom = {0.06, 0.18}, tilt_up = {0.4, 1.0}}
+local LIMIT = {static = {0, 0}, push_in = {0.04, 0.3}, pull_out = {0.04, 0.12}, orbit = {-15, 15}, snap_zoom = {0.06, 0.18}, tilt_up = {0.4, 1.0}}
 
 ------------------------------------------------------------------------------------------------ helpers
 local function actorModel(name)
@@ -303,7 +303,7 @@ local function moveAt(move, s, u, tAbs, snapAt)
 	-- pushes run at constant speed: an eased start froze the first frames after every cut (WORKFLOW §5.1, §5.5)
 	if move == "push_in" or move == "static" then return 1 - s * u, 0
 	elseif move == "pull_out" then return 1 + s * u, 0
-	elseif move == "orbit" then return 1, s * (sine(u) - 0.5)
+	elseif move == "orbit" then return 1 - 0.05 * u, s * (u - 0.5)   -- constant-speed arc (s = degrees, signed = direction) with a slight push: the camera circles instead of only zooming (user 2026-12-07)
 	elseif move == "tilt_up" then return 1 - 0.05 * u, 0   -- a slow push under the tilt, so the end isn't frozen
 	elseif move == "track" then return 1 - 0.08 * u, 0     -- a slow walker alone gives too little motion
 	elseif move == "snap_zoom" then

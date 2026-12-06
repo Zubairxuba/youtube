@@ -142,7 +142,12 @@ local function choose(b, spec, c)
 	local move, s = c.move, c.move_strength
 	if not move and type(c.push) == "number" and c.push > 0 then move, s = "push_in", c.push end
 	if move == "static" then move = "hold" end
-	if not move then move = ((bt == "scare" and scareIn(b.start + 0.15, b.stop)) or (c.frame ~= "insert" and hitIn(b.start + 0.15, b.stop - 0.1))) and "snap_zoom" or "push_in" end   -- inserts aim at fixed marks: a prop that falls on the hit leaves them empty
+	if not move then move = ((bt == "scare" and scareIn(b.start + 0.15, b.stop)) or (c.frame ~= "insert" and hitIn(b.start + 0.15, b.stop - 0.1))) and "snap_zoom" or "push_in"
+		if move == "push_in" and not s and c.frame ~= "insert" then   -- user 2026-12-07: not only zoom in/out: every second plain shot arcs round its subject (alternating left/right)
+			local n = (tonumber(b.line) or 0) * 3 + (tonumber(b.k) or 0)
+			if n % 2 == 1 then move, s = "orbit", (n % 4 == 1) and 10 or -10 end
+		end
+	end   -- inserts aim at fixed marks: a prop that falls on the hit leaves them empty
 	if (bt == "scare" or bt == "twist") and not c.actors and not c.react then   -- §5.4: scare and twist close-ups fill the frame
 		local sz = Framer.effectiveSize(c)
 		if sz == "close" or sz == "extreme" then c = table.clone(c); c.react = true; ctx.c = c end
@@ -498,3 +503,22 @@ local function onRender(dt)
 end
 
 Run:BindToRenderStep("DirectorCam", Enum.RenderPriority.Camera.Value + 1, onRender)
+-- Face plates float in front of the head (BoldFace), so seen from the side the eyes, brows and mouth stick out past the head's edge (user 2026-12-07).
+-- Hide a plate when the camera is more than ~44 degrees off the face (user 2026-12-07: still stuck out at 50-60); show it again inside ~39 degrees (hysteresis, no flicker). Walkers hidden by declutter stay hidden.
+local faceOn = {}
+local function edgeFaces()
+	local cast = workspace:FindFirstChild("Cast"); if not cast then return end
+	local C = cam.CFrame.Position
+	for _, m in ipairs(cast:GetChildren()) do
+		local head = m:IsA("Model") and m:FindFirstChild("Head")
+		local pl = head and head:FindFirstChild("BoldPlate"); local g = pl and pl:FindFirstChild("Bold")
+		if g and not hidden[m] then
+			local d = (-head.CFrame.LookVector):Dot((C - head.Position).Unit)
+			local on = faceOn[g]; if on == nil then on = true end
+			if on and d < 0.72 then on = false elseif not on and d > 0.78 then on = true end
+			if faceOn[g] ~= on or g.Enabled ~= on then faceOn[g] = on; g.Enabled = on end
+		end
+	end
+end
+Run:BindToRenderStep("DirectorCamFaces", Enum.RenderPriority.Camera.Value + 2, edgeFaces)
+

@@ -459,12 +459,17 @@ local function med(a, yaw, e) return Xt({frame = "medium", actor = a, angle = ya
 local function close(a, yaw, e) return Xt({frame = "close", actor = a, angle = yaw or 0, dist = 0.75, tight = true}, e) end
 local function react(a, yaw, e) return Xt({frame = "close", actor = a, angle = yaw or 0, react = true, tight = true}, e) end
 local function tt(k) k.tight = true; return k end   -- head-and-shoulders hand key: arms may be cropped
-local function key(subj, a, l, fov, push)
-	local k = {{0, a, l, fov}, {1, a:Lerp(l, push or 0.08), l, fov}, linear = true, trust = true}
+local OC = 0
+local function key(subj, a, l, fov, push, orb)   -- orb = degrees the camera swings round the look point during the shot (user 2026-12-07: not only zoom); default: every second key arcs 12 degrees, left then right
+	OC = OC + 1
+	if orb == nil then orb = (OC % 2 == 0) and ((OC % 4 == 0) and 12 or -12) or 0 end
+	local off = a - l
+	local rot = CFrame.Angles(0, math.rad(orb), 0)
+	local k = {{0, a, l, fov}, {1, (l + rot * off):Lerp(l, push or 0.08), l, fov}, linear = true, trust = true}
 	if type(subj) == "table" then k.actors = subj elseif subj:sub(1, 3) == "FM_" then k.focus = subj else k.actor = subj end
 	return k
 end
-local function kk(subj, e, a, l, fov, push) return key(subj, wp(e, a[1], a[2], a[3]), wp(e, l[1], l[2], l[3]), fov, push) end   -- a, l = {x, height above floor, z}
+local function kk(subj, e, a, l, fov, push, orb) return key(subj, wp(e, a[1], a[2], a[3]), wp(e, l[1], l[2], l[3]), fov, push, orb) end   -- a, l = {x, height above floor, z}
 local function fp(x, z) return V3(ENV.st.R(x, z).X, ENV.st.fl, ENV.st.R(x, z).Z) end   -- world floor point (street / square)
 local function fps(x, z) local p = ENV.sq.R(x, z); return V3(p.X, ENV.sq.fl, p.Z) end   -- world floor point on the square (floor 1.3)
 local function ckey(feet, dir, dist, deg, h, fov, lh)   -- camera in front of the Counter's face (focus FM_CFace); lh = height of the aim point above his feet
@@ -532,7 +537,7 @@ end, function(K, S_)
 end, "nc_grey", {
 	close("Hale", -22, {dist = 0.9}),
 	react("Sam", 18),
-	kk("Hale", "st", {28.8, 5.8, 28.0}, {23.7, 5.0, 22.2}, 40),   -- front three-quarter of Hale, her arm locking
+	kk("Hale", "st", {28.8, 5.8, 28.0}, {23.7, 5.0, 22.2}, 40, nil, 0),   -- front three-quarter of Hale, her arm locking
 })
 line(4, function(K)
 	local at = crowd({}, SAM_STEP[1], SAM_STEP[2], -1, {{"OK1", 9, -71, pt = 20}, {"OK2", 9, -45, pt = 20}, {"OK3", 9, -19, pt = 20}, {"OK4", 9, 19, pt = 20}, {"OK5", 9, 76, pt = 20}})
@@ -640,7 +645,7 @@ end, function(K, S_)
 end, "nc_grey", {
 	ckey(fp(C10[1], C10[2]), FACE10, 6.5, 28, 10.5, 36),
 	ckey(fp(C10[1], C10[2]), FACE10, 9, -30, 3, 44),
-	tt(kk("Sam", "st", {16.0, 5.8, 23.6}, {22.6, 5.4, 25.8}, 34, 0.1)),   -- Sam's face from his side, clear of the box
+	tt(kk("Sam", "st", {16.0, 5.8, 23.6}, {22.6, 5.4, 25.8}, 34, 0.1, 0)),   -- Sam's face from his side, clear of the box
 })
 
 ---------------------------------------------------------------------------------------------------------- 11: school yard fence
