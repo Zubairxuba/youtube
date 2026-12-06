@@ -1,0 +1,157 @@
+{
+ "1": {
+  "exaggeration": 0.75,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "2": {
+  "exaggeration": 0.6,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "3": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "4": {
+  "exaggeration": 0.75,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "5": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "6": {
+  "exaggeration": 0.5,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "7": {
+  "exaggeration": 0.55,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "8": {
+  "exaggeration": 0.7,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "9": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "10": {
+  "exaggeration": 0.6,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "11": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "12": {
+  "exaggeration": 0.75,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "13": {
+  "exaggeration": 0.5,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "14": {
+  "exaggeration": 0.85,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "15": {
+  "exaggeration": 0.55,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "16": {
+  "exaggeration": 0.6,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "17": {
+  "exaggeration": 0.7,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "18": {
+  "exaggeration": 0.8,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "19": {
+  "exaggeration": 0.75,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "20": {
+  "exaggeration": 0.6,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "21": {
+  "exaggeration": 0.55,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "22": {
+  "exaggeration": 0.85,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "23": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "24": {
+  "exaggeration": 0.75,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "25": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "26": {
+  "exaggeration": 0.6,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "27": {
+  "exaggeration": 0.55,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "28": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "29": {
+  "exaggeration": 0.65,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "30": {
+  "exaggeration": 0.55,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ },
+ "31": {
+  "exaggeration": 0.6,
+  "cfg_weight": 0.4,
+  "temperature": 0.8
+ }
+}
