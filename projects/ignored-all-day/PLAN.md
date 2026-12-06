@@ -85,7 +85,8 @@ Script `script.txt`: 31 lines, 475 words, ~125 s. Approved 2026-12-07. Notes: `n
 - Frame review (Opus, pass-2 stills in `qa/pass2/`): fixes applied. Pass 3 full re-still, then two re-still rounds of changed shots only (last: line 10, 20.4). Faces: `qa/faces.jpg`. Next: user "ready" -> take.
 
 ## Open issues
-- cam_gate last full pass (pass 3): 56 of 108 shots tagged; judged by eye, not cleared. Close-ups 9% (reference >= 20%).
+- **Camera is below standard:** pass 3 had 56 of 108 shots tagged (cut-off 37, off-centre 25) and 9% close-ups; Ten Fingers shipped at 24 of 99 and 18%. Off-centre can be partly fixed after the take (`reframe.py`).
+- **Before the take:** `IDLE=20 ./rehearse.sh "1.1,28.3"` (1.1 fov 38->35 for face >= 30%; Leo's headphones must come off in 28.3). Pushed to Studio, never stilled.
 - Chalk outline is a jagged ring, not a sneaker or body shape.
 - Weak shots: 3.2 (head cropped), 15.1 / 15.3 (Sam's head out of frame), 20.4 (legs over the chalk), 28.1 (side view).
 - Motion and sound-against-picture unchecked until a take exists.

@@ -266,7 +266,7 @@ end, function(K, S)
 	cue(K, S, "Sam", bt(S, 4, 3.2), "wave", "worried")
 	go(K, S, bt(S, 4, 3.2), "OK1", w("hall", -16, 0, -6.4), 4)
 end, "ss_party", {
-	key("Sam", w("hall", -8.5, 4.6, 0), w("hall", 0, 5.6, 0), 38, 0.1, 0),
+	key("Sam", w("hall", -8.5, 4.6, 0), w("hall", 0, 5.6, 0), 35, 0.1, 0),
 	key("Sam", w("hall", -7.6, 4.2, -1.2), w("hall", 0, 5.4, 0.4), 38, 0.16, 0),
 	kk("Sam", "hall", {-9.5, 3.8, -3.4}, {1.5, 3.3, 0.6}, 54, 0.1),
 	med("Sam", 25),
@@ -735,8 +735,8 @@ end, function(K, S)
 	turn(S, 0.4, K, "Sam", w("r9", 5, 0, -12), 0.35); cue(K, S, "Sam", 0.7, "wave", "grin")
 	local t = bt(S, 3, 2.6)
 	turn(S, t - 0.3, K, "Sam", w("r9", 0, 0, 3.8), 0.35)
-	cue(K, S, "Leo", t + 0.3, nil, "grin", "handup")
-	fx(S, t + 0.12, function() HP:Destroy(); part("PhonesDown", V3(1.5, 0.4, 0.7), CF(w("r9", 0.9, 3.65, 0.6)), C3(30, 110, 220)) end)
+	cue(K, S, "Leo", t, nil, "grin", "handup")
+	fx(S, t + 0.3, function() HP:Destroy(); print("PHONES OFF"); part("PhonesDown", V3(1.5, 0.4, 0.7), CF(w("r9", 1.6, 3.65, -0.2)), C3(30, 110, 220)) end)
 	cue(K, S, "Leo", t + 0.9, "wave", "grin", "none")
 end, "ss_day", {
 	kk({"Sam", "OK5"}, "r9", {5.6, 6.0, -12.5}, {5.6, 4.0, -3.3}, 46),
