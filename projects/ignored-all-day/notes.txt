@@ -1,5 +1,5 @@
 TITLE: Whoever Is Ignored All Day Gets Erased ✏️   ALT: In This Town, Ignored Kids Get Erased ✏️
-FRAME 1 (hero + threat + rule text): school hallway, medium push-in on Sam standing in a glowing chalk outline on the floor, kids in the hall walking around him without looking; a banner on the wall "WHOEVER IS IGNORED ALL DAY GETS ERASED AT SUNSET"; far down the hall the Eraser silhouette with pink crumbs on the floor.
+FRAME 1 (B2 arm A, slot 1; WORKFLOW 5.0): chest-up push-in on Sam (face at least 30% of frame height), kids walking past without looking, chalk outline glowing at the frame edge; the Eraser close enough over his shoulder to read on a phone by 1.5 s; wall banner "WHOEVER IS IGNORED ALL DAY GETS ERASED AT SUNSET". PLAN: prefer Room Nine and the library over outdoor sets.
 PERSONAL FEAR: not heard, ignored. RULE: ignored all day, erased at sunset (three ignores finish your chalk outline; one answer wipes it).
 VILLAIN LOOK: the Eraser, tall and gray, pink rubber hands that shed crumbs, squeaking steps.
 CAST: Sam (hero), Mom (phone), Leo (headphones), Ms. Park, Mia (new girl, new regular), the Eraser (new villain), hallway/lunch extras.
