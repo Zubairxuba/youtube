@@ -85,9 +85,10 @@ Script `script.txt`: 31 lines, 475 words, ~125 s. Approved 2026-12-07. Notes: `n
 - Frame review (Opus, pass-2 stills in `qa/pass2/`): fixes applied. Pass 3 full re-still, then two re-still rounds of changed shots only (last: line 10, 20.4). Faces: `qa/faces.jpg`. Next: user "ready" -> take.
 
 ## Open issues
-- **Camera is below standard:** pass 3 had 56 of 108 shots tagged (cut-off 37, off-centre 25) and 9% close-ups; Ten Fingers shipped at 24 of 99 and 18%. Off-centre can be partly fixed after the take (`reframe.py`).
-- **Before the take:** `IDLE=20 ./rehearse.sh "1.1,28.3"` (1.1 fov 38->35 for face >= 30%; Leo's headphones must come off in 28.3). Pushed to Studio, never stilled.
+- Camera after pass 4 + re-still (`qa/camlog.txt`): 37 of 108 tagged (was 53; Ten Fingers 24 of 99), close-ups 22% (was 9%; Ten Fingers 18%). 17 of the 37 are false alarms (Eraser shots measured on a child: 4.3 4.4 4.6 5.3 17.2 18.2 26.1-26.3 27.2; inserts that read fine: 8.4 9.2 19.3 24.2 27.4 31.2 31.3).
+- Weak shots: 3.2 (head cropped), 20.4 (legs over the chalk), 29.4 (heads at the edges).
 - Chalk outline is a jagged ring, not a sneaker or body shape.
-- Weak shots: 3.2 (head cropped), 15.1 / 15.3 (Sam's head out of frame), 20.4 (legs over the chalk), 28.1 (side view).
+- Angled close shots (7.1, 25.1): eyes close to the head edge.
 - Motion and sound-against-picture unchecked until a take exists.
-- Studio place not saved to disk (Mia skin RGB 214,164,124 is an Edit-mode change).
+- Studio place may not be saved to disk (Mia skin RGB 214,164,124 is an Edit-mode change).
+- **Next:** user "ready" -> KIT K7 take.

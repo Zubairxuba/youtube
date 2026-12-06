@@ -227,7 +227,9 @@ local function trk(subj, e, a0, l0, a1, l1, fov)   -- a travelling camera
 end
 local function fk(who, e, x, z, lx, lz, deg, h, dist, fov)   -- camera in front of an actor standing at x,z looking at lx,lz
 	local d = CFA(0, math.rad(deg or 0), 0) * V3(lx - x, 0, lz - z).Unit * (dist or 7)
-	return key(who, w(e, x + d.X, h or 4.9, z + d.Z), w(e, x, h or 4.7, z), fov or 34, 0.12, 0)
+	local k = key(who, w(e, x + d.X, h or 4.9, z + d.Z), w(e, x, h or 4.7, z), fov or 34, 0.12, 0)
+	k.frame = "close"   -- head and shoulders: logged as a close-up
+	return k
 end
 local function still(k) k[2][2] = k[1][2]; k.hold = true; return k end   -- locked match cut
 
@@ -434,7 +436,7 @@ line(11, function(K)
 	room(K, {4.2, -4.6, 3.4, -12, f = "worried"}, {OK3 = {-3, 8, -3, 20}, OK5 = {9, 7.5, 14, 14}, OK6 = {-9, 7, -16, 7}})
 	CH = IA.chalk(w("r9", 4.2, 0, -4.6), 1.4, 1.4, 12, true)
 end, function(K, S)
-	cue(K, S, "Sam", 0.1, nil, "worried", "lookup")
+	cue(K, S, "Sam", 0.1, nil, "worried")
 	cue(K, S, "Sam", bt(S, 2, 1.6), nil, "determined", "none")
 	turn(S, bt(S, 3, 3.0), K, "Sam", w("r9", -6, 0, -3), 0.4); turn(S, bt(S, 4, 4.4), K, "Sam", w("r9", 8, 0, -9), 0.5)
 end, "ss_day", {
@@ -810,6 +812,28 @@ for n, spec in pairs(SPEC) do
 		end
 	end
 end
+-- camera pass 4 (after beat padding): flagged hand shots become planner close-ups, or are turned / widened by the logged framing
+local function sam(deg) return fk("Sam", "hall", -1.6, -2, -5.6, 1, deg, 4.9, 6, 38) end
+local SWAP = {["7.1"] = fk("Sam", "r9", 3.6, -2.2, 0, 3.8, 25, 4.9, 4.2, 54), ["7.3"] = fk("Sam", "r9", 3.6, -2.2, 0, 3.8, 5, 4.9, 4.2, 54),
+	["8.2"] = close("Dottie", 15), ["12.1"] = close("Leo", -15), ["15.1"] = close("OK3", -10), ["20.1"] = close("Mia", 25),
+	["22.1"] = sam(25), ["23.2"] = fk("Mia", "hall", -6, -2, -2, 1, -25, 4.9, 6, 38), ["25.1"] = sam(25), ["27.1"] = sam(15), ["30.2"] = close("Mia", 15)}
+local NX = {["4.2"] = 0.12, ["6.1"] = 0.87, ["6.3"] = -0.12, ["14.1"] = 0.22, ["14.2"] = 0.91, ["19.2"] = 0.72, ["28.2"] = 0.28, ["30.1"] = 0.91}   -- where the subject sat across the 9:16 strip
+local WIDE = {["9.1"] = 1.12, ["28.1"] = 1.12, ["29.1"] = 1.14, ["29.4"] = 1.14}
+for key2, shot in pairs(SWAP) do
+	local n, k = key2:match("(%d+)%.(%d+)"); local bs = SPEC[tonumber(n)].beats
+	if bs[tonumber(k)] then bs[tonumber(k)] = shot end
+end
+local function adjust(key2, f)
+	local n, k = key2:match("(%d+)%.(%d+)"); local shot = SPEC[tonumber(n)].beats[tonumber(k)]
+	if shot and shot[1] then for _, q in ipairs(shot) do f(q) end end
+end
+for key2, nx in pairs(NX) do
+	adjust(key2, function(q)   -- q = {u, camera, look, fov}: move the look point sideways until the subject is in the middle
+		local d = q[3] - q[2]
+		q[3] = q[3] + d:Cross(V3(0, 1, 0)).Unit * ((nx - 0.5) * 2 * d.Magnitude * math.tan(math.rad(q[4]) / 2) * 9 / 16)
+	end)
+end
+for key2, m in pairs(WIDE) do adjust(key2, function(q) q[4] *= m end) end
 for n, spec in pairs(SPEC) do
 	if type(n) == "number" then
 		local run = spec.run
