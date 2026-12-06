@@ -89,6 +89,5 @@ Script `script.txt`: 31 lines, 475 words, ~125 s. Approved 2026-12-07. Notes: `n
 - Weak shots: 3.2 (head cropped), 20.4 (legs over the chalk), 29.4 (heads at the edges).
 - Chalk outline is a jagged ring, not a sneaker or body shape.
 - Angled close shots (7.1, 25.1): eyes close to the head edge.
-- Motion and sound-against-picture unchecked until a take exists.
+- Take 1 valid and delivered 2026-12-07: sync -0.005 s, -14 LUFS, frozen 18.8%, motion 3.68.
 - Studio place may not be saved to disk (Mia skin RGB 214,164,124 is an Edit-mode change).
-- **Next:** user "ready" -> KIT K7 take.
