@@ -99,3 +99,11 @@ Brightness: indoor 60-80, night 35-60; first 2 s luma >= 70; face luma >= 90 on 
 - Round 1 (Opus): NOT APPROVED, 9 fixes, all applied in the build (they override the table above): 1a crack starts on frame 1, drop only 0.6 stud (L5 is the big break); 1a held ~1.3 s, 1b opens with the needle already up; sign letters >= 5% of frame height, sign <= 80% of the strip at the push end; warm-red light in the floor crack; scale under Sam's shoes, number sweeps to 20 on "twenty"; L2 Sam glances at Mom, red zone on the dial; L3 lit window with Mom's silhouette (twist plant); L14 hand to chest then point at Leo; L31 needle points at Mom; L39 red needle between the step halves before Sam's face.
 
 ## Open issues
+- L25: the grey arm reaches Leo's leg only as the shot cuts away.
+- L39: the split step is the same colour as the ground and does not read (the red needle under Dad does).
+- 22.1 / 22.4: Sam is half off the left edge.
+- Frame 1: head 0.35 of frame height, face 0.28 (rule asks face >= 30%).
+- Narration 236 wpm (target 210-230), 69 words in the first 15 s (target 50-60).
+- "Weigher" transcribes as "waiter"/"wearer" (L2, L20, L25, L31, L36): not checked by ear.
+- qa_take still flags 73 of 140 shots.
+- Mood face stills were not shown to the user before the take.
