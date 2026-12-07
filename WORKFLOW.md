@@ -20,10 +20,12 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 - **Agenda** (`BLOCKS` in `gate.py`):
   - **B1** = the v3 package at 3 a day (story §3, camera §5, rooms and light, rule-sentence title, 110-160 s). One arm, 6 videos, judged against the baseline: pass at median ≥ baseline + 5, or one video ≥70% / ≥5K.
   - **B2** = the first 2 seconds: A = v3 opening; B = a very different opening (a face filling the frame mid-line or mid-scream, a camera already whipping, a loud first word, the rule sign in shot 2). Only the first 2 s differ.
-  - **B3** = voice energy: A = Puck exaggeration 0.75 / cfg 0.4; B = 0.95 / 0.3 on every line.
-  - **B4** = character appeal (bold face decals per line, bigger heads).
+  - **B2 closed unread** (user, 2026-12-08).
+  - **B3** = ride/challenge stories (user, 2026-12-08; `reference/ride_format_2026-12-08.md`). One arm, 6 videos, same pass rule as B1. Overrides for B3 only: one moving ride set instead of 6 places, outdoors; the kit may gain scrolling scenery, a crowd, a creature and free store models (delete every script in them; back up the place first).
+  - **B4** = voice energy: A = Puck exaggeration 0.75 / cfg 0.4; B = 0.95 / 0.3 on every line.
+  - **B5** = character appeal (bold face decals per line, bigger heads).
   - Then premise class (world vs object), then length.
-- **Pivot rule:** if B1-B4 give no pass and no video above 3K views at 48 h, stop tuning production and bring the user one format-change proposal (for example Gneef-style 30-40 s skits, or a "that's called X" fact style) on the same kit.
+- **Pivot rule:** if B1-B5 give no pass and no video above 3K views at 48 h, stop tuning production and bring the user one format-change proposal (for example Gneef-style 30-40 s skits, or a "that's called X" fact style) on the same kit.
 
 ## 1. Budget and sessions
 - Main session on Sonnet 5.5; part writers `model: "sonnet"`; only reviewers are `model: "opus"`.

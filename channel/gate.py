@@ -20,9 +20,11 @@ HOLD = ""   # lifted 2026-12-02 (user chose A): the Last Picked rehearsal is the
 BLOCKS = [
     ("B1", "v3 package + 3 posts a day (one arm, vs baseline)", False),
     ("B2", "first 2 seconds: v3 opening (A) vs bold opening (B)", True),
-    ("B3", "voice energy: held (A) vs exaggeration 0.95 / cfg 0.3 (B)", True),
-    ("B4", "character appeal CHAR: held (A) vs bold faces + bigger heads (B)", True),
+    ("B3", "ride/challenge stories (one arm, vs baseline)", False),
+    ("B4", "voice energy: held (A) vs exaggeration 0.95 / cfg 0.3 (B)", True),
+    ("B5", "character appeal CHAR: held (A) vs bold faces + bigger heads (B)", True),
 ]
+CLOSED = {"B2"}   # ended unread: user switched to ride stories, 2026-12-08
 
 
 def num(x):
@@ -87,6 +89,8 @@ def due(rows, now):
 def next_video(rows):
     """The first block with fewer than PER_ARM built videos per arm; arms alternate A,B,A,B... so 3 slots rotate."""
     for block, desc, two_arm in BLOCKS:
+        if block in CLOSED:
+            continue
         built = [r for r in rows if r["block"] == block]
         cap = PER_ARM * (2 if two_arm else 1)
         if len(built) < cap:
@@ -105,6 +109,8 @@ def report(rows, now):
     for block, desc, two_arm in BLOCKS:
         if any(r["block"] == block for r in rows):
             st, txt = verdict(block, two_arm, rows, base or 0)
+            if block in CLOSED:
+                st = "CLOSED"
             print(f"{block} {st:8} {desc}: {txt}")
     d = due(rows, now)
     print("Due for 48 h numbers (ask the user):" if d else "Due for 48 h numbers: none")
@@ -149,7 +155,7 @@ def selftest():
     # next video: B1 fills first (all arm B), then B2 alternates A,B,A / B,A,B
     assert next_video(base)[:2] == ("B1", BLOCKS[0][1]) and next_video(base)[2:] == ("B", 1)
     built = base + b1 + [row("B2", "A", None), row("B2", "B", None), row("B2", "A", None)]
-    assert next_video(built)[0] == "B2" and next_video(built)[2:] == ("B", 1)
+    assert next_video(built)[0] == "B3" and next_video(built)[2:] == ("B", 1)  # B2 is closed
     assert next_video(base + [row("single", "", 50)] * 3)[2:] == ("B", 1)  # rejected singles count toward no block
     now = datetime(2026, 12, 5, 12, 0, tzinfo=PKT)
     pend = [row("B1", "B", None, posted="2026-12-03 11:00"), row("B1", "B", None, posted="2026-12-04 18:00")]
