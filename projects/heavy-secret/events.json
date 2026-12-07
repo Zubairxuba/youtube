@@ -1,0 +1,272 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "icecrack",
+  "gain": 0.6
+ },
+ {
+  "id": "needle1",
+  "frame": 14,
+  "sound": "rip",
+  "gain": 0.3
+ },
+ {
+  "id": "twenty1",
+  "frame": 123,
+  "sound": "bolt",
+  "gain": 0.4
+ },
+ {
+  "id": "rise2",
+  "frame": 216,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "gate3",
+  "frame": 324,
+  "sound": "creak",
+  "gain": 0.4
+ },
+ {
+  "id": "run3",
+  "frame": 356,
+  "sound": "whoosh",
+  "gain": 0.3
+ },
+ {
+  "id": "gate4",
+  "frame": 393,
+  "sound": "creak",
+  "gain": 0.2
+ },
+ {
+  "id": "crack5",
+  "frame": 477,
+  "sound": "icecrack",
+  "gain": 0.6
+ },
+ {
+  "id": "thirty7",
+  "frame": 787,
+  "sound": "bolt",
+  "gain": 0.4
+ },
+ {
+  "id": "knock8",
+  "frame": 828,
+  "sound": "bang",
+  "gain": 0.5
+ },
+ {
+  "id": "knock8b",
+  "frame": 842,
+  "sound": "bang",
+  "gain": 0.45
+ },
+ {
+  "id": "knock8c",
+  "frame": 855,
+  "sound": "bang",
+  "gain": 0.4
+ },
+ {
+  "id": "tile9_0",
+  "frame": 914,
+  "sound": "icecrack",
+  "gain": 0.2
+ },
+ {
+  "id": "tile9_1",
+  "frame": 929,
+  "sound": "icecrack",
+  "gain": 0.2
+ },
+ {
+  "id": "tile9_2",
+  "frame": 944,
+  "sound": "icecrack",
+  "gain": 0.2
+ },
+ {
+  "id": "tile9_3",
+  "frame": 959,
+  "sound": "icecrack",
+  "gain": 0.2
+ },
+ {
+  "id": "tile9_4",
+  "frame": 974,
+  "sound": "icecrack",
+  "gain": 0.2
+ },
+ {
+  "id": "tile9_5",
+  "frame": 989,
+  "sound": "icecrack",
+  "gain": 0.2
+ },
+ {
+  "id": "face10",
+  "frame": 1067,
+  "sound": "boom",
+  "gain": 0.55
+ },
+ {
+  "id": "fifty11",
+  "frame": 1182,
+  "sound": "bolt",
+  "gain": 0.45
+ },
+ {
+  "id": "sink12",
+  "frame": 1292,
+  "sound": "icecrack",
+  "gain": 0.5
+ },
+ {
+  "id": "drag15",
+  "frame": 1593,
+  "sound": "whoosh",
+  "gain": 0.3
+ },
+ {
+  "id": "light17",
+  "frame": 1881,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "buckle18",
+  "frame": 1946,
+  "sound": "bang",
+  "gain": 0.45
+ },
+ {
+  "id": "buckle18b",
+  "frame": 1970,
+  "sound": "bang",
+  "gain": 0.35
+ },
+ {
+  "id": "up19",
+  "frame": 2029,
+  "sound": "rip",
+  "gain": 0.4
+ },
+ {
+  "id": "heart_on",
+  "frame": 2069,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "pointa19",
+  "frame": 2081,
+  "sound": "bolt",
+  "gain": 0.4
+ },
+ {
+  "id": "pointb19",
+  "frame": 2111,
+  "sound": "bolt",
+  "gain": 0.4
+ },
+ {
+  "id": "two20",
+  "frame": 2234,
+  "sound": "boom",
+  "gain": 0.5
+ },
+ {
+  "id": "spoon21",
+  "frame": 2304,
+  "sound": "bolt",
+  "gain": 0.2
+ },
+ {
+  "id": "burst25",
+  "frame": 2756,
+  "sound": "icecrack",
+  "gain": 0.7
+ },
+ {
+  "id": "grab25",
+  "frame": 2787,
+  "sound": "boom",
+  "gain": 0.5
+ },
+ {
+  "id": "ninety26",
+  "frame": 2829,
+  "sound": "bolt",
+  "gain": 0.45
+ },
+ {
+  "id": "free29",
+  "frame": 3212,
+  "sound": "whoosh",
+  "gain": 0.5
+ },
+ {
+  "id": "drop30",
+  "frame": 3283,
+  "sound": "boom",
+  "gain": 0.65
+ },
+ {
+  "id": "wrap30",
+  "frame": 3330,
+  "sound": "creak",
+  "gain": 0.35
+ },
+ {
+  "id": "nine34",
+  "frame": 3770,
+  "sound": "bolt",
+  "gain": 0.5
+ },
+ {
+  "id": "letgo36",
+  "frame": 3935,
+  "sound": "whoosh",
+  "gain": 0.4
+ },
+ {
+  "id": "zero36",
+  "frame": 3959,
+  "sound": "chime",
+  "gain": 0.4
+ },
+ {
+  "id": "heart_off",
+  "frame": 3959,
+  "sound": null,
+  "gain": 0
+ },
+ {
+  "id": "bark37",
+  "frame": 4078,
+  "sound": "chime",
+  "gain": 0.2
+ },
+ {
+  "id": "split39",
+  "frame": 4231,
+  "sound": "icecrack",
+  "gain": 0.8
+ },
+ {
+  "id": "split39b",
+  "frame": 4232,
+  "sound": "boom",
+  "gain": 0.7
+ },
+ {
+  "id": "end_swell",
+  "frame": 4265,
+  "sound": "endswell",
+  "gain": 0.25
+ }
+]

@@ -1381,7 +1381,10 @@ function K.clientBelt()
 	local list, cfs, parts = {}, {}, {}
 	local function find() table.clear(list); for _, p in ipairs(workspace:GetDescendants()) do if p:IsA("BasePart") and p:GetAttribute("BeltX0") then list[#list + 1] = {p = p, y = p.CFrame.Rotation, pos = p.Position, x0 = p:GetAttribute("BeltX0"), mn = p:GetAttribute("BeltMin"), L = p:GetAttribute("BeltL")} end end end
 	find()
-	workspace.DescendantAdded:Connect(function(d) if d:IsA("BasePart") then task.delay(0.2, find) end end)
+	local pending = false   -- one search per burst: one per added part froze the picture 0.6-1.2 s at line starts (2026-12-07)
+	workspace.DescendantAdded:Connect(function(d)
+		if d:IsA("BasePart") and not pending then pending = true; task.delay(0.2, function() pending = false; find() end) end
+	end)
 	return RunService.RenderStepped:Connect(function()
 		local o = K.belt.offset(workspace:GetServerTimeNow())
 		table.clear(parts); table.clear(cfs)

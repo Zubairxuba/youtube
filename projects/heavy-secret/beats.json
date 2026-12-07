@@ -1,0 +1,982 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.3,
+  "words": "in this town every secret"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.3,
+  "stop": 2.54,
+  "words": "gets heavier by the"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.54,
+  "stop": 3.65,
+  "words": "hour and mine already"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 3.65,
+  "stop": 4.931,
+  "words": "weighed twenty pounds"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 4.931,
+  "stop": 6.01,
+  "words": "at a hundred pounds the"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 6.01,
+  "stop": 7.125,
+  "words": "floor gives way and the"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 7.125,
+  "stop": 8.32,
+  "words": "weigher takes you unless you tell"
+ },
+ {
+  "line": 2,
+  "k": 4,
+  "start": 8.32,
+  "stop": 9.487,
+  "words": "the one you're hiding it from"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 9.487,
+  "stop": 10.52,
+  "words": "last night i left"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 10.52,
+  "stop": 11.51,
+  "words": "the back gate open and our"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 11.51,
+  "stop": 12.676,
+  "words": "dog pepper ran off into the dark"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 12.676,
+  "stop": 13.77,
+  "words": "mom said the wind must"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 13.77,
+  "stop": 14.919,
+  "words": "have done it and i let her"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 14.919,
+  "stop": 15.8,
+  "words": "at breakfast my"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 15.8,
+  "stop": 16.9,
+  "words": "chair cracked and i grabbed the"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 16.9,
+  "stop": 18.113,
+  "words": "table before i hit the floor"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 18.113,
+  "stop": 19.01,
+  "words": "mom didn't stand"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 19.01,
+  "stop": 19.85,
+  "words": "up to help my back"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 19.85,
+  "stop": 20.88,
+  "words": "hurts she said and"
+ },
+ {
+  "line": 6,
+  "k": 4,
+  "start": 20.88,
+  "stop": 21.981,
+  "words": "she stayed in her seat"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 21.981,
+  "stop": 22.8,
+  "words": "you didn't touch"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 22.8,
+  "stop": 23.86,
+  "words": "that gate did"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 23.86,
+  "stop": 24.969,
+  "words": "you she asked very"
+ },
+ {
+  "line": 7,
+  "k": 4,
+  "start": 24.969,
+  "stop": 26.14,
+  "words": "quietly no i said"
+ },
+ {
+  "line": 7,
+  "k": 5,
+  "start": 26.14,
+  "stop": 27.002,
+  "words": "thirty pounds"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 27.002,
+  "stop": 28.13,
+  "words": "something knocked under"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 28.13,
+  "stop": 29.13,
+  "words": "the floorboards"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 29.13,
+  "stop": 30.14,
+  "words": "right under my feet"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 30.14,
+  "stop": 31.28,
+  "words": "at school every"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 31.28,
+  "stop": 32.15,
+  "words": "step i took left"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 32.15,
+  "stop": 33.419,
+  "words": "a cracked tile behind me"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 33.419,
+  "stop": 34.61,
+  "words": "through one crack i saw"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 34.61,
+  "stop": 35.73,
+  "words": "him a round white face"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 35.73,
+  "stop": 36.94,
+  "words": "like a bathroom scale"
+ },
+ {
+  "line": 10,
+  "k": 4,
+  "start": 36.94,
+  "stop": 38.189,
+  "words": "with a red needle for a mouth"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 38.189,
+  "stop": 39.09,
+  "words": "the needle swung"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 39.09,
+  "stop": 40.049,
+  "words": "to fifty keep"
+ },
+ {
+  "line": 11,
+  "k": 3,
+  "start": 40.049,
+  "stop": 41.201,
+  "words": "it he whispered you're"
+ },
+ {
+  "line": 11,
+  "k": 4,
+  "start": 41.201,
+  "stop": 42.056,
+  "words": "doing so well"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 42.056,
+  "stop": 42.977,
+  "words": "in room nine my desk"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 42.977,
+  "stop": 43.72,
+  "words": "sank into"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 43.72,
+  "stop": 44.54,
+  "words": "the floor and everyone"
+ },
+ {
+  "line": 12,
+  "k": 4,
+  "start": 44.54,
+  "stop": 45.316,
+  "words": "turned to stare"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 45.316,
+  "stop": 46.362,
+  "words": "i couldn't tell"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 46.362,
+  "stop": 47.72,
+  "words": "mom pepper's bowl still"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 47.72,
+  "stop": 48.89,
+  "words": "sat by her feet where he'd"
+ },
+ {
+  "line": 13,
+  "k": 4,
+  "start": 48.89,
+  "stop": 49.902,
+  "words": "slept for six years"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 49.902,
+  "stop": 50.972,
+  "words": "so i made a plan if one"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 50.972,
+  "stop": 51.93,
+  "words": "boy couldn't"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 51.93,
+  "stop": 52.916,
+  "words": "carry it two boys could"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 52.916,
+  "stop": 54.017,
+  "words": "i dragged leo into the"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 54.017,
+  "stop": 54.9,
+  "words": "coat closet and made him"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 54.9,
+  "stop": 55.972,
+  "words": "cross his heart"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 55.972,
+  "stop": 57.22,
+  "words": "i left the gate open"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 57.22,
+  "stop": 58.511,
+  "words": "i whispered promise you'll"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 58.511,
+  "stop": 59.586,
+  "words": "never tell anyone"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 59.586,
+  "stop": 60.559,
+  "words": "i promise said"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 60.559,
+  "stop": 61.502,
+  "words": "leo and for one"
+ },
+ {
+  "line": 17,
+  "k": 3,
+  "start": 61.502,
+  "stop": 62.6,
+  "words": "second i felt as"
+ },
+ {
+  "line": 17,
+  "k": 4,
+  "start": 62.6,
+  "stop": 63.892,
+  "words": "light as a paper cup"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 63.892,
+  "stop": 64.77,
+  "words": "then leo's knees"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 64.77,
+  "stop": 66.03,
+  "words": "buckled and mine buckled"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 66.03,
+  "stop": 66.973,
+  "words": "right after"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 66.973,
+  "stop": 67.95,
+  "words": "the needle poked up"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 67.95,
+  "stop": 68.89,
+  "words": "between the boards"
+ },
+ {
+  "line": 19,
+  "k": 3,
+  "start": 68.89,
+  "stop": 69.79,
+  "words": "it pointed at me and then"
+ },
+ {
+  "line": 19,
+  "k": 4,
+  "start": 69.79,
+  "stop": 70.683,
+  "words": "it pointed at leo"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 70.683,
+  "stop": 71.79,
+  "words": "a secret passed along"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 71.79,
+  "stop": 72.86,
+  "words": "is not a secret"
+ },
+ {
+  "line": 20,
+  "k": 3,
+  "start": 72.86,
+  "stop": 74.147,
+  "words": "told said the weigher"
+ },
+ {
+  "line": 20,
+  "k": 4,
+  "start": 74.147,
+  "stop": 74.973,
+  "words": "now i get two"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 74.973,
+  "stop": 75.676,
+  "words": "by lunch leo"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 75.676,
+  "stop": 76.73,
+  "words": "couldn't lift his"
+ },
+ {
+  "line": 21,
+  "k": 3,
+  "start": 76.73,
+  "stop": 78.04,
+  "words": "own spoon sam he said"
+ },
+ {
+  "line": 21,
+  "k": 4,
+  "start": 78.04,
+  "stop": 79.016,
+  "words": "i feel really heavy"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 79.016,
+  "stop": 80.01,
+  "words": "by four o'clock we"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 80.01,
+  "stop": 81.08,
+  "words": "were crawling up my front steps"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 81.08,
+  "stop": 82.013,
+  "words": "on our hands and"
+ },
+ {
+  "line": 22,
+  "k": 4,
+  "start": 82.013,
+  "stop": 83.057,
+  "words": "knees eighty pounds"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 83.057,
+  "stop": 84.34,
+  "words": "mom was still in her chair"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 84.34,
+  "stop": 85.56,
+  "words": "but its legs had sunk deep into the"
+ },
+ {
+  "line": 23,
+  "k": 3,
+  "start": 85.56,
+  "stop": 86.735,
+  "words": "cracked kitchen floor"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 86.735,
+  "stop": 87.965,
+  "words": "mom i said she gripped"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 87.965,
+  "stop": 89.06,
+  "words": "the table don't"
+ },
+ {
+  "line": 24,
+  "k": 3,
+  "start": 89.06,
+  "stop": 89.95,
+  "words": "you worry about me go"
+ },
+ {
+  "line": 24,
+  "k": 4,
+  "start": 89.95,
+  "stop": 90.743,
+  "words": "to your room"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 90.743,
+  "stop": 91.53,
+  "words": "the weigher's gray"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 91.53,
+  "stop": 92.35,
+  "words": "arm reached up through"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 92.35,
+  "stop": 93.17,
+  "words": "the cracks and caught leo"
+ },
+ {
+  "line": 25,
+  "k": 4,
+  "start": 93.17,
+  "stop": 93.952,
+  "words": "by the leg"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 93.952,
+  "stop": 95.17,
+  "words": "ninety-five pounds"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 95.17,
+  "stop": 96.14,
+  "words": "telling a friend had"
+ },
+ {
+  "line": 26,
+  "k": 3,
+  "start": 96.14,
+  "stop": 97.038,
+  "words": "made everything worse"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 97.038,
+  "stop": 98.04,
+  "words": "there was only one person"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 98.04,
+  "stop": 99.09,
+  "words": "i hadn't wanted to tell so"
+ },
+ {
+  "line": 27,
+  "k": 3,
+  "start": 99.09,
+  "stop": 100.114,
+  "words": "i looked right at her"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 100.114,
+  "stop": 101.21,
+  "words": "it wasn't the wind"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 101.21,
+  "stop": 102.26,
+  "words": "i shouted i"
+ },
+ {
+  "line": 28,
+  "k": 3,
+  "start": 102.26,
+  "stop": 103.28,
+  "words": "left the gate open"
+ },
+ {
+  "line": 28,
+  "k": 4,
+  "start": 103.28,
+  "stop": 104.595,
+  "words": "i lost pepper it was me"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 104.595,
+  "stop": 105.562,
+  "words": "the weight flew off my"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 105.562,
+  "stop": 106.55,
+  "words": "back and leo kicked his"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 106.55,
+  "stop": 107.753,
+  "words": "leg free and scrambled up"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 107.753,
+  "stop": 108.89,
+  "words": "but mom didn't move"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 108.89,
+  "stop": 109.95,
+  "words": "her chair dropped another"
+ },
+ {
+  "line": 30,
+  "k": 3,
+  "start": 109.95,
+  "stop": 111.13,
+  "words": "foot and the gray arm wrapped"
+ },
+ {
+  "line": 30,
+  "k": 4,
+  "start": 111.13,
+  "stop": 112.127,
+  "words": "around it"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 112.127,
+  "stop": 113.23,
+  "words": "you told yours said"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 113.23,
+  "stop": 114.12,
+  "words": "the weigher and his"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 114.12,
+  "stop": 115.18,
+  "words": "needle grinned she"
+ },
+ {
+  "line": 31,
+  "k": 4,
+  "start": 115.18,
+  "stop": 116.208,
+  "words": "hasn't told hers"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 116.208,
+  "stop": 117.17,
+  "words": "i grabbed her wrists"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 117.17,
+  "stop": 118.16,
+  "words": "and pulled mom"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 118.16,
+  "stop": 119.028,
+  "words": "what are you hiding"
+ },
+ {
+  "line": 32,
+  "k": 4,
+  "start": 119.028,
+  "stop": 120.068,
+  "words": "she shook her head"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 120.068,
+  "stop": 120.94,
+  "words": "if i say it"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 120.94,
+  "stop": 122.03,
+  "words": "she whispered you'll know"
+ },
+ {
+  "line": 33,
+  "k": 3,
+  "start": 122.03,
+  "stop": 123.122,
+  "words": "i let you lie to me"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 123.122,
+  "stop": 124.034,
+  "words": "i don't care say"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 124.034,
+  "stop": 124.781,
+  "words": "it the needle"
+ },
+ {
+  "line": 34,
+  "k": 3,
+  "start": 124.781,
+  "stop": 125.595,
+  "words": "was shaking at"
+ },
+ {
+  "line": 34,
+  "k": 4,
+  "start": 125.595,
+  "stop": 126.452,
+  "words": "ninety-nine"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 126.452,
+  "stop": 127.33,
+  "words": "saw you mom said"
+ },
+ {
+  "line": 35,
+  "k": 2,
+  "start": 127.33,
+  "stop": 128.33,
+  "words": "from the window"
+ },
+ {
+  "line": 35,
+  "k": 3,
+  "start": 128.33,
+  "stop": 129.32,
+  "words": "i didn't want you to"
+ },
+ {
+  "line": 35,
+  "k": 4,
+  "start": 129.32,
+  "stop": 130.389,
+  "words": "hate yourself"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 130.389,
+  "stop": 131.545,
+  "words": "the arm let go the needle"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 131.545,
+  "stop": 132.57,
+  "words": "fell to zero and weigher"
+ },
+ {
+  "line": 36,
+  "k": 3,
+  "start": 132.57,
+  "stop": 133.49,
+  "words": "the dropped back"
+ },
+ {
+  "line": 36,
+  "k": 4,
+  "start": 133.49,
+  "stop": 134.488,
+  "words": "into the dark"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 134.488,
+  "stop": 135.46,
+  "words": "we took two flashlights"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 135.46,
+  "stop": 136.41,
+  "words": "and found pepper under"
+ },
+ {
+  "line": 37,
+  "k": 3,
+  "start": 136.41,
+  "stop": 137.51,
+  "words": "the neighbor's porch muddy"
+ },
+ {
+  "line": 37,
+  "k": 4,
+  "start": 137.51,
+  "stop": 138.366,
+  "words": "and very proud"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 138.366,
+  "stop": 139.36,
+  "words": "then dad came home from"
+ },
+ {
+  "line": 38,
+  "k": 2,
+  "start": 139.36,
+  "stop": 140.105,
+  "words": "work whistling"
+ },
+ {
+  "line": 39,
+  "k": 1,
+  "start": 140.105,
+  "stop": 140.94,
+  "words": "our front step"
+ },
+ {
+  "line": 39,
+  "k": 2,
+  "start": 140.94,
+  "stop": 141.875,
+  "words": "cracked in half"
+ },
+ {
+  "line": 39,
+  "k": 3,
+  "start": 141.875,
+  "stop": 142.81,
+  "words": ""
+ },
+ {
+  "line": 39,
+  "k": 4,
+  "start": 142.81,
+  "stop": 143.745,
+  "words": ""
+ }
+]
