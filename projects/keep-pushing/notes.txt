@@ -4,3 +4,4 @@ CAST: Sam, Dad, Mom, Juno, Grandpa, Mrs. Bell, crowd. Villain: the stone (eyes a
 SET: one mountain road.
 TWIST/LOOPHOLE: the stone wanted the top; a wooden block holds it there.
 NOTE: replaces the Keep Rowing pitch (ItsBaseplate has that title and rule).
+APPROVED by the user 2026-12-08. ASSETS: R27 boulder (add eyes, mouth), R1 mountain, R14 rocks, G16 logs, T12 house; background N2 N3 N25 T13 N5. Codes -> ids: reference/b3_assets/index.json.

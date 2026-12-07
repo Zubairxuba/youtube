@@ -1,5 +1,6 @@
 B3 arm B. ALT: Keep Pedaling Or It Eats You 🚲
 FRAME 1: Sam on his bike, the giant mouth biting the road right behind his back wheel, riders ahead, sign KEEP PEDALING.
-CAST: Sam, Dad, Mom, Juno, Grandpa, Grandma, Mr. Pratt, crowd. Villain: the Mouth.
+CAST: Sam, Dad, Mom, Juno, Grandpa, Grandma, Mr. Pratt, crowd. Villain: the Mouth, with a long fat tail.
 SET: one road.
-TWIST/LOOPHOLE: it cannot bite road a rider is facing; everyone turns round and chases it.
+TWIST/LOOPHOLE (ending B, user 2026-12-08; script.txt = script_alt.txt): the Mouth has a long fat tail and never looks; Sam leads the tied line round a bend and it bites itself up.
+APPROVED by the user 2026-12-08. ASSETS: B26 B24 B27 bikes, M10 mouth creature (needs a long tail), T9 house; background N2 N3 N25 T13 N5. Codes -> ids: reference/b3_assets/index.json.

@@ -3,3 +3,4 @@ FRAME 1: low behind Sam on the moving stair, the two toothed wheels right under 
 CAST: Sam, Mom, Juno, Grandpa, Mr. Dobbs, teacher, crowd. Villain: the Grinder (two toothed wheels, red furnace mouth).
 SET: one moving stair.
 TWIST/LOOPHOLE: the climbing turns the wheels; everybody sits down.
+APPROVED by the user 2026-12-08. ASSETS: G14 G8 stairs, G25 G9 saw blades, R23 cliffs; background N2 N3 N25 T13 N5. Codes -> ids: reference/b3_assets/index.json.

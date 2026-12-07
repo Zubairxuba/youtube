@@ -17,7 +17,7 @@ Watched (2 fps sheets + whisper): "Keep Sliding" (pdn2KtTsBjQ, 170 s, 4.8M), "Ke
   not asset quality. (Two videos watched; no retention data for them.)
 
 ## Pitches (user approved 2026-12-08; then 2 DROPPED: ItsBaseplate already has "Keep Rowing" with the same rule,
-## replaced by Keep Pushing; scripts in projects/keep-{climbing,pushing,pedaling}, not yet approved)
+## replaced by Keep Pushing; scripts APPROVED 2026-12-08, Pedaling ending B: projects/keep-{climbing,pushing,pedaling}/script.txt)
 1. Keep Pedalling 🚲  Road only holds under moving bikes; behind, a giant mouth chews it.
    Frame 1: mouth right behind Sam's back wheel, hundreds of bikes. Loophole: it only eats road behind you,
    so Sam turns round and rides straight at it.
@@ -48,5 +48,5 @@ Build from parts: moving stair, giant mouth, creature faces.
 
 ## Wider search (user asked for more, 2026-12-08): 2,719 free models checked
 Sheets with codes: reference/b3_assets/{R,N,T,B,M,G}.jpg; ids in index.json; TOP_PICKS.jpg replaces the A-I sheet.
-Top picks (not yet approved): R27=106106174990204, R1=6954402445, R14=2128776869, G16=430367848, T12=2210545308, B26=12550025587, B24=12956800373, B27=10669419850, M10=1946616043, T9=1486589794, G14=103067928, G8=146709443, G25=448330260, G9=116730789, R23=2884964461, N2=4893246329, N3=3287226226, N25=12427458484, T13=14212653287, N5=79689531752352
+Top picks (APPROVED by the user 2026-12-08): R27=106106174990204, R1=6954402445, R14=2128776869, G16=430367848, T12=2210545308, B26=12550025587, B24=12956800373, B27=10669419850, M10=1946616043, T9=1486589794, G14=103067928, G8=146709443, G25=448330260, G9=116730789, R23=2884964461, N2=4893246329, N3=3287226226, N25=12427458484, T13=14212653287, N5=79689531752352
 Do not use: copied film/game characters or brands (e.g. B8, M29, M30, N20, T25, Car Crushers items).
