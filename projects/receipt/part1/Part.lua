@@ -249,7 +249,7 @@ end
 local function CA() return kkh("Sam", "store", {-1.0, 6.0, 14.0}, {-0.3, 6.2, 21.8}, 42, 0.08, 0) end
 local function CB() return kkh("Mom", "store", {-5.0, 5.8, 22.6}, {1.8, 5.2, 20.0}, 42, 0.08, 0) end
 local function CC() return kkh({"Mom", "Sam"}, "store", {4.6, 6.4, 15.0}, {0.3, 6.2, 21.5}, 58, 0.08, 0) end
-local COUNTER = {CA, CB, CC}
+local COUNTER = {CA, CB, CA}
 
 --<TIMING>
 local CUE = {
@@ -337,7 +337,7 @@ end, function(K, S)
 	cue(K, S, "Mom", t2, nil, nil, "reach")
 	fx(S, t2 + 0.25, function() if CH then tween(CH, 0.7, {CFrame = CH.CFrame + V3(0, 0.5, 0.3)}) end end)
 end, LOOK, {
-	kkh("Sam", "store", {4.6, 4.8, 3.6}, {2.2, 8.0, 9.3}, 48, 0.1, 0),
+	kkh("Sam", "store", {3.2, 6.7, 4.4}, {2.3, 6.4, 9.25}, 40, 0.1, 0),
 	kkh("FM_Receipt", "kit", {5.2, 6.9, -8.2}, {5.2, 6.9, -3.0}, 72, 0.1, 0),
 	fk("Mom", "kit", 1.5, -2.6, 0, -9, 0, 4.9, 4.6, 40),
 	fk("Sam", "kit", -1.5, -2.8, 1.5, -8, 0, 4.7, 4.6, 40),
@@ -889,7 +889,7 @@ end, function(K, S)
 	cue(K, S, "Sam", 0.3, nil, "grin", "carry")
 end, LOOK, {
 	med("Mom", 20),
-	kkh("Sam", "store", {2.4, 6.2, 8.4}, {0.8, 5.6, 12.0}, 40, 0.1, 0),
+	kkh("Sam", "store", {3.8, 6.4, 10.5}, {0.8, 5.8, 10.5}, 40, 0.1, 0),
 })
 line(37, function(K)
 	sstage(K, {extra = {Mom = {0.8, 6.0, 0.8, 0, f = "sad", pose = "carry"}, Sam = {0.8, 6.0, 0.8, 0, f = "sad"}}, clock = "9:01"})
@@ -899,7 +899,7 @@ end, function(K, S)
 	fx(S, 0.0, function() S.__back = true end); carry(K, S, 0.1)
 	cue(K, S, "Kid1", 0.8, "wave", "sad")
 end, LOOK, {
-	kkh("Sam", "store", {2.4, 6.2, 1.2}, {0.8, 5.6, 4.6}, 40, 0.1, 0),
+	kkh("Sam", "store", {3.8, 6.4, 4.0}, {0.8, 5.8, 4.0}, 40, 0.1, 0),
 	kk("FM_Boy", "store", {1.6, 6.8, 3.0}, {7, 6.9, 29}, 26, 0.06, 0),
 })
 line(38, function(K)
@@ -929,8 +929,8 @@ for n, spec in pairs(SPEC) do
 			who = who or "Sam"
 			if n == 29 then bs[#bs + 1] = kkh("Sam", "store", {-1.5, 3.2, 8.0}, {-5, 2.6, 11.4}, 40, 0.08, 0)
 			elseif n == 36 or n == 37 then
-				local zz = (n == 36) and 9.0 or 4.0
-				bs[#bs + 1] = kkh((i % 2 == 0) and "Sam" or "Mom", "store", {(i % 2 == 0) and 2.4 or -0.8, 6.2, zz - 3.6}, {0.8, 5.6, zz}, 40, 0.1, 0)
+				local zz = (n == 36) and 10.5 or 4.0
+				bs[#bs + 1] = kkh((i % 2 == 0) and "Sam" or "Mom", "store", {(i % 2 == 0) and 3.8 or -2.4, 6.4, zz}, {0.8, 5.8, zz}, 40, 0.1, 0)
 			elseif n >= 25 and n <= 35 then bs[#bs + 1] = COUNTER[(i % 3) + 1]()
 			else bs[#bs + 1] = (i % 2 == 0) and med(who, 28) or close(who, -22) end
 		end
