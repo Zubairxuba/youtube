@@ -80,7 +80,7 @@ Three hundred people slowly took their hands away and, for the first time ever, 
 That night Juno tugged my sleeve and asked, "Can I have my baby back now?"  
 "NO!" screamed three hundred people.  
 
-## Keep Pedaling 🚲, version A: turn round (reviewed)
+## Keep Pedaling 🚲 (final: ending B, approved)
 
 Everyone here has to keep pedaling, because behind our two hundred bikes a mouth is eating the road.  
 Today I'm the last bike, and I can feel hot breath on my neck.  
@@ -91,13 +91,13 @@ Mom braids hair while steering with her knees.
 Our mailman throws letters into baskets without slowing down.  
 Grandma and Grandpa share one long bike and argue about who is steering.  
 My little sister Juno rides a pink bike with one training wheel and a very loud bell.  
-Whenever Juno drifts to the back, she twists round and sticks out her tongue, and the Mouth stops chewing.  
-Mom just yells at her to face the front, and nobody else thinks about it.  
+The Mouth drags a long fat tail, and it snaps at anything that wiggles or jingles, without ever looking first.  
+On sharp bends Juno laughs and rings her bell, because the Mouth keeps nearly biting its own tail.  
 At lunch Mr. Pratt got a flat tire and hopped off to fix it.  
 The Mouth took him, the bike, and ten feet of road in one gulp.  
 It licked its lips and boomed, "Tired yet?"  
 By evening the little kids were wobbling, and Juno kept drifting to the back.  
-I grabbed every jump rope in our baskets and tied the slow bikes to the fast ones.  
+I grabbed every jump rope in our baskets and tied all two hundred bikes into one long line, slow behind fast.  
 I pulled the last knot tight, and now nobody could fall behind.  
 "Genius!" said Mom, and for an hour we flew.  
 The Mouth chuckled. "Yes," it said. "Tie them nice and tight."  
@@ -107,51 +107,13 @@ One by one the whole line was being dragged backwards into the throat.
 "Cut it!" a man yelled. "Cut the girl loose!"  
 Juno rang her bell and looked at me.  
 I couldn't pull her forward, because two hundred bikes were sliding the wrong way.  
-Then Juno twisted round and glared at it, and its teeth let go of her wheel.  
-I squeezed my brakes, spun my bike around, and pedaled straight at the Mouth.  
-Dad shouted my name, but I didn't turn.  
-The road under my front wheel held.  
-The Mouth snapped, and its teeth stopped an inch short, shaking.  
-I rang my bell and rode one foot closer, and it flinched.  
-Behind me, two hundred bells rang, and two hundred bikes turned round.  
-The Mouth backed up, whimpering, faster and faster, right off the edge of the road.  
-We stopped, and nothing crumbled.  
-For a hundred years that thing had chased us.  
-Not once had anybody tried chasing it.  
-
-## Keep Pedaling 🚲, version B: it eats its own tail (NOT reviewed)
-
-Everyone here has to keep pedaling, because behind our two hundred bikes a mouth is eating the road.  
-Today I'm the last bike, and I can feel hot breath on my neck.  
-The road was crumbling into a pink throat as wide as a stadium, one bite from my back wheel.  
-"Pedal, Sam!" Dad yelled, and I stood up and pumped until my wheel passed his.  
-We've all been riding this road since we were three.  
-Mom braids hair while steering with her knees.  
-Our mailman throws letters into baskets without slowing down.  
-Grandma and Grandpa share one long bike and argue about who is steering.  
-My little sister Juno rides a pink bike with one training wheel and a very loud bell.  
-The Mouth drags a long fat tail, and it snaps at anything that wiggles without ever looking first.  
-On sharp bends Juno laughs and rings her bell, because it keeps nearly biting that tail.  
-At lunch Mr. Pratt got a flat tire and hopped off to fix it.  
-The Mouth took him, the bike, and ten feet of road in one gulp.  
-It licked its lips and boomed, "Tired yet?"  
-By evening the little kids were wobbling, and Juno kept drifting to the back.  
-I grabbed every jump rope in our baskets and tied the slow bikes to the fast ones.  
-I pulled the last knot tight, and now nobody could fall behind.  
-"Genius!" said Mom, and for an hour we flew.  
-The Mouth chuckled. "Yes," it said. "Tie them nice and tight."  
-Then Juno's chain popped off with a loud clank.  
-Her bike stopped dead, the Mouth bit her back wheel and pulled, and the rope yanked mine, and mine yanked Dad's.  
-One by one the whole line was being dragged backwards into the throat.  
-"Cut it!" a man yelled. "Cut the girl loose!"  
-Juno rang her bell and looked at me.  
-I couldn't pull her forward, because two hundred bikes were sliding the wrong way.  
-Then I saw the bend ahead, and I swung my handlebars hard toward it.  
-Tied together, two hundred bikes had no choice but to follow me.  
-"Where are you going?" Dad shouted. "All the way round!" I yelled.  
+Juno unscrewed her loud bell and threw it, and the Mouth let go of her wheel to snap at the jingle.  
+While it chewed, I saw the bend ahead and yelled up the line, "Turn, and keep turning!"  
+Tied together, two hundred bikes leaned into one giant circle.  
+"Round to what?" Dad shouted. "To its tail!" I yelled.  
 I pedaled until my legs burned and that fat tail was right in front of my wheel.  
-I rang my bell, shot past the tip, and the whole line whipped by after me.  
-Juno swung past last, and the Mouth lunged for her.  
+One by one we shot past the tip, and I rang my bell as I went by.  
+Juno's rope towed her past last, right beside that wiggling tail, and the Mouth lunged.  
 It missed Juno and got a very big mouthful of itself.  
 It never looks first, so it kept chewing, and swallowing, and chewing.  
 With one loud pop, there was nothing left but a surprised pair of lips.  
