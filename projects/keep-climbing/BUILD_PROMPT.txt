@@ -1,0 +1,13 @@
+Build Keep Climbing (B3, ride stories, first of the batch). Script and assets are approved; files are in projects/keep-climbing/.
+Run python3 channel/gate.py first. Read reference/ride_format_2026-12-08.md, the B3 bullet in WORKFLOW.md section G, projects/heavy-secret/PLAN.md "Open issues" and the last two entries in IMPROVEMENTS.md before building.
+Studio: I will reconnect Roblox_Studio with /mcp. Back up roblox/Stage_v1.rbxl before changing it.
+Assets, once for the whole B3 batch: insert all 20 approved top picks (codes and ids in reference/ride_format_2026-12-08.md) into one stored folder. Delete every script and every sound or audio object in them, remove brand names, write down instance counts, look at each one lit in our scene, then save the place. Show me a picture of them.
+Rules:
+- Frame 1: Sam climbing with the toothed wheels right under his heels, face at least 30% of frame height, the KEEP CLIMBING sign visible.
+- One moving ride set. Test the crowd's frame rate in the first rehearsal (parts added in bursts froze an earlier take).
+- Frozen frames under 8%. Hand-placed cameras push 22% and arc 14 degrees each way.
+- For a hand key on a rigged prop, compute the world position from the rig code. Don't guess.
+- At most 3 camera rehearsal passes. Show me face stills before the first take.
+- Narration about 220 words a minute (the last video came out at 236).
+- Check 3 frames of each take before assembling (clothes can fail to load).
+- Ask me for a fresh "ready" before every take, retakes included.
