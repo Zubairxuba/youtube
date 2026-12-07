@@ -8,8 +8,8 @@ I scrambled up on my hands and knees while two iron wheels snapped at my sneaker
 "Sam!" Mom reached down, caught my wrist, and hauled me up beside my little sister Juno.  
 There are five hundred of us on the stair, and we eat, argue and brush our teeth going up.  
 My teacher chalks the lesson on the back of whoever is climbing above her.  
-Weddings happen on one step, and the guests have to climb past.  
-Nobody has ever seen the top, but everyone says it's only one more year.  
+Our dentist climbs sideways and says open wide between steps.  
+Everyone says the stair ends in a green meadow, and it's only one more year away.  
 Grandpa has been saying one more year for sixty years.  
 He winked at Juno, sat down on his step, and tied his shoe.  
 The whole stair jerked and slowed, just for a second.  
@@ -40,7 +40,7 @@ The wheels coughed, creaked, and stopped one step from my sneakers.
 The Grinder strained and begged, "Just one little step?"  
 Grandpa stretched out, closed his eyes, and said, "Maybe next year."  
 
-## Keep Pushing 🪨
+## Keep Pushing 🪨 (replaces Keep Rowing)
 
 Everyone in our town has to keep pushing one giant stone uphill, because the road is too narrow to dodge it if it rolls back.  
 My hands slipped on the wet stone, it rolled back two feet, and its eyes opened right above my face.  
@@ -80,7 +80,7 @@ Three hundred people slowly took their hands away and, for the first time ever, 
 That night Juno tugged my sleeve and asked, "Can I have my baby back now?"  
 "NO!" screamed three hundred people.  
 
-## Keep Pedaling 🚲
+## Keep Pedaling 🚲, version A: turn round (reviewed)
 
 Everyone here has to keep pedaling, because behind our two hundred bikes a mouth is eating the road.  
 Today I'm the last bike, and I can feel hot breath on my neck.  
@@ -91,8 +91,8 @@ Mom braids hair while steering with her knees.
 Our mailman throws letters into baskets without slowing down.  
 Grandma and Grandpa share one long bike and argue about who is steering.  
 My little sister Juno rides a pink bike with one training wheel and a very loud bell.  
-Juno is the only one who rides twisted round, staring back at the Mouth.  
-The road under her wheel never crumbles, and everyone yells at her to face the front.  
+Whenever Juno drifts to the back, she twists round and sticks out her tongue, and the Mouth stops chewing.  
+Mom just yells at her to face the front, and nobody else thinks about it.  
 At lunch Mr. Pratt got a flat tire and hopped off to fix it.  
 The Mouth took him, the bike, and ten feet of road in one gulp.  
 It licked its lips and boomed, "Tired yet?"  
@@ -118,3 +118,42 @@ The Mouth backed up, whimpering, faster and faster, right off the edge of the ro
 We stopped, and nothing crumbled.  
 For a hundred years that thing had chased us.  
 Not once had anybody tried chasing it.  
+
+## Keep Pedaling 🚲, version B: it eats its own tail (NOT reviewed)
+
+Everyone here has to keep pedaling, because behind our two hundred bikes a mouth is eating the road.  
+Today I'm the last bike, and I can feel hot breath on my neck.  
+The road was crumbling into a pink throat as wide as a stadium, one bite from my back wheel.  
+"Pedal, Sam!" Dad yelled, and I stood up and pumped until my wheel passed his.  
+We've all been riding this road since we were three.  
+Mom braids hair while steering with her knees.  
+Our mailman throws letters into baskets without slowing down.  
+Grandma and Grandpa share one long bike and argue about who is steering.  
+My little sister Juno rides a pink bike with one training wheel and a very loud bell.  
+The Mouth drags a long fat tail, and it snaps at anything that wiggles without ever looking first.  
+On sharp bends Juno laughs and rings her bell, because it keeps nearly biting that tail.  
+At lunch Mr. Pratt got a flat tire and hopped off to fix it.  
+The Mouth took him, the bike, and ten feet of road in one gulp.  
+It licked its lips and boomed, "Tired yet?"  
+By evening the little kids were wobbling, and Juno kept drifting to the back.  
+I grabbed every jump rope in our baskets and tied the slow bikes to the fast ones.  
+I pulled the last knot tight, and now nobody could fall behind.  
+"Genius!" said Mom, and for an hour we flew.  
+The Mouth chuckled. "Yes," it said. "Tie them nice and tight."  
+Then Juno's chain popped off with a loud clank.  
+Her bike stopped dead, the Mouth bit her back wheel and pulled, and the rope yanked mine, and mine yanked Dad's.  
+One by one the whole line was being dragged backwards into the throat.  
+"Cut it!" a man yelled. "Cut the girl loose!"  
+Juno rang her bell and looked at me.  
+I couldn't pull her forward, because two hundred bikes were sliding the wrong way.  
+Then I saw the bend ahead, and I swung my handlebars hard toward it.  
+Tied together, two hundred bikes had no choice but to follow me.  
+"Where are you going?" Dad shouted. "All the way round!" I yelled.  
+I pedaled until my legs burned and that fat tail was right in front of my wheel.  
+I rang my bell, shot past the tip, and the whole line whipped by after me.  
+Juno swung past last, and the Mouth lunged for her.  
+It missed Juno and got a very big mouthful of itself.  
+It never looks first, so it kept chewing, and swallowing, and chewing.  
+With one loud pop, there was nothing left but a surprised pair of lips.  
+We stopped, and nothing crumbled.  
+"Told you," said Juno. "It never looks."  
