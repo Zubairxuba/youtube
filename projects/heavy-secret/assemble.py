@@ -250,7 +250,7 @@ def video():
     import re
     cap = captions() if CAPTIONS else None
     take = FIN / "take.mp4"
-    t0 = flash_time(take) + 0.5 + 0.315   # per take, from cut_sync.py
+    t0 = flash_time(take) + 0.5 + 0.178   # per take, from cut_sync.py
     end = END_F / FPS
     look = "vignette=PI/10,eq=contrast=1.04:saturation=1.07:gamma=1.18:brightness=0.03,format=yuv420p"   # set the gamma from the measured take (KIT K4)
     # BLINK FIX: DirectorCam logs "[REPLAN] key cut=<s> t=<s>" when a shot's first frames aimed at a stale spot.
