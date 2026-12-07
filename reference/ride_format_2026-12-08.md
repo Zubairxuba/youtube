@@ -45,3 +45,8 @@ Sheet: reference/b3_assets_2026-12-08.jpg
 | H | Grass cliff | 6865341186 | 200 |
 | I | House | 4981073436 | 3728 |
 Build from parts: moving stair, giant mouth, creature faces.
+
+## Wider search (user asked for more, 2026-12-08): 2,719 free models checked
+Sheets with codes: reference/b3_assets/{R,N,T,B,M,G}.jpg; ids in index.json; TOP_PICKS.jpg replaces the A-I sheet.
+Top picks (not yet approved): R27=106106174990204, R1=6954402445, R14=2128776869, G16=430367848, T12=2210545308, B26=12550025587, B24=12956800373, B27=10669419850, M10=1946616043, T9=1486589794, G14=103067928, G8=146709443, G25=448330260, G9=116730789, R23=2884964461, N2=4893246329, N3=3287226226, N25=12427458484, T13=14212653287, N5=79689531752352
+Do not use: copied film/game characters or brands (e.g. B8, M29, M30, N20, T25, Car Crushers items).
