@@ -278,7 +278,7 @@ K.POSES = {
 	prone    = {LeftShoulder = A(158, 0, -10), RightShoulder = A(158, 0, 10), LeftElbow = A(14), RightElbow = A(14), Neck = A(48), Waist = A(8)},
 	proneGrab = {LeftShoulder = A(150, 0, -18), RightShoulder = A(176, 0, 6), LeftElbow = A(18), RightElbow = A(34), Neck = A(46), Waist = A(10)},
 	straight = {LeftShoulder = A(0, 0, 30), RightShoulder = A(0, 0, -30), LeftElbow = A(8), RightElbow = A(8)},                          -- arms hang at the sides (the AI rigs' A-pose rest holds them out)  [added 2026-11-24, Roll Call]
-	handup   = {RightShoulder = A(168, 0, -6), RightElbow = A(6), Neck = A(-4)},
+	handup   = {RightShoulder = A(140, 0, -62), RightElbow = A(10), LeftShoulder = A(10, 0, 18), Neck = A(-4)},
 	-- The Calendar (2026-11-27): down on one knee (Root lowers the body), and the two halves of a stomp
 	kneel    = {Root = CFrame.new(0, -1.15, 0), LeftHip = A(86), LeftKnee = A(-86), RightHip = A(-4), RightKnee = A(-92), Waist = A(-6), Neck = A(-4)},
 	reachL   = {LeftShoulder = A(46, 0, -48), LeftElbow = A(10), Neck = A(-4)},     -- left arm out to the side-front (the box, a friend's hair)

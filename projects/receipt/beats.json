@@ -1,0 +1,709 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.7,
+  "words": "in this town"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.7,
+  "stop": 2.669,
+  "words": "every kid has a receipt"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 2.669,
+  "stop": 3.48,
+  "words": "and tonight"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 3.48,
+  "stop": 5.139,
+  "words": "mine was sticking out of mom's purse"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 5.139,
+  "stop": 7.02,
+  "words": "a kid back to the store with the receipt"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 7.02,
+  "stop": 8.811,
+  "words": "before nine and the store keeps him"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 8.811,
+  "stop": 10.47,
+  "words": "this week i flooded the bathroom"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 10.47,
+  "stop": 11.79,
+  "words": "got sent home from school"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 11.79,
+  "stop": 13.86,
+  "words": "and said mom's soup tasted like feet"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 13.86,
+  "stop": 15.42,
+  "words": "now she was staring at that slip"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 15.42,
+  "stop": 16.36,
+  "words": "on the kitchen table"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 16.36,
+  "stop": 17.57,
+  "words": "and her eyes were red"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 17.57,
+  "stop": 18.53,
+  "words": "get your shoes"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 18.53,
+  "stop": 20.13,
+  "words": "she said we're going to the store"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 20.13,
+  "stop": 21.511,
+  "words": "it was already eight fifteen"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 21.511,
+  "stop": 22.66,
+  "words": "the store has one long"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 22.66,
+  "stop": 24.597,
+  "words": "aisle and at the end of it stands the clerk"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 24.597,
+  "stop": 25.98,
+  "words": "he's as tall as the top shelf"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 25.98,
+  "stop": 27.59,
+  "words": "with a red apron and a barcode where his"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 27.59,
+  "stop": 28.532,
+  "words": "face should be"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 28.532,
+  "stop": 30.21,
+  "words": "on the shelf behind him sat a boy my size"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 30.21,
+  "stop": 30.95,
+  "words": "hugging his knees"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 30.95,
+  "stop": 32.791,
+  "words": "with a blank price sticker on his forehead"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 32.791,
+  "stop": 34.67,
+  "words": "mom got in line behind four other grown-ups"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 34.67,
+  "stop": 36.177,
+  "words": "and counted the coins in her hand"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 36.177,
+  "stop": 37.7,
+  "words": "a little sign by the register said"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 37.7,
+  "stop": 38.88,
+  "words": "something about stamps"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 38.88,
+  "stop": 40.348,
+  "words": "but i was too scared to read it"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 40.348,
+  "stop": 41.797,
+  "words": "mom i'll be good forever"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 41.797,
+  "stop": 42.578,
+  "words": "i said not now"
+ },
+ {
+  "line": 11,
+  "k": 3,
+  "start": 42.578,
+  "stop": 43.288,
+  "words": "sam she said"
+ },
+ {
+  "line": 11,
+  "k": 4,
+  "start": 43.288,
+  "stop": 45.03,
+  "words": "and counted her coins again"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 45.03,
+  "stop": 46.38,
+  "words": "the clerk beeped his price gun"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 46.38,
+  "stop": 47.47,
+  "words": "and the line moved up"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 47.47,
+  "stop": 48.66,
+  "words": "three people left"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 48.66,
+  "stop": 50.005,
+  "words": "your mom looks so tired"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 50.005,
+  "stop": 51.181,
+  "words": "said a voice in my ear"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 51.181,
+  "stop": 52.78,
+  "words": "the clerk was crouching"
+ },
+ {
+  "line": 13,
+  "k": 4,
+  "start": 52.78,
+  "stop": 53.575,
+  "words": "right beside me"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 53.575,
+  "stop": 55.56,
+  "words": "nobody can return a kid without the receipt"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 55.56,
+  "stop": 57.103,
+  "words": "he whispered and he tapped her purse"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 57.103,
+  "stop": 58.103,
+  "words": "that was my way out"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 58.103,
+  "stop": 59.631,
+  "words": "while mom dug in her pocket"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 59.631,
+  "stop": 60.441,
+  "words": "for one more coin"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 60.441,
+  "stop": 62.016,
+  "words": "i slid the receipt out of her purse"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 62.016,
+  "stop": 63.701,
+  "words": "i ducked behind the paint cans and tore"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 63.701,
+  "stop": 65.195,
+  "words": "it in half and in half again"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 65.195,
+  "stop": 66.824,
+  "words": "i ripped it into thirteen tiny"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 66.824,
+  "stop": 68.521,
+  "words": "pieces and threw them in the air like"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 68.521,
+  "stop": 69.408,
+  "words": "snow"
+ },
+ {
+  "line": 19,
+  "k": 1,
+  "start": 69.408,
+  "stop": 70.941,
+  "words": "ha i yelled stomping"
+ },
+ {
+  "line": 19,
+  "k": 2,
+  "start": 70.941,
+  "stop": 73.065,
+  "words": "on the pieces now you can't take me back"
+ },
+ {
+  "line": 20,
+  "k": 1,
+  "start": 73.065,
+  "stop": 74.091,
+  "words": "mom turned around"
+ },
+ {
+  "line": 20,
+  "k": 2,
+  "start": 74.091,
+  "stop": 75.71,
+  "words": "and all the color left her face"
+ },
+ {
+  "line": 20,
+  "k": 3,
+  "start": 75.71,
+  "stop": 77.259,
+  "words": "sam she said what did you do"
+ },
+ {
+  "line": 21,
+  "k": 1,
+  "start": 77.259,
+  "stop": 78.788,
+  "words": "beep the clerk slapped a blank price"
+ },
+ {
+  "line": 21,
+  "k": 2,
+  "start": 78.788,
+  "stop": 79.947,
+  "words": "sticker onto my forehead"
+ },
+ {
+  "line": 22,
+  "k": 1,
+  "start": 79.947,
+  "stop": 80.841,
+  "words": "no receipt"
+ },
+ {
+  "line": 22,
+  "k": 2,
+  "start": 80.841,
+  "stop": 82.361,
+  "words": "he said no owner and things"
+ },
+ {
+  "line": 22,
+  "k": 3,
+  "start": 82.361,
+  "stop": 83.705,
+  "words": "with no owner go on my shelf"
+ },
+ {
+  "line": 23,
+  "k": 1,
+  "start": 83.705,
+  "stop": 85.441,
+  "words": "he grabbed me by the collar and lifted"
+ },
+ {
+  "line": 23,
+  "k": 2,
+  "start": 85.441,
+  "stop": 86.679,
+  "words": "my feet right off the floor"
+ },
+ {
+  "line": 24,
+  "k": 1,
+  "start": 86.679,
+  "stop": 87.951,
+  "words": "mom caught my ankle"
+ },
+ {
+  "line": 24,
+  "k": 2,
+  "start": 87.951,
+  "stop": 88.981,
+  "words": "he's mine she screamed"
+ },
+ {
+  "line": 24,
+  "k": 3,
+  "start": 88.981,
+  "stop": 90.627,
+  "words": "prove it said the clerk"
+ },
+ {
+  "line": 25,
+  "k": 1,
+  "start": 90.627,
+  "stop": 92.131,
+  "words": "she slammed her coins on the counter"
+ },
+ {
+  "line": 25,
+  "k": 2,
+  "start": 92.131,
+  "stop": 93.631,
+  "words": "and that's when i finally read the little"
+ },
+ {
+  "line": 25,
+  "k": 3,
+  "start": 93.631,
+  "stop": 94.45,
+  "words": "sign"
+ },
+ {
+  "line": 26,
+  "k": 1,
+  "start": 94.45,
+  "stop": 95.339,
+  "words": "final sale"
+ },
+ {
+  "line": 26,
+  "k": 2,
+  "start": 95.339,
+  "stop": 96.506,
+  "words": "stamp ten dollars no returns"
+ },
+ {
+  "line": 26,
+  "k": 3,
+  "start": 96.506,
+  "stop": 98.457,
+  "words": "ever bring your receipt before nine"
+ },
+ {
+  "line": 27,
+  "k": 1,
+  "start": 98.457,
+  "stop": 100.071,
+  "words": "mom didn't bring me here to give"
+ },
+ {
+  "line": 27,
+  "k": 2,
+  "start": 100.071,
+  "stop": 102.212,
+  "words": "me back she brought me so nobody ever could"
+ },
+ {
+  "line": 28,
+  "k": 1,
+  "start": 102.212,
+  "stop": 104.073,
+  "words": "the clock said eight fifty-six"
+ },
+ {
+  "line": 28,
+  "k": 2,
+  "start": 104.073,
+  "stop": 105.711,
+  "words": "i kicked loose and landed"
+ },
+ {
+  "line": 28,
+  "k": 3,
+  "start": 105.711,
+  "stop": 106.577,
+  "words": "hard on my knees"
+ },
+ {
+  "line": 29,
+  "k": 1,
+  "start": 106.577,
+  "stop": 108.121,
+  "words": "mom and i crawled under the shelves"
+ },
+ {
+  "line": 29,
+  "k": 2,
+  "start": 108.121,
+  "stop": 109.765,
+  "words": "snatching paper off the tiles"
+ },
+ {
+  "line": 29,
+  "k": 3,
+  "start": 109.765,
+  "stop": 111.044,
+  "words": "seven pieces ten twelve"
+ },
+ {
+  "line": 30,
+  "k": 1,
+  "start": 111.044,
+  "stop": 112.778,
+  "words": "she taped them together on the counter"
+ },
+ {
+  "line": 30,
+  "k": 2,
+  "start": 112.778,
+  "stop": 113.63,
+  "words": "with shaking hands"
+ },
+ {
+  "line": 30,
+  "k": 3,
+  "start": 113.63,
+  "stop": 114.911,
+  "words": "but one corner was missing"
+ },
+ {
+  "line": 31,
+  "k": 1,
+  "start": 114.911,
+  "stop": 116.131,
+  "words": "the clerk grabbed me again"
+ },
+ {
+  "line": 31,
+  "k": 2,
+  "start": 116.131,
+  "stop": 117.271,
+  "words": "lifted me toward the shelf"
+ },
+ {
+  "line": 31,
+  "k": 3,
+  "start": 117.271,
+  "stop": 118.776,
+  "words": "and started counting down"
+ },
+ {
+  "line": 31,
+  "k": 4,
+  "start": 118.776,
+  "stop": 119.519,
+  "words": "from ten"
+ },
+ {
+  "line": 32,
+  "k": 1,
+  "start": 119.519,
+  "stop": 121.081,
+  "words": "your shoe yelled the boy the"
+ },
+ {
+  "line": 32,
+  "k": 2,
+  "start": 121.081,
+  "stop": 122.641,
+  "words": "on shelf the last piece was stuck"
+ },
+ {
+  "line": 32,
+  "k": 3,
+  "start": 122.641,
+  "stop": 123.433,
+  "words": "to the bottom"
+ },
+ {
+  "line": 33,
+  "k": 1,
+  "start": 123.433,
+  "stop": 124.591,
+  "words": "i kicked my shoe off to mom"
+ },
+ {
+  "line": 33,
+  "k": 2,
+  "start": 124.591,
+  "stop": 126.85,
+  "words": "and she pressed the corner into place at two"
+ },
+ {
+  "line": 34,
+  "k": 1,
+  "start": 126.85,
+  "stop": 127.771,
+  "words": "the rule is the rule"
+ },
+ {
+  "line": 34,
+  "k": 2,
+  "start": 127.771,
+  "stop": 130.078,
+  "words": "so the clerk's own hand had to bring down the stamp"
+ },
+ {
+  "line": 35,
+  "k": 1,
+  "start": 130.078,
+  "stop": 132.49,
+  "words": "final sale the sticker dropped off my forehead"
+ },
+ {
+  "line": 36,
+  "k": 1,
+  "start": 132.49,
+  "stop": 133.991,
+  "words": "mom carried me out to the car like"
+ },
+ {
+  "line": 36,
+  "k": 2,
+  "start": 133.991,
+  "stop": 135.286,
+  "words": "i was still little and i let her"
+ },
+ {
+  "line": 37,
+  "k": 1,
+  "start": 135.286,
+  "stop": 136.461,
+  "words": "over her shoulder"
+ },
+ {
+  "line": 37,
+  "k": 2,
+  "start": 136.461,
+  "stop": 137.561,
+  "words": "i saw the boy who saved"
+ },
+ {
+  "line": 37,
+  "k": 3,
+  "start": 137.561,
+  "stop": 138.461,
+  "words": "me still on the shelf"
+ },
+ {
+  "line": 37,
+  "k": 4,
+  "start": 138.461,
+  "stop": 139.516,
+  "words": "waving goodbye"
+ },
+ {
+  "line": 38,
+  "k": 1,
+  "start": 139.516,
+  "stop": 143.244,
+  "words": "nobody was coming to prove he was theirs"
+ }
+]

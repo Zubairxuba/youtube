@@ -1,0 +1,248 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "bang",
+  "gain": 0.5
+ },
+ {
+  "id": "beep1",
+  "frame": 2,
+  "sound": "chime",
+  "gain": 0.45
+ },
+ {
+  "id": "beep12",
+  "frame": 1367,
+  "sound": "chime",
+  "gain": 0.35
+ },
+ {
+  "id": "tap14",
+  "frame": 1691,
+  "sound": "knock1",
+  "gain": 0.3
+ },
+ {
+  "id": "slid16",
+  "frame": 1817,
+  "sound": "rip",
+  "gain": 0.2
+ },
+ {
+  "id": "tore17",
+  "frame": 1907,
+  "sound": "rip",
+  "gain": 0.45
+ },
+ {
+  "id": "ripped18",
+  "frame": 1958,
+  "sound": "rip",
+  "gain": 0.4
+ },
+ {
+  "id": "stomp19",
+  "frame": 2105,
+  "sound": "step",
+  "gain": 0.4
+ },
+ {
+  "id": "st20_0",
+  "frame": 2208,
+  "sound": "step",
+  "gain": 0.45
+ },
+ {
+  "id": "st20_1",
+  "frame": 2226,
+  "sound": "step",
+  "gain": 0.45
+ },
+ {
+  "id": "st20_2",
+  "frame": 2244,
+  "sound": "step",
+  "gain": 0.45
+ },
+ {
+  "id": "st20_3",
+  "frame": 2262,
+  "sound": "step",
+  "gain": 0.45
+ },
+ {
+  "id": "beep21",
+  "frame": 2321,
+  "sound": "chime",
+  "gain": 0.5
+ },
+ {
+  "id": "slap21",
+  "frame": 2339,
+  "sound": "bang",
+  "gain": 0.3
+ },
+ {
+  "id": "lift23",
+  "frame": 2556,
+  "sound": "whoosh",
+  "gain": 0.4
+ },
+ {
+  "id": "catch24",
+  "frame": 2616,
+  "sound": "bang",
+  "gain": 0.25
+ },
+ {
+  "id": "slam25",
+  "frame": 2730,
+  "sound": "bang",
+  "gain": 0.55
+ },
+ {
+  "id": "kick28",
+  "frame": 3127,
+  "sound": "whoosh",
+  "gain": 0.4
+ },
+ {
+  "id": "land28",
+  "frame": 3165,
+  "sound": "bang",
+  "gain": 0.45
+ },
+ {
+  "id": "tick31_0",
+  "frame": 3475,
+  "sound": "click",
+  "gain": 0.25
+ },
+ {
+  "id": "tick31_1",
+  "frame": 3492,
+  "sound": "click",
+  "gain": 0.25
+ },
+ {
+  "id": "tick31_2",
+  "frame": 3508,
+  "sound": "click",
+  "gain": 0.25
+ },
+ {
+  "id": "tick31_3",
+  "frame": 3525,
+  "sound": "click",
+  "gain": 0.25
+ },
+ {
+  "id": "count31",
+  "frame": 3538,
+  "sound": "boom",
+  "gain": 0.4
+ },
+ {
+  "id": "tick31_4",
+  "frame": 3541,
+  "sound": "click",
+  "gain": 0.25
+ },
+ {
+  "id": "tick32_0",
+  "frame": 3599,
+  "sound": "click",
+  "gain": 0.25
+ },
+ {
+  "id": "tick32_1",
+  "frame": 3620,
+  "sound": "click",
+  "gain": 0.25
+ },
+ {
+  "id": "tick32_2",
+  "frame": 3641,
+  "sound": "click",
+  "gain": 0.25
+ },
+ {
+  "id": "press33",
+  "frame": 3747,
+  "sound": "click",
+  "gain": 0.4
+ },
+ {
+  "id": "stamp34",
+  "frame": 3886,
+  "sound": "bang",
+  "gain": 0.75
+ },
+ {
+  "id": "drop35",
+  "frame": 3939,
+  "sound": "chime",
+  "gain": 0.3
+ },
+ {
+  "id": "st36_0",
+  "frame": 3988,
+  "sound": "step",
+  "gain": 0.25
+ },
+ {
+  "id": "st36_1",
+  "frame": 4004,
+  "sound": "step",
+  "gain": 0.25
+ },
+ {
+  "id": "st36_2",
+  "frame": 4021,
+  "sound": "step",
+  "gain": 0.25
+ },
+ {
+  "id": "st36_3",
+  "frame": 4037,
+  "sound": "step",
+  "gain": 0.25
+ },
+ {
+  "id": "st37_0",
+  "frame": 4066,
+  "sound": "step",
+  "gain": 0.25
+ },
+ {
+  "id": "st37_1",
+  "frame": 4082,
+  "sound": "step",
+  "gain": 0.25
+ },
+ {
+  "id": "st37_2",
+  "frame": 4099,
+  "sound": "step",
+  "gain": 0.25
+ },
+ {
+  "id": "st37_3",
+  "frame": 4115,
+  "sound": "step",
+  "gain": 0.25
+ },
+ {
+  "id": "st37_4",
+  "frame": 4132,
+  "sound": "step",
+  "gain": 0.25
+ },
+ {
+  "id": "end_swell",
+  "frame": 4250,
+  "sound": "endswell",
+  "gain": 0.25
+ }
+]
