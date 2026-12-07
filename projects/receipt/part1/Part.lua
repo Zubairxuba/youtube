@@ -218,7 +218,8 @@ local function react(a, yaw, e) return Xt({frame = "close", actor = a, angle = y
 local OC = 0
 local function key(subj, a, l, fov, push, orb)
 	OC = OC + 1
-	if orb == nil then orb = (OC % 2 == 0) and ((OC % 4 == 0) and 8 or -8) or 0 end
+	if orb == nil or orb == 0 then orb = (OC % 2 == 0) and 14 or -14 end   -- every hand key arcs (frozen frames were 25%)
+	push = math.max(push or 0.08, 0.22)
 	local k = {{0, a, l, fov}, {1, (l + CFA(0, math.rad(orb), 0) * (a - l)):Lerp(l, push or 0.08), l, fov}, linear = true, trust = true, tight = true}
 	if type(subj) == "table" then k.actors = subj elseif subj:sub(1, 3) == "FM_" then k.focus = subj else k.actor = subj end
 	return k
@@ -247,7 +248,7 @@ end
 
 -- counter scene cameras (the aisle side of the counter; hand keys with clear lines: Sam hangs facing -z, Mom faces the counter)
 local function CA() return kkh("Sam", "store", {-1.0, 6.0, 14.0}, {-0.3, 6.2, 21.8}, 42, 0.08, 0) end
-local function CB() return kkh("Mom", "store", {-5.0, 5.8, 22.6}, {1.8, 5.2, 20.0}, 42, 0.08, 0) end
+local function CB() return kkh("Mom", "store", {4.6, 6.4, 15.8}, {1.8, 5.6, 20.4}, 42, 0.08, 0) end
 local function CC() return kkh({"Mom", "Sam"}, "store", {4.6, 6.4, 15.0}, {0.3, 6.2, 21.5}, 58, 0.08, 0) end
 local COUNTER = {CA, CB, CA}
 
@@ -805,7 +806,7 @@ end, function(K, S)
 end, LOOK, {
 	fk("Kid1", "store", 7, 29, 7, 20, 0, 8.4, 4.2, 40),
 	CA(),
-	kk("FM_Shoe", "store", {-1.4, 2.4, 16.6}, {0.4, 3.2, 21.6}, 40, 0.1, 0),
+	CC(),
 })
 line(33, function(K)
 	counterStage(K, "worried", "scared", true, "0:03")
@@ -889,7 +890,7 @@ end, function(K, S)
 	cue(K, S, "Sam", 0.3, nil, "grin", "carry")
 end, LOOK, {
 	med("Mom", 20),
-	kkh("Sam", "store", {3.8, 6.4, 10.5}, {0.8, 5.8, 10.5}, 40, 0.1, 0),
+	close("Sam", 80),
 })
 line(37, function(K)
 	sstage(K, {extra = {Mom = {0.8, 6.0, 0.8, 0, f = "sad", pose = "carry"}, Sam = {0.8, 6.0, 0.8, 0, f = "sad"}}, clock = "9:01"})
@@ -899,7 +900,7 @@ end, function(K, S)
 	fx(S, 0.0, function() S.__back = true end); carry(K, S, 0.1)
 	cue(K, S, "Kid1", 0.8, "wave", "sad")
 end, LOOK, {
-	kkh("Sam", "store", {3.8, 6.4, 4.0}, {0.8, 5.8, 4.0}, 40, 0.1, 0),
+	close("Sam", -80),
 	kk("FM_Boy", "store", {1.6, 6.8, 3.0}, {7, 6.9, 29}, 26, 0.06, 0),
 })
 line(38, function(K)
@@ -930,7 +931,7 @@ for n, spec in pairs(SPEC) do
 			if n == 29 then bs[#bs + 1] = kkh("Sam", "store", {-1.5, 3.2, 8.0}, {-5, 2.6, 11.4}, 40, 0.08, 0)
 			elseif n == 36 or n == 37 then
 				local zz = (n == 36) and 10.5 or 4.0
-				bs[#bs + 1] = kkh((i % 2 == 0) and "Sam" or "Mom", "store", {(i % 2 == 0) and 3.8 or -2.4, 6.4, zz}, {0.8, 5.8, zz}, 40, 0.1, 0)
+				bs[#bs + 1] = (i % 2 == 0) and close("Sam", 80) or med("Mom", -80)
 			elseif n >= 25 and n <= 35 then bs[#bs + 1] = COUNTER[(i % 3) + 1]()
 			else bs[#bs + 1] = (i % 2 == 0) and med(who, 28) or close(who, -22) end
 		end
