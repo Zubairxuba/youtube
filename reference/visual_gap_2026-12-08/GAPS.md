@@ -54,3 +54,6 @@ silence before the twist), then show the user a short sound sample to approve.
 Sound sample: python3 projects/keep-pushing/sound_sample.py -> sfx_library/samples/keep_pushing_sound_sample.m4a (not heard yet).
 MISSING in this bundle: stone grinding/rolling (stand-in: a metal box drag, pitched down), feet on gravel or dirt,
 a group effort/grunting (only one male panting file), logs rolling. Crowd walla is Spanish speech.
+
+Sign (user 2026-12-09: old plank "did'nt seems premium"; then "use the recommeded one"): P.SIGN = "gold" (default).
+Not yet run in Studio. Next: load B3P, build, check shot 1, save the place, rebuild the pictures.
