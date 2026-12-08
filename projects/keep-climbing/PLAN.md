@@ -70,3 +70,5 @@ Script `script.txt` (approved): 16 lines, 181 words. Voice done: 51.5 s, about 2
 - 3 full passes (cap reached). 48-50 fps with the crowd moving, 60 once it stops (measured pass 1).
 - Opus frame review, one round, 8 fixes, all applied: opening camera raised (teeth behind both shoulders, pumping arms); 4.4 looks down-stair (meadow only a sliver); 6.1 lace into visible teeth; 9.4 / 10.1 faces; 11.1 closer; 12.4 Sam's face (camera now in front; the wheels dipping is no longer in that shot); 14.2 teeth, gap, shoes, face; 16.1 Sam from behind looking up the bare stair.
 - Fixes checked on frozen frames only (`scrub.py`: client holds `Go` / `Hold` on a list of times, one loop at a time with its own token): first the changed shots, then the last frame of all 53. Not seen in motion.
+- Sound: effects and score drop out from about 43.2 s to line 15 (43.8 s). Opening pose keys blend (B3A lerps joints), so the arms swing.
+- Changed from the reviewed shot list: 12.4 shows Sam's face, not the wheels dipping; 13.3 looks up the rows with no wheel in front. Sitting and the wheels slowing are never in one frame after 4.3, so the cause beat leans on the narration.

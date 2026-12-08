@@ -53,8 +53,8 @@ def cues():
     bed(drag, E["all13"], stop, -18, LOW.format(0.55) + "lowpass=f=1000,", 40)
     bed("Fire Crackling Crunchy Flame Burn 03", 0, stop, -22)
     bed("Dense Immersive Group", 0, E["sit12"], -27, "", 10)
-    bed("ChimneyWind05", stop, END, -24, "", 20)
-    bed("Meadow Pipits", E["clear14"], END, -15, "", 5)
+    bed("ChimneyWind05", L(15), END, -24, "", 20)   # silence from the stop's ring to line 15
+    bed("Meadow Pipits", L(15), END, -15, "", 5)
     one("Booms_Vol2_214", 0.0, 2.0, -7)                       # frame 1
     one("METAL SWING HIT", 1.35, 2.0, -7)                      # the crate goes in
     for i in range(4):
@@ -78,7 +78,7 @@ def cues():
         one(f"impactSoft_medium_00{i % 5}", E["mom13"] + i * 0.2, 0.4, -9 - (i % 3) * 2)
     one("Police Officer Cough Vocal Male 11", E["cough14"], 1.2, -12, LOW.format(0.55))
     one("Police Officer Cough Vocal Male 11", E["cough14"] + 0.45, 1.2, -15, LOW.format(0.45))
-    one("Metal Hit Thud Thump Low Ring Geofon 1", stop, 2.6, -4)
+    one("Metal Hit Thud Thump Low Ring Geofon 1", stop, 1.4, -4)
     one("Church Bells, Far", E["meadow15"], 3.0, -15, "", 30)
     one("Church Bells, Far", E["end_swell"], END - E["end_swell"], -15, "", 45)
     rnd = random.Random(7)                                     # feet on stone: (from, to, steps per second, peak)

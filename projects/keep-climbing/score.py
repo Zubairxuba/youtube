@@ -53,12 +53,13 @@ chord(EV["catch10"], L(11), (587.3, 622.3), 0.07, 0.6)     # two notes that rub
 x += 0.09 * np.sin(2 * np.pi * 49 * t) * win(L(9), L(11), 1.0)
 for at, f, a in [(0.0, 49, 0.6), (EV["bite6"], 55, 0.6), (EV["fall9"], 44, 0.6), (EV["turn11"], 38, 0.85), (EV["stop14"], 41, 0.8)]:
     hit(at, f, a, 2.6, 2.0)
-chord(EV["clear14"], EV["meadow15"], (261.6, 329.6), 0.08, 0.8)
+chord(L(15), EV["meadow15"], (261.6, 329.6), 0.08, 0.8)
 chord(EV["meadow15"], L(16), (261.6, 329.6, 392.0), 0.17, 0.5)
 chord(L(16), END, (349.2, 440.0, 523.3), 0.15, 1.0)
 for k, f in enumerate((523.3, 659.3, 784.0, 1046.5)):
     hit(EV["meadow15"] + k * 0.22, f, 0.12, 1.8, 2.0)
 x *= np.clip((END - t) / 0.5, 0, 1)
+x *= 1 - win(EV["stop14"] + 1.4, L(15), 0.25)           # silence before line 15
 x = x / max(1e-6, np.abs(x).max()) * 0.8
 (HERE / "final").mkdir(exist_ok=True)
 sf.write(HERE / "final" / "score.wav", x, SR)
