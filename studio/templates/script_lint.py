@@ -6,7 +6,7 @@ import re, sys
 NUMW = set("one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million half double doubles twice".split())
 STOP = set("this that with they them their there then than when what your have from just into about would could every because only like said says more over very back down will been were here world town".split())
 WPS = 220 / 60        # 220 words a minute incl. pauses (user 2026-12-06; kit narrator measured 220-221)
-LIMIT = 160.0        # v2 2026-11-30: 110-160 s (reference breakouts 112-174 s; growth_evidence_2026-11-30.md)
+MIN, LIMIT = 45.0, 60.0   # B3 (user 2026-12-08): short ride stories; was 110-160 s
 # "In this world, ..." / "On my island, ..." / "Everyone ..." / "Every kid ..." / "You get/have/... every ..." / "Never ..." (WORKFLOW §3a.2)
 RULE_LINE = re.compile(r"^((in|on|at) (this|my|our) [a-z' -]+, \S+|everyone \S+|every [a-z]+ \S+|you [a-z']+ .*\bevery\b|never \S+)")
 TITLE_MAX = 45
@@ -32,11 +32,11 @@ def lint(lines):
     chk("FAIL", f"length {words} words ~{est:.0f}s (limit {LIMIT:.0f}s)", est <= LIMIT, "too long: cut words")
     chk("FAIL", "line 1 states the world rule", bool(RULE_LINE.match(lines[0].lower())),
         "open with one plain world rule: 'In this world, anything you hide doubles at midnight.'")
-    chk("FAIL", f"length {words} words ~{est:.0f}s (min 110s)", est >= 110, "too short: under 110 s (length is held at 110-160 s, WORKFLOW §G)")
-    chk("WARN", f"{len(lines)} lines (30-45 target)", 30 <= len(lines) <= 45, "line count off")
+    chk("FAIL", f"length {words} words ~{est:.0f}s (min {MIN:.0f}s)", est >= MIN, f"too short: under {MIN:.0f} s (B3, WORKFLOW §G)")
+    chk("WARN", f"{len(lines)} lines (10-20 target)", 10 <= len(lines) <= 20, "line count off")
     chk("WARN", "number in the first 40 words", has_number(" ".join(text.split()[:40])), "make the rule concrete with a number early")
     nums = sum(has_number(l) for l in lines)
-    chk("WARN", f"number ladder (numbers in {nums} lines, want >= 4)", nums >= 4, "stakes should climb in numbers")
+    chk("WARN", f"number ladder (numbers in {nums} lines, want >= 2)", nums >= 2, "stakes should climb in numbers")
     quoted = sum('"' in l for l in lines)
     chk("WARN", f"dialogue ({quoted} lines with speech, want >= 3)", quoted >= 3, "let characters speak")
     third = max(3, len(lines) // 3)

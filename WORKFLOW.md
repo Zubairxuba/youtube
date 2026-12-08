@@ -1,6 +1,6 @@
 # Loophole: video workflow v4 (2026-12-01, system upgrade; v3 is in docs/history/)
 
-Channel **Loophole** (@Loophole): animated rule-world story Shorts made in **Roblox Studio**, 9:16, **110-160 s** (hard cap 2:55), **3 posts a day**.
+Channel **Loophole** (@Loophole): animated rule-world story Shorts made in **Roblox Studio**, 9:16, **110-160 s** (**block B3: 45-60 s**; hard cap 2:55), **3 posts a day**.
 Rules live here, one version each: when a rule changes, **edit it here**. Build commands and kit facts: `roblox/KIT.md` (read only while building). History: `docs/history/` (not rules). Evidence: `reference/growth_evidence_2026-11-30.md`.
 
 ## 0. Never break
@@ -21,7 +21,7 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
   - **B1** = the v3 package at 3 a day (story §3, camera §5, rooms and light, rule-sentence title, 110-160 s). One arm, 6 videos, judged against the baseline: pass at median ≥ baseline + 5, or one video ≥70% / ≥5K.
   - **B2** = the first 2 seconds: A = v3 opening; B = a very different opening (a face filling the frame mid-line or mid-scream, a camera already whipping, a loud first word, the rule sign in shot 2). Only the first 2 s differ.
   - **B2 closed unread** (user, 2026-12-08).
-  - **B3** = ride/challenge stories (user, 2026-12-08; `reference/ride_format_2026-12-08.md`). One arm, 6 videos, same pass rule as B1. Overrides for B3 only: one moving ride set instead of 6 places, outdoors; the kit may gain scrolling scenery, a crowd, a creature and free store models (delete every script in them; back up the place first). Script rules that replace §3 for B3 (user approved the pitches 2026-12-08): title = `Keep <Verb>ing` + one emoji; line 1 states the ride rule and the threat in our own words; shown facts about life on the ride may run to ~20 s; the hero and the person they love are clear by ~15 s; someone is taken by the middle; the ending is the loophole.
+  - **B3** = ride/challenge stories (user, 2026-12-08; `reference/ride_format_2026-12-08.md`). One arm, 6 videos, same pass rule as B1. Overrides for B3 only: one moving ride set instead of 6 places, outdoors; the kit may gain scrolling scenery, a crowd, a creature and free store models (delete every script in them; back up the place first). Script rules that replace §3 for B3 (user 2026-12-08: short videos, focus on interesting scripts): **45-60 s, 165-220 words (aim 180-210), 10-20 lines**; title = `Keep <Verb>ing` + one emoji; line 1 states the ride rule and the threat in our own words; at most one line of world facts; the surprise lands by ~10 s; one rule, one plan that backfires, one loophole; the last line is a reveal that flips the story, not a joke added after it.
   - **B4** = voice energy: A = the channel voice at its default; B = a more energetic setting on every line (the voice itself changed to VoiceStudio on 2026-12-08, user request: Puck/Chatterbox exaggeration numbers no longer apply; set B when the block starts).
   - **B5** = character appeal (bold face decals per line, bigger heads).
   - Then premise class (world vs object), then length.
