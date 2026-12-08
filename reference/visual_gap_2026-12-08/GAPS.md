@@ -25,3 +25,11 @@ approving the look-test stills approves high crowd shots. Brightness ANSWERED (u
 night and smoke moments dark; faces stay readable.
 qa_take.py only prints the camera-angle share; it does not fail on it.
 Note: B3 changes length, story type and look together, so its result cannot say which one mattered.
+
+## Pushing look test (2026-12-08, stills only; AWAITING the user's OK)
+Pictures: pushing_looktest.jpg, pushing_vs_reference.jpg. Rebuild: roblox/src/b3_assets_insert.lua (if
+ServerStorage.B3Assets is missing), then require(ReplicatedStorage.B3P).build(); cameras and lights = B3P.shot(1-4).
+Open: no KEEP PUSHING sign yet (text did not render in Edit captures); summit still is the weakest (dark, stone blends);
+crowd beyond the front row is plain block stand-ins; nothing moves yet; frame rate NOT measured (Play removed the set
+because it is not in SET_KEEP, and the window read a flat 15 fps); the place was not saved (Studio wants File > Save
+to File As once). Climbing and Pedaling worlds wait for the OK.
