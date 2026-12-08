@@ -1,0 +1,134 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "hit",
+  "gain": 1.0
+ },
+ {
+  "id": "teeth1",
+  "frame": 52,
+  "sound": "clank",
+  "gain": 1.0
+ },
+ {
+  "id": "sit4",
+  "frame": 271,
+  "sound": "thud",
+  "gain": 1.0
+ },
+ {
+  "id": "slow4",
+  "frame": 334,
+  "sound": "groan",
+  "gain": 1.0
+ },
+ {
+  "id": "up5",
+  "frame": 354,
+  "sound": "scream",
+  "gain": 1.0
+ },
+ {
+  "id": "yank5",
+  "frame": 476,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "bite6",
+  "frame": 524,
+  "sound": "snap",
+  "gain": 1.0
+ },
+ {
+  "id": "run7",
+  "frame": 582,
+  "sound": "stampede",
+  "gain": 1.0
+ },
+ {
+  "id": "fast8",
+  "frame": 703,
+  "sound": "shriek",
+  "gain": 1.0
+ },
+ {
+  "id": "fall9",
+  "frame": 856,
+  "sound": "thud",
+  "gain": 1.0
+ },
+ {
+  "id": "catch10",
+  "frame": 874,
+  "sound": "grab",
+  "gain": 1.0
+ },
+ {
+  "id": "shoe10",
+  "frame": 960,
+  "sound": "swell",
+  "gain": 1.0
+ },
+ {
+  "id": "turn11",
+  "frame": 993,
+  "sound": "boom",
+  "gain": 1.0
+ },
+ {
+  "id": "shout12",
+  "frame": 1029,
+  "sound": "hit",
+  "gain": 1.0
+ },
+ {
+  "id": "sit12",
+  "frame": 1071,
+  "sound": "thud",
+  "gain": 1.0
+ },
+ {
+  "id": "mom13",
+  "frame": 1143,
+  "sound": "thud",
+  "gain": 1.0
+ },
+ {
+  "id": "all13",
+  "frame": 1183,
+  "sound": "rumble",
+  "gain": 1.0
+ },
+ {
+  "id": "cough14",
+  "frame": 1238,
+  "sound": "cough",
+  "gain": 1.0
+ },
+ {
+  "id": "stop14",
+  "frame": 1255,
+  "sound": "clank",
+  "gain": 1.0
+ },
+ {
+  "id": "clear14",
+  "frame": 1301,
+  "sound": "wind",
+  "gain": 1.0
+ },
+ {
+  "id": "meadow15",
+  "frame": 1367,
+  "sound": "swell",
+  "gain": 1.0
+ },
+ {
+  "id": "end_swell",
+  "frame": 1499,
+  "sound": "swell",
+  "gain": 1.0
+ }
+]

@@ -132,15 +132,19 @@ local function meadow(root)
 	local slope = math.atan(RISE / RUN)
 	local len = N * math.sqrt(RUN ^ 2 + RISE ^ 2)
 	for _, side in ipairs({-1, 1}) do
-		local mid = CF(P.at(side * (W / 2 + 62), N * RISE / 2, N * RUN / 2)) * CFrame.Angles(-slope, 0, 0)
-		part(g, V3(120, 6, len), mid * CF(0, -3.4, 0), C3(98, 168, 66), Enum.Material.Grass, "Grass")
+		local function strip(from, to, color, mat, name)
+			local mid = CF(P.at(side * (W / 2 + 62), (from + to) / 2 * RISE, (from + to) / 2 * RUN)) * CFrame.Angles(-slope, 0, 0)
+			part(g, V3(120, 6, len * (to - from) / N), mid * CF(0, -3.4, 0), color, mat, name)
+		end
+		strip(0, 78, C3(98, 168, 66), Enum.Material.Grass, "Grass")
+		strip(78, N, C3(112, 104, 100), Enum.Material.Rock, "Bare")
 		for _ = 1, 260 do
 			local i, x = rng:NextInteger(2, 70), side * (W / 2 + 3 + rng:NextNumber() ^ 2 * 60)
 			local f = part(g, V3(0.7, 0.7, 0.7), CF(P.on(i, x) + V3(0, 0.6, 0)), ({C3(255, 230, 70), C3(255, 255, 255), C3(240, 90, 130), C3(120, 150, 255)})[rng:NextInteger(1, 4)], nil, "Flower")
 			f.Shape = Enum.PartType.Ball; f.CastShadow = false
 		end
 		for _ = 1, 45 do
-			local i = rng:NextInteger(0, N)
+			local i = rng:NextInteger(0, 72)
 			asset(g, rng:NextInteger(0, 1) == 0 and "N2" or "N3", rng:NextInteger(9, 16), P.on(i, side * (W / 2 + rng:NextInteger(14, 100))), rng:NextInteger(0, 359), 1.5)
 		end
 	end
@@ -167,27 +171,34 @@ end
 local SIT = {LeftHip = A(88, 0, 4), RightHip = A(88, 0, -4), LeftKnee = A(-74), RightKnee = A(-74), LeftShoulder = A(24), RightShoulder = A(24), LeftElbow = A(40), RightElbow = A(40)}
 local LOOKS_OF = {"Kid1", "Leo", "Kid2", "Dottie", "Kid3", "Rosie", "Kid4", "Ava", "Kid5", "Whip", "Kid6", "Mia", "Zest", "Axer2", "Mayor", "Juno"}
 P.REAL_ROWS = 30
+P.PLAY_ROWS = 20 -- real avatars in Play (frame rate); stills use REAL_ROWS
 P.HERO = 7 -- the step Sam is on
+P.OPEN = 4 -- Sam's step in the video's first shot (low enough that the roller shows behind him)
 
-local function crowd(root, sitting, clear, edge)
+local function crowd(root, sitting, clear, edge, lane)
 	local old = root:FindFirstChild("Crew"); if old then old:Destroy() end
 	local g = group(root, "Crew")
 	local r = Random.new(11)
 	local used = 0
 	-- sitting drops the root by about a leg
-	local function ground(i, x, dz) return P.on(i, x, dz) - V3(0, sitting and 1.7 or 0, 0) end
-	for row = 3, 62 do
+	local function ground(i, x, dz) return P.on(i, x, dz) - V3(0, sitting == true and 1.7 or 0, 0) end
+	for row = 3, 48 do
 		for col = -5, 5 do
 			local x = col * 3.5 + r:NextNumber(-0.8, 0.8) + (row % 2) * 1.1
 			-- clear lane around the heroes and the first camera
-			if not (row >= P.HERO - 2 and row <= P.HERO + 6 and math.abs(x) < 5.5) and not (clear and row < 11 and math.abs(x) < 11) and not (edge and row >= P.HERO - 2 and row <= P.HERO + 9 and x > 0) and r:NextNumber() > (row < 6 and 0.55 or 0.22) then
-				local pose = sitting and SIT or climb(r:NextInteger(0, 1) == 0)
+			if not (row >= P.HERO - 2 and row <= P.HERO + 6 and math.abs(x) < 5.5) and not (clear and row < 11 and math.abs(x) < 11) and not (edge and row >= P.HERO - 2 and row <= P.HERO + 9 and x > 0)
+				and not (lane and row <= lane and math.abs(x) < 6) and r:NextNumber() > (row < 6 and 0.55 or 0.22) then
+				local pose = sitting == "stand" and {Waist = A(-8), Neck = A(6), LeftShoulder = A(14), RightShoulder = A(14), LeftElbow = A(30), RightElbow = A(30)}
+					or sitting and SIT or climb(r:NextInteger(0, 1) == 0)
 				if row <= P.HERO + P.REAL_ROWS then
 					used += 1
 					local name = LOOKS_OF[used % #LOOKS_OF + 1]
-					if workspace.Cast:FindFirstChild(name) then K.lighten(K.person(g, name, ground(row, x), 1, pose, nil, "Row" .. used)) end
+					if workspace.Cast:FindFirstChild(name) then
+						local m = K.person(g, name, ground(row, x), 1, pose, nil, "Row" .. used)
+						K.lighten(m); m:SetAttribute("Row", row)
+					end
 				else
-					K.standIn(g, ground(row, x), sitting and -30 or r:NextInteger(-50, 20), r)
+					K.standIn(g, ground(row, x), sitting and -30 or r:NextInteger(-50, 20), r):SetAttribute("Row", row)
 				end
 			end
 		end
@@ -236,8 +247,8 @@ end
 -- stills: {scene, camera, look-at, vertical fov, light}
 function P.shot(n)
 	local H = P.HERO
-	local head = P.on(H, 0) + V3(0, 4.6, 0)
-	if n == 1 then return "open", head + V3(0, 1.6, 9), head + V3(0, 0.9, 0), 60, "furnace" end
+	local head = P.on(P.OPEN, 0) + V3(0, 4.6, 0)
+	if n == 1 then return "open", head + V3(0, 2.1, 7.2), head + V3(0, 0.25, 0), 46, "furnace" end
 	if n == 2 then return "open", P.on(34, 7) + V3(0, 20, 0), P.at(-1, 6, 4), 56, "furnace" end
 	if n == 3 then return "teeth", P.on(6, -1) + V3(0, 6, 0), P.at(0.4, 4, 1), 52, "furnace" end
 	return "meadow", P.on(H, 2.5) + V3(0, 9, 1.5), P.on(H, 19) + V3(0, 3.2, 0), 62, "meadow"
@@ -255,6 +266,33 @@ function P.stage(n)
 	return cam, look, fov
 end
 
+-- the state Play starts from: B3S moves everything from here. Standing figures, so its leg bits are simple.
+function P.play()
+	local root = workspace.Set.B3C
+	local keep = P.REAL_ROWS; P.REAL_ROWS = P.PLAY_ROWS
+	crowd(root, "stand", false, false, 13)
+	P.REAL_ROWS = keep
+	for _, name in ipairs({"Sam", "Mom", "Grandpa"}) do
+		K.person(root.Crew, name, P.on(P.HERO, name == "Mom" and -3.8 or name == "Grandpa" and 4.4 or 0), 1, {}, "neutral")
+	end
+	for _, d in ipairs(root.Crew:GetDescendants()) do if d:IsA("BillboardGui") then d:Destroy() end end
+	park(root.Smoke, false); park(root.Guard, false); park(root.Meadow, true); park(root.Far, true); park(root.Sign, false)
+	P.light("furnace")
+	return #root:GetDescendants()
+end
+
+-- c = 0 smoke and furnace .. 1 clear meadow
+function P.mix(c)
+	local a, b = P.LOOKS.furnace, P.LOOKS.meadow
+	local function l(x, y)
+		if type(x) == "number" then return x + (y - x) * c end
+		local o = {}; for i, v in ipairs(x) do o[i] = l(v, y[i]) end; return o
+	end
+	local m = {}; for k, v in pairs(a) do m[k] = l(v, b[k]) end
+	B.LOOKS.mix = m
+	P.light("mix")
+end
+
 function P.build()
 	rng = Random.new(7)
 	local set = workspace.Set
@@ -262,7 +300,7 @@ function P.build()
 	local root = group(set, "B3C")
 	stair(root); machine(root); smoke(root); meadow(root); backdrop(root)
 	local _, cam, look = P.shot(1)
-	K.board(root, CF((CFrame.lookAt(cam, look) * CF(0, 2.3, -9.5)).Position) * A(0, 180), "KEEP\nCLIMBING") -- front face toward the camera
+	K.board(root, CF((CFrame.lookAt(cam, look) * CF(0, 2.35, -9.6)).Position) * A(0, 180), "KEEP\nCLIMBING") -- front face toward the camera
 	P.stage(1)
 	return #root:GetDescendants()
 end

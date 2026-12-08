@@ -1,0 +1,373 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 0.95,
+  "words": "our stair slides"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 0.95,
+  "stop": 1.65,
+  "words": "down into iron"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 1.65,
+  "stop": 2.45,
+  "words": "teeth so we"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 2.45,
+  "stop": 3.746,
+  "words": "climb all day and all night"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 3.746,
+  "stop": 4.366,
+  "words": "mom says the"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 4.366,
+  "stop": 5.266,
+  "words": "green meadow at the"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 5.266,
+  "stop": 6.5,
+  "words": "top is just one year away"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 6.5,
+  "stop": 7.4,
+  "words": "she's said that"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 7.4,
+  "stop": 8.273,
+  "words": "for ten years"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 8.273,
+  "stop": 9.373,
+  "words": "then grandpa sat down"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 9.373,
+  "stop": 10.093,
+  "words": "to tie his shoe"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 10.093,
+  "stop": 10.773,
+  "words": "and the whole"
+ },
+ {
+  "line": 4,
+  "k": 4,
+  "start": 10.773,
+  "stop": 11.707,
+  "words": "stair slowed"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 11.707,
+  "stop": 12.657,
+  "words": "up mom screamed"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 12.657,
+  "stop": 13.657,
+  "words": "through the smoke"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 13.657,
+  "stop": 14.607,
+  "words": "pouring off the"
+ },
+ {
+  "line": 5,
+  "k": 4,
+  "start": 14.607,
+  "stop": 15.757,
+  "words": "giant wheels and"
+ },
+ {
+  "line": 5,
+  "k": 5,
+  "start": 15.757,
+  "stop": 16.906,
+  "words": "yanked him to his feet"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 16.906,
+  "stop": 17.706,
+  "words": "the teeth bit his"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 17.706,
+  "stop": 18.797,
+  "words": "shoelace clean off"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 18.797,
+  "stop": 19.597,
+  "words": "everybody run"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 19.597,
+  "stop": 20.447,
+  "words": "i yelled we can"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 20.447,
+  "stop": 21.364,
+  "words": "outrun the teeth"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 21.364,
+  "stop": 22.564,
+  "words": "the whole stair ran"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 22.564,
+  "stop": 23.344,
+  "words": "and the wheels"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 23.344,
+  "stop": 24.164,
+  "words": "shrieked and spun"
+ },
+ {
+  "line": 8,
+  "k": 4,
+  "start": 24.164,
+  "stop": 25.413,
+  "words": "three times as fast"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 25.413,
+  "stop": 26.563,
+  "words": "the steps poured down"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 26.563,
+  "stop": 27.613,
+  "words": "faster than we could"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 27.613,
+  "stop": 28.263,
+  "words": "climb and"
+ },
+ {
+  "line": 9,
+  "k": 4,
+  "start": 28.263,
+  "stop": 28.932,
+  "words": "mom fell"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 28.932,
+  "stop": 29.832,
+  "words": "i caught her wrist"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 29.832,
+  "stop": 30.702,
+  "words": "above the teeth"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 30.702,
+  "stop": 31.432,
+  "words": "and remembered"
+ },
+ {
+  "line": 10,
+  "k": 4,
+  "start": 31.432,
+  "stop": 32.32,
+  "words": "grandpa's shoe"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 32.32,
+  "stop": 33.02,
+  "words": "our feet were"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 33.02,
+  "stop": 34.137,
+  "words": "turning those wheels"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 34.137,
+  "stop": 35.397,
+  "words": "sit down nobody dared"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 35.397,
+  "stop": 36.587,
+  "words": "so i sat first and"
+ },
+ {
+  "line": 12,
+  "k": 3,
+  "start": 36.587,
+  "stop": 37.257,
+  "words": "rode straight"
+ },
+ {
+  "line": 12,
+  "k": 4,
+  "start": 37.257,
+  "stop": 37.963,
+  "words": "at the teeth"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 37.963,
+  "stop": 38.613,
+  "words": "mom sat then"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 38.613,
+  "stop": 39.333,
+  "words": "grandpa then"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 39.333,
+  "stop": 40.586,
+  "words": "all five hundred of us"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 40.586,
+  "stop": 41.586,
+  "words": "the wheels coughed"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 41.586,
+  "stop": 42.286,
+  "words": "and stopped"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 42.286,
+  "stop": 43.78,
+  "words": "and the smoke began to clear"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 43.78,
+  "stop": 45.13,
+  "words": "right beside my step was the"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 45.13,
+  "stop": 45.962,
+  "words": "green meadow"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 45.962,
+  "stop": 47.162,
+  "words": "it was never at the top"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 47.162,
+  "stop": 48.412,
+  "words": "just hidden by the smoke"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 48.412,
+  "stop": 49.862,
+  "words": "from our own climbing"
+ },
+ {
+  "line": 16,
+  "k": 4,
+  "start": 49.862,
+  "stop": 51.535,
+  "words": ""
+ }
+]

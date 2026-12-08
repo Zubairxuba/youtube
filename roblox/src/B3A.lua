@@ -4,7 +4,7 @@
 local RS = game:GetService("ReplicatedStorage")
 local Run = game:GetService("RunService")
 local Lighting = game:GetService("Lighting")
-local P = require(RS:WaitForChild("B3P"))
+local P = require(RS:WaitForChild("B3P")) -- the stone road; other sets use the shared parts below
 local T = require(RS:WaitForChild("Timeline"))
 local BF = require(RS:WaitForChild("BoldFace"))
 local V3, CF, C3, rad, sin = Vector3.new, CFrame.new, Color3.fromRGB, math.rad, math.sin
@@ -105,23 +105,28 @@ local function rig(m)
 	r.height = -(at[foot].Position.Y - foot.Size.Y / 2) - 0.1
 	return r
 end
+function B.stepOf(t, phase) return sin(t * 6.2 + phase) end
+-- the CFrame at a figure's feet, facing and tipped (the stone road; the stair set replaces it)
+function B.place(f, step)
+	local yaw, lie, walk = f("yaw") or 0, f("lie") or 0, f("walk") or 0
+	local s = f("s") and f("s") or (B.s + f("ds"))
+	local feet = P.at(s, f("x"), 0) + V3(0, (f("h") or 0) + math.abs(step) * 0.14 * walk + 0.7 * lie, 0)
+	local tip = (rad(90) + P.A * math.cos(rad(yaw))) * lie
+	return CFrame.lookAt(feet, feet + V3(0, 0, 1)) * ang(0, yaw) * CFrame.Angles(tip, 0, 0)
+end
 local function drive(r, keys, t, phase)
 	local a, b, u = span(keys, t)
 	local function f(name) return lerp(a[name], b[name], u) end
 	local e = u * u * (3 - 2 * u)
-	local yaw, lie = f("yaw") or 0, f("lie") or 0
+	local lie = f("lie") or 0
 	local walk, heave, shiver = f("walk") or 0, f("heave") or 0, f("shiver") or 0
 	local pa, pb = a.pose or {}, b.pose or {}
 	local function joint(name)
 		local x, y = pa[name] or CF(), pb[name] or CF()
 		return x:Lerp(y, e)
 	end
-	local s = f("s") and f("s") or (B.s + f("ds"))
-	local step = sin(t * 6.2 + phase)
-	local feet = P.at(s, f("x"), 0) + V3(0, (f("h") or 0) + math.abs(step) * 0.14 * walk + 0.7 * lie, 0)
-	local face = CFrame.lookAt(feet, feet + V3(0, 0, 1)) * ang(0, yaw)
-	local tip = (rad(90) + P.A * math.cos(rad(yaw))) * lie
-	local rootCF = face * CFrame.Angles(tip, 0, 0) * CF(0, r.height, 0)
+	local step = B.stepOf(t, phase)
+	local rootCF = B.place(f, step, a) * CF(0, r.height, 0)
 	local extra = {
 		LeftHip = ang(26 * step * walk), RightHip = ang(-26 * step * walk),
 		LeftKnee = ang(-18 * math.max(0, -step) * walk), RightKnee = ang(-18 * math.max(0, step) * walk),
@@ -377,6 +382,24 @@ local function moveBaby(t)
 	for _, x in ipairs(babyBits) do put(x[1], cf * x[2]) end
 end
 
+---------------------------------------------------------------- shared with other B3 sets
+B.span, B.snap, B.drive = span, snap, drive
+function B.setStory(s) story = s end
+function B.add(m)
+	local r = rig(m)
+	rigs.list = rigs.list or {}
+	rigs[m.Name] = r; table.insert(rigs.list, r)
+	return r
+end
+B.rigs, B.put = rigs, put
+function B.begin() n = 0 end
+function B.mark() return n end
+function B.shift(from, to, offset) for i = from + 1, to do cfs[i] += offset end end
+function B.flush()
+	for i = n + 1, #parts do parts[i], cfs[i] = nil, nil end
+	workspace:BulkMoveTo(parts, cfs, Enum.BulkMoveMode.FireCFrameChanged)
+end
+
 ---------------------------------------------------------------- run
 local function now()
 	local go = workspace:GetAttribute("Go")
@@ -386,6 +409,7 @@ local function now()
 	if hold then t = math.min(t, hold) end
 	return t
 end
+B.now = now
 local look
 local nearTop = {}
 local sign   -- kept: once unparented it can no longer be found by name
@@ -407,8 +431,7 @@ local function step()
 	moveStone(t)
 	props(t)
 	moveBaby(t)
-	for i = n + 1, #parts do parts[i], cfs[i] = nil, nil end
-	workspace:BulkMoveTo(parts, cfs, Enum.BulkMoveMode.FireCFrameChanged)
+	B.flush()
 	-- one side shot needs the near pillar, flag and lamp out of the way
 	local h = story.hideNear
 	for _, d in ipairs(nearTop) do d.LocalTransparencyModifier = (t >= h[1] and t < h[2]) and 1 or 0 end
@@ -432,6 +455,8 @@ local function edges()
 		end
 	end
 end
+
+B.edges = edges
 
 function B.start(s)
 	story = s
