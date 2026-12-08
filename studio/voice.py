@@ -115,7 +115,7 @@ for d in map(Path, sys.argv[1:]):
         t += (len(audio) + int(sr * pause)) / sr
     wav = d / "narration.wav"
     sf.write(wav, np.concatenate(parts), sr)
-    subprocess.run(["/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg", "-loglevel", "error", "-y", "-i", wav, "-af", f"rubberband=tempo={tempo}:pitchq=quality:formant=preserved",
+    subprocess.run(["/opt/homebrew/opt/ffmpeg-full/bin/ffmpeg", "-loglevel", "error", "-y", "-i", wav, "-af", f"rubberband=tempo={tempo}:pitchq=quality:formant=preserved,asetnsamples=n=1152",  # without re-framing libmp3lame can reject rubberband's last frame (2026-12-09)
                     "-codec:a", "libmp3lame", "-qscale:a", "2", out], check=True)
     wav.unlink()
     (d / "timings.json").write_text(json.dumps(timings))

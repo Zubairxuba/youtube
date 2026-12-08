@@ -73,6 +73,7 @@ end
 ------------------------------------------------------------------------------------------------ hand-made keyframes (legacy wide establishing; also the WORKFLOW 5.0.1 linear opener)
 local function point(p)
 	if typeof(p) == "Vector3" then return p end
+	if type(p) == "function" then return p() end   -- B3: a key that follows a moving set
 	local m = Framer.actorModel(p.actor)
 	return (m and m:GetPivot().Position or Vector3.zero) + (p.off or Vector3.zero)
 end
@@ -354,7 +355,7 @@ local function onRender(dt)
 		finish(cur)
 		cur = {key = key, c = c, peak = 0}
 		-- Q1 (2026-11-27): a line's first cut can render before the server's setup has replicated (stale frames at the cut)
-		cur.waitStage = (b.k or 1) == 1 and workspace:GetAttribute("Staged") ~= b.line
+		cur.waitStage = not spec.nowait and (b.k or 1) == 1 and workspace:GetAttribute("Staged") ~= b.line   -- nowait: a Part with no server staging (B3)
 		if not c[1] and (c.frame or c.at or c.focus) then
 			local ctx, bt = choose(b, spec, c)
 			cur.bt, cur.ctx = bt, ctx

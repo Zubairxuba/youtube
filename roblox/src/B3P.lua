@@ -301,9 +301,19 @@ local function crew(root, s)
 	-- Sam, back to the stone, face to the camera
 	actor(g, "Sam", s - 23, 0, false, {Waist = A(4), Neck = A(-16), LeftShoulder = A(34, 0, -42), RightShoulder = A(34, 0, 42), LeftElbow = A(50), RightElbow = A(50)}, "scared")
 	local juno = actor(g, "Juno", s - 22, 8.5, false, {LeftShoulder = A(62, 0, 14), RightShoulder = A(62, 0, -14), LeftElbow = A(40), RightElbow = A(40)}, nil)
-	local block = part(g, V3(1.5, 1.1, 1.1), juno.UpperTorso.CFrame * CF(0, -0.1, -1.1), C3(176, 124, 72), Enum.Material.Wood, "BabyBlock")
-	blob(g, V3(0.22, 0.22, 0.1), block.CFrame * CF(-0.3, 0.15, -0.56), C3(20, 14, 10), nil, "Dot")
-	blob(g, V3(0.22, 0.22, 0.1), block.CFrame * CF(0.3, 0.15, -0.56), C3(20, 14, 10), nil, "Dot")
+	-- the baby: pale block, red swaddle band, two dot eyes; big enough to read on a phone
+	local baby = group(g, "Baby")
+	local block = part(baby, V3(2.0, 1.4, 1.3), juno.UpperTorso.CFrame * CF(0, -0.15, -1.25), C3(226, 174, 108), Enum.Material.Wood, "BabyBlock")
+	baby.PrimaryPart = block
+	part(baby, V3(2.08, 0.55, 1.38), block.CFrame * CF(0, -0.4, 0), C3(216, 48, 52), Enum.Material.Fabric, "Swaddle")
+	for _, x in ipairs({-0.4, 0.4}) do
+		blob(baby, V3(0.3, 0.3, 0.12), block.CFrame * CF(x, 0.3, -0.66), C3(20, 14, 10), nil, "Dot")
+	end
+	blob(baby, V3(0.34, 0.12, 0.1), block.CFrame * CF(0, 0.03, -0.66), C3(120, 40, 40), nil, "Smile")
+	-- the log pile Sam raids (grey mesh: paint it)
+	local pile = asset(g, "G16", 7, P.at(s - 24, -15), 80, 0.2)
+	pile.Name = "LogPile"
+	for _, d in ipairs(pile:GetDescendants()) do if d:IsA("BasePart") then d.Color = C3(150, 102, 60); d.Material = Enum.Material.Wood end end
 	return g
 end
 
@@ -352,8 +362,8 @@ end
 ---------------------------------------------------------------- light and shots
 P.LOOKS = {
 	morning = {clock = 9.4, bright = 2.7, exp = 0, amb = {122, 122, 138}, out = {148, 148, 166}, atm = {0.3, 0.25, {200, 222, 245}, {150, 175, 214}, 1.4}, cc = {0.14, 0.22, {255, 250, 242}}, clouds = 0.55, cloud = {255, 255, 255}},
-	dusk = {clock = 17.7, bright = 2.8, exp = 0.08, amb = {150, 114, 140}, out = {186, 136, 150}, atm = {0.3, 0.1, {255, 158, 122}, {108, 72, 170}, 1.9}, cc = {0.18, 0.3, {255, 238, 232}}, clouds = 0.6, cloud = {255, 170, 150}},
-	night = {clock = 0.0, bright = 2.6, exp = 0.55, amb = {128, 134, 196}, out = {146, 158, 228}, atm = {0.22, 0.2, {70, 92, 170}, {34, 34, 92}, 1}, cc = {0.16, 0.2, {232, 236, 255}}, clouds = 0.3, cloud = {255, 255, 255}},
+	dusk = {clock = 17.7, bright = 3.0, exp = 0.34, amb = {150, 114, 140}, out = {186, 136, 150}, atm = {0.3, 0.1, {255, 158, 122}, {108, 72, 170}, 1.9}, cc = {0.18, 0.3, {255, 238, 232}}, clouds = 0.6, cloud = {255, 170, 150}},
+	night = {clock = 0.0, bright = 3.0, exp = 0.85, amb = {150, 150, 205}, out = {170, 178, 236}, atm = {0.22, 0.2, {70, 92, 170}, {34, 34, 92}, 1}, cc = {0.16, 0.2, {232, 236, 255}}, clouds = 0.3, cloud = {255, 255, 255}},
 }
 -- the place's own lighting is kept before the first look and put back by restore()
 function P.restore() -- call before any save
