@@ -3,8 +3,8 @@
 Read this only while building, rehearsing, filming or assembling. The rules are in `WORKFLOW.md`; this file holds the commands and kit facts behind them (moved from WORKFLOW v3 on 2026-12-01). When a fact here is wrong, fix it here.
 
 ## K1. Voice and timeline
-- `studio/voice.py` (Chatterbox, the channel voice **Puck**, one narrator for every line). `voices.json` = per-line `exaggeration` at the held setting (§G Block 2): default 0.75, per line 0.45-0.85 (calm low, scared high), `cfg_weight` 0.4, temperature 0.8; only Block 2's test videos differ. No `pace` key. Narration target 220 words a minute incl. pauses (user 2026-12-06): the kit narrator's own pace, so do not speed it up.
-- Check every line with `qa_voice.py`; Chatterbox drops words. Re-voice a bad line with a new `seed` and `cfg_weight: 0.4`.
+- `studio/voice.py` (**VoiceStudio, since 2026-12-08, user request**: design voice "LF Young Narrator", profile `6aa93f0b`, 32 steps, local MCP `http://127.0.0.1:3900/mcp/`; VoiceStudio must be running and the OmniVoice licence accepted). Pace: pause 0.1 s, tempo 1.06 (about 220 wpm; 2-line test gave 231 at 1.12). `voices.json` per line: `speed`, `instruct` (e.g. "whisper"), `pace`. The old Chatterbox voice runs only if the video folder has `chatterbox.txt`. Candidates: `voice/candidates/`.
+- Check every line with `qa_voice.py` (TTS can drop or misread words). Re-voice a bad line by deleting its cached file in `lines/` or giving it a different `speed`.
 - `timeline.py` (LEAD 0.08, GAP 0.06, MIN_SHOT 1.0; at most ~6 `EXTRA` pauses of 0.35 s or less) -> `make_timeline_lua.py` (~1.2 s beats; `force.json` forces cuts where an action needs its own shot) -> `quotes.py` (lip-sync clips, `studio/lips.py`).
 - Word times are proportional inside each line (Whisper drifts).
 - Write clock times and big numbers as words ('five fifty-eight'): Chatterbox misreads '5:58' and `qa_voice.py` can pass it (2026-12-04).
@@ -82,10 +82,11 @@ Read this only while building, rehearsing, filming or assembling. The rules are 
 ## K9. Sound
 - `sfx_library/`: Sonniss GDC + Freesound CC0 (Pixabay only to fill gaps). Never BBC, Roblox audio or IndexTTS2.
 - Ambience, spot effects, foley, stingers; every visible action gets a sound (report any missed). Voice on top.
+- **Library state 2026-12-08:** `sfx_library/` = 538 Kenney UI sounds + 15 generated; `sonniss/` and `freesound_cc0/` are EMPTY (sonniss.com returns 403 to scripts: the user downloads the GDC bundles into `sfx_library/sonniss/`). Until then use `studio/sfx/` (141 files) and procedural sounds; keep one name index of the library and a short sound list per script instead of scanning folders.
 - Music: an original synthesized score every time (`score.py`), keyed to `events.json`, silence before scares. **Sound from frame 1** (a hit or the rule's signature sound on the first word); no silent opening.
 
 
 ## K10. Licences and folders
 - **yt-dlp video download** needs a JavaScript runtime since 2026-11 (YouTube "n challenge"): `brew install deno` (user approval needed; listing titles/views still works without it).
-- Sonniss GDC (commercial, no credit), Freesound CC0, Chatterbox (MIT), Kokoro (Apache-2.0). **Still unchecked:** Roblox's terms for using its visuals and catalog items in monetized videos.
+- Sonniss GDC (commercial, no credit), Freesound CC0, Kokoro (Apache-2.0), Chatterbox (MIT). **VoiceStudio / OmniVoice weights are CC-BY-NC (non-commercial; its registry says commercial output "unknown"): the user accepted the licence 2026-12-08, the monetisation risk is theirs and was flagged.** **Still unchecked:** Roblox's terms for using its visuals and catalog items in monetized videos.
 - `projects/<slug>/` work files; `Finalized_videos/`; `roblox/` place, backups, `src/`; `studio/` voice, templates (the check scripts named above are in `studio/templates/`), `venv/`, `models/` and `sfx/` (do not delete); `sfx_library/`; `reference/`; `channel/`; `skill-repo/` (separate public repo, not part of this workflow).
