@@ -329,6 +329,7 @@ local function onRender(dt)
 	local from = workspace:GetAttribute("From") or 0
 	local t = go and (workspace:GetServerTimeNow() - go + from) or from
 	local hold = workspace:GetAttribute("Hold"); if hold then t = math.min(t, hold) end   -- review stills: freeze the camera on one moment
+	t = workspace:GetAttribute("ClockT") or t   -- B3: the motion script already read the clock for this frame
 	if not go or t < from then
 		cur = nil   -- never plan during the black lead-in: the scene isn't staged yet
 		cover.Visible = true

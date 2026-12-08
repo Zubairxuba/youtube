@@ -79,7 +79,7 @@ Read this only while building, rehearsing, filming or assembling. The rules are 
 - Bad frames: repair before asking for a retake (`repair.py` reads `repairs.json`: hold stray frames, or punch back from a later good frame). Off-centre subject: shift the crop from the full-width take (`studio/templates/reframe.py` + the `reframe.json` block in `projects/the-footprints/assemble.py`). Bright sets (snow): lower the assembly gamma (1.01).
 - If the score has its own heartbeat, stop it where the sound-effects heartbeat starts.
 
-- **Sync on timestamps, not frame numbers** (a 2026-12-09 take started with a 0.33 s gap), and look at the first and last frame of every cut for one-frame strays: `projects/keep-pushing/assemble.py`, `repairs.json`.
+- **Sync on timestamps, not frame numbers** (a 2026-12-09 take started with a 0.33 s gap), and look at the first and last frame of every cut for one-frame strays (`studio/templates/cutsheet.py`): `projects/keep-pushing/assemble.py`, `repairs.json`.
 
 ## K9. Sound
 - `sfx_library/`: Sonniss GDC + Freesound CC0 (Pixabay only to fill gaps). Never BBC, Roblox audio or IndexTTS2.

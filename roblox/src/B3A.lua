@@ -25,6 +25,18 @@ local function prepare(keys)
 	for _, k in ipairs(keys) do for f, v in pairs(seen) do if k[f] == nil then k[f] = v end end end
 	return keys
 end
+-- a jump (two keys at one time) typed a moment before a camera cut would show for a frame in the old shot: move it onto the cut
+local function snap(keys, beats)
+	for i = 1, #keys - 1 do
+		local a, b = keys[i], keys[i + 1]
+		if a[1] == b[1] then
+			for _, c in ipairs(beats) do
+				local gap = c.start - a[1]
+				if gap > 0 and gap < 0.1 then a[1], b[1] = c.start, c.start; break end
+			end
+		end
+	end
+end
 local function lerp(a, b, u)
 	if type(a) == "number" then return a + (b - a) * u end
 	return a
@@ -378,7 +390,9 @@ local look
 local nearTop = {}
 local sign   -- kept: once unparented it can no longer be found by name
 local function step()
-	local t = math.max(0, now())
+	local raw = now()
+	workspace:SetAttribute("ClockT", raw) -- DirectorCam cuts on this same value: two clock reads could disagree by a frame
+	local t = math.max(0, raw)
 	B.t = t
 	B.s = val(story.stone, t, "s")
 	local name = span(story.light, t).look
@@ -428,6 +442,8 @@ function B.start(s)
 	task.wait(1) -- StreamingEnabled is off; give the last parts a moment
 	for _, k in pairs(story.actors) do prepare(k) end
 	for _, k in ipairs({"stone", "crowd", "props", "block", "light"}) do prepare(story[k]) end
+	for _, k in pairs(story.actors) do snap(k, T.beats) end
+	for _, k in ipairs({"stone", "crowd", "props", "block"}) do snap(story[k], T.beats) end
 	rigs.list = {}
 	for i, m in ipairs(root.Crew:GetChildren()) do
 		if story.actors[m.Name] then
