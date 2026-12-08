@@ -159,7 +159,7 @@ local function march(t, o)
 		local body = CFrame.lookAt(feet, feet + V3(0, 0, 1)) * ang(0, 180 * sit) * CFrame.Angles(lean, 0, 0)
 		local lift = sin(math.pi * up) * moving * (1 - sit)
 		local away = story.clearEdge
-		if t >= away and c.x > 8 and c.row < 16 then body += V3(0, -300, 0) end -- room for the meadow shots
+		if t >= away and c.x > -1 and c.row < 17 then body += V3(0, -300, 0) end -- room for the meadow shots
 		for _, b in ipairs(c.bits) do
 			if b[4] then
 				local a = rad(55) * lift * (b[4] == c.side and 1 or -0.15) + rad(86) * sit

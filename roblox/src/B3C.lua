@@ -187,7 +187,7 @@ local function crowd(root, sitting, clear, edge, lane)
 			local x = col * 3.5 + r:NextNumber(-0.8, 0.8) + (row % 2) * 1.1
 			-- clear lane around the heroes and the first camera
 			if not (row >= P.HERO - 2 and row <= P.HERO + 6 and math.abs(x) < 5.5) and not (clear and row < 11 and math.abs(x) < 11) and not (edge and row >= P.HERO - 2 and row <= P.HERO + 9 and x > 0)
-				and not (lane and row <= lane and math.abs(x) < 6) and r:NextNumber() > (row < 6 and 0.55 or 0.22) then
+				and not (lane and (row < 10 or row <= lane and math.abs(x) < 6)) and r:NextNumber() > (row < 6 and 0.55 or 0.22) then -- Play: the foot of the stair is the stage
 				local pose = sitting == "stand" and {Waist = A(-8), Neck = A(6), LeftShoulder = A(14), RightShoulder = A(14), LeftElbow = A(30), RightElbow = A(30)}
 					or sitting and SIT or climb(r:NextInteger(0, 1) == 0)
 				if row <= P.HERO + P.REAL_ROWS then

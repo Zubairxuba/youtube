@@ -47,8 +47,8 @@ local REACH = {Waist = A(-30), Neck = A(20), LeftShoulder = A(76), RightShoulder
 local HAUL = {Waist = A(14), Neck = A(2), LeftShoulder = A(86), RightShoulder = A(100), LeftElbow = A(18), RightElbow = A(8), LeftHip = A(38), LeftKnee = A(-26)}
 local SHOUT = {Waist = A(-4), Neck = A(8), LeftShoulder = A(34, 0, -24), RightShoulder = A(158, 0, 18), RightElbow = A(14)}
 local SLIP = {Waist = A(12), Neck = A(-6), LeftShoulder = A(140, 0, -30), RightShoulder = A(140, 0, 30), LeftElbow = A(20), RightElbow = A(20)}
-local HOLDER = {Neck = A(46), LeftShoulder = A(150, 0, -14), RightShoulder = A(172, 0, 4), LeftHip = A(8, 0, -6), RightHip = A(-6, 0, 6)}
-local HANG = {Neck = A(40), LeftShoulder = A(146, 0, -18), RightShoulder = A(170, 0, 4), LeftHip = A(24), LeftKnee = A(-40)}
+local HOLDER = {Waist = A(30), Neck = A(70), LeftShoulder = A(120, 0, -14), RightShoulder = A(142, 0, 4), LeftHip = A(8, 0, -6), RightHip = A(-6, 0, 6)}
+local HANG = {Neck = A(64), LeftShoulder = A(146, 0, -18), RightShoulder = A(170, 0, 4), LeftHip = A(24), LeftKnee = A(-40)}
 local LOOKR = with(SIT, {Neck = A(0, -58), Waist = A(0, -12)})
 local STAND = {LeftShoulder = A(8, 0, -8), RightShoulder = A(8, 0, 8), Neck = A(-8)}
 local STEPOUT = {LeftShoulder = A(30, 0, -34), RightShoulder = A(30, 0, 34), Neck = A(-24), RightHip = A(48), RightKnee = A(-30), LeftHip = A(-10)}
@@ -64,7 +64,7 @@ story.wave = {BT(13, 3) - 0.35, 0.035}
 story.clear = {{0, c = 0}, {BT(4, 3), c = 0}, {BT(4, 3) + 0.5, c = 0.4}, {L(5), c = 0.4}, {L(5), c = 0.15}, {E("yank5"), c = 0},
 	{BT(14, 2), c = 0}, {BT(14, 3), c = 0.25}, {L(15), c = 0.9}, {L(15, 0.4), c = 1}}
 -- grips: {from, to, who moves, its hand, to whose, hand}
-story.grips = {{BT(5, 4) + 0.3, L(6), "Mom", "RightHand", "Grandpa", "RightHand"}, {BT(10, 1), L(11), "Mom", "RightHand", "Sam", "RightHand"}}
+story.grips = {{BT(10, 1), L(11), "Mom", "RightHand", "Sam", "RightHand"}}
 story.talk = {Mom = {{L(5, 0.08), L(5, 0.5)}}, Sam = {{L(7, 0.1), L(7, 0.8)}, {L(7, 1.4), L(7, 2.5)}, {L(12, 0.12), L(12, 0.65)}}}
 
 local yank = E("yank5")
@@ -75,9 +75,9 @@ local sam = {
 	{0, i = C.OPEN, x = 0, h = 0, yaw = 0, lie = 0, walk = 0.9, heave = 0.5, shiver = 0, min = 0.2, from = -1, pose = CLIMB, face = "shocked"},
 	{L(2), face = "shocked"}, {L(2), face = "neutral", pose = CLIMB}, {BT(2, 3), pose = CLIMB}, {BT(2, 3) + 0.3, pose = with(CLIMB, {Neck = A(18)})},
 	{L(3), pose = with(CLIMB, {Neck = A(18)})}, {L(3), pose = SIDEEYE, face = "suspicious"}, {L(4), pose = SIDEEYE},
-	{L(4), i = 8, x = 0, pose = CLIMB, face = "neutral"},
+	{L(4), i = 8, x = -5, pose = CLIMB, face = "neutral"},
 	-- 7: shouts and runs
-	{jump = true, L(7), i = 6, x = 0, pose = SHOUT, face = "determined", walk = 0.5}, {BT(7, 3), pose = SHOUT}, {BT(7, 3), pose = RUNP, walk = 1.7},
+	{jump = true, L(7), i = 6, x = 0, pose = SHOUT, face = "angry", walk = 0.5}, {BT(7, 3), pose = SHOUT}, {BT(7, 3), pose = RUNP, walk = 1.7},
 	{L(9), i = 6}, {L(9), i = 7, x = 1.6, pose = RUNP, face = "worried"}, {BT(9, 2), i = 7}, {BT(9, 4), i = 5.4, face = "shocked"},
 	-- 10: flat on the step, head down the stair, holding on
 	{jump = true, L(10), i = 4.6, x = 0.6, yaw = 180, lie = -1, walk = 0, heave = 0, from = -2, shiver = 0.6, pose = HOLDER, face = "determined"},
@@ -89,7 +89,7 @@ local sam = {
 	{sitSam - 0.3, yaw = 0, pose = STAND, walk = 0.4, face = "determined"}, {sitSam, yaw = 180, pose = SIT, walk = 0},
 	{sitSam, i = sitAt(sitSam, STOP, 1.4), from = sitSam}, {L(14), pose = SIT, face = "determined"}, {L(14), face = "worried"}, {L(14, 1.7), face = "shocked"},
 	-- 15: the meadow beside the step
-	{jump = true, L(15), from = -1, i = H, x = 15, yaw = -62, pose = SIT, face = "neutral"}, {L(15, 0.25), pose = SIT}, {E("meadow15", -0.1), pose = LOOKR, face = "shocked"},
+	{jump = true, L(15), from = -1, i = H, x = 15, yaw = -62, pose = SIT, face = "neutral"}, {L(15, 0.25), pose = SIT}, {L(15, 0.55), pose = LOOKR, face = "shocked"},
 	{BT(15, 2), pose = LOOKR}, {BT(15, 2), pose = SIT, face = "grin"},
 	{jump = true, BT(16, 3), x = 18.4, yaw = 90, pose = STAND, face = "grin", i = H}, {BT(16, 4), x = 22.6, pose = STEPOUT, h = 0.5},
 }
@@ -100,8 +100,8 @@ local mom = {
 	{L(4), i = 7, x = -3.9, face = "neutral"},
 	-- 5: screams, runs down to him, hauls
 	{jump = true, L(5), pose = SHOUT, face = "angry", yaw = 150, walk = 0.3}, {BT(5, 2), pose = SHOUT},
-	{jump = true, BT(5, 3), i = 5, x = -1, yaw = 180, pose = RUNP, walk = 1.7}, {BT(5, 4), i = 2.2, x = 2.2, pose = REACH, walk = 0, from = -2},
-	{yank, pose = REACH}, {yank + 0.5, pose = HAUL, i = 2.8}, {L(6), pose = HAUL}, {L(6), pose = HAUL, face = "shocked", i = 3.2, x = 1.4},
+	{jump = true, BT(5, 3), i = 5, x = -1, yaw = 180, pose = RUNP, walk = 1.7}, {BT(5, 4), i = 2.5, x = 3.2, pose = REACH, walk = 0, from = -2},
+	{yank, pose = REACH}, {yank + 0.5, pose = HAUL, i = 3}, {L(6), pose = HAUL}, {L(6), pose = HAUL, face = "shocked", i = 3.4, x = 1.4},
 	{jump = true, L(7), i = 5, x = -3.9, yaw = 0, pose = CLIMB, walk = 0.9, from = -1, face = "worried"},
 	{L(8), pose = CLIMB}, {L(8), pose = RUNP, walk = 1.7},
 	-- 9: loses ground, falls on her front
@@ -110,8 +110,8 @@ local mom = {
 	{L(10), i = 1.4, x = 0.6, shiver = 0.7, face = "scared"},
 	{jump = true, L(11), i = 11, x = -3.9, lie = 0, from = -1, walk = 1.7, shiver = 0, pose = RUNP, face = "worried"},
 	-- 13: sits
-	{L(13), yaw = 0, pose = RUNP}, {L(13), yaw = 0, pose = STAND, walk = 0.4}, {E("mom13", 0.45), yaw = 180, pose = SIT, walk = 0, face = "determined"},
-	{E("mom13", 0.45), i = sitAt(E("mom13", 0.45), STOP, 2.4), from = E("mom13", 0.45)},
+	{L(13, -0.25), yaw = 0, pose = RUNP}, {L(13, -0.1), yaw = 0, pose = STAND, walk = 0.4}, {E("mom13", 0.12), yaw = 180, pose = SIT, walk = 0, face = "determined"},
+	{E("mom13", 0.12), i = sitAt(E("mom13", 0.12), STOP, 2.4), from = E("mom13", 0.12)},
 	{jump = true, L(15), from = -1, i = H + 1, x = 16, yaw = -76, pose = SIT, face = "grin"}, {BT(16, 2), face = "grin"}, {BT(16, 2), face = "cry"},
 }
 local grandpa = {
@@ -169,7 +169,7 @@ end
 local WHEELS, ROLLER = world(0, 15, -9), world(0, 1.5, -2)
 local _, openAt, openLook, openFov = C.shot(1)
 -- 4.3, replayed by the memory beat: Grandpa in front, the slow wheels behind him
-local function sitting() return shot(head("Grandpa", 3.2, 3.4, 9.5), between(head("Grandpa"), WHEELS, 0.28), 58, 0.93, 0.3) end
+local function sitting() return shot(head("Grandpa", -2.6, 3.6, 9.5), between(head("Grandpa"), WHEELS, 0.28), 56, 0.93, 0.3) end
 
 local shots = {
 	[1] = {
@@ -180,8 +180,8 @@ local shots = {
 	},
 	[2] = {
 		front("Mom", 5.6, 20, -0.2, 40, 0.2, 0.9),
-		shot(head("Sam", 2.5, 1.8, -10), stair(30, -1, 12), 52, 0.9),
-		shot(function() return between(head("Sam"), head("Mom"))() + V3(1.5, 0.6, 10) end, between(head("Sam"), head("Mom")), 40, 0.92),
+		shot(head("Sam", 2.5, 8, -9), stair(20, -1, 0), 52, 0.9),
+		shot(function() return between(head("Sam"), head("Mom"))() + V3(1.5, 9, 13) end, between(head("Sam"), head("Mom")), 40, 0.92),
 	},
 	[3] = {
 		front("Sam", 4.6, 24, 0, 36, 0.1, 0.9),
@@ -191,23 +191,23 @@ local shots = {
 		shot(head("Grandpa", -4.5, 1.6, -9), head("Grandpa", 0, -0.9, 0), 42, 0.92),
 		shot(head("Grandpa", -4.2, 2.2, -5), head("Grandpa", 0, -2.6, -2.2), 44, 0.9),
 		sitting(),
-		shot(head("Grandpa", -13, 3, 1), head("Grandpa", 0, -0.6, -3), 44, 0.92),
+		shot(head("Grandpa", -17, 4.5, -1), head("Grandpa", 0, -1, -1.8), 46, 0.93),
 	},
 	[5] = {
 		front("Mom", 4.0, 8, 0, 36, 0, 0.88),
 		shot(stair(4, 3, 2), world(0, 17, -9), 56, 0.88),
 		shot(stair(11, 13, 11), stair(2.5, 1, 2), 44, 0.9),
 		shot(stair(3, -12, 4.5), stair(2.2, 3, 2.2), 42, 0.92),
-		shot(stair(3.6, -10, 4.5), stair(2.4, 3, 3), 40, 0.92),
+		shot(stair(3.6, -10, 5), stair(2.9, 3, 3.9), 46, 0.92),
 	},
 	[6] = {
-		shot(world(19, 9, 3), world(3, 4, 3.5), 46, 0.92),
+		shot(world(23, 11, 5), world(3.4, 4.5, 4.8), 50, 0.93),
 		front("Grandpa", 7, 28, 1.2, 46, 1.1, 0.88),
 	},
 	[7] = {
 		front("Sam", 5, -12, -0.2, 40, 0.1, 0.9),
-		shot(stair(23, 4, 8), stair(17, 3, 4.5), 38, 0.9),
-		front("Sam", 8, 20, 0.6, 42, 0.8, 0.92),
+		shot(stair(19.5, -6, 12), stair(13, 0, 3), 40, 0.92),
+		front("Sam", 8, 20, 2.8, 42, 0.6, 0.92),
 	},
 	[8] = {
 		shot(stair(30, -5, 15), stair(8, 0, 4), 50, 0.9),
@@ -216,39 +216,39 @@ local shots = {
 		shot(world(-14, 9, 8), ROLLER, 44, 0.88),
 	},
 	[9] = {
-		shot(stair(7, -9, 1.4), stair(12, -5, 0.8), 56, 0.9),
-		shot(stair(15, 5, 8), stair(4.5, 0, 2), 46, 0.93),
+		shot(stair(8.5, -9, 3), stair(2, -5, 0.5), 52, 0.88),
+		shot(stair(12.5, 4, 7), stair(5.6, -0.4, 2.4), 42, 0.93),
 		front("Mom", 5.2, 10, 0.4, 38, 0.1, 0.9),
-		shot(stair(5, -17, 6), stair(2.8, -1, 1.5), 42, 0.92),
+		shot(stair(5, -17, 7), stair(3.4, -2, 2.2), 48, 0.92),
 	},
 	[10] = {
 		shot(stair(3.4, -15, 7), stair(2.9, 0.6, 1.4), 44, 0.9),
-		shot(head("Mom", -3.6, 4, 2.2), head("Mom"), 38, 0.9),
-		shot(head("Sam", -2.6, 0.8, -4.2), head("Sam"), 38, 0.86),
+		front("Mom", 4.6, 16, 1.6, 38, 0.1, 0.9),
+		shot(head("Sam", -2, 0, -4.2), head("Sam", 0, -0.1, 0), 36, 0.9, 0.5),
 		sitting(),
 	},
 	[11] = {
-		shot(stair(18, 10, 3), world(2, 9, 0), 50, 0.9),
+		shot(stair(14.8, 3, 9.5), stair(9.5, 0.5, 1.6), 55, 0.92),
 		front("Sam", 4.4, -26, 0, 36, 0.1, 0.88),
 	},
 	[12] = {
 		front("Sam", 6.4, 22, 0.3, 42, 0.4, 0.9),
-		shot(stair(23, -4, 8), stair(17, -4, 4.5), 40, 0.9),
+		shot(stair(23, -4, 11), stair(16, -3, 3.5), 40, 0.92),
 		shot(head("Sam", -5.5, 2.6, -8.5), head("Sam", 0, -1, 0), 42, 0.92),
-		shot(head("Sam", 4.5, 3, 7.5), between(head("Sam"), WHEELS, 0.3), 52, 0.94),
+		shot(head("Sam", 1.8, 4.2, 9), between(head("Sam"), WHEELS, 0.16), 52, 0.94),
 	},
 	[13] = {
 		shot(head("Mom", -4, 1.6, -7.5), head("Mom", 0, -0.9, 0), 42, 0.92),
-		shot(head("Grandpa", 4.5, 2.2, -9), head("Grandpa", 0, -0.9, 0), 42, 0.92),
-		shot(world(-18, 16, -3), stair(18, 2, 2), 56, 0.92),
+		shot(head("Grandpa", -1.4, 2.4, -8), head("Grandpa", 0, -0.9, 0), 42, 0.92),
+		shot(world(-9, 27, 0), stair(18, 2, 0), 56, 0.92),
 	},
 	[14] = {
 		shot(stair(7, 0, 8), WHEELS, 46, 0.86),
-		shot(world(-13, 8, 5), world(0, 3.5, 2.5), 42, 0.88),
+		shot(world(-14, 8.5, 6.5), world(0, 3.5, 4.8), 42, 0.88),
 		shot(stair(0.5, -9, 8), stair(24, 3, 12), 56, 0.9),
 	},
 	[15] = {
-		shot(head("Sam", -3.8, 0.4, 1.6), head("Sam"), 38, 0.88),
+		shot(head("Sam", -3.5, 0.3, -3.2), head("Sam", 0, -0.1, 0), 38, 0.88),
 		shot(world(2.5, H * C.RISE + 9, (H + 0.5) * C.RUN + 1.5), stair(H, 19, 3.2), 62, 0.93),
 	},
 	[16] = {
