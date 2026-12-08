@@ -35,13 +35,17 @@ because it is not in SET_KEEP, and the window read a flat 15 fps); the place was
 blocked saving; moved aside, user: save it yourself).
 Also open: in the 9:16 crop the opening still cuts the eyes' outer edges; at the summit a green mountain fills the top. Climbing and Pedaling worlds wait for the OK.
 
-FIXES WRITTEN, NOT YET RUN IN STUDIO (needs /mcp): smaller eyes; summit sky, town and lamps; sign; real avatars in
-the front rows; lighting keep/restore (B3P.restore). To test in Play, move ReplicatedStorage.Parts out for the test
-(the last Part's SET_KEEP hides B3P), then put them back.
+FIXES RUN AND CHECKED 2026-12-08 (stills): both eyes inside 9:16; sign readable (one post behind Sam's head);
+236 real avatars, 16 looks (P.REAL_ROWS; lighten() strips rig objects); summit shows night sky and the lit town; eyes
+seated in three-quarter view. Play test: 60 fps (the cap) in crowd wide, opening close and the old street, still scene,
+no recording running. Place saved 17:05 (backup Stage_v1_before_b3-fixes_20261208.rbxl); the set is rebuilt from B3P.
+STILL WEAK: summit is dim and the stone's face is not seen from above; nothing moves yet.
+Speed-test recipe: move ReplicatedStorage.Parts children aside BEFORE Play (reparenting the set during Play froze the
+client), then put them back.
 
 ## Sound (user 2026-12-08: "i think this is the weak point in our videos")
 Heavy Secret: 45 cues over 154 s from only 10 sounds (icecrack 11, bolt 8). sfx_library/sonniss and freesound_cc0 are empty.
-2026-12-08 (user: "download it"): GDC 2026 bundle unpacked (see roblox/KIT.md K9); zips still in ~/Downloads;
+2026-12-08 (user: "download it"): GDC 2026 bundle unpacked (see roblox/KIT.md K9); zips verified and moved to the Trash (user 2026-12-08);
 licence v2.0 read: commercial, no credit, never resell the sounds, never use for AI training.
 Before the Keep Pushing build: unpack audio only into sfx_library/sonniss/ and index it,
 write a sound list for the script (bed per time of day, crowd and feet, the stone's rumble and voice, action hits,

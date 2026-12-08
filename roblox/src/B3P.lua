@@ -7,6 +7,7 @@ local P = {}
 P.O = V3(0, 200, 6000)
 P.A = rad(13)
 P.TOP = 520
+P.REAL_ROWS = 24
 P.R = 18 -- stone radius
 local SA, CA = math.sin(P.A), math.cos(P.A)
 function P.at(s, x, h) h = h or 0; return P.O + V3(x or 0, s * SA + h * CA, s * CA - h * SA) end
@@ -225,6 +226,22 @@ local function actor(parent, name, s, x, faceUp, angles, face, newName)
 	return m
 end
 
+-- a posed crowd extra never moves its joints: drop the rig machinery (about 200 instances each), pin every part
+local DEAD = {"Constraint", "NoCollisionConstraint", "Animator", "Animation", "WrapTarget", "FaceControls", "HumanoidDescription", "ValueBase", "LuaSourceContainer", "Status"}
+local function lighten(m)
+	for _, d in ipairs(m:GetDescendants()) do
+		if d:IsA("BasePart") then
+			d.Anchored, d.CanCollide, d.CanTouch, d.CanQuery = true, false, false, false
+		else
+			for _, c in ipairs(DEAD) do
+				if d:IsA(c) then d:Destroy() break end
+			end
+		end
+	end
+	local h = m:FindFirstChildOfClass("Humanoid")
+	if h then h.EvaluateStateMachine = false end
+end
+
 -- cheap blocky stand-in, seen mostly from behind: the crowd beyond the first row
 local SHIRTS = {C3(214, 74, 66), C3(62, 118, 200), C3(238, 178, 50), C3(86, 156, 92), C3(142, 90, 180), C3(232, 126, 52), C3(66, 164, 170), C3(228, 108, 148), C3(230, 230, 224), C3(70, 80, 104)}
 local SKIN = {C3(255, 204, 153), C3(234, 184, 146), C3(204, 142, 105), C3(124, 80, 56)}
@@ -261,20 +278,20 @@ local function crew(root, s)
 		actor(g, extras[n], s - 15.2, x, true, PUSH, nil, "Pusher" .. n)
 	end
 	actor(g, "Dad", s - 15, -3.4, true, PUSH, "angry")
-	local back, used = {}, 0 -- real avatars for the first rows
-	for i = 1, 38 do table.insert(back, "W" .. i) end
-	for i = 7, 14 do table.insert(back, "Kid" .. i) end
+	-- real avatars in every row up to P.REAL_ROWS (block stand-ins beyond); one name per look. Lower it if a take stutters
+	local back = {"Kid1", "Leo", "Kid2", "Mom", "Kid3", "Dottie", "Kid4", "Rosie", "Kid5", "Ava", "Kid6", "Whip", "Mia", "Zest", "Axer2", "Mayor"}
+	local used = 0
 	for row = 1, 24 do
 		for col = -5, 5 do
 			local rs = s - 18 - row * 4.3 + rng:NextNumber(-1.8, 1.8)
 			local x = col * 3.7 + rng:NextNumber(-1.2, 1.2) + (row % 2) * 1.2
 			-- keep the lane clear where the hero stands and the first camera sits
 			if not (rs > s - 36 and math.abs(x) < 4.5) and rng:NextNumber() > 0.08 then
-				local name = row <= 4 and back[used % #back + 1]
+				local name = row <= P.REAL_ROWS and back[used % #back + 1]
 				if name and workspace.Cast:FindFirstChild(name) then
 					used += 1
 					local step = table.clone(PUSH); step.LeftHip = A(rng:NextInteger(-18, 30)); step.RightHip = A(rng:NextInteger(-18, 30))
-					actor(g, name, rs, x, true, step, nil, "Row" .. used)
+					lighten(actor(g, name, rs, x, true, step, nil, "Row" .. used))
 				else
 					standIn(g, rs, x)
 				end
@@ -296,7 +313,7 @@ local function sign(parent, s)
 	local _, c, look = P.shot(1) -- shot 1 is framed at s = 220
 	local at = (CFrame.lookAt(c, look) * CF(0, 1.28, -7)).Position + (P.at(s, 0, 0) - P.at(220, 0, 0))
 	local plank = part(g, V3(3.7, 1.3, 0.2), CF(at), C3(246, 224, 170), Enum.Material.Wood, "Plank")
-	for _, x in ipairs({-1.7, 1.7}) do part(g, V3(0.16, 4, 0.16), CF(at + V3(x, -2.4, 0.15)), C3(96, 66, 42), Enum.Material.Wood, "Post") end
+	part(g, V3(0.22, 4, 0.16), CF(at + V3(0, -2.4, 0.15)), C3(96, 66, 42), Enum.Material.Wood, "Post") -- one post, behind his head: two ended in his hands
 	local gui = Instance.new("SurfaceGui"); gui.Face = Enum.NormalId.Front; gui.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; gui.PixelsPerStud = 100; gui.LightInfluence = 0; gui.Parent = plank
 	local t = Instance.new("TextLabel"); t.Size = UDim2.fromScale(0.94, 0.9); t.Position = UDim2.fromScale(0.03, 0.05); t.BackgroundTransparency = 1
 	t.Text = "KEEP PUSHING"; t.TextColor3 = C3(150, 28, 20); t.TextScaled = true; t.Font = Enum.Font.GothamBlack; t.Parent = gui
@@ -359,7 +376,7 @@ function P.shot(n)
 	if n == 1 then local s = 220; return s, P.at(s - 28.4, 0, 4.7), P.at(s - 23, 0, 5.4), 56, "morning" end
 	if n == 2 then local s = 220; return s, P.at(s - 128, 6, 46), P.at(s - 10, -1, 9), 52, "morning" end
 	if n == 3 then local s = T - 80; return s, P.at(s - 68, 8, 22), P.at(s, 0, 19), 54, "dusk" end
-	local s = T - 14; local c = P.at(T - 80, 16, 75); return s, c, c + V3(0, -61, 200), 62, "night"
+	local s = T - 14; local c = P.at(T - 80, 8, 75); return s, c, c + V3(0, -61, 200), 62, "night"
 end
 
 function P.build(s)
