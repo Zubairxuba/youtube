@@ -41,6 +41,8 @@ the front rows; lighting keep/restore (B3P.restore). To test in Play, move Repli
 
 ## Sound (user 2026-12-08: "i think this is the weak point in our videos")
 Heavy Secret: 45 cues over 154 s from only 10 sounds (icecrack 11, bolt 8). sfx_library/sonniss and freesound_cc0 are empty.
-Before the Keep Pushing build: get the Sonniss GDC bundle into sfx_library/sonniss/ (read sonniss.com/gdc-bundle-license),
+2026-12-08 (user: "download it"): GDC 2026 bundle, 5 zips, 7.47 GB, downloading to ~/Downloads from gdc.sonniss.com;
+licence v2.0 read: commercial, no credit, never resell the sounds, never use for AI training.
+Before the Keep Pushing build: unpack audio only into sfx_library/sonniss/ and index it,
 write a sound list for the script (bed per time of day, crowd and feet, the stone's rumble and voice, action hits,
 silence before the twist), then show the user a short sound sample to approve.
