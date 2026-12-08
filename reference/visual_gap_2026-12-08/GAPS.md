@@ -60,3 +60,13 @@ Run 2026-12-09 at 3.2 x 1.3 studs: readable, clear of eyes and Sam, margin in 9:
 Stage_v1_before_sign_20261209.rbxl); pictures rebuilt.
 
 LOOK APPROVED by the user 2026-12-09 ("yes it looks good"), including the high crowd shots.
+
+## Climbing look test (2026-12-09, stills only; AWAITING the user's OK)
+Picture: climbing_looktest.jpg. Module: roblox/src/B3C.lua (build(), stage(1-4) = scene, camera, light; restore() before a
+save). It shares B3P.kit (people, crowd stand-ins, sign board); Pushing rebuilds with the same instance count (60756).
+The stair is separate step models (attribute I) so Step 2 can scroll them. Wheels and stair are built from parts; the
+shortlisted saw-blade, stair and cliff models (G8 G9 G14 G25 R23) were not used. Place saved; backup
+roblox/Stage_v1_before_keep-climbing_20261209.rbxl.
+Open: nothing moves; frame rate NOT measured; SET_KEEP, B3A and DirectorCam not pushed yet (Step 2). The roller teeth are
+not visible in the opening, only the wheels. Smoke is ParticleEmitters (shows in Edit; check cost in Play). Sam's
+"scared" face reads mild. PLAN: "bit his shoelace off" is a tiny prop: show it big (the whole shoe).

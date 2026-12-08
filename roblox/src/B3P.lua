@@ -202,7 +202,7 @@ local function A(x, y, z) return CFrame.Angles(rad(x or 0), rad(y or 0), rad(z o
 local PUSH = {Waist = A(-14), Neck = A(10), LeftShoulder = A(112, 0, -8), RightShoulder = A(112, 0, 8), LeftElbow = A(18), RightElbow = A(18),
 	LeftHip = A(28), LeftKnee = A(-30), RightHip = A(-16)}
 
-local function actor(parent, name, s, x, faceUp, angles, face, newName)
+local function person(parent, name, ground, faceZ, angles, face, newName)
 	local src = workspace.Cast:FindFirstChild(name)
 	local m = src:Clone(); m.Name = newName or name
 	local hrp = m.HumanoidRootPart
@@ -211,11 +211,11 @@ local function actor(parent, name, s, x, faceUp, angles, face, newName)
 		if d:IsA("BasePart") and (d.Name == "LeftFoot" or d.Name == "RightFoot") then lo = math.min(lo, d.Position.Y - d.Size.Y / 2) end
 	end
 	local height = src.HumanoidRootPart.Position.Y - lo
-	local pos = P.at(s, x, 0) + V3(0, height - 0.1, 0)
+	local pos = ground + V3(0, height - 0.1, 0)
 	m.Parent = parent
 	if name == "Sam" then require(game:GetService("ReplicatedStorage").Kit:Clone()).heroLook(m) end
 	local hum = m:FindFirstChildOfClass("Humanoid"); if hum then hum.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None end
-	pose(m, CFrame.lookAt(pos, pos + V3(0, 0, faceUp and 1 or -1)), angles)
+	pose(m, CFrame.lookAt(pos, pos + V3(0, 0, faceZ)), angles)
 	for _, d in ipairs(m:GetDescendants()) do if d:IsA("BasePart") and d.Name ~= "HumanoidRootPart" and d.Name ~= "Head" and d.Transparency == 1 and d.Name == "NeckFill" then d.Transparency = 0 end end
 	local ch = m:FindFirstChild("ClassicHead")
 	if ch and face then
@@ -224,6 +224,9 @@ local function actor(parent, name, s, x, faceUp, angles, face, newName)
 		if preset then bf.apply(ch, preset, 0) end
 	end
 	return m
+end
+local function actor(parent, name, s, x, faceUp, angles, face, newName)
+	return person(parent, name, P.at(s, x, 0), faceUp and 1 or -1, angles, face, newName)
 end
 
 -- a posed crowd extra never moves its joints: drop the rig machinery (about 200 instances each), pin every part
@@ -246,9 +249,10 @@ end
 local SHIRTS = {C3(214, 74, 66), C3(62, 118, 200), C3(238, 178, 50), C3(86, 156, 92), C3(142, 90, 180), C3(232, 126, 52), C3(66, 164, 170), C3(228, 108, 148), C3(230, 230, 224), C3(70, 80, 104)}
 local SKIN = {C3(255, 204, 153), C3(234, 184, 146), C3(204, 142, 105), C3(124, 80, 56)}
 local HAIR = {C3(58, 40, 28), C3(30, 26, 26), C3(150, 96, 48), C3(214, 170, 82)}
-local function standIn(parent, s, x)
+local function standIn(parent, pos, arm)
+	arm = arm or -112
 	local m = group(parent, "Standin")
-	local base = CF(P.at(s, x, 0))
+	local base = CF(pos)
 	local shirt, skin = SHIRTS[rng:NextInteger(1, #SHIRTS)], SKIN[rng:NextInteger(1, #SKIN)]
 	local pants = C3(40 + rng:NextInteger(0, 40), 44 + rng:NextInteger(0, 30), 70 + rng:NextInteger(0, 50))
 	local step = rng:NextInteger(-24, 24)
@@ -258,8 +262,8 @@ local function standIn(parent, s, x)
 	local torso = base * CF(0, 2, 0) * A(14) -- lean forward (+z is uphill here)
 	part(m, V3(2, 2, 1), torso * CF(0, 1, 0), shirt)
 	for _, side in ipairs({-1.45, 1.45}) do
-		part(m, V3(0.85, 2, 0.85), torso * CF(side, 1.7, 0) * A(-112 + rng:NextInteger(-10, 10)) * CF(0, -0.85, 0), shirt)
-		part(m, V3(0.8, 0.45, 0.8), torso * CF(side, 1.7, 0) * A(-112) * CF(0, -2.05, 0), skin)
+		part(m, V3(0.85, 2, 0.85), torso * CF(side, 1.7, 0) * A(arm + rng:NextInteger(-10, 10)) * CF(0, -0.85, 0), shirt)
+		part(m, V3(0.8, 0.45, 0.8), torso * CF(side, 1.7, 0) * A(arm) * CF(0, -2.05, 0), skin)
 	end
 	local head = part(m, V3(1.5, 1.5, 1.5), torso * CF(0, 2.75, 0.1), skin)
 	local mesh = Instance.new("SpecialMesh"); mesh.MeshType = Enum.MeshType.Head; mesh.Scale = V3(1.15, 1.15, 1.15); mesh.Parent = head
@@ -293,7 +297,7 @@ local function crew(root, s)
 					local step = table.clone(PUSH); step.LeftHip = A(rng:NextInteger(-18, 30)); step.RightHip = A(rng:NextInteger(-18, 30))
 					lighten(actor(g, name, rs, x, true, step, nil, "Row" .. used))
 				else
-					standIn(g, rs, x)
+					standIn(g, P.at(rs, x, 0))
 				end
 			end
 		end
@@ -327,11 +331,9 @@ local SIGNS = {
 	stone = {boards = {C3(76, 70, 80), C3(86, 80, 90), C3(68, 62, 72)}, mat = Enum.Material.Slate, frame = C3(46, 40, 50),
 		corner = C3(34, 30, 38), stud = C3(255, 150, 36), studMat = Enum.Material.Neon, top = C3(255, 226, 100), bottom = C3(255, 92, 16), edge = C3(30, 6, 0)},
 }
-local function sign(parent, s)
+local function board(parent, at, text)
 	local k = SIGNS[P.SIGN]
 	local g = group(parent, "Sign")
-	local _, c, look = P.shot(1) -- shot 1 is framed at s = 220
-	local at = CF((CFrame.lookAt(c, look) * CF(0, 1.28, -7)).Position + (P.at(s, 0, 0) - P.at(220, 0, 0)))
 	local W, H = 3.2, 1.3 -- leaves a margin in 9:16 for the push-in
 	local function bit(size, x, y, z, color, mat, name) return part(g, size, at * CF(x, y, z), color, mat, name) end
 	for i, color in ipairs(k.boards) do bit(V3(W, H / 3 - 0.025, 0.2), 0, (2 - i) * H / 3, 0, color, k.mat, "Board") end
@@ -350,13 +352,18 @@ local function sign(parent, s)
 	local gui = Instance.new("SurfaceGui"); gui.Face = Enum.NormalId.Front; gui.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; gui.PixelsPerStud = 100; gui.LightInfluence = 0; gui.Parent = face
 	local function label(color, drop)
 		local t = Instance.new("TextLabel"); t.Size = UDim2.fromScale(0.94, 0.94); t.Position = UDim2.new(0.03, 0, 0.03, drop); t.BackgroundTransparency = 1
-		t.Text = "KEEP\nPUSHING"; t.TextColor3 = color; t.TextScaled = true; t.Font = Enum.Font.LuckiestGuy; t.Parent = gui
+		t.Text = text; t.TextColor3 = color; t.TextScaled = true; t.Font = Enum.Font.LuckiestGuy; t.Parent = gui
 		local o = Instance.new("UIStroke"); o.Color = k.edge; o.Thickness = 5; o.Parent = t
 		return t
 	end
 	label(k.edge, 7).ZIndex = 1 -- drop shadow
 	local t = label(C3(255, 255, 255), 0); t.ZIndex = 2
 	local grad = Instance.new("UIGradient"); grad.Rotation = 90; grad.Color = ColorSequence.new(k.top, k.bottom); grad.Parent = t
+	return g
+end
+local function sign(parent, s)
+	local _, c, look = P.shot(1) -- shot 1 is framed at s = 220
+	board(parent, CF((CFrame.lookAt(c, look) * CF(0, 1.28, -7)).Position + (P.at(s, 0, 0) - P.at(220, 0, 0))), "KEEP\nPUSHING")
 end
 
 ---------------------------------------------------------------- light and shots
@@ -418,6 +425,9 @@ function P.shot(n)
 	if n == 3 then local s = T - 80; return s, P.at(s - 68, 8, 22), P.at(s, 0, 19), 54, "dusk" end
 	local s = T - 14; local c = P.at(T - 80, 8, 75); return s, c, c + V3(0, -61, 200), 62, "night"
 end
+
+P.kit = {part = part, blob = blob, group = group, asset = asset, person = person, lighten = lighten, board = board,
+	standIn = function(parent, pos, arm, r) rng = r; return standIn(parent, pos, arm) end} -- shared with the other B3 sets
 
 function P.build(s)
 	rng = Random.new(7)
