@@ -322,7 +322,7 @@ local function sign(parent, s)
 	local g = group(parent, "Sign")
 	local _, c, look = P.shot(1) -- shot 1 is framed at s = 220
 	local at = CF((CFrame.lookAt(c, look) * CF(0, 1.28, -7)).Position + (P.at(s, 0, 0) - P.at(220, 0, 0)))
-	local W, H = 3.6, 1.34
+	local W, H = 3.2, 1.3 -- leaves a margin in 9:16 for the push-in
 	local function bit(size, x, y, z, color, mat, name) return part(g, size, at * CF(x, y, z), color, mat, name) end
 	for i, color in ipairs(k.boards) do bit(V3(W, H / 3 - 0.025, 0.2), 0, (2 - i) * H / 3, 0, color, k.mat, "Board") end
 	for _, y in ipairs({-H / 2, H / 2}) do bit(V3(W + 0.2, 0.15, 0.32), 0, y, 0, k.frame, k.mat, "Rail") end

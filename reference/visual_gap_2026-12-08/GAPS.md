@@ -56,4 +56,5 @@ MISSING in this bundle: stone grinding/rolling (stand-in: a metal box drag, pitc
 a group effort/grunting (only one male panting file), logs rolling. Crowd walla is Spanish speech.
 
 Sign (user 2026-12-09: old plank "did'nt seems premium"; then "use the recommeded one"): P.SIGN = "gold" (default).
-Not yet run in Studio. Next: load B3P, build, check shot 1, save the place, rebuild the pictures.
+Run 2026-12-09 at 3.2 x 1.3 studs: readable, clear of eyes and Sam, margin in 9:16; place saved (backup
+Stage_v1_before_sign_20261209.rbxl); pictures rebuilt.
