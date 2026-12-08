@@ -68,6 +68,7 @@ local function land(root)
 	end
 	-- the pushers' own houses at the foot
 	for i, v in ipairs({{-90, 46}, {-40, -52}, {20, 66}, {60, -72}}) do asset(g, "T12", 22, P.at(v[1], v[2], -1), i * 90 + 45, 1) end
+	for _, side in ipairs({-1, 1}) do asset(g, "T13", 1.8, P.at(P.TOP - 22, side * 19), 0, 0.5).Name = "TopLamp" end
 	for s = -60, P.TOP - 30, 64 do
 		local l = asset(g, "T13", 1.6, P.at(s, 23), 0, 0.5)
 		l.Name = "Lamp"
@@ -77,7 +78,7 @@ end
 local function backdrop(root)
 	local g = group(root, "Far")
 	-- x, z (from origin), width, base height
-	for _, v in ipairs({{420, 120, 360, -90}, {-430, 180, 400, -90}, {520, 470, 520, -110}, {-540, 520, 560, -110}, {360, 880, 520, -150}, {-300, 940, 600, -150}, {60, 1150, 700, -160}, {640, 900, 700, -150}, {-680, 860, 640, -150}, {440, -200, 380, -90}, {-460, -180, 420, -90}}) do
+	for _, v in ipairs({{420, 120, 360, -90}, {-430, 180, 400, -90}, {520, 470, 520, -110}, {-540, 520, 560, -110}, {440, -200, 380, -90}, {-460, -180, 420, -90}}) do
 		asset(g, "R1", v[3], P.O + V3(v[1], v[4], v[2]), rng:NextInteger(0, 359))
 	end
 	for _ = 1, 14 do
@@ -89,7 +90,7 @@ end
 local function town(root)
 	local g = group(root, "Town")
 	local edgeZ = P.at(P.TOP, 0, 0).Z
-	local y = P.O.Y - 20
+	local y = P.O.Y + 40
 	part(g, V3(800, 4, 640), CF(0, y - 2, edgeZ + 320), C3(52, 74, 58), Enum.Material.Grass, "TownGround")
 	part(g, V3(16, 0.6, 600), CF(0, y + 0.3, edgeZ + 320), C3(84, 76, 70), Enum.Material.Cobblestone, "Street")
 	local warm = {C3(255, 205, 110), C3(255, 170, 80), C3(255, 232, 160)}
@@ -132,11 +133,11 @@ local function stone(root, s)
 	end
 	local dark, amber = C3(34, 26, 26), C3(255, 138, 12)
 	for _, side in ipairs({-1, 1}) do
-		local at = skin(side * 2.5, 11, 0.55)
-		blob(g, V3(4.2, 3.0, 1.6), at, dark, Enum.Material.Slate, "Socket")
-		blob(g, V3(3.1, 2.0, 1.2), at * CF(0, -0.1, -0.5), amber, Enum.Material.Neon, "Eye")
+		local at = skin(side * 1.8, 11, 0.55)
+		blob(g, V3(3.6, 2.7, 1.6), at, dark, Enum.Material.Slate, "Socket")
+		blob(g, V3(2.8, 1.85, 1.2), at * CF(0, -0.1, -0.5), amber, Enum.Material.Neon, "Eye")
 		blob(g, V3(0.55, 1.6, 0.4), at * CF(-side * 0.15, -0.15, -1.05), C3(12, 8, 8), nil, "Pupil")
-		blob(g, V3(5.4, 1.5, 2.2), at * CF(0, 1.45, -0.1) * CFrame.Angles(0, 0, rad(side * -17)), C3(106, 92, 86), Enum.Material.Rock, "Brow")
+		blob(g, V3(4.4, 1.4, 2.2), at * CF(0, 1.4, -0.1) * CFrame.Angles(0, 0, rad(side * -17)), C3(106, 92, 86), Enum.Material.Rock, "Brow")
 		local glow = Instance.new("PointLight"); glow.Color = amber; glow.Range = 9; glow.Brightness = 1.4; glow.Parent = g:FindFirstChild("Pupil")
 	end
 	-- cracked mouth: overlapping dark segments set in the surface, with stone fangs
@@ -260,12 +261,24 @@ local function crew(root, s)
 		actor(g, extras[n], s - 15.2, x, true, PUSH, nil, "Pusher" .. n)
 	end
 	actor(g, "Dad", s - 15, -3.4, true, PUSH, "angry")
+	local back, used = {}, 0 -- real avatars for the first rows
+	for i = 1, 38 do table.insert(back, "W" .. i) end
+	for i = 7, 14 do table.insert(back, "Kid" .. i) end
 	for row = 1, 24 do
 		for col = -5, 5 do
 			local rs = s - 18 - row * 4.3 + rng:NextNumber(-1.8, 1.8)
 			local x = col * 3.7 + rng:NextNumber(-1.2, 1.2) + (row % 2) * 1.2
 			-- keep the lane clear where the hero stands and the first camera sits
-			if not (rs > s - 36 and math.abs(x) < 4.5) and rng:NextNumber() > 0.08 then standIn(g, rs, x) end
+			if not (rs > s - 36 and math.abs(x) < 4.5) and rng:NextNumber() > 0.08 then
+				local name = row <= 4 and back[used % #back + 1]
+				if name and workspace.Cast:FindFirstChild(name) then
+					used += 1
+					local step = table.clone(PUSH); step.LeftHip = A(rng:NextInteger(-18, 30)); step.RightHip = A(rng:NextInteger(-18, 30))
+					actor(g, name, rs, x, true, step, nil, "Row" .. used)
+				else
+					standIn(g, rs, x)
+				end
+			end
 		end
 	end
 	-- Sam, back to the stone, face to the camera
@@ -277,16 +290,50 @@ local function crew(root, s)
 	return g
 end
 
--- shortcut: no KEEP PUSHING sign yet (its text did not render in Edit captures), add it at the video build
+-- the rule in the world: a wooden sign just above the hero's head in shot 1 (check its text in a Play still)
+local function sign(parent, s)
+	local g = group(parent, "Sign")
+	local _, c, look = P.shot(1) -- shot 1 is framed at s = 220
+	local at = (CFrame.lookAt(c, look) * CF(0, 1.28, -7)).Position + (P.at(s, 0, 0) - P.at(220, 0, 0))
+	local plank = part(g, V3(3.7, 1.3, 0.2), CF(at), C3(246, 224, 170), Enum.Material.Wood, "Plank")
+	for _, x in ipairs({-1.7, 1.7}) do part(g, V3(0.16, 4, 0.16), CF(at + V3(x, -2.4, 0.15)), C3(96, 66, 42), Enum.Material.Wood, "Post") end
+	local gui = Instance.new("SurfaceGui"); gui.Face = Enum.NormalId.Front; gui.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; gui.PixelsPerStud = 100; gui.LightInfluence = 0; gui.Parent = plank
+	local t = Instance.new("TextLabel"); t.Size = UDim2.fromScale(0.94, 0.9); t.Position = UDim2.fromScale(0.03, 0.05); t.BackgroundTransparency = 1
+	t.Text = "KEEP PUSHING"; t.TextColor3 = C3(150, 28, 20); t.TextScaled = true; t.Font = Enum.Font.GothamBlack; t.Parent = gui
+end
 
 ---------------------------------------------------------------- light and shots
 P.LOOKS = {
 	morning = {clock = 9.4, bright = 2.7, exp = 0, amb = {122, 122, 138}, out = {148, 148, 166}, atm = {0.3, 0.25, {200, 222, 245}, {150, 175, 214}, 1.4}, cc = {0.14, 0.22, {255, 250, 242}}, clouds = 0.55, cloud = {255, 255, 255}},
 	dusk = {clock = 17.7, bright = 2.8, exp = 0.08, amb = {150, 114, 140}, out = {186, 136, 150}, atm = {0.3, 0.1, {255, 158, 122}, {108, 72, 170}, 1.9}, cc = {0.18, 0.3, {255, 238, 232}}, clouds = 0.6, cloud = {255, 170, 150}},
-	night = {clock = 0.0, bright = 2.4, exp = 0.45, amb = {108, 116, 178}, out = {126, 140, 214}, atm = {0.22, 0.2, {70, 92, 170}, {34, 34, 92}, 1}, cc = {0.16, 0.2, {232, 236, 255}}, clouds = 0.3, cloud = {255, 255, 255}},
+	night = {clock = 0.0, bright = 2.6, exp = 0.55, amb = {128, 134, 196}, out = {146, 158, 228}, atm = {0.22, 0.2, {70, 92, 170}, {34, 34, 92}, 1}, cc = {0.16, 0.2, {232, 236, 255}}, clouds = 0.3, cloud = {255, 255, 255}},
 }
+-- the place's own lighting is kept before the first look and put back by restore()
+function P.restore() -- call before any save
+	local stash = game:GetService("ServerStorage"):FindFirstChild("LightingStash")
+	if not stash then return false end
+	for k, v in pairs(stash:GetAttributes()) do Lighting[k] = v end
+	for _, c in ipairs(stash:GetChildren()) do
+		local home = c:IsA("Clouds") and workspace.Terrain or Lighting
+		local old = home:FindFirstChild(c.Name); if old then old:Destroy() end
+		c:Clone().Parent = home
+	end
+	stash:Destroy()
+	return true
+end
+local function keep()
+	local SS = game:GetService("ServerStorage")
+	if SS:FindFirstChild("LightingStash") then return end
+	local stash = Instance.new("Folder"); stash.Name = "LightingStash"
+	for _, k in ipairs({"ClockTime", "Brightness", "Ambient", "OutdoorAmbient", "ExposureCompensation"}) do stash:SetAttribute(k, Lighting[k]) end
+	for _, c in ipairs(Lighting:GetChildren()) do c:Clone().Parent = stash end
+	local cl = workspace.Terrain:FindFirstChildOfClass("Clouds"); if cl then cl:Clone().Parent = stash end
+	stash.Parent = SS
+end
 function P.light(name)
+	keep()
 	local k = P.LOOKS[name]
+	local sky = Lighting:FindFirstChildOfClass("Sky"); if sky then sky.CelestialBodiesShown = name == "night" end
 	local function c(t) return C3(t[1], t[2], t[3]) end
 	Lighting.ClockTime = k.clock; Lighting.Brightness = k.bright; Lighting.ExposureCompensation = k.exp
 	Lighting.Ambient = c(k.amb); Lighting.OutdoorAmbient = c(k.out)
@@ -312,7 +359,7 @@ function P.shot(n)
 	if n == 1 then local s = 220; return s, P.at(s - 28.4, 0, 4.7), P.at(s - 23, 0, 5.4), 56, "morning" end
 	if n == 2 then local s = 220; return s, P.at(s - 128, 6, 46), P.at(s - 10, -1, 9), 52, "morning" end
 	if n == 3 then local s = T - 80; return s, P.at(s - 68, 8, 22), P.at(s, 0, 19), 54, "dusk" end
-	local s = T - 14; return s, P.at(T - 52, 14, 96), V3(-2, P.O.Y, P.at(T, 0, 0).Z + 130), 62, "night"
+	local s = T - 14; local c = P.at(T - 80, 16, 75); return s, c, c + V3(0, -61, 200), 62, "night"
 end
 
 function P.build(s)
@@ -322,7 +369,7 @@ function P.build(s)
 	local old = set:FindFirstChild("B3P"); if old then old:Destroy() end
 	local root = group(set, "B3P")
 	root:SetAttribute("S", s)
-	land(root); backdrop(root); town(root); stone(root, s); crew(root, s)
+	land(root); backdrop(root); town(root); stone(root, s); crew(root, s); sign(root.Crew, s)
 	return #root:GetDescendants()
 end
 return P
