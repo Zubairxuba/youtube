@@ -137,15 +137,11 @@ def audio():
 
 
 def flash_time(take):
-    """Seconds into the recording where the white sync flash starts (story t = flash + 0.5)."""
+    """Timestamp of the white sync flash. By pts, not frame count: a take can start with a gap (0.33 s on 2026-12-09)."""
     r = subprocess.run([F.FF, "-i", take, "-vf", "scale=27:48,signalstats,metadata=print:key=lavfi.signalstats.YAVG", "-f", "null", "-"],
                        capture_output=True, text=True).stderr
-    import re
-    ys = [float(x) for x in re.findall(r"YAVG=([\d.]+)", r)]
-    i = next((k for k, y in enumerate(ys) if y > 200), None)
-    if i is None:   # the flash frame was dropped (2026-12-06 take): the story starts at the first non-black frame
-        i = next(k for k, y in enumerate(ys) if y > 40) - round((0.5 + 0.224) * FPS)
-    return i / FPS
+    frames = re.findall(r"pts_time:([\d.]+)[^\n]*\n[^\n]*YAVG=([\d.]+)", r)
+    return next(float(t) for t, y in frames if float(y) > 200)
 
 
 # The take is Studio's WHOLE landscape viewport (3144x1932). Two outputs are cut from it:
@@ -180,7 +176,7 @@ STRAY = []
 
 def video():
     take = FIN / "take.mp4"
-    t0 = flash_time(take) + 0.5 + 0.178   # per take, from cut_sync.py
+    t0 = flash_time(take) + 0.5 + 0.028   # per take, from cut_sync.py (median -0.150 s at 0.178)
     end = END_F / FPS
     look = "vignette=PI/10,eq=contrast=1.02:saturation=1.03:gamma=1.0,format=yuv420p"   # set the gamma from the measured take (KIT K4)
     # BLINK FIX: DirectorCam logs "[REPLAN] key cut=<s> t=<s>" when a shot's first frames aimed at a stale spot.

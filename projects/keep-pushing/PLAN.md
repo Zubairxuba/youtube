@@ -70,8 +70,8 @@ Script `script.txt` (approved): 17 lines, 216 words. Voice done: 58.9 s, 230 wor
 - Frame review (Opus, one round): 8 fixes applied (5.1, 14.2, 2.2, 13.1+11.2, 6.2, 17.1+17.2, 15.1+3.4, 3.1+6.4). 17.2 is now the block under the whole stone, without Juno.
 
 ## Open issues
-- Frame rate with the moving crowd: not tested yet (needs Studio in front).
-- Frame 1 movement can't be shown by one still; check on the take.
+- Frame rate with the moving crowd, Studio in front: 48-51 fps.
+- Delivered 2026-12-09 (take 1). Next B3 video: stop B3A moving things a frame before the camera cuts.
 - Dusk look brightened (exposure 0.08 to 0.34) from the approved one; tell the user.
 - Weak shots left after the one fix round: 11.2 (cliff edge reads poorly), 14.2 (Juno's face hidden while sliding the block).
 - User 2026-12-09: faces, sound mix and score look good. Sounds stay as they are (owned Sonniss + Kenney files); nothing downloaded.

@@ -376,6 +376,7 @@ local function now()
 end
 local look
 local nearTop = {}
+local sign   -- kept: once unparented it can no longer be found by name
 local function step()
 	local t = math.max(0, now())
 	B.t = t
@@ -398,7 +399,6 @@ local function step()
 	local h = story.hideNear
 	for _, d in ipairs(nearTop) do d.LocalTransparencyModifier = (t >= h[1] and t < h[2]) and 1 or 0 end
 	-- the rule sign belongs to the opening only
-	local sign = root.Crew:FindFirstChild("Sign")
 	if sign then sign.Parent = t < story.signUntil and root.Crew or nil end
 	-- camera shake: story.shakes = {{t, strength, length}}
 	local a = 0.02
@@ -451,6 +451,7 @@ function B.start(s)
 			end
 		end
 	end
+	sign = root.Crew:FindFirstChild("Sign")
 	setupStone(); setupProps(); setupBaby()
 	step()
 	B.ready = true
