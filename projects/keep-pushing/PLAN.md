@@ -74,4 +74,4 @@ Script `script.txt` (approved): 17 lines, 216 words. Voice done: 58.9 s, 230 wor
 - Frame 1 movement can't be shown by one still; check on the take.
 - Dusk look brightened (exposure 0.08 to 0.34) from the approved one; tell the user.
 - Weak shots left after the one fix round: 11.2 (cliff edge reads poorly), 14.2 (Juno's face hidden while sliding the block).
-- Sounds are stand-ins from owned Sonniss + Kenney files; downloads asked, not approved.
+- User 2026-12-09: faces, sound mix and score look good. Sounds stay as they are (owned Sonniss + Kenney files); nothing downloaded.
