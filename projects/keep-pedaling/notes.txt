@@ -5,3 +5,4 @@ CAST: Sam, Dad, Mom, Juno, Grandpa, Grandma, Mr. Pratt, crowd. Villain: the Mout
 SET: one road.
 TWIST/LOOPHOLE (ending B, user 2026-12-08; script.txt = script_alt.txt): the Mouth has a long fat tail and never looks; Sam leads the tied line round a bend and it bites itself up.
 APPROVED by the user 2026-12-08. ASSETS: B26 B24 B27 bikes, M10 mouth creature (needs a long tail), T9 house; background N2 N3 N25 T13 N5. Codes -> ids: reference/b3_assets/index.json.
+BUILD: the short script says the Mouth has NO EYES; the approved M10 creature has a visible eye: delete or cover it, or swap the creature. The hairpin needs the bend and the tail tip in one view; the Mouth must visibly double in size.

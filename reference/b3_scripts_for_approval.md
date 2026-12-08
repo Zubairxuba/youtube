@@ -1,121 +1,58 @@
-# B3 scripts for one approval (2026-12-08)
+# B3 short scripts (45-60 s) for one approval (2026-12-08)
 
 ## Keep Climbing 🪜
 
-Everyone on our stair has to keep climbing, because the steps only slide down, and the bottom has teeth.  
-This morning I woke up forty steps lower than my mom, close enough to hear them chewing.  
-I scrambled up on my hands and knees while two iron wheels snapped at my sneakers.  
-"Sam!" Mom reached down, caught my wrist, and hauled me up beside my little sister Juno.  
-There are five hundred of us on the stair, and we eat, argue and brush our teeth going up.  
-My teacher chalks the lesson on the back of whoever is climbing above her.  
-Our dentist climbs sideways and says open wide between steps.  
-Everyone says the stair ends in a green meadow, and it's only one more year away.  
-Grandpa has been saying one more year for sixty years.  
-He winked at Juno, sat down on his step, and tied his shoe.  
-The whole stair jerked and slowed, just for a second.  
-"Did you feel that?" I asked. "Up!" Mom yelled, and dragged Grandpa to his feet.  
-At noon Mr. Dobbs dropped his glasses and bent down to find them.  
-The step carried him away, still patting around, and the wheels took him.  
-The Grinder opened its red furnace mouth and groaned, "Climb, little ones. Climb hard."  
-Juno started crying and said her legs wouldn't work anymore.  
-I picked her up, and right away we began to sink, ten steps, then twenty.  
-I swung Juno onto my back and climbed onto the rail, because if we ran, we could leave that thing behind.  
-"Run!" I shouted. "Everybody run on three!"  
-Five hundred people ran.  
-For one wonderful minute we shot upward, and Mom laughed out loud.  
-Then the wheels below us began to scream.  
-They spun three times as fast, and the stair poured downward faster than any of us could run.  
-The harder we ran, the harder it pulled.  
-"Yes!" roared the Grinder. "Harder!"  
-Mom tripped, and the whole crowd started tumbling toward the teeth.  
-I caught Mom's wrist five steps above the wheels, the way she caught mine this morning.  
-Behind her, Grandpa was kneeling with his hand on his shoe, and I remembered the jerk.  
-The stair had slowed when he stopped pushing on it.  
-I stared at five hundred people pounding the steps: our feet were turning those wheels.  
-"Sit down!" I screamed. "Everybody sit down!"  
-Nobody did; five hundred people kept running, too scared to stop.  
-So I let go of the rail and sat first, riding straight toward the teeth.  
-Mom sat beside me, then Grandpa, and then five hundred behinds hit the steps.  
-The wheels coughed, creaked, and stopped one step from my sneakers.  
-The Grinder strained and begged, "Just one little step?"  
-Grandpa stretched out, closed his eyes, and said, "Maybe next year."  
+Our stair slides down into iron teeth, so we climb all day and all night.  
+Mom says the green meadow at the top is just one year away.  
+She's said that for ten years.  
+Then Grandpa sat down to tie his shoe, and the whole stair slowed.  
+"Up!" Mom screamed through the smoke pouring off the giant wheels, and yanked him to his feet.  
+The teeth bit his shoelace clean off.  
+"Everybody run!" I yelled. "We can outrun the teeth!"  
+The whole stair ran, and the wheels shrieked and spun three times as fast.  
+The steps poured down faster than we could climb, and Mom fell.  
+I caught her wrist above the teeth and remembered Grandpa's shoe.  
+Our feet were turning those wheels.  
+"Sit down!" Nobody dared, so I sat first and rode straight at the teeth.  
+Mom sat, then Grandpa, then all five hundred of us.  
+The wheels coughed and stopped, and the smoke began to clear.  
+Right beside my step was the green meadow.  
+It was never at the top, just hidden by the smoke from our own climbing.  
 
-## Keep Pushing 🪨 (replaces Keep Rowing)
+## Keep Pushing 🪨
 
-Everyone in our town has to keep pushing one giant stone uphill, because the road is too narrow to dodge it if it rolls back.  
-My hands slipped on the wet stone, it rolled back two feet, and its eyes opened right above my face.  
-Then a mouth like a cracked cave split open, and it smiled at me.  
-"Hold on, Sam!" Dad grunted, slamming his shoulder into it, and the eyes slid shut again.  
-There are three hundred of us under that stone, and it needs every single hand.  
-Birthday cake gets passed hand to hand, kids do homework with their foreheads, and nobody has ever slept lying down.  
-My little sister Juno can't push yet, so she carries a wooden block she calls her baby.  
-She tucks it in every night and sings to it.  
-Grandpa pushes beside me and talks the whole way up.  
-"Anything balanced," he says, "can be held by something small."  
-Nobody listens, because he also talks to his hat.  
-Then old Mrs. Bell let go to scratch her nose.  
-The stone rolled, the mouth opened, and she was gone before she finished scratching.  
-"Push!" Dad roared, and we all dug in until it stopped.  
-When the sun turned orange, the top was only a hundred steps away.  
-Everyone says the top is flat, and the first thing we'll ever do there is lie down.  
-The stone opened one eye and whispered, "So close. Push faster."  
-Grandpa's knees were shaking, and Dad's palms were red and raw.  
-I ran down the line and grabbed every firewood log I could carry.  
-"Under the stone!" I yelled. "It'll roll like a wagon!"  
-Three hundred people shoved the logs under and threw themselves at it.  
-It flew up the last hundred steps on its log wheels, and we cheered the whole way.  
-Then I reached the top and stopped cheering.  
-There was no flat place, only a sharp ridge, and a steeper road down the other side.  
-At the bottom of that road was another town, full of little windows.  
-The stone opened both eyes and laughed. "Thank you," it said. "I couldn't get up here alone."  
-It began to tip over the ridge, dragging Dad forward by his sleeve.  
-Juno had run ahead over the ridge, and she stood right in its path, hugging her block.  
-I grabbed at the stone with both hands, but you can't pull a mountain.  
-The stone hung there, rocking, perfectly balanced, and I looked at the block.  
-"Juno," I said, "your baby has to be very brave."  
-She kissed it twice, and I jammed it under the edge of the stone.  
-The wood creaked, the stone leaned on it, and everything stopped.  
-The mouth howled and strained, but it could not move one inch.  
-Three hundred people slowly took their hands away and, for the first time ever, lay down.  
-That night Juno tugged my sleeve and asked, "Can I have my baby back now?"  
-"NO!" screamed three hundred people.  
+Our whole town pushes one giant stone up a hill, because if we stop, it rolls back over us.  
+This morning my hands slipped, and the stone opened its eyes right above my face.  
+"Push, Sam!" Dad roared, and the eyes slid shut again.  
+My sister Juno is too small to push, so she carries a wooden block she calls her baby.  
+"You're no help," I told her.  
+Tonight, for once, the top was a hundred steps away, and Dad's arms were shaking.  
+Everyone says it's flat up there, and we can finally lie down.  
+"So close," the stone whispered. "Faster."  
+I grabbed every log I could find. "Roll it up on these!"  
+Three hundred people shoved, and the stone flew to the top.  
+There was no flat place, only a sharp edge, and below on the other side, a town full of lights.  
+"Thank you," said the stone. "I couldn't get up here alone."  
+It teetered, too heavy for anyone to pull back.  
+Then Juno kissed her baby and slid it under the stone.  
+The wood creaked, and the stone could not move one inch.  
+All of us let go and, for the first time in our lives, lay down.  
+I'd told Juno she was no help, and her baby had just saved two towns.  
 
-## Keep Pedaling 🚲 (final: ending B, approved)
+## Keep Pedaling 🚲
 
-Everyone here has to keep pedaling, because behind our two hundred bikes a mouth is eating the road.  
-Today I'm the last bike, and I can feel hot breath on my neck.  
-The road was crumbling into a pink throat as wide as a stadium, one bite from my back wheel.  
-"Pedal, Sam!" Dad yelled, and I stood up and pumped until my wheel passed his.  
-We've all been riding this road since we were three.  
-Mom braids hair while steering with her knees.  
-Our mailman throws letters into baskets without slowing down.  
-Grandma and Grandpa share one long bike and argue about who is steering.  
-My little sister Juno rides a pink bike with one training wheel and a very loud bell.  
-The Mouth drags a long fat tail, and it snaps at anything that wiggles or jingles, without ever looking first.  
-On sharp bends Juno laughs and rings her bell, because the Mouth keeps nearly biting its own tail.  
-At lunch Mr. Pratt got a flat tire and hopped off to fix it.  
-The Mouth took him, the bike, and ten feet of road in one gulp.  
-It licked its lips and boomed, "Tired yet?"  
-By evening the little kids were wobbling, and Juno kept drifting to the back.  
-I grabbed every jump rope in our baskets and tied all two hundred bikes into one long line, slow behind fast.  
-I pulled the last knot tight, and now nobody could fall behind.  
-"Genius!" said Mom, and for an hour we flew.  
-The Mouth chuckled. "Yes," it said. "Tie them nice and tight."  
-Then Juno's chain popped off with a loud clank.  
-Her bike stopped dead, the Mouth bit her back wheel and pulled, and the rope yanked mine, and mine yanked Dad's.  
-One by one the whole line was being dragged backwards into the throat.  
-"Cut it!" a man yelled. "Cut the girl loose!"  
-Juno rang her bell and looked at me.  
-I couldn't pull her forward, because two hundred bikes were sliding the wrong way.  
-Juno unscrewed her loud bell and threw it, and the Mouth let go of her wheel to snap at the jingle.  
-While it chewed, I saw the bend ahead and yelled up the line, "Turn, and keep turning!"  
-Tied together, two hundred bikes leaned into one giant circle.  
-"Round to what?" Dad shouted. "To its tail!" I yelled.  
-I pedaled until my legs burned and that fat tail was right in front of my wheel.  
-One by one we shot past the tip, and I rang my bell as I went by.  
-Juno's rope towed her past last, right beside that wiggling tail, and the Mouth lunged.  
-It missed Juno and got a very big mouthful of itself.  
-It never looks first, so it kept chewing, and swallowing, and chewing.  
-With one loud pop, there was nothing left but a surprised pair of lips.  
-We stopped, and nothing crumbled.  
-"Told you," said Juno. "It never looks."  
+A giant mouth is eating the road behind our two hundred bikes, and whoever stops pedaling is dinner.  
+It has no eyes, so it bites whatever is loudest, and behind it drags a long fat tail.  
+So we ride without a sound, except my little sister Juno, who will not take off her bell.  
+Ding! The Mouth snapped at her wheel and missed by an inch.  
+Dad whispered a plan: fill it up.  
+Everyone threw bags, boots and lunch boxes into its throat.  
+The Mouth gulped, licked its lips, and grew twice as big.  
+Then it burped, and came twice as fast.  
+Juno's back wheel hit the crumbling edge, and she started sliding in.  
+Dad grabbed her handlebars, and the Mouth opened wide for both of them.  
+Just ahead, the road bent so sharply that it doubled back right past that tail.  
+I snatched Juno's bell, raced round the bend past its busy teeth, and rang it beside the very tip of its tail.  
+The Mouth heard dinner, whipped around, and bit as hard as it could.  
+It chewed, and swallowed, and chewed, until there was nothing left but a surprised pair of lips.  
+Dad's plan had worked after all: we'd fed it until it was big enough to eat itself.  

@@ -6,6 +6,7 @@ import re, sys
 NUMW = set("one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million half double doubles twice".split())
 STOP = set("this that with they them their there then than when what your have from just into about would could every because only like said says more over very back down will been were here world town".split())
 WPS = 220 / 60        # 220 words a minute incl. pauses (user 2026-12-06; kit narrator measured 220-221)
+# shortcut: B3 only, restore 110-160 s and the line-1 FAIL when B3 closes
 MIN, LIMIT = 45.0, 60.0   # B3 (user 2026-12-08): short ride stories; was 110-160 s
 # "In this world, ..." / "On my island, ..." / "Everyone ..." / "Every kid ..." / "You get/have/... every ..." / "Never ..." (WORKFLOW §3a.2)
 RULE_LINE = re.compile(r"^((in|on|at) (this|my|our) [a-z' -]+, \S+|everyone \S+|every [a-z]+ \S+|you [a-z']+ .*\bevery\b|never \S+)")
