@@ -13,7 +13,7 @@ Gaps:
 
 ## Look test (next step, needs Studio; stills only, no video)
 One world per story, built once, approved from stills:
-- Pushing: mountain road, morning to orange dusk, town lights beyond the summit.
+- Pushing: mountain road, bright morning, then night at the summit ("Tonight"), town lights beyond.
 - Climbing: grey smoke and furnace glow, clearing to green meadow and blue sky.
 - Pedaling: road high above clouds, blue sky, one big red mouth.
 Each: sky + haze, near/middle/far layers, crowd (check frame rate), the threat large, the approved store assets
@@ -21,6 +21,7 @@ Each: sky + haze, near/middle/far layers, crowd (check frame rate), the threat l
 
 ## Rules still to change for B3
 The B3 bullet already allows one outdoor ride set. Left: camera "Level" (WORKFLOW 5.2) and one crowd wide per act (4);
-approving the look-test stills approves high crowd shots. Brightness is its own question (outdoor day has no written range).
+approving the look-test stills approves high crowd shots. Brightness ANSWERED (user 2026-12-08): follow the script. Day moments may be as bright as the reference,
+night and smoke moments dark; faces stay readable.
 qa_take.py only prints the camera-angle share; it does not fail on it.
 Note: B3 changes length, story type and look together, so its result cannot say which one mattered.
