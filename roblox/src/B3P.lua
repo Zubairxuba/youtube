@@ -307,16 +307,46 @@ local function crew(root, s)
 	return g
 end
 
--- the rule in the world: a wooden sign just above the hero's head in shot 1 (check its text in a Play still)
+-- the rule in the world: a game-style sign just above the hero's head in shot 1. P.SIGN = "gold" | "danger" | "stone"
+P.SIGN = "gold"
+local SIGNS = {
+	gold = {boards = {C3(112, 70, 40), C3(132, 86, 48), C3(102, 62, 36)}, mat = Enum.Material.Wood, frame = C3(58, 36, 24),
+		corner = C3(70, 68, 76), stud = C3(242, 190, 72), studMat = Enum.Material.Metal, top = C3(255, 244, 160), bottom = C3(255, 146, 24), edge = C3(52, 20, 4)},
+	danger = {boards = {C3(172, 32, 28), C3(188, 40, 32), C3(160, 28, 26)}, mat = Enum.Material.SmoothPlastic, frame = C3(246, 196, 28),
+		corner = C3(30, 28, 32), stud = C3(220, 224, 232), studMat = Enum.Material.Metal, top = C3(255, 255, 255), bottom = C3(255, 220, 200), edge = C3(64, 0, 0)},
+	stone = {boards = {C3(76, 70, 80), C3(86, 80, 90), C3(68, 62, 72)}, mat = Enum.Material.Slate, frame = C3(46, 40, 50),
+		corner = C3(34, 30, 38), stud = C3(255, 150, 36), studMat = Enum.Material.Neon, top = C3(255, 226, 100), bottom = C3(255, 92, 16), edge = C3(30, 6, 0)},
+}
 local function sign(parent, s)
+	local k = SIGNS[P.SIGN]
 	local g = group(parent, "Sign")
 	local _, c, look = P.shot(1) -- shot 1 is framed at s = 220
-	local at = (CFrame.lookAt(c, look) * CF(0, 1.28, -7)).Position + (P.at(s, 0, 0) - P.at(220, 0, 0))
-	local plank = part(g, V3(3.7, 1.3, 0.2), CF(at), C3(246, 224, 170), Enum.Material.Wood, "Plank")
-	part(g, V3(0.22, 4, 0.16), CF(at + V3(0, -2.4, 0.15)), C3(96, 66, 42), Enum.Material.Wood, "Post") -- one post, behind his head: two ended in his hands
-	local gui = Instance.new("SurfaceGui"); gui.Face = Enum.NormalId.Front; gui.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; gui.PixelsPerStud = 100; gui.LightInfluence = 0; gui.Parent = plank
-	local t = Instance.new("TextLabel"); t.Size = UDim2.fromScale(0.94, 0.9); t.Position = UDim2.fromScale(0.03, 0.05); t.BackgroundTransparency = 1
-	t.Text = "KEEP PUSHING"; t.TextColor3 = C3(150, 28, 20); t.TextScaled = true; t.Font = Enum.Font.GothamBlack; t.Parent = gui
+	local at = CF((CFrame.lookAt(c, look) * CF(0, 1.28, -7)).Position + (P.at(s, 0, 0) - P.at(220, 0, 0)))
+	local W, H = 3.6, 1.34
+	local function bit(size, x, y, z, color, mat, name) return part(g, size, at * CF(x, y, z), color, mat, name) end
+	for i, color in ipairs(k.boards) do bit(V3(W, H / 3 - 0.025, 0.2), 0, (2 - i) * H / 3, 0, color, k.mat, "Board") end
+	for _, y in ipairs({-H / 2, H / 2}) do bit(V3(W + 0.2, 0.15, 0.32), 0, y, 0, k.frame, k.mat, "Rail") end
+	for _, x in ipairs({-W / 2, W / 2}) do
+		bit(V3(0.15, H, 0.32), x, 0, 0, k.frame, k.mat, "Rail")
+		for _, y in ipairs({-H / 2, H / 2}) do
+			bit(V3(0.34, 0.3, 0.38), x, y, 0, k.corner, Enum.Material.Metal, "Corner")
+			local stud = bit(V3(0.15, 0.15, 0.15), x, y, -0.21, k.stud, k.studMat, "Stud")
+			stud.Shape = Enum.PartType.Ball
+		end
+	end
+	bit(V3(0.3, 4, 0.2), 0, -2.65, 0.2, k.frame, Enum.Material.Wood, "Post") -- one post, behind his head: two ended in his hands
+	local face = bit(V3(W - 0.2, H - 0.14, 0.02), 0, 0, -0.13, k.frame, Enum.Material.SmoothPlastic, "Face")
+	face.Transparency = 1
+	local gui = Instance.new("SurfaceGui"); gui.Face = Enum.NormalId.Front; gui.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; gui.PixelsPerStud = 100; gui.LightInfluence = 0; gui.Parent = face
+	local function label(color, drop)
+		local t = Instance.new("TextLabel"); t.Size = UDim2.fromScale(0.94, 0.94); t.Position = UDim2.new(0.03, 0, 0.03, drop); t.BackgroundTransparency = 1
+		t.Text = "KEEP\nPUSHING"; t.TextColor3 = color; t.TextScaled = true; t.Font = Enum.Font.LuckiestGuy; t.Parent = gui
+		local o = Instance.new("UIStroke"); o.Color = k.edge; o.Thickness = 5; o.Parent = t
+		return t
+	end
+	label(k.edge, 7).ZIndex = 1 -- drop shadow
+	local t = label(C3(255, 255, 255), 0); t.ZIndex = 2
+	local grad = Instance.new("UIGradient"); grad.Rotation = 90; grad.Color = ColorSequence.new(k.top, k.bottom); grad.Parent = t
 end
 
 ---------------------------------------------------------------- light and shots
