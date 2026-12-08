@@ -58,3 +58,5 @@ a group effort/grunting (only one male panting file), logs rolling. Crowd walla 
 Sign (user 2026-12-09: old plank "did'nt seems premium"; then "use the recommeded one"): P.SIGN = "gold" (default).
 Run 2026-12-09 at 3.2 x 1.3 studs: readable, clear of eyes and Sam, margin in 9:16; place saved (backup
 Stage_v1_before_sign_20261209.rbxl); pictures rebuilt.
+
+LOOK APPROVED by the user 2026-12-09 ("yes it looks good"), including the high crowd shots.
