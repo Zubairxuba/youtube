@@ -31,5 +31,7 @@ Pictures: pushing_looktest.jpg, pushing_vs_reference.jpg. Rebuild: roblox/src/b3
 ServerStorage.B3Assets is missing), then require(ReplicatedStorage.B3P).build(); cameras and lights = B3P.shot(1-4).
 Open: no KEEP PUSHING sign yet (text did not render in Edit captures); summit still is the weakest (dark, stone blends);
 crowd beyond the front row is plain block stand-ins; nothing moves yet; frame rate NOT measured (Play removed the set
-because it is not in SET_KEEP, and the window read a flat 15 fps); the place was not saved (Studio wants File > Save
-to File As once). Climbing and Pedaling worlds wait for the OK.
+because it is not in SET_KEEP, and the window read a flat 15 fps); the place was not saved. CHECK BEFORE ANY SAVE: Studio says
+it can only Save As (opened from an autosave or not writable) and Stage_v1.rbxl on disk is dated 2026-12-06, so find
+out which version is open before writing over it.
+Also open: in the 9:16 crop the opening still cuts the eyes' outer edges; at the summit a green mountain fills the top. Climbing and Pedaling worlds wait for the OK.
