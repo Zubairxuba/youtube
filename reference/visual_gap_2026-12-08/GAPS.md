@@ -1,0 +1,25 @@
+# Visual gap: ours vs two ride videos (2026-12-08, block B3)
+Picture: ours_top_reference_bottom.jpg (ours: Heavy Secret, Ignored All Day; reference: ItsBaseplate "Keep Sliding", "Keep Skiing").
+Evidence is two reference videos and no retention data. Test stays: B3 stayed % vs the 58.3 baseline.
+User 2026-12-08: short scripts approved; DO NOT BUILD videos until visuals, backgrounds and environments are better.
+
+Keep: our faces (bigger and clearer than theirs).
+Gaps:
+1. Depth: theirs run to a horizon; ours stop at a wall.
+2. Crowd: dozens receding vs one or two people.
+3. Threat size: fills half the frame in theirs.
+4. One colour palette per world; ours are mixed beige walls and props.
+5. Sky and haze; ours are mostly interiors or flat grey outdoors.
+
+## Look test (next step, needs Studio; stills only, no video)
+One world per story, built once, approved from stills:
+- Pushing: mountain road, morning to orange dusk, town lights beyond the summit.
+- Climbing: grey smoke and furnace glow, clearing to green meadow and blue sky.
+- Pedaling: road high above clouds, blue sky, one big red mouth.
+Each: sky + haze, near/middle/far layers, crowd (check frame rate), the threat large, the approved store assets
+(strip scripts and sounds, back up Stage_v1.rbxl first). Pushing first.
+
+## Rules that need a B3 exception (WORKFLOW 4.5 and 5.2)
+"most shots indoors", "at least 6 places", brightness 60-80 day / 35-60 night, "level" camera, one crowd wide per act.
+The ride look needs outdoors, one place, and high wide crowd shots. qa_take.py only prints the camera-angle share.
+Brightness: user question open.
