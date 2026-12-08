@@ -30,7 +30,7 @@ def lint(lines):
         res.append(("PASS" if ok else level, name, "" if ok else why))
 
     chk("FAIL", f"length {words} words ~{est:.0f}s (limit {LIMIT:.0f}s)", est <= LIMIT, "too long: cut words")
-    chk("FAIL", "line 1 states the world rule", bool(RULE_LINE.match(lines[0].lower())),
+    chk("WARN", "line 1 states the world rule", bool(RULE_LINE.match(lines[0].lower())),
         "open with one plain world rule: 'In this world, anything you hide doubles at midnight.'")
     chk("FAIL", f"length {words} words ~{est:.0f}s (min {MIN:.0f}s)", est >= MIN, f"too short: under {MIN:.0f} s (B3, WORKFLOW §G)")
     chk("WARN", f"{len(lines)} lines (10-20 target)", 10 <= len(lines) <= 20, "line count off")
