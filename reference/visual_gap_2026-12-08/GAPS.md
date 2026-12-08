@@ -41,8 +41,12 @@ the front rows; lighting keep/restore (B3P.restore). To test in Play, move Repli
 
 ## Sound (user 2026-12-08: "i think this is the weak point in our videos")
 Heavy Secret: 45 cues over 154 s from only 10 sounds (icecrack 11, bolt 8). sfx_library/sonniss and freesound_cc0 are empty.
-2026-12-08 (user: "download it"): GDC 2026 bundle, 5 zips, 7.47 GB, downloading to ~/Downloads from gdc.sonniss.com;
+2026-12-08 (user: "download it"): GDC 2026 bundle unpacked (see roblox/KIT.md K9); zips still in ~/Downloads;
 licence v2.0 read: commercial, no credit, never resell the sounds, never use for AI training.
 Before the Keep Pushing build: unpack audio only into sfx_library/sonniss/ and index it,
 write a sound list for the script (bed per time of day, crowd and feet, the stone's rumble and voice, action hits,
 silence before the twist), then show the user a short sound sample to approve.
+
+Sound sample: python3 projects/keep-pushing/sound_sample.py -> sfx_library/samples/keep_pushing_sound_sample.m4a (not heard yet).
+MISSING in this bundle: stone grinding/rolling (stand-in: a metal box drag, pitched down), feet on gravel or dirt,
+a group effort/grunting (only one male panting file), logs rolling. Crowd walla is Spanish speech.

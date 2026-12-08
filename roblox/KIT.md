@@ -82,7 +82,7 @@ Read this only while building, rehearsing, filming or assembling. The rules are 
 ## K9. Sound
 - `sfx_library/`: Sonniss GDC + Freesound CC0 (Pixabay only to fill gaps). Never BBC, Roblox audio or IndexTTS2.
 - Ambience, spot effects, foley, stingers; every visible action gets a sound (report any missed). Voice on top.
-- **Library state 2026-12-08:** `sfx_library/` = 538 Kenney UI sounds + 15 generated; `sonniss/` and `freesound_cc0/` are EMPTY (sonniss.com returns 403 to scripts: the user downloads the GDC bundles into `sfx_library/sonniss/`). Until then use `studio/sfx/` (141 files) and procedural sounds; keep one name index of the library and a short sound list per script instead of scanning folders.
+- **Library state 2026-12-08:** Sonniss GDC 2026 (347 wav) is in `sfx_library/sonniss/GDC2026`, names and lengths in `sfx_library/sonniss/INDEX.txt` (licence v2.0: commercial, no credit, never share the sounds themselves, no AI training). Also 538 Kenney UI sounds, 15 generated, `studio/sfx/`; `freesound_cc0/` is empty. **Name exact files in each video's sound list** (see `projects/keep-pushing/sound_sample.py`); `lib_file`'s keyword match would now grab an arbitrary vendor file. Take one channel of Ambisonic/Quad/Surround files, do not downmix them.
 - Music: an original synthesized score every time (`score.py`), keyed to `events.json`, silence before scares. **Sound from frame 1** (a hit or the rule's signature sound on the first word); no silent opening.
 
 
