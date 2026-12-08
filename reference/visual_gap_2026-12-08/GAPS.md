@@ -19,7 +19,8 @@ One world per story, built once, approved from stills:
 Each: sky + haze, near/middle/far layers, crowd (check frame rate), the threat large, the approved store assets
 (strip scripts and sounds, back up Stage_v1.rbxl first). Pushing first.
 
-## Rules that need a B3 exception (WORKFLOW 4.5 and 5.2)
-"most shots indoors", "at least 6 places", brightness 60-80 day / 35-60 night, "level" camera, one crowd wide per act.
-The ride look needs outdoors, one place, and high wide crowd shots. qa_take.py only prints the camera-angle share.
-Brightness: user question open.
+## Rules still to change for B3
+The B3 bullet already allows one outdoor ride set. Left: camera "Level" (WORKFLOW 5.2) and one crowd wide per act (4);
+approving the look-test stills approves high crowd shots. Brightness is its own question (outdoor day has no written range).
+qa_take.py only prints the camera-angle share; it does not fail on it.
+Note: B3 changes length, story type and look together, so its result cannot say which one mattered.
