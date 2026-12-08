@@ -1,4 +1,4 @@
-# B3 batch 2 scripts, waiting for one approval (2026-12-09)
+# B3 batch 2 scripts, APPROVED by the user 2026-12-09
 
 Opus review: one round, none approved as written; its fixes were applied (with small wording changes), not re-reviewed.
 
