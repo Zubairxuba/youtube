@@ -38,3 +38,9 @@ Also open: in the 9:16 crop the opening still cuts the eyes' outer edges; at the
 FIXES WRITTEN, NOT YET RUN IN STUDIO (needs /mcp): smaller eyes; summit sky, town and lamps; sign; real avatars in
 the front rows; lighting keep/restore (B3P.restore). To test in Play, move ReplicatedStorage.Parts out for the test
 (the last Part's SET_KEEP hides B3P), then put them back.
+
+## Sound (user 2026-12-08: "i think this is the weak point in our videos")
+Heavy Secret: 45 cues over 154 s from only 10 sounds (icecrack 11, bolt 8). sfx_library/sonniss and freesound_cc0 are empty.
+Before the Keep Pushing build: get the Sonniss GDC bundle into sfx_library/sonniss/ (read sonniss.com/gdc-bundle-license),
+write a sound list for the script (bed per time of day, crowd and feet, the stone's rumble and voice, action hits,
+silence before the twist), then show the user a short sound sample to approve.
