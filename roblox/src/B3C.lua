@@ -248,7 +248,7 @@ end
 function P.shot(n)
 	local H = P.HERO
 	local head = P.on(P.OPEN, 0) + V3(0, 4.6, 0)
-	if n == 1 then return "open", head + V3(0, 1.75, 6.0), head + V3(0, 0.6, 0), 46, "furnace" end
+	if n == 1 then return "open", head + V3(0, 2.9, 5.9), head + V3(0, 0.4, 0), 47, "furnace" end
 	if n == 2 then return "open", P.on(34, 7) + V3(0, 20, 0), P.at(-1, 6, 4), 56, "furnace" end
 	if n == 3 then return "teeth", P.on(6, -1) + V3(0, 6, 0), P.at(0.4, 4, 1), 52, "furnace" end
 	return "meadow", P.on(H, 2.5) + V3(0, 9, 1.5), P.on(H, 19) + V3(0, 3.2, 0), 62, "meadow"
