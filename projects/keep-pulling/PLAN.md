@@ -1,7 +1,6 @@
 # Build plan: Keep Pulling ☀️  (projects/keep-pulling, WORKFLOW.md §4 step 1)
 
-Script `script.txt` (approved 2026-12-09, batch 2): 16 lines, 209 words, ~57 s. Title `Keep Pulling ☀️`. Voice not yet made.
-NOT used: `script_draft.txt` / `title_draft.txt` ("Never Let Go Of The Rope", new line 1). Uncommitted, unapproved; `script_original.txt` equals `script.txt`. Ask the user which line 1 stands before voicing.
+Script `script.txt` (approved by the user 2026-12-10, rewritten line 1): 16 lines, ~52 s with pauses. Title `Never Let Go Of The Rope ☀️`. Voice made 2026-12-10 (VoiceStudio, 207/211 words heard, the rest digits). `script_original.txt` is the old version.
 
 ## 1. Block and arm (gate.py)
 - **B3, arm B, slot 3**, one arm vs the 58.3% baseline: 45-60 s, one moving outdoor ride set, a crowd, one big threat, a reveal that flips the story.
@@ -10,7 +9,7 @@ NOT used: `script_draft.txt` / `title_draft.txt` ("Never Let Go Of The Rope", ne
 ## 2. Set and light (lean: reuse first)
 - Road + crowd + rope pull: `B3P` (uphill road, ~230 avatars + stand-ins, heave motion in `B3A`) and the rope-through-crowd of `B3R`. New and small, one module `roblox/src/B3U.lua`: the SUN (R27 sphere, orange, two eyes, mouth that grins/laughs, glow), a thick rope from the sun back through the crowd, the KEEP PULLING gold sign (copy of B3P's), the square at the top (oak, 6 houses that can catch fire, cobbles), the dark below the road edge, stars.
 - Looks: `morning` lines 1-6 (bright), `noon` 7-11 (sun huge and close, hot), `dusk then night` 12-16: the dark below is cool and still, lights come out on the last line. Faces filled (CamFill).
-- **Gate before any build: a look still the user approves** (as for Pushing, Rocking, Dancing). Studio MCP is not connected in this chat (reconnect with /mcp).
+- **Look APPROVED by the user 2026-12-10** (`look/7_demon_sun_v3_front.jpg`): giant fire-monster sun R=28 (slit eyes, fangs, plasma, flames, prominences), 3 haul ropes x 6 rows (about 40 people, not 300: user "too much crowd"), dark wall + stars at the road's foot, oak square. Set `roblox/src/B3U.lua` is BUILT and saved.
 
 ## 3. Cast and props
 | Actor | Look | Role |
@@ -66,6 +65,11 @@ Props with text: gold KEEP PULLING sign (FM_SIGN). FM marks: FM_ROPE, FM_AXE, FM
 ## Review log
 - Round 1 (Opus): not approved, 9 fixes, all applied below (one round only, WORKFLOW §1).
 
-## Open issues
-- Which line 1 and title (see top).
-- Studio MCP not connected in this chat; no set or look still exists yet.
+## 7. Update 2026-12-10: build design (after the look)
+- **Files:** `roblox/src/B3U.lua` (set, built), `roblox/src/B3UM.lua` (motion, client only, pure function of story time; copies B3DM's hero/face/crowd pattern; rigs and the clock come from B3A), `projects/keep-pulling/Part.lua` (story data + hand-key cameras). Timeline: `timeline.py` (events written), `force.json` ~53 shots, median about 1.0 s.
+- **Motion (all rigid, cheap):** sun group translates with `sunS(t)`: 230 start, rolls back to 205 at "rolled", dragged up to 232 by 11.9, hauled to 368 at "hauled"-"looped" (line 9), stays among the houses, then rolls DOWN the whole road into the dark at "dropped" (1.6 s accelerating, gone at the wall). Crowd + knot + lane ropes move rigidly with the sun (stumble on the roll-back). Main rope = two pieces split at 75% so the cut leaves the sun-side with the sun. Eyelids shut until "grinning" (line 7); mouth open amount for "opened/laughed"; roofs flame from "caught"; smoke on the rope from "smoke"; Sam's shoes goo; axe passes Grandpa's hand -> Sam's hand; Sam walks 8 studs downhill to the rope and swings.
+- **Set changes needed in B3U (before the Part):** houses ring radius 86 and plaza 190 wide (the sun at s=368 would overlap houses at 62); oak ring of rope; DAYS WITHOUT NIGHT post (board); lane ropes trimmed; Grandpa, Dad, Sam are rigs (B3A.add), faces drawn once (`P.face` from B3D copied into B3U).
+- **Looks:** morning (1-6), noon (7-11, B3DM's noon), dusk-to-night at line 12 (dark), night look at "dropped" (stars over the crowd).
+- **Camera:** wide readable ([[wide-readable-cameras]]): crowd cameras high or behind, faces 10+ studs; every shot pushes in; sun front face seen from between sun and crowd or from behind the crowd looking down.
+- **Cost caps (user 2026-12-10):** 1 advisor round on this plan + 1 on the contact sheet before the take; check ~12 key shots; restart Play between the 8 s test and the take.
+- **Open:** sign text unverified in Play; ~53 hand keys; sound names for the 27 events still to map (K9).

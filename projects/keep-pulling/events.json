@@ -1,0 +1,164 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "creak",
+  "gain": 1.0
+ },
+ {
+  "id": "swallows1",
+  "frame": 98,
+  "sound": "rumble",
+  "gain": 1.0
+ },
+ {
+  "id": "scratch2",
+  "frame": 190,
+  "sound": "tick",
+  "gain": 1.0
+ },
+ {
+  "id": "rolled2",
+  "frame": 223,
+  "sound": "rumble",
+  "gain": 1.0
+ },
+ {
+  "id": "dug3",
+  "frame": 273,
+  "sound": "thud",
+  "gain": 1.0
+ },
+ {
+  "id": "dragged3",
+  "frame": 311,
+  "sound": "strain",
+  "gain": 1.0
+ },
+ {
+  "id": "sharpens5",
+  "frame": 441,
+  "sound": "whetstone",
+  "gain": 1.0
+ },
+ {
+  "id": "laughs5",
+  "frame": 546,
+  "sound": "crowdlaugh",
+  "gain": 1.0
+ },
+ {
+  "id": "melting6",
+  "frame": 607,
+  "sound": "sizzle",
+  "gain": 1.0
+ },
+ {
+  "id": "smoke6",
+  "frame": 648,
+  "sound": "hiss",
+  "gain": 1.0
+ },
+ {
+  "id": "grinning7",
+  "frame": 710,
+  "sound": "sting",
+  "gain": 1.0
+ },
+ {
+  "id": "yelled8",
+  "frame": 778,
+  "sound": "shout",
+  "gain": 1.0
+ },
+ {
+  "id": "hauled9",
+  "frame": 849,
+  "sound": "heave",
+  "gain": 1.0
+ },
+ {
+  "id": "looped9",
+  "frame": 878,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "opened10",
+  "frame": 937,
+  "sound": "roar",
+  "gain": 1.0
+ },
+ {
+  "id": "laughed10",
+  "frame": 972,
+  "sound": "laugh",
+  "gain": 1.0
+ },
+ {
+  "id": "caught11",
+  "frame": 1051,
+  "sound": "fire",
+  "gain": 1.0
+ },
+ {
+  "id": "bed12",
+  "frame": 1134,
+  "sound": "calm",
+  "gain": 1.0
+ },
+ {
+  "id": "screamed13",
+  "frame": 1211,
+  "sound": "sting",
+  "gain": 1.0
+ },
+ {
+  "id": "cut13",
+  "frame": 1220,
+  "sound": "tick",
+  "gain": 1.0
+ },
+ {
+  "id": "grabbed14",
+  "frame": 1279,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "swung14",
+  "frame": 1311,
+  "sound": "chop",
+  "gain": 1.0
+ },
+ {
+  "id": "dropped15",
+  "frame": 1335,
+  "sound": "boom",
+  "gain": 1.0
+ },
+ {
+  "id": "cool15",
+  "frame": 1403,
+  "sound": "chime",
+  "gain": 1.0
+ },
+ {
+  "id": "lights16",
+  "frame": 1453,
+  "sound": "twinkle",
+  "gain": 1.0
+ },
+ {
+  "id": "told16",
+  "frame": 1493,
+  "sound": "tick",
+  "gain": 1.0
+ },
+ {
+  "id": "end_swell",
+  "frame": 1519,
+  "sound": "swell",
+  "gain": 1.0
+ }
+]
