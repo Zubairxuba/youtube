@@ -1137,7 +1137,7 @@ function K.declutter(keep)
 	store.Name = "Hidden"; store.Parent = game:GetService("ServerStorage")
 	local hidden = {}
 	for _, c in ipairs(workspace.Set:GetChildren()) do
-		if not want[c.Name] then c.Parent = store; hidden[#hidden + 1] = c.Name end
+		if not want[c.Name] then c.Parent = store; hidden[#hidden + 1] = c.Name; task.wait() end -- one set a frame: all of them at once timed the Director out (2026-12-09, 300k instances)
 	end
 	return hidden
 end

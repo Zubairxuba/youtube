@@ -1,0 +1,194 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "tick",
+  "gain": 1.0
+ },
+ {
+  "id": "eating1",
+  "frame": 26,
+  "sound": "crunch",
+  "gain": 1.0
+ },
+ {
+  "id": "stops1",
+  "frame": 106,
+  "sound": "tick",
+  "gain": 1.0
+ },
+ {
+  "id": "dinner1",
+  "frame": 134,
+  "sound": "bite",
+  "gain": 1.0
+ },
+ {
+  "id": "bites2",
+  "frame": 175,
+  "sound": "bite",
+  "gain": 1.0
+ },
+ {
+  "id": "tail2",
+  "frame": 267,
+  "sound": "drag",
+  "gain": 1.0
+ },
+ {
+  "id": "ding4",
+  "frame": 414,
+  "sound": "bell",
+  "gain": 1.0
+ },
+ {
+  "id": "snap4",
+  "frame": 443,
+  "sound": "bite",
+  "gain": 1.0
+ },
+ {
+  "id": "whisper5",
+  "frame": 509,
+  "sound": "hush",
+  "gain": 1.0
+ },
+ {
+  "id": "threw6",
+  "frame": 570,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "throat6",
+  "frame": 626,
+  "sound": "thud",
+  "gain": 1.0
+ },
+ {
+  "id": "gulp7",
+  "frame": 657,
+  "sound": "gulp",
+  "gain": 1.0
+ },
+ {
+  "id": "lick7",
+  "frame": 668,
+  "sound": "lick",
+  "gain": 1.0
+ },
+ {
+  "id": "grew7",
+  "frame": 696,
+  "sound": "swell",
+  "gain": 1.0
+ },
+ {
+  "id": "burp8",
+  "frame": 737,
+  "sound": "burp",
+  "gain": 1.0
+ },
+ {
+  "id": "fast8",
+  "frame": 778,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "hit9",
+  "frame": 819,
+  "sound": "crumble",
+  "gain": 1.0
+ },
+ {
+  "id": "slide9",
+  "frame": 873,
+  "sound": "slide",
+  "gain": 1.0
+ },
+ {
+  "id": "grab10",
+  "frame": 901,
+  "sound": "clack",
+  "gain": 1.0
+ },
+ {
+  "id": "open10",
+  "frame": 953,
+  "sound": "swell",
+  "gain": 1.0
+ },
+ {
+  "id": "snatch12",
+  "frame": 1121,
+  "sound": "clack",
+  "gain": 1.0
+ },
+ {
+  "id": "race12",
+  "frame": 1154,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "teeth12",
+  "frame": 1209,
+  "sound": "bite",
+  "gain": 1.0
+ },
+ {
+  "id": "ring12",
+  "frame": 1227,
+  "sound": "bell",
+  "gain": 1.0
+ },
+ {
+  "id": "whip13",
+  "frame": 1319,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "bit13",
+  "frame": 1349,
+  "sound": "crunch",
+  "gain": 1.0
+ },
+ {
+  "id": "chew14",
+  "frame": 1391,
+  "sound": "crunch",
+  "gain": 1.0
+ },
+ {
+  "id": "swallow14",
+  "frame": 1408,
+  "sound": "gulp",
+  "gain": 1.0
+ },
+ {
+  "id": "chew14b",
+  "frame": 1431,
+  "sound": "crunch",
+  "gain": 1.0
+ },
+ {
+  "id": "lips14",
+  "frame": 1521,
+  "sound": "pop",
+  "gain": 1.0
+ },
+ {
+  "id": "worked15",
+  "frame": 1565,
+  "sound": "tick",
+  "gain": 1.0
+ },
+ {
+  "id": "end_swell",
+  "frame": 1663,
+  "sound": "swell",
+  "gain": 1.0
+ }
+]

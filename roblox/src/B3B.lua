@@ -30,6 +30,14 @@ local function onRoad(u, off, y)
 	return P.at(0, y or 0, 0) + p + V3(d.Z, 0, -d.X) * off
 end
 
+-- frame of a bike-like body at distance u, lane x: local +z = forward along the road, local +x = lane direction
+function P.frame(u, x)
+	local p, d = P.pathAt(u)
+	local pos = P.O + p + V3(d.Z, 0, -d.X) * x
+	return CFrame.lookAt(pos, pos - d)
+end
+P.onRoad = onRoad
+
 local rng
 
 local function cyl(parent, len, dia, cf, color, mat, name) -- axis along cf's x
@@ -54,6 +62,7 @@ local function strip(g, u0, u1, off, width, thick, y, color, mat, name)
 	local len = (b - a).Magnitude * (arc and (P.R + math.abs(off) + width / 2) / P.R or 1) + 0.5
 	if not arc then len = (b - a).Magnitude + 0.1 end
 	local p = part(g, V3(width, thick, len), CFrame.lookAt(a:Lerp(b, 0.5), b), color, mat, name); p.CanQuery = false
+	p:SetAttribute("U", (u0 + u1) / 2)
 	return p
 end
 local function steps(u0, u1)
@@ -84,11 +93,11 @@ local function road(root)
 	for u = 10, P.LEN - 10, 62 do
 		local c = onRoad(u, 0, -8)
 		local _, d = P.pathAt(u)
-		local beam = part(g, V3(P.W + 6, 5, 7), CFrame.lookAt(c, c + V3(d.Z, 0, -d.X)), STONE, Enum.Material.Slate, "Beam")
+		part(g, V3(P.W + 6, 5, 7), CFrame.lookAt(c, c + V3(d.Z, 0, -d.X)), STONE, Enum.Material.Slate, "Beam"):SetAttribute("U", u)
 		for _, side in ipairs({-1, 1}) do
 			local at = onRoad(u, side * 22, -83)
-			cyl(g, 150, 10, CF(at) * A(0, 0, 90), STONE, Enum.Material.Slate, "Pier")
-			cyl(g, 4, 15, CF(onRoad(u, side * 22, -9)) * A(0, 0, 90), C3(150, 126, 100), Enum.Material.Slate, "Cap")
+			cyl(g, 150, 10, CF(at) * A(0, 0, 90), STONE, Enum.Material.Slate, "Pier"):SetAttribute("U", u)
+			cyl(g, 4, 15, CF(onRoad(u, side * 22, -9)) * A(0, 0, 90), C3(150, 126, 100), Enum.Material.Slate, "Cap"):SetAttribute("U", u)
 		end
 	end
 end
@@ -179,9 +188,19 @@ local function mouth(parent, o, s)
 	return g
 end
 
+-- control points with the two extra end points the spline needs
+function P.ext(list)
+	local pts = {}
+	for i, p in ipairs(list) do pts[i] = p end
+	table.insert(pts, 1, list[1] * 2 - list[2])
+	table.insert(pts, list[#list] * 2 - list[#list - 1])
+	return pts
+end
+-- the tail curled round the head into its own mouth (Mouth at size 2, head-local)
+P.TAILC = {V3(0, 44, -190), V3(0, 44, -206), V3(70, 44, -236), V3(150, 40, -190), V3(175, 36, -100), V3(150, 34, -20), V3(100, 36, 36), V3(50, 38, 50), V3(15, 38, 36), V3(0, 38, 20)}
 -- the long fat tail: a spline of balls, thick at the Mouth and thin at the tip; control points in the Mouth's local space (s = 1)
-local TAIL = {V3(0, 22, -80), V3(0, 22, -96), V3(-6, 14, -150), V3(-55, -4, -205), V3(-62, -24, -285), V3(8, -34, -340), V3(84, -22, -322), V3(104, -4, -270), V3(98, 5, -228), V3(96, 7, -214)}
-local function spline(pts, t)
+P.TAIL = {V3(0, 22, -80), V3(0, 22, -96), V3(-6, 14, -150), V3(-55, -4, -205), V3(-62, -24, -285), V3(8, -34, -340), V3(84, -22, -322), V3(104, -4, -270), V3(98, 5, -228), V3(96, 7, -214)}
+function P.spline(pts, t)
 	local n = #pts - 3
 	local i = math.min(n, math.floor(t * n) + 1)
 	local u = t * n - (i - 1)
@@ -190,12 +209,9 @@ local function spline(pts, t)
 end
 local function tail(parent, o)
 	local g = group(parent, "Tail")
-	local pts = {}
-	for i, p in ipairs(TAIL) do pts[i] = p end
-	table.insert(pts, 1, TAIL[1] * 2 - TAIL[2])
-	table.insert(pts, TAIL[#TAIL] * 2 - TAIL[#TAIL - 1])
+	local pts = P.ext(P.TAIL)
 	local samples = {}
-	for i = 0, 400 do samples[i] = spline(pts, i / 400) end
+	for i = 0, 400 do samples[i] = P.spline(pts, i / 400) end
 	local acc, last, k = 0, samples[0], 0
 	local function dia(t) return 58 + (10 - 58) * t ^ 0.8 end
 	local len = 0
@@ -207,25 +223,28 @@ local function tail(parent, o)
 		if run - acc >= math.max(2, dia(t) * 0.3) then
 			acc = run; ringN += 1
 			local ridge = ringN % 4 == 0
-			ball(g, dia(t) * (ridge and 1.06 or 1), (o * CF(samples[i])).Position, ridge and RED2 or RED, nil, "Tail")
+			local d = dia(t) * (ridge and 1.06 or 1)
+			local b = ball(g, d, (o * CF(samples[i])).Position, ridge and RED2 or RED, nil, "Tail")
+			b:SetAttribute("Sp", i / 400); b:SetAttribute("Dia", d)
 		end
 	end
-	ball(g, 15, (o * CF(samples[400])).Position, C3(255, 178, 192), nil, "TailTip")
+	local tip = ball(g, 15, (o * CF(samples[400])).Position, C3(255, 178, 192), nil, "TailTip")
+	tip:SetAttribute("Sp", 1); tip:SetAttribute("Dia", 15)
 	return g, len
 end
 
 ---------------------------------------------------------------- bikes and riders
 P.BIKE_COLORS = {C3(255, 206, 54), C3(255, 140, 40), C3(84, 200, 92), C3(150, 96, 220), C3(255, 130, 176), C3(246, 246, 240), C3(60, 190, 200), C3(70, 130, 240)}
-P.SEAT, P.BB = V3(0, 2.8, -1.0), V3(0, 1.35, -0.2)
+P.SEAT, P.BB = V3(0, 2.56, -1.0), V3(0, 1.5, -0.2)
 local WHEEL_D = 3.0
-local function wheel(parent, cf)
+local function wheel(parent, cf, kind)
 	local w = group(parent, "Wheel")
-	cyl(w, 0.55, WHEEL_D, cf, C3(34, 34, 40), Enum.Material.SmoothPlastic, "Tire")
-	cyl(w, 0.58, WHEEL_D - 0.7, cf, C3(226, 230, 236), Enum.Material.Metal, "Rim")
-	cyl(w, 0.7, 0.55, cf, C3(60, 62, 70), nil, "Hub")
+	cyl(w, 0.55, WHEEL_D, cf, C3(34, 34, 40), Enum.Material.SmoothPlastic, "Tire"):SetAttribute("K", "body")
+	cyl(w, 0.58, WHEEL_D - 0.7, cf, C3(226, 230, 236), Enum.Material.Metal, "Rim"):SetAttribute("K", "body")
+	cyl(w, 0.7, 0.55, cf, C3(60, 62, 70), nil, "Hub"):SetAttribute("K", "body")
 	for i = 0, 2 do
 		for _, sx in ipairs({-0.31, 0.31}) do
-			part(w, V3(0.1, WHEEL_D - 0.9, 0.1), cf * CF(sx, 0, 0) * A(i * 60), C3(90, 94, 104), Enum.Material.Metal, "Spoke")
+			part(w, V3(0.1, WHEEL_D - 0.9, 0.1), cf * CF(sx, 0, 0) * A(i * 60), C3(90, 94, 104), Enum.Material.Metal, "Spoke"):SetAttribute("K", kind)
 		end
 	end
 	return w
@@ -234,22 +253,23 @@ end
 local function bike(parent, cf, color, name)
 	local m = group(parent, name or "Bike")
 	local function w(a) return (cf * CF(a)).Position end
-	local bb, seat, head = P.BB, V3(0, 2.75, -1.0), V3(0, 2.95, 1.45)
+	local bb, seat, head = P.BB, V3(0, 2.5, -1.0), V3(0, 2.75, 1.45)
 	local rear, front = V3(0, 1.5, -2.2), V3(0, 1.5, 2.2)
 	local function r(a, b, d, c) rod(m, w(a), w(b), d, c or color, Enum.Material.SmoothPlastic, "Frame") end
 	r(bb, seat, 0.3); r(seat, head, 0.3); r(bb, head, 0.34); r(bb, rear, 0.24); r(seat, rear, 0.22)
 	r(head + V3(0, 0.1, 0.05), front, 0.26, C3(70, 74, 86))
-	r(head, V3(0, 3.5, 1.3), 0.26, C3(70, 74, 86))
-	cyl(m, 2.1, 0.22, cf * CF(0, 3.55, 1.3), C3(70, 74, 86), nil, "Bar")
-	for _, sx in ipairs({-1.1, 1.1}) do cyl(m, 0.55, 0.36, cf * CF(sx, 3.55, 1.3), C3(30, 30, 34), nil, "Grip") end
-	part(m, V3(0.75, 0.32, 1.5), cf * CF(0, 2.95, -1.05), C3(36, 36, 44), nil, "Saddle")
-	wheel(m, cf * CF(0, 1.5, -2.2)); wheel(m, cf * CF(0, 1.5, 2.2))
-	cyl(m, 0.2, 1.1, cf * CF(0.38, 1.35, -0.2), C3(60, 62, 70), Enum.Material.Metal, "Ring")
+	r(head, V3(0, 3.35, 1.3), 0.26, C3(70, 74, 86))
+	cyl(m, 2.1, 0.22, cf * CF(0, 3.35, 1.3), C3(70, 74, 86), nil, "Bar")
+	for _, sx in ipairs({-1.1, 1.1}) do cyl(m, 0.55, 0.36, cf * CF(sx, 3.35, 1.3), C3(30, 30, 34), nil, "Grip") end
+	part(m, V3(0.75, 0.32, 1.5), cf * CF(0, 2.65, -1.05), C3(36, 36, 44), nil, "Saddle")
+	wheel(m, cf * CF(0, 1.5, -2.2), "wR"); wheel(m, cf * CF(0, 1.5, 2.2), "wF")
+	cyl(m, 0.2, 1.1, cf * CF(0.38, 1.5, -0.2), C3(60, 62, 70), Enum.Material.Metal, "Ring")
 	for _, side in ipairs({-1, 1}) do
-		local pedal = V3(side * 0.55, 1.35 + side * 0.55, -0.2 + side * 0.7)
-		rod(m, w(V3(side * 0.42, 1.35, -0.2)), w(pedal), 0.16, C3(60, 62, 70), nil, "Crank")
-		part(m, V3(0.75, 0.12, 0.5), cf * CF(pedal), C3(30, 30, 34), nil, "Pedal")
+		local pedal = V3(side * 0.55, 1.5 + side * 0.318, -0.2 + side * 0.318)
+		rod(m, w(V3(side * 0.42, 1.5, -0.2)), w(pedal), 0.16, C3(60, 62, 70), nil, "Crank"):SetAttribute("K", "crank")
+		part(m, V3(0.75, 0.12, 0.5), cf * CF(pedal), C3(30, 30, 34), nil, "Pedal"):SetAttribute("K", "pedal")
 	end
+	m:SetAttribute("Home", cf)
 	return m
 end
 -- seated on the bike, hands on the bar, one foot forward on its pedal (guessed joints: the exact solve is Step 2)
@@ -274,12 +294,13 @@ local function crowd(root)
 		for li = 0, P.LANES - 1 do
 			local x = (li - 5) * 5.4 + r:NextNumber(-0.4, 0.4)
 			local z = P.ROW0 + row * P.STEP + r:NextNumber(-0.6, 0.6) + (li % 2) * 1.8
-			if (row == 0 and li >= 4 and li <= 6) or (row <= 2 and li == 5) then continue end -- Dad, Sam, Juno and the first camera's lane
+			if (row == 0 and ((li >= 4 and li <= 6) or li >= 9)) or (row <= 2 and li == 5) then continue end -- Dad, Sam, Juno and the first camera's lane
 			used += 1
 			local bcf = CF(P.at(x, 0, z))
-			local b = bike(g, bcf, P.BIKE_COLORS[(used + row) % #P.BIKE_COLORS + 1], "Bike" .. used)
+			local baker = row == 0 and li == 3
+			local b = bike(g, bcf, baker and C3(246, 246, 240) or P.BIKE_COLORS[(used + row) % #P.BIKE_COLORS + 1], baker and "BakerBike" or "Bike" .. used)
 			local face = row < 6 and (r:NextInteger(0, 1) == 0 and "worried" or "determined") or nil
-			local m = rider(b, LOOKS_OF[(used + li) % #LOOKS_OF + 1], bcf, (used % 2 == 0) and P.RIDE or P.RIDE2, face, "Rider" .. used)
+			local m = rider(b, baker and "Baker" or LOOKS_OF[(used + li) % #LOOKS_OF + 1], bcf, (used % 2 == 0) and P.RIDE or P.RIDE2, face, baker and "Baker" or "Rider" .. used)
 			K.lighten(m)
 		end
 	end
@@ -293,6 +314,63 @@ local function heroes(root)
 		rider(b, h[1], bcf, h[5], h[4], h[1])
 	end
 	return g
+end
+
+---------------------------------------------------------------- faces and the play state
+-- a face made once on its own plate; the motion script only MOVES plates (like B3R.face)
+function P.face(head, preset)
+	local BF = require(RS.BoldFace)
+	local old = head:FindFirstChild("BoldPlate"); if old then old:Destroy() end
+	BF.apply(head, preset, 0)
+	local pl = head.BoldPlate
+	for _, w in ipairs(pl:GetChildren()) do if w:IsA("WeldConstraint") then w:Destroy() end end
+	pl.Anchored = true; pl.Name = "Face_" .. preset
+	return {plate = pl, gui = pl.Bold, offset = head.CFrame:ToObjectSpace(pl.CFrame)}
+end
+local function sign(parent)
+	return K.board(parent, CF(P.at(0, 9.4, P.ROW0 - 0.9)) * A(0, 180, 0), "KEEP\nPEDALING")
+end
+-- everything that moves besides bikes: the Mouth (size 1) and tail, the sign, the bell, thrown things, falling road, the burp
+function P.play()
+	local root = workspace.Set.B3B
+	local old = root:FindFirstChild("Act"); if old then old:Destroy() end
+	local act = group(root, "Act")
+	local o = CF(P.at(0, 0, P.Z0 - 8))
+	mouth(act, o, 1)
+	tail(act, o)
+	sign(act)
+	local bell = group(act, "Bell")
+	local GOLD = C3(255, 200, 60)
+	blob(bell, V3(1.0, 0.8, 1.0), CF(P.at(0, 40, 0)), GOLD, Enum.Material.Metal, "BellDome")
+	cyl(bell, 0.12, 1.1, CF(P.at(0, 39.6, 0)) * A(0, 0, 90), C3(200, 150, 40), Enum.Material.Metal, "BellRim")
+	ball(bell, 0.28, P.at(0, 39.4, 0), C3(90, 60, 30), nil, "BellKnob")
+	local things = group(act, "Things")
+	local r = Random.new(3)
+	local cols = {C3(214, 74, 66), C3(62, 118, 200), C3(238, 178, 50), C3(86, 156, 92), C3(142, 90, 180), C3(232, 126, 52)}
+	for i = 1, 24 do
+		local k = i % 3
+		if k == 0 then -- school bag
+			local b = blob(things, V3(1.5, 1.9, 0.95), CF(P.at(0, 50, 0)), cols[r:NextInteger(1, 6)], Enum.Material.Fabric, "Bag" .. i)
+			b:SetAttribute("Kind", "bag")
+		elseif k == 1 then -- boot
+			local b = part(things, V3(0.85, 1.6, 1.9), CF(P.at(0, 50, 0)), C3(120, 78, 44), Enum.Material.Leather, "Boot" .. i)
+			b:SetAttribute("Kind", "boot")
+		else -- lunch box
+			local b = part(things, V3(1.7, 1.15, 0.8), CF(P.at(0, 50, 0)), cols[r:NextInteger(1, 6)], Enum.Material.Metal, "Box" .. i)
+			b:SetAttribute("Kind", "box")
+		end
+	end
+	local chunks = group(act, "Chunks")
+	for i = 1, 14 do
+		local w = r:NextNumber(1.5, 3.2)
+		part(chunks, V3(w, w * 0.5, w * 0.9), CF(P.at(0, 50, 0)), i % 3 == 0 and CURB or DECK, Enum.Material.Asphalt, "Chunk" .. i)
+	end
+	local puff = group(act, "Puff")
+	for i = 1, 9 do
+		blob(puff, V3(1, 1, 1), CF(P.at(0, 50, 0)), i % 2 == 0 and C3(255, 255, 255) or C3(255, 236, 244), nil, "Puff" .. i)
+	end
+	B.light("morning")
+	return #act:GetDescendants()
 end
 
 ---------------------------------------------------------------- stills
