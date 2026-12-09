@@ -1,0 +1,422 @@
+[
+ {
+  "line": 1,
+  "k": 1,
+  "start": 0.0,
+  "stop": 1.0,
+  "words": "a giant wind-up"
+ },
+ {
+  "line": 1,
+  "k": 2,
+  "start": 1.0,
+  "stop": 1.95,
+  "words": "ballerina starts"
+ },
+ {
+  "line": 1,
+  "k": 3,
+  "start": 1.95,
+  "stop": 3.0,
+  "words": "her music at six and"
+ },
+ {
+  "line": 1,
+  "k": 4,
+  "start": 3.0,
+  "stop": 3.9,
+  "words": "whoever stops dancing"
+ },
+ {
+  "line": 1,
+  "k": 5,
+  "start": 3.9,
+  "stop": 5.058,
+  "words": "goes into her box"
+ },
+ {
+  "line": 2,
+  "k": 1,
+  "start": 5.058,
+  "stop": 6.058,
+  "words": "she took my dad"
+ },
+ {
+  "line": 2,
+  "k": 2,
+  "start": 6.058,
+  "stop": 7.158,
+  "words": "last year so now mom and"
+ },
+ {
+  "line": 2,
+  "k": 3,
+  "start": 7.158,
+  "stop": 8.168,
+  "words": "i dance side by side"
+ },
+ {
+  "line": 3,
+  "k": 1,
+  "start": 8.168,
+  "stop": 9.668,
+  "words": "this morning my shoe flew off"
+ },
+ {
+  "line": 3,
+  "k": 2,
+  "start": 9.668,
+  "stop": 10.468,
+  "words": "and the ballerina"
+ },
+ {
+  "line": 3,
+  "k": 3,
+  "start": 10.468,
+  "stop": 11.268,
+  "words": "twirled round"
+ },
+ {
+  "line": 3,
+  "k": 4,
+  "start": 11.268,
+  "stop": 12.566,
+  "words": "and pointed straight at me"
+ },
+ {
+  "line": 4,
+  "k": 1,
+  "start": 12.566,
+  "stop": 13.566,
+  "words": "don't stop mom"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 13.566,
+  "stop": 14.266,
+  "words": "cried and she"
+ },
+ {
+  "line": 4,
+  "k": 3,
+  "start": 14.266,
+  "stop": 14.876,
+  "words": "spun me away"
+ },
+ {
+  "line": 5,
+  "k": 1,
+  "start": 14.876,
+  "stop": 16.126,
+  "words": "each time the ballerina"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 16.126,
+  "stop": 17.176,
+  "words": "twirled the golden key"
+ },
+ {
+  "line": 5,
+  "k": 3,
+  "start": 17.176,
+  "stop": 18.212,
+  "words": "in her back clicked"
+ },
+ {
+  "line": 6,
+  "k": 1,
+  "start": 18.212,
+  "stop": 19.212,
+  "words": "by noon two hundred"
+ },
+ {
+  "line": 6,
+  "k": 2,
+  "start": 19.212,
+  "stop": 19.962,
+  "words": "dancers were"
+ },
+ {
+  "line": 6,
+  "k": 3,
+  "start": 19.962,
+  "stop": 20.611,
+  "words": "down to ninety"
+ },
+ {
+  "line": 7,
+  "k": 1,
+  "start": 20.611,
+  "stop": 21.711,
+  "words": "then mom's ankle"
+ },
+ {
+  "line": 7,
+  "k": 2,
+  "start": 21.711,
+  "stop": 22.711,
+  "words": "began to wobble and the"
+ },
+ {
+  "line": 7,
+  "k": 3,
+  "start": 22.711,
+  "stop": 23.711,
+  "words": "ballerina bent down"
+ },
+ {
+  "line": 7,
+  "k": 4,
+  "start": 23.711,
+  "stop": 24.728,
+  "words": "with her hand open"
+ },
+ {
+  "line": 8,
+  "k": 1,
+  "start": 24.728,
+  "stop": 25.728,
+  "words": "stamp i shouted"
+ },
+ {
+  "line": 8,
+  "k": 2,
+  "start": 25.728,
+  "stop": 26.528,
+  "words": "shake her"
+ },
+ {
+  "line": 8,
+  "k": 3,
+  "start": 26.528,
+  "stop": 27.466,
+  "words": "until she breaks"
+ },
+ {
+  "line": 9,
+  "k": 1,
+  "start": 27.466,
+  "stop": 28.666,
+  "words": "we all stamped together"
+ },
+ {
+  "line": 9,
+  "k": 2,
+  "start": 28.666,
+  "stop": 29.466,
+  "words": "and the square boomed"
+ },
+ {
+  "line": 9,
+  "k": 3,
+  "start": 29.466,
+  "stop": 30.265,
+  "words": "like a drum"
+ },
+ {
+  "line": 10,
+  "k": 1,
+  "start": 30.265,
+  "stop": 31.565,
+  "words": "the ballerina thought we were"
+ },
+ {
+  "line": 10,
+  "k": 2,
+  "start": 31.565,
+  "stop": 32.665,
+  "words": "clapping curtsied"
+ },
+ {
+  "line": 10,
+  "k": 3,
+  "start": 32.665,
+  "stop": 33.265,
+  "words": "and played twice"
+ },
+ {
+  "line": 10,
+  "k": 4,
+  "start": 33.265,
+  "stop": 33.831,
+  "words": "as fast"
+ },
+ {
+  "line": 11,
+  "k": 1,
+  "start": 33.831,
+  "stop": 34.831,
+  "words": "sam i can't said"
+ },
+ {
+  "line": 11,
+  "k": 2,
+  "start": 34.831,
+  "stop": 35.852,
+  "words": "mom and she stopped"
+ },
+ {
+  "line": 12,
+  "k": 1,
+  "start": 35.852,
+  "stop": 36.752,
+  "words": "the huge fingers"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 36.752,
+  "stop": 37.66,
+  "words": "closed around her"
+ },
+ {
+  "line": 13,
+  "k": 1,
+  "start": 37.66,
+  "stop": 38.86,
+  "words": "i leapt into the ballerina's"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 38.86,
+  "stop": 39.96,
+  "words": "other hand and shouted"
+ },
+ {
+  "line": 13,
+  "k": 3,
+  "start": 39.96,
+  "stop": 40.911,
+  "words": "dance with me"
+ },
+ {
+  "line": 14,
+  "k": 1,
+  "start": 40.911,
+  "stop": 42.211,
+  "words": "her whole face lit up because"
+ },
+ {
+  "line": 14,
+  "k": 2,
+  "start": 42.211,
+  "stop": 42.911,
+  "words": "nobody had"
+ },
+ {
+  "line": 14,
+  "k": 3,
+  "start": 42.911,
+  "stop": 43.652,
+  "words": "ever asked"
+ },
+ {
+  "line": 15,
+  "k": 1,
+  "start": 43.652,
+  "stop": 44.652,
+  "words": "round we went until"
+ },
+ {
+  "line": 15,
+  "k": 2,
+  "start": 44.652,
+  "stop": 45.852,
+  "words": "i could reach her key"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 45.852,
+  "stop": 47.166,
+  "words": "and i yanked it the other way"
+ },
+ {
+  "line": 16,
+  "k": 1,
+  "start": 47.166,
+  "stop": 48.266,
+  "words": "it rattled backwards"
+ },
+ {
+  "line": 16,
+  "k": 2,
+  "start": 48.266,
+  "stop": 49.566,
+  "words": "the music slowed"
+ },
+ {
+  "line": 16,
+  "k": 3,
+  "start": 49.566,
+  "stop": 50.366,
+  "words": "and the lid of the"
+ },
+ {
+  "line": 16,
+  "k": 4,
+  "start": 50.366,
+  "stop": 51.25,
+  "words": "box sprang open"
+ },
+ {
+  "line": 17,
+  "k": 1,
+  "start": 51.25,
+  "stop": 52.35,
+  "words": "out came mom then"
+ },
+ {
+  "line": 17,
+  "k": 2,
+  "start": 52.35,
+  "stop": 53.25,
+  "words": "the others and"
+ },
+ {
+  "line": 17,
+  "k": 3,
+  "start": 53.25,
+  "stop": 54.25,
+  "words": "last of all dad still"
+ },
+ {
+  "line": 17,
+  "k": 4,
+  "start": 54.25,
+  "stop": 55.088,
+  "words": "dancing"
+ },
+ {
+  "line": 18,
+  "k": 1,
+  "start": 55.088,
+  "stop": 56.288,
+  "words": "he's been home a week now"
+ },
+ {
+  "line": 18,
+  "k": 2,
+  "start": 56.288,
+  "stop": 57.488,
+  "words": "and we still can't get him"
+ },
+ {
+  "line": 18,
+  "k": 3,
+  "start": 57.488,
+  "stop": 58.488,
+  "words": "to stop"
+ },
+ {
+  "line": 18,
+  "k": 4,
+  "start": 58.488,
+  "stop": 59.7,
+  "words": ""
+ }
+]
