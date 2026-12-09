@@ -1,0 +1,6 @@
+# Keep Pulling: hand-off (2026-12-10)
+- Script APPROVED by the user 2026-12-10 (`script.txt`, ~58 s, 16 lines). Title: "Never Let Go Of The Rope ☀️". Alternatives: "Our Town Pulls The Sun Uphill ☀️", "Don't Let The Sun Roll Back ☀️". The old version is `script_original.txt`.
+- Why rewritten: YouTube's AI notes (2026-12-10) say the opening decides stayed %. Pushing 53.76, Rocking 63.07, Climbing 30.33 vs older rule-hook Shorts 74-79 (numbers are in retention.csv). Line 1 now opens with the rule and a number, and frame 1 shows the rope, the sun and the crowd with "NEVER LET GO OF THE ROPE" as in-world text (word for word the title). This is a bet: judge it on stayed % at 48 h vs the 61% bar.
+- NEXT: gate.py, then a LOOK TEST (stills for the user to approve: the sun, the rope, the hill road, the oak, the square, the dark) before any build. Reuse the Keep Dancing set pieces (B3D crowd, B3DM engine, `Part.lua` pattern) where possible.
+- COST RULES (user 2026-12-10: Keep Dancing took ~8 h, ~510 calls, 6 advisor rounds): at most 2 advisor rounds (plan + one contact sheet before the take), check ~12 key/moving shots not all 60, restart play between the 8 s test and the full take, change angle before distance when a subject is small. See memory cost-and-time-limit.md and IMPROVEMENTS.md (Keep Dancing entry).
+- Commits carry no Claude attribution (CLAUDE.md).
