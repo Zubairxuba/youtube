@@ -379,6 +379,100 @@ function P.stage(n)
 	return P.O + d.cam, P.O + d.look, d.fov
 end
 
+---------------------------------------------------------------- the state Play starts from (B3DM moves everything from here)
+P.HATCH = V3(22, 37, 14)
+P.CROWD, P.REAL = 200, 55
+local function stopperLook(m)
+	for _, d in ipairs(m:GetDescendants()) do
+		if d:IsA("Shirt") then d:Destroy() end
+		if d:IsA("BasePart") and (d.Name == "UpperTorso" or d.Name == "LowerTorso" or d.Name == "LeftUpperArm" or d.Name == "RightUpperArm" or d.Name == "LeftLowerArm" or d.Name == "RightLowerArm") then d.Color = C3(255, 120, 20) end
+	end
+end
+local function crowdPlay(root)
+	local g = group(root, "Crowd")
+	local r = Random.new(11)
+	local cand = {}
+	for z = -52, 118, 10.5 do
+		for x = -108, 108, 10.5 do
+			local px, pz = x + r:NextNumber(-2.5, 2.5) + (math.floor(z / 10.5) % 2) * 5, z + r:NextNumber(-2.5, 2.5)
+			local nearBox = math.abs(px) < 48 and math.abs(pz) < 42
+			local lane = math.abs(px) < 16 and pz > 50 and pz < 112
+			if px * px + pz * pz < 112 * 112 and not nearBox and not lane then cand[#cand + 1] = Vector2.new(px, pz) end
+		end
+	end
+	for i = #cand, 2, -1 do local j = r:NextInteger(1, i); cand[i], cand[j] = cand[j], cand[i] end
+	local n = math.min(#cand, P.CROWD + 1)
+	local hatch = Vector2.new(P.HATCH.X, P.HATCH.Z)
+	local stopper = Vector2.new(-22, 52)
+	-- who leaves: group A (110) at line 6 away from the heroes' ground, group B (30) at line 10 near the box, the rest stay; one orange stopper
+	local order = {}
+	for i = 1, n do order[i] = i end
+	local picked, a, b = {}, 0, 0
+	table.sort(order, function(x, y) return (cand[x] - hatch).Magnitude < (cand[y] - hatch).Magnitude end)
+	for _, i in ipairs(order) do
+		if b < 30 and (cand[i] - Vector2.new(0, 70)).Magnitude > 34 then picked[i] = "B"; b += 1 end
+	end
+	for i = 1, n do
+		if not picked[i] and a < 110 and (cand[i] - Vector2.new(0, 78)).Magnitude > 30 and (cand[i] - stopper).Magnitude > 12 then picked[i] = "A"; a += 1 end
+	end
+	local real = 0
+	local si
+	for i = 1, n do if (cand[i] - stopper).Magnitude < (si and (cand[si] - stopper).Magnitude or 1e9) then si = i end end
+	picked[si] = "S"
+	local ea, eb = 0, 0
+	for i = 1, n do
+		local c = cand[i]
+		local m
+		local close = (c - Vector2.new(0, 80)).Magnitude < 44 or picked[i] == "S" or ((c - hatch).Magnitude < 60)
+		if close and real < P.REAL then
+			real += 1
+			m = K.person(g, LOOKS_OF[real % #LOOKS_OF + 1], P.at(c.X, 0, c.Y), -1, dancePose(r), r:NextInteger(0, 2) == 0 and "worried" or "determined", "D" .. i)
+			K.lighten(m)
+			for _, bb in ipairs(m:GetDescendants()) do if bb:IsA("BillboardGui") then bb:Destroy() end end
+			if picked[i] == "S" then stopperLook(m) end
+			turn(m, r:NextInteger(-40, 40))
+		else
+			m = K.standIn(g, P.at(c.X, 0, c.Y), -150, r)
+			local at = CF(P.at(c.X, 0, c.Y)); m:PivotTo(at * A(0, 180 + r:NextInteger(-35, 35)) * at:Inverse() * m:GetPivot())
+		end
+		m.Name = "D" .. i
+		local kind = picked[i]
+		m:SetAttribute("Kind", kind or "K")
+		if kind == "A" then ea += 1; m:SetAttribute("Exit", 18.95 + (ea - 1) * 1.15 / 110); m:SetAttribute("Back", 51.6 + r:NextNumber(0, 2.2))
+		elseif kind == "B" then eb += 1; m:SetAttribute("Exit", 30.9 + (eb - 1) * 1.7 / 30); m:SetAttribute("Back", 51.6 + r:NextNumber(0, 2.2))
+		elseif kind == "S" then m:SetAttribute("Exit", 3.3); m:SetAttribute("Back", 53.0) end
+	end
+	return g
+end
+
+function P.play()
+	local root = workspace.Set.B3D
+	for _, name in ipairs({"Crowd", "Act", "Heroes", "Extras"}) do local o = root:FindFirstChild(name); if o then o:Destroy() end end
+	crowdPlay(root)
+	local act, heroes = group(root, "Act"), group(root, "Heroes")
+	musicBox(act, 0); sign(act)
+	local x = group(root, "Extras")
+	-- the counter plaque on the box front
+	local pl = part(x, V3(17, 8, 0.5), CF(P.at(25, 7.5, 30.6)), C3(30, 18, 24), Enum.Material.SmoothPlastic, "Plaque")
+	local gui = Instance.new("SurfaceGui"); gui.Face = Enum.NormalId.Back; gui.SizingMode = Enum.SurfaceGuiSizingMode.PixelsPerStud; gui.PixelsPerStud = 60; gui.LightInfluence = 0; gui.Parent = pl
+	local t = Instance.new("TextLabel"); t.Name = "Count"; t.Size = UDim2.fromScale(1, 1); t.BackgroundTransparency = 1; t.Text = "200"; t.TextScaled = true
+	t.Font = Enum.Font.LuckiestGuy; t.TextColor3 = GOLD; t.Parent = gui
+	pl.CFrame = CF(P.at(25, 7.5, 30.6)) * A(0, 180)
+	part(x, V3(18.6, 9.6, 0.4), CF(P.at(25, 7.5, 30.3)), GOLD, Enum.Material.Metal, "PlaqueFrame")
+	part(x, V3(18, 22, 18), CF(P.at(22, 48, 14)), C3(255, 226, 150), Enum.Material.Neon, "Glow").Transparency = 1
+	local shoe = group(x, "Shoe")
+	part(shoe, V3(1.1, 0.7, 2.1), CF(P.at(0, 300, 0)), C3(232, 84, 80), nil, "ShoeTop")
+	part(shoe, V3(1.2, 0.3, 2.2), CF(P.at(0, 299.6, 0)), C3(250, 250, 250), nil, "ShoeSole")
+	local ring = part(x, V3(0.4, 20, 20), CF(P.at(0, 300, 0)) * A(0, 0, 90), C3(226, 206, 178), Enum.Material.SmoothPlastic, "Ring"); ring.Shape = Enum.PartType.Cylinder; ring.Transparency = 1
+	for i = 1, 24 do ball(x, 1.4, P.at(0, 300 + i, 0), C3(255, 236, 160), Enum.Material.Neon, "Spark") end
+	for _, h in ipairs({"Sam", "Mom", "Dad"}) do
+		K.person(heroes, h, P.at(0, 0, 0), 1, {}, nil)
+	end
+	for _, d in ipairs(root:GetDescendants()) do if d:IsA("BillboardGui") then d:Destroy() end end
+	P.windows(false)
+	return #root:GetDescendants()
+end
+
 function P.build()
 	rng = Random.new(7)
 	local set = workspace.Set
