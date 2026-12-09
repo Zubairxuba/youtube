@@ -1,4 +1,4 @@
-"""Sound + final video for "Keep Pedaling". Run with studio/venv/bin/python.
+"""Sound + final video for "Keep Dancing". Run with studio/venv/bin/python.
 
   assemble.py audio   # exact owned files (Sonniss GDC, Kenney CC0) + polished voice -> final/full_audio.wav
   assemble.py video   # final/take1.mp4 (screen recording, one white sync flash 0.5 s before t=0) -> full_video.mp4
@@ -36,46 +36,40 @@ LOW = "asetrate=48000*{},aresample=48000,"
 
 
 def cues():
-    """(file name part, at s, length s, peak dB, extra filter, skip s into the file, is a bed). Near-silent on purpose: the Mouth's noises,
-    a quiet chain tick, ONE bell at ding4 and ONE at ring12 (BUILD_PROMPT)."""
+    """(file name part, at s, length s, peak dB, extra filter, skip s into the file, is a bed). Quiet on purpose; the voice stays on top."""
     c = []
     def one(name, at, secs, peak, extra="", skip=0.0): c.append((name, at, secs, peak, extra, skip, False))
-    rnd = random.Random(5)
-    # chain tick: stops while the Mouth feeds (stops1 .. bites2 + 0.6), then comes back thinner
-    for a_, b_, peak in ((0.2, E["stops1"], -31), (E["bites2"] + 0.6, END - 1.2, -35)):
-        t = a_
-        while t < b_:
-            one("click_0.15", t, 0.15, peak + rnd.uniform(-2, 1))
-            t += 0.31 * rnd.uniform(0.85, 1.15)
-    LO = "lowpass=f=1200,"
-    one("bite_0.4", E["eating1"], 0.4, -16)
-    one("creak_1.3", E["stops1"], 1.3, -18)
-    one("crunch_0.28", E["dinner1"], 0.28, -10); one("bite_0.4", E["dinner1"] + 0.02, 0.4, -11)
-    one("crunch_0.28", E["bites2"], 0.28, -11); one("Dinosaur Eating Meat 01", E["bites2"], 1.6, -17, LO, 2.0)
-    one("lib_whoosh_0.7", E["tail2"], 0.7, -21, LO)
-    one("bell_1.6", E["ding4"], 1.6, -9)                                         # the ONE bell
-    one("pop_0.2", E["snap4"], 0.2, -12)
-    one("lib_whoosh_0.7", E["threw6"], 0.7, -17, LO)
-    one("fthud_0.6", E["throat6"], 0.6, -17)
-    one("slurp_0.9", E["gulp7"], 0.9, -13)
-    one("slurp_0.9", E["lick7"], 0.9, -17, "asetrate=48000*1.15,aresample=48000,")
-    one("swell_2.5", E["grew7"], 2.5, -18); one("boom_3", E["grew7"], 1.8, -15, "lowpass=f=300,")
-    one("snuff_0.9", E["burp8"], 0.9, -10, "asetrate=48000*0.7,aresample=48000,")
-    one("lib_whoosh_0.7", E["fast8"], 0.7, -15, LO)
-    one("fthud_0.6", E["hit9"], 0.6, -9); one("impactSoft_heavy_001", E["hit9"], 0.5, -9)
-    one("slide_1.3", E["slide9"], 1.3, -13)
-    one("tug_0.2", E["grab10"], 0.2, -10)
-    one("creak_1.3", E["open10"], 1.3, -15); one("swell_2.5", E["open10"], 2.5, -20)
-    one("revwhoosh_0.8", E["snatch12"], 0.8, -11)
-    one("lib_whoosh_0.7", E["race12"], 0.7, -15, LO)
-    one("clack_0.25", E["teeth12"], 0.25, -9); one("clack_0.25", E["teeth12"] + 0.1, 0.25, -11)
-    one("bell_1.6", E["ring12"], 1.6, -9)                                        # the other bell
-    one("lib_whoosh_0.7", E["whip13"], 0.7, -9)
-    one("bite_0.4", E["bit13"], 0.4, -8); one("crunch_0.28", E["bit13"], 0.28, -9)
-    one("Dinosaur Eating Meat 01", E["chew14"], 1.2, -17, LO, 6.0)
-    one("slurp_0.9", E["swallow14"], 0.9, -11)
-    one("Dinosaur Eating Meat 01", E["chew14b"], 1.2, -18, LO, 9.0)
-    one("clack_0.25", E["lips14"], 0.25, -13)
+    LO = "lowpass=f=1500,"
+    one("tick_1.5", E["open"], 0.8, -26); one("tick_1.5", E["starts1"], 1.0, -22, "", 0.0); one("tug_0.2", E["starts1"] + 0.4, 0.2, -20)
+    one("tick_1.5", E["stops1"], 0.8, -24)
+    one("fthud_0.6", E["box1"], 0.6, -14)
+    one("lib_whoosh_0.7", E["took2"], 0.7, -21, LO)
+    one("lib_whoosh_0.7", E["twirl3"], 0.7, -18, LO)
+    one("stinger_1.5", E["point3"], 1.4, -20)
+    one("lib_whoosh_0.7", E["spun4"], 0.7, -21, LO)
+    one("clack_0.25", E["click5"], 0.25, -11); one("click_0.15", E["click5"] + 0.12, 0.15, -14)
+    one("dong_2.2", E["noon6"], 2.0, -17); one("fthud_0.6", E["ninety6"], 0.6, -16)
+    one("creak_1.3", E["wobble7"], 1.3, -19); one("lib_whoosh_0.7", E["bent7"], 0.7, -22, LO)
+    one("swell_2.5", E["hand7"], 2.0, -21)
+    one("step_0.45", E["stamp8"], 0.45, -10); one("fthud_0.6", E["stamp8"], 0.6, -13)
+    one("tick_1.5", E["breaks8"], 0.8, -24)
+    one("step_0.45", E["stamped9"], 0.45, -9); one("fthud_0.6", E["stamped9"], 0.6, -11)
+    one("boom_3", E["boomed9"], 2.2, -13, "lowpass=f=400,")
+    one("lib_whoosh_0.7", E["curtsy10"], 0.7, -22, LO)
+    one("revwhoosh_0.8", E["twice10"], 0.8, -17); one("lib_whoosh_0.7", E["twice10"] + 0.2, 0.7, -17, LO)
+    one("tick_1.5", E["stopped11"], 0.8, -22)
+    one("clack_0.25", E["closed12"], 0.25, -10); one("tug_0.2", E["closed12"] + 0.05, 0.2, -14)
+    one("lib_whoosh_0.7", E["leapt13"], 0.7, -20, LO)
+    one("stinger_1.5", E["dance13"], 1.4, -20)
+    one("chime_3", E["lit14"], 2.4, -14)
+    one("lib_whoosh_0.7", E["round15"], 0.7, -18, LO)
+    one("clack_0.25", E["yank15"], 0.25, -10); one("tug_0.2", E["yank15"] + 0.02, 0.2, -10)
+    one("chain_0.9", E["rattle16"], 0.9, -17); one("buzz_1.4", E["rattle16"] + 0.1, 1.2, -24)
+    one("tick_3", E["slow16"], 1.2, -24)
+    one("pop_0.2", E["sprang16"], 0.2, -9); one("glass_1.2", E["sprang16"] + 0.02, 1.2, -19); one("bell_1.6", E["sprang16"] + 0.05, 1.5, -15)
+    one("pop_0.2", E["out17"], 0.2, -11); one("flap_0.8", E["out17"] + 0.05, 0.8, -15)
+    one("pop_0.2", E["dad17"], 0.2, -13)
+    one("tick_1.5", E["home18"], 0.8, -24)
     one("endswell_1.6", E["end_swell"], min(1.6, END - E["end_swell"]), -20)
     return c
 
