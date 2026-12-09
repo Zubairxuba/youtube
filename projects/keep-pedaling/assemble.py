@@ -127,7 +127,11 @@ def flash_time(take):
     r = subprocess.run([F.FF, "-i", take, "-vf", "scale=27:48,signalstats,metadata=print:key=lavfi.signalstats.YAVG", "-f", "null", "-"],
                        capture_output=True, text=True).stderr
     frames = re.findall(r"pts_time:([\d.]+)[^\n]*\n[^\n]*YAVG=([\d.]+)", r)
-    return next(float(t) for t, y in frames if float(y) > 200)
+    for t, y in frames:
+        if float(y) > 200: return float(t)
+    # 2026-12-09 take 4: the 3-frame flash was not recorded. Fall back to the first non-black frame (the story start), 0.732 s after the flash (take 2 gave 0.567; cut_sync on take 4 needed a further 0.165 s).
+    print("WARNING: no sync flash in the take; anchoring on the first non-black frame")
+    return next(float(t) for t, y in frames if float(y) > 40) - 0.732
 
 
 # The take is Studio's WHOLE landscape viewport (3144x1932). Two outputs are cut from it:
