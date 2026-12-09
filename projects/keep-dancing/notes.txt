@@ -1,0 +1,7 @@
+Keep Dancing (B3, arm B) - state 2026-12-09
+STEP 1 look test DONE, awaiting the user's OK: reference/visual_gap_2026-12-08/dancing_looktest.jpg
+Set module: roblox/src/B3D.lua (ReplicatedStorage.B3D, origin P.O = (15000,200,6000), set at workspace.Set.B3D). P.build() builds town + crowd; P.stage(1..4) poses a still and returns cam, look, fov.
+Built: round cobblestone plaza, ring of houses, bunting between 12 lamp poles, mountains/trees; giant music box (76x32x60, KEEP DANCING sign on velvet panel, propped open mirror lid, turntable, hatch on top front-right = "her box"); porcelain ballerina (posable: bend, crouch, key angle, raised leg, arms by hand target or pointing direction, face plate via P.face / BoldFace); ~480 dancers (62-70 real avatars near Sam, rest stand-ins).
+Place saved 2026-12-09 (backup roblox/Stage_v1_before_keep-dancing_20261209.rbxl). Lighting restored.
+Known for the plan: crowd is ~480, script says 200 (thin it); Sam is small in still 1 (wide by design, phone crop loses the sign: place the opening camera from Sam's side); hatch people are tiny; the ballerina's key must visibly turn on every twirl and run backwards at the end; Dad must be visible in the box.
+Not done: PLAN.md, Opus plan review, motion module (B3DM), Part/Timeline, voice, shots, rehearsal, take.
