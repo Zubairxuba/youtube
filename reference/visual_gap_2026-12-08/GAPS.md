@@ -84,3 +84,14 @@ that styling into a function and call it after every apply. (2) The "joy" preset
 BoldFace: K.face(..., "joy") would fall back to neutral; move it into BoldFace.lua or pass it. (3) No house is within the
 fist's reach (houses at x +-63, fist about +-30): lines 2 and 4 ("as big as a house", "bigger than our doors") need one
 near the cradle. (4) The open-mouth joy face is not yet checked from three-quarter view.
+
+## Pedaling look test (2026-12-09, stills only; AWAITING the user's OK)
+Pictures: pedaling_looktest.jpg (4 stills, 9:16), pedaling_looktest_wide.jpg (stills 2-4 wide). Module: roblox/src/B3B.lua
+(build(), stage(1-4) = scene + light, returns camera; restore() before a save). Re-grab: stage(n), set the camera in Edit, front Studio
+(show_studio.sh, Mac idle), projects/keep-pedaling/looktest.py n | sheet | wides. Backup roblox/Stage_v1_before_keep-pedaling_20261209.rbxl; place saved.
+Built from parts: road (arm A, hairpin R 70, arm B at x 140, stone piers into the clouds), cloud sea + mountains + sky clouds,
+the Mouth (no eyes; lips, teeth, tongue; size s doubles about the lower lip), its long fat tail (spline of balls, tip beside arm B),
+one bike from parts cloned 200 times (real avatars from the kit, guessed seated pose). Opening: Sam face-on, sign above him, Mouth behind.
+Open: nothing moves; frame rate NOT measured (52k instances); seated pose, hands on bars and feet on pedals are guessed (Step 2: solve
+joints from the rig); Juno shows no hair in the front view; SET_KEEP, B3A/B3BM motion and the Part not done; stills 2-3 show the Mouth
+grown about its lower lip, tail only in still 4; Studio's view gizmo shows in the wide grabs, not in the 9:16 crops.
