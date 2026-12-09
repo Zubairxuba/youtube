@@ -1,0 +1,24 @@
+Build Keep Pedaling (B3, ride stories, arm B). The script (script.txt) is approved by me (2026-12-08). The look is NOT: its world does not exist yet.
+Run python3 channel/gate.py first and ask me for any numbers that are due. Follow WORKFLOW.md.
+Read: the B3 bullet in WORKFLOW.md section G, projects/keep-pedaling/notes.txt (its FRAME 1 / CAST / TWIST lines are from the old long version: redo them at build; the asset codes there are old, use them only as a mood), the Pedaling line in reference/visual_gap_2026-12-08/GAPS.md, roblox/KIT.md K8 and K9, and the Keep Climbing and Keep Rocking entries (2026-12-09) in IMPROVEMENTS.md.
+Step 1, then stop for my OK: a look test. Build the road, the giant Mouth with its long fat tail, the bend where the road doubles back past the tail, and the crowd on bikes, and show me 4 stills. The Mouth has NO EYES (the script says so). Show it before and after it doubles in size, and show the hairpin with the bend and the tail tip in one view.
+Step 2: PLAN.md, one Opus review round, build.
+Reuse, do not rebuild: projects/keep-rocking/ (Part.lua, assemble.py, score.py, scrub.py, check_keys.py and the take scripts as the pattern; empty repairs.json and reframe.json before the first assemble), roblox/src/B3R.lua (set module with the P.face plates for faces, newest pattern), B3RM.lua (client motion module, a pure function of story time), B3A.lua (motion engine), B3P.lua (B3P.kit builds people, crowd, signs). Bikes are not in the kit yet: build one bike from parts, clone it for the crowd. 200 bikes moving: measure the frame rate in the first rehearsal.
+Fixes from Keep Climbing and Keep Rocking that must be applied:
+- Faces: draw each mood once on its own plate and only move it (never redraw or disable). Actor keys use mood=, never face=. A face preset that changes exactly on a cut gave Grandpa a blank first frame in Rocking: show the new mood 0.1 s before the cut. After the take run studio/templates/cutsheet.py and look at the first frame of every shot at full size. READ THE TILE LABELS TWICE before writing repairs.json (Rocking: frame 511 was first typed as 1511).
+- Frames 0 and 1 of the take came out black in Rocking: find the cause, or hold them in repairs.json ([[0, 2]]).
+- Place cameras with scrub.py (frozen story, live head positions) BEFORE the first full rehearsal; check the first and last frame of each shot, not only the middle. Rocking needed exactly one rehearsal pass this way.
+- A push-in moves a share of the distance to the aim point: with a far aim point use k about 0.99.
+- Hand poses: do not guess angles. Solve the arm joints from the rig attachments in Studio (grid search, as for HUSH in projects/keep-rocking/part1/Part.lua).
+- Show cause and effect in the same frame; do not leave the key idea to the narration (here: the Mouth grows after the junk goes in, and it bites its own tail).
+- Keep Studio's sign font loaded before frame 1.
+- Read a frame rate only with the screen unlocked and Studio in front (a locked screen gives a flat 15 fps). Check CGSSessionScreenIsLocked first.
+- This story is told in near silence ("we ride without a sound"): sound is a bike-chain tick and one bell. Plan the sound that way, not as a loud machine.
+Rules:
+- Put the set's name in SET_KEEP. Do not move the set into the world during Play.
+- Back up roblox/Stage_v1.rbxl before changing it; restore the lighting before any save.
+- At most 3 camera rehearsal passes. Test the frame rate in the first one, crowd moving. Show me face stills before the first take.
+- Narration about 220 words a minute; 45-60 s in total.
+- Sounds: sfx_library/sonniss/ first; tell me before downloading anything.
+- Ask me for a fresh "ready" before every take, retakes included. Never upload.
+- When the build is done: Finalized_videos/<Title>/, retention.csv row (build_min, tool calls), IMPROVEMENTS.md entry, commit locally with no Claude attribution, close only this session's own StudioMCP.
