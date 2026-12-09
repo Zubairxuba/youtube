@@ -1,0 +1,19 @@
+Build Keep Rocking (B3, ride stories). The script (script.txt) is approved by me. The look is NOT: its world does not exist yet.
+Run python3 channel/gate.py first and ask me for any numbers that are due. Follow WORKFLOW.md.
+Read: the B3 bullet in WORKFLOW.md section G, the Keep Rocking entry in reference/b3_scripts_batch2_for_approval.md, reference/visual_gap_2026-12-08/GAPS.md, roblox/KIT.md K8 and K9, and the Keep Pushing and Keep Climbing entries (2026-12-09) in IMPROVEMENTS.md.
+Step 1, then stop for my OK: a look test. Build the town square, the giant cradle, the giant baby and the crowd on ropes, and show me 4 stills.
+Step 2: PLAN.md, one Opus review round, build.
+Reuse, do not rebuild: projects/keep-climbing/ (Part.lua, assemble.py, score.py, scrub.py and the take scripts as the pattern; empty repairs.json and reframe.json before the first assemble), roblox/src/B3A.lua (motion engine), B3S.lua (motion module pattern), B3C.lua and B3P.lua (set module pattern; B3P.kit builds people, crowd and signs).
+Fixes from Keep Climbing that must be applied:
+- Three shots had a blank face on their first frame. Find the cause before the take. After the take run studio/templates/cutsheet.py and look at the first frame of every shot at full size.
+- Place cameras with scrub.py (frozen story, live head positions) BEFORE the first full rehearsal; check the first and last frame of each shot, not only the middle.
+- A push-in moves a share of the distance to the aim point: with a far aim point use k about 0.99.
+- Show cause and effect in the same frame; do not leave the key idea to the narration.
+- Keep Studio's sign font loaded before frame 1 (Climbing's first two frames used the fallback font).
+Rules:
+- Put the set's name in SET_KEEP. Do not move the set into the world during Play.
+- Back up roblox/Stage_v1.rbxl before changing it; restore the lighting before any save.
+- At most 3 camera rehearsal passes. Test the frame rate in the first one, crowd moving. Show me face stills before the first take.
+- Narration about 220 words a minute; 45-60 s in total.
+- Sounds: sfx_library/sonniss/ first; tell me before downloading anything.
+- Ask me for a fresh "ready" before every take, retakes included. Never upload.
