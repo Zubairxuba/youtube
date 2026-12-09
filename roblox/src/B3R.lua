@@ -9,6 +9,7 @@ local BF = require(RS.BoldFace:Clone())
 local part, blob, group, asset = K.part, K.blob, K.group, K.asset
 local function A(x, y, z) return CFrame.Angles(rad(x or 0), rad(y or 0), rad(z or 0)) end
 local P = {}
+BF.PRESETS.sleep = {eye = {w = 62, h = 66, pupil = 34, lid = 0}, brow = {ang = -8, y = 30, len = 70}, mouth = {"O", 0.42}}
 BF.PRESETS.joy = {eye = {w = 72, h = 82, pupil = 44, lid = 0}, brow = {ang = -14, y = 22, len = 80}, mouth = {"D", 1.2}}
 P.O = V3(-5000, 200, 6000)
 function P.at(x, y, z) return P.O + V3(x, y, z) end
@@ -79,6 +80,21 @@ local function church(parent, cf)
 	for _, y in ipairs({15, 20}) do part(g, V3(2.4, 3.4, 0.5), cf * CF(0, y, 10.6), C3(96, 140, 176), Enum.Material.Glass, "Pane") end
 end
 
+-- the house beside the cradle: no taller than the baby's fist, its door shorter than the fist
+local function cottage(parent, cf)
+	local g = group(parent, "NearHouse")
+	part(g, V3(13, 8.4, 10), cf * CF(0, 4.2, 0), WALLS[2], Enum.Material.Plaster, "Wall")
+	gable(g, cf * CF(0, 8.4, 0), 14.4, 4, 11.4, ROOFS[1])
+	part(g, V3(2, 3.4, 2), cf * CF(3.6, 11, -1.5), C3(150, 96, 80), Enum.Material.Brick, "Chimney")
+	part(g, V3(4.2, 6.6, 0.4), cf * CF(-3, 3.3, 5), CREAM, nil, "DoorFrame")
+	part(g, V3(3.4, 6.1, 0.5), cf * CF(-3, 3.05, 5.1), WOOD2, Enum.Material.WoodPlanks, "Door")
+	part(g, V3(3.8, 3.8, 0.3), cf * CF(3, 4.4, 5), CREAM, nil, "Frame")
+	part(g, V3(3.1, 3.1, 0.4), cf * CF(3, 4.4, 5.1), C3(96, 140, 176), Enum.Material.Glass, "Pane")
+	part(g, V3(0.25, 3.1, 0.5), cf * CF(3, 4.4, 5.12), CREAM, nil, "Bar")
+	part(g, V3(2.6, 1.9, 0.4), cf * CF(0, 10.1, 5.75), C3(96, 140, 176), Enum.Material.Glass, "Pane") -- in the gable
+	part(g, V3(1.9, 1.6, 0.4), cf * CF(-3, 4.7, 5.35), C3(96, 140, 176), Enum.Material.Glass, "Pane") -- in the door
+end
+
 local function town(root)
 	local g = group(root, "Land")
 	part(g, V3(1500, 4, 1500), CF(P.at(0, -2.4, 40)), C3(112, 164, 78), Enum.Material.Grass, "Grass")
@@ -93,6 +109,7 @@ local function town(root)
 	end
 	for _, x in ipairs({-66, -22, 40, 62}) do n += 1; house(t, CF(P.at(x, 0, -76 - n % 2 * 6)), n) end
 	church(t, CF(P.at(-44, 0, -54)))
+	cottage(t, CF(P.at(42, 0, 24)))
 	for _, z in ipairs({-20, 40, 100, 160}) do
 		for _, side in ipairs({-1, 1}) do asset(t, "T13", 1.7, P.at(side * 47, 0, z), 0, 0.2).Name = "Lamp" end
 	end
@@ -200,15 +217,8 @@ local function fist(parent, cf, s, curl)
 end
 
 P.HEAD = 21 -- size of the baby's head, in cast-head units
--- head at local `pos` of frame f, looking toward +z; face = BoldFace preset, "asleep" shuts the eyes
-local function head(parent, cf, face, asleep, open)
-	local g = group(parent, "BabyHead")
-	local k = P.HEAD
-	local h = part(g, V3(1.83, 0.87, 0.96) * k, cf, SKIN, nil, "Head")
-	local m = Instance.new("SpecialMesh"); m.MeshType = Enum.MeshType.Head; m.Scale = V3(1.25, 1.25, 1.25); m.Parent = h
-	BF.apply(h, face, open or 0)
-	if asleep then BF.setBlink(h, true) end
-	local gui = h.BoldPlate.Bold
+-- soft brown brows and rosy cheeks (BoldFace.apply clears the gui, so this runs after every apply)
+local function babyStyle(gui)
 	for _, d in ipairs(gui:GetDescendants()) do
 		if d.Name:match("^Brow") then d.BackgroundColor3 = C3(150, 100, 60); d.Size = UDim2.fromOffset(d.Size.X.Offset * 0.7, 8) end
 	end
@@ -217,19 +227,50 @@ local function head(parent, cf, face, asleep, open)
 		c.Size = UDim2.fromOffset(64, 40); c.BackgroundColor3 = BLUSH; c.BackgroundTransparency = 0.35; c.BorderSizePixel = 0; c.ZIndex = 0; c.Parent = gui
 		local u = Instance.new("UICorner"); u.CornerRadius = UDim.new(0.5, 0); u.Parent = c
 	end
-	for _, d in ipairs(h:GetChildren()) do if d:IsA("BasePart") then d.Anchored = true end end
-
-	if asleep then
-		local at = cf * CF(0, -0.23 * k, -0.64 * k)
-		local disc = part(g, V3(0.05 * k, 0.3 * k, 0.3 * k), at * A(0, 90, 0), C3(96, 206, 196), nil, "Pacifier"); disc.Shape = Enum.PartType.Cylinder
-		ball(g, 0.12 * k, (at * CF(0, 0, -0.04 * k)).Position, C3(255, 196, 80), nil, "Pacifier")
-		local prev
-		for a = -80, 80, 20 do
-			local p = (at * CF(math.sin(rad(a)) * 0.09 * k, -math.cos(rad(a)) * 0.09 * k - 0.01 * k, -0.1 * k)).Position
-			if prev then capsule(g, prev, p, 0.035 * k, C3(255, 196, 80), "Pacifier") end
-			prev = p
-		end
+end
+local function pacifier(parent, cf)
+	local g = group(parent, "Paci")
+	local k = P.HEAD
+	local at = cf * CF(0, -0.23 * k, -0.64 * k)
+	local disc = part(g, V3(0.05 * k, 0.3 * k, 0.3 * k), at * A(0, 90, 0), C3(96, 206, 196), nil, "Pacifier"); disc.Shape = Enum.PartType.Cylinder
+	ball(g, 0.12 * k, (at * CF(0, 0, -0.04 * k)).Position, C3(255, 196, 80), nil, "Pacifier")
+	local prev
+	for a = -80, 80, 20 do
+		local p = (at * CF(math.sin(rad(a)) * 0.09 * k, -math.cos(rad(a)) * 0.09 * k - 0.01 * k, -0.1 * k)).Position
+		if prev then capsule(g, prev, p, 0.035 * k, C3(255, 196, 80), "Pacifier") end
+		prev = p
 	end
+	return g
+end
+
+-- a face made once on its own plate; the motion script only MOVES plates, so nothing is ever redrawn mid-take
+-- returns {plate, gui, offset from the head when shown}
+function P.face(head, preset, isBaby)
+	local old = head:FindFirstChild("BoldPlate"); if old then old:Destroy() end
+	BF.apply(head, preset, 0)
+	local pl = head.BoldPlate
+	local gui = pl.Bold
+	if isBaby then babyStyle(gui) end
+	if preset == "sleep" then BF.setBlink(head, true) end
+	for _, w in ipairs(pl:GetChildren()) do if w:IsA("WeldConstraint") then w:Destroy() end end
+	pl.Anchored = true; pl.Name = "Face_" .. preset
+	return {plate = pl, gui = gui, offset = head.CFrame:ToObjectSpace(pl.CFrame)}
+end
+P.preloadFaces = BF.preload
+
+-- head at local `pos` of frame f, looking toward +z; face = BoldFace preset, "asleep" shuts the eyes
+local function head(parent, cf, face, asleep, open)
+	local g = group(parent, "BabyHead")
+	local k = P.HEAD
+	local h = part(g, V3(1.83, 0.87, 0.96) * k, cf, SKIN, nil, "Head")
+	local m = Instance.new("SpecialMesh"); m.MeshType = Enum.MeshType.Head; m.Scale = V3(1.25, 1.25, 1.25); m.Parent = h
+	if face then
+		BF.apply(h, face, open or 0)
+		if asleep then BF.setBlink(h, true) end
+		babyStyle(h.BoldPlate.Bold)
+		for _, d in ipairs(h:GetChildren()) do if d:IsA("BasePart") then d.Anchored = true end end
+	end
+	if asleep then pacifier(g, cf) end
 	-- bonnet: a cap over the back of the head and a frill around the face
 	blob(g, V3(1.3, 1.24, 0.86) * k, cf * CF(0, 0.06 * k, 0.24 * k), BONNET, Enum.Material.Fabric, "Bonnet")
 	for a = -126, 126, 14 do
@@ -420,7 +461,7 @@ function P.stage(n)
 	local act, heroes = group(root, "Act"), group(root, "Heroes")
 	local f = P.frame(d.tilt, d.lift)
 	cradle(act, f); sign(act, f); baby(act, f, d.baby)
-	bottle(act, CF(P.at(44, 0, 20)) * A(0, 0, 12))
+	bottle(act, CF(P.at(-50, 0, -4)) * A(0, 0, -12))
 	for _, h in ipairs(d.heroes) do
 		turn(K.person(heroes, h[1], P.at(h[2].X, 0, h[2].Z), 1, h[4], h[5]), h[3])
 	end
@@ -452,6 +493,100 @@ function P.stage(n)
 	P.windows(d.light == "night")
 	B.light(d.light)
 	return P.O + d.cam, P.O + d.look, d.fov
+end
+
+---------------------------------------------------------------- the state Play starts from (B3RM moves everything from here)
+P.REF = V3(0, 300, 0) -- fists, paci and the sitting body are built about this spot and parked until used
+P.FIST = 1.25
+P.PLAY_REAL_ROWS = 18
+
+-- the cradle's own body, in the cradle frame
+local function lieBody(parent, f)
+	local g = group(parent, "LieBody")
+	local chest = V3(0, 22, 2)
+	blob(g, V3(27, 22, 22), f * CF(chest), BLUE, Enum.Material.Fabric, "Body")
+	blob(g, V3(24, 15, 22), f * CF(chest + V3(8, -5, -6)), BLUE, Enum.Material.Fabric, "Tummy")
+	blob(g, V3(18, 13, 17), f * CF(V3(19, P.FLOOR + 7, -3)), C3(252, 252, 250), Enum.Material.Fabric, "Nappy")
+	for i, z in ipairs({-9, 5}) do
+		local leg = group(g, "Leg" .. i)
+		local a, b = V3(22, P.FLOOR + 6, z * 0.6), V3(30, P.FLOOR + 12, z)
+		capsule(leg, (f * CF(a)).Position, (f * CF(b)).Position, 7.5, SKIN, "Leg")
+		blob(leg, V3(8, 9.5, 7), f * CF(b + V3(1, 2.5, 0)), SKIN, nil, "Foot")
+		leg:SetAttribute("Hip", (f * CF(a)).Position)
+	end
+	blob(g, V3(15, 9, 2.4), f * CF(0, 23.5, 13.4) * A(-12), CREAM, Enum.Material.Fabric, "Bib")
+	blob(g, V3(4, 4, 1), f * CF(0, 22.9, 14.7), C3(232, 84, 80), nil, "Spot")
+	return g
+end
+
+-- the baby sitting up on the square, built about P.REF = centre of its head, facing +z
+local function sitBody(parent)
+	local g = group(parent, "SitBody")
+	local o = P.O + P.REF
+	local function at(x, y, z) return o + V3(x, y, z) end
+	blob(g, V3(24, 22, 19), CF(at(0, -15, -7)), BLUE, Enum.Material.Fabric, "Body")
+	blob(g, V3(19, 12, 18), CF(at(0, -23, -6)), C3(252, 252, 250), Enum.Material.Fabric, "Nappy")
+	for _, x in ipairs({-1, 1}) do
+		capsule(g, at(x * 7, -23, -3), at(x * 13, -24, 13), 8.5, SKIN, "Leg")
+		blob(g, V3(8, 10, 7), CF(at(x * 13.5, -22, 17)), SKIN, nil, "Foot")
+	end
+	blob(g, V3(14, 8, 2.4), CF(at(0, -12.5, 3)) * A(-8), CREAM, Enum.Material.Fabric, "Bib")
+	blob(g, V3(3.6, 3.6, 1), CF(at(0, -13, 4.3)), C3(232, 84, 80), nil, "Spot")
+	return g
+end
+
+-- townspeople heaped inside the cradle, upper halves over the rim
+local function pile(parent, name, f, seed, count, keep)
+	local g = group(parent, name)
+	local r = Random.new(seed)
+	local n = 0
+	while n < count do
+		local x, z = r:NextNumber(-31, 31), r:NextNumber(-12, 13.5)
+		if keep(x, z) then
+			n += 1
+			local front = z > 8
+			local y = front and r:NextNumber(18.2, 20.4) or r:NextNumber(17, 21.5)
+			local up = r:NextNumber(100, 165)
+			local pose = {LeftShoulder = A(up, 0, -r:NextInteger(5, 40)), RightShoulder = A(up, 0, r:NextInteger(5, 40)), LeftElbow = A(r:NextInteger(0, 40)), RightElbow = A(r:NextInteger(0, 40)), Neck = A(r:NextInteger(-12, 12))}
+			local m = K.person(g, LOOKS_OF[(n + seed) % #LOOKS_OF + 1], (f * CF(x, y, z)).Position, 1, pose, n % 2 == 0 and "shocked" or "scared", "Pile" .. n)
+			K.lighten(m)
+			local at = CF(m.HumanoidRootPart.Position)
+			m:PivotTo(at * A(r:NextInteger(-18, 18), r:NextInteger(-35, 35), r:NextInteger(-25, 25)) * at:Inverse() * m:GetPivot())
+			for _, d in ipairs(m:GetDescendants()) do if d:IsA("BillboardGui") then d:Destroy() end end
+		end
+	end
+end
+
+function P.play()
+	local root = workspace.Set.B3R
+	local rows = P.REAL_ROWS; P.REAL_ROWS = P.PLAY_REAL_ROWS
+	local old = root:FindFirstChild("Crowd"); if old then old:Destroy() end
+	crowd(root)
+	P.REAL_ROWS = rows
+	for _, name in ipairs({"Act", "Heroes"}) do local o = root:FindFirstChild(name); if o then o:Destroy() end end
+	local act, heroes = group(root, "Act"), group(root, "Heroes")
+	local f = P.frame(0, 0)
+	cradle(act, f); sign(act, f); lieBody(act, f)
+	local hp = (f * CF(0, 37, 11)).Position
+	head(act, CF(hp) * A(0, 180)) -- looks toward +z
+	pacifier(act, CF(hp) * A(0, 180))
+	sitBody(act)
+	for _, side in ipairs({"L", "R"}) do
+		for _, v in ipairs({{"Open", 0.15}, {"Shut", 1}}) do
+			fist(act, CF(P.O + P.REF), P.FIST, v[2]).Name = "Fist" .. side .. v[1]
+		end
+	end
+	-- PileA leaves room for the baby (lines 12-13); PileB fills that room once he has climbed out
+	local function tummy(x, z) return x > 8 and x < 24 and z > -9 and z < 11 end
+	pile(act, "PileA", f, 21, 56, function(x, z) return math.abs(x) > 14 and not tummy(x, z) and not (x < -15 and z > 8) end)
+	pile(act, "PileB", f, 22, 24, function(x, z) return math.abs(x) <= 14 and not tummy(x, z) and not (math.abs(x) < 8 and z > 9) end)
+	bottle(act, CF(P.at(-50, 0, -4)) * A(0, 0, -12))
+	for _, h in ipairs({{"Sam", V3(0, 0, 68)}, {"Mom", V3(-6, 0, 70)}, {"Juno", V3(5, 0, 66)}, {"Grandpa", V3(39, 0, 31)}}) do
+		K.person(heroes, h[1], P.at(h[2].X, h[2].Y, h[2].Z), 1, {}, nil)
+	end
+	for _, x in ipairs(root:GetDescendants()) do if x:IsA("BillboardGui") then x:Destroy() end end
+	P.windows(false)
+	return #root:GetDescendants()
 end
 
 function P.build()
