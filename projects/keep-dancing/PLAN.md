@@ -83,3 +83,9 @@ Look approved by the user 2026-12-09 ("go ahead"): `reference/visual_gap_2026-12
 Applied: spin integrates the row's held `w` (no lerp); Mom rides the left palm from 12.2 and is dropped into the hatch at 13.1; flap windows derived from Exit+1.3 s arrivals (stopper 4.1-4.85, A 19.95-21.6, B 32.0-34.1, Mom, final) with 0.12 s ramps; arm mode switches blend between the two rows' targets; hero face mood read at t+0.1; Sam leaves the key on the 16.4 cut; light in the hatch for Dad at 2.1.
 Re-scrubbed all beats of lines 1-14 after the fixes: readable. NOT yet re-scrubbed: lines 15-18 (screen locked).
 Still to do before "ready": re-scrub 15-18, short live auto_take test (frames 0-6, fps with Studio in front, cutsheet first frames of all 60 cuts, 5+ samples through moving-hand shots), repairs.json hold, save place, face sheet for the user, a second advisor round on those results.
+
+## Round 2 evidence (2026-12-09, screen unlocked, Studio in front)
+- All 60 beats re-scrubbed (first/mid/last) after round-1 fixes: sheets qa/r0..r3.jpg, all readable, no camera inside geometry.
+- Live fps (RenderStepped, no recording): 59.8 at 18.5 s (140 dancers in flight), 60.0 at 50.5 s (final eruption), 60.0 at 10 s.
+- Face sheet qa/faces.jpg: faces inside heads, front and three-quarter, Sam/Mom/Dad/ballerina.
+- NOT done (needs the user's "ready", records the real screen): 8 s auto_take test for frames 0-6 and cutsheet first frames; repairs.json hold.
