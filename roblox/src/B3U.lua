@@ -1,0 +1,161 @@
+-- B3 "Keep Pulling" world (look test 2026-12-10). Edit mode: require(mod:Clone()).build() -> workspace.Set.B3U
+-- Reuses the B3P road, trees and rocks (Set.B3P.Land/Far); build() deletes B3P's Stone/Crew/Town. B3P.build() brings them back.
+-- Road coords as B3P: s = studs up the slope, x = across, h = studs above the road. The crowd stands UPHILL and hauls the sun up.
+local V3, C3, CF, rad = Vector3.new, Color3.fromRGB, CFrame.new, math.rad
+local RS = game:GetService("ReplicatedStorage")
+local B = require(RS.B3P:Clone())
+local K = B.kit
+local U = {S = 230, R = 18, SQ = 400, ROWS = 12}
+U.KNOT = U.S + U.R + 34
+local rng
+local function A(x, y, z) return CFrame.Angles(rad(x or 0), rad(y or 0), rad(z or 0)) end
+local function rod(parent, a, b, d, color, mat, name)
+	local p = K.part(parent, V3((b - a).Magnitude, d, d), CFrame.lookAt((a + b) / 2, b) * A(0, 90, 0), color, mat, name)
+	p.Shape = Enum.PartType.Cylinder
+	return p
+end
+local ROPE = C3(196, 160, 98)
+local function rope(parent, a, b, d) rod(parent, a, b, d, ROPE, Enum.Material.Fabric, "Rope") end
+
+---------------------------------------------------------------- the sun: a ball with a face on its uphill side
+local function sun(root)
+	local g = K.group(root, "Sun")
+	local R, c = U.R, B.at(U.S, 0, U.R)
+	local basis = CFrame.lookAt(c, c + (B.at(1, 0, 0) - B.at(0, 0, 0))) -- -Z = uphill, toward the crowd
+	local body = K.part(g, V3(R * 2, R * 2, R * 2), CF(c), C3(255, 96, 14), Enum.Material.Neon, "SunBody"); body.Shape = Enum.PartType.Ball
+	local halo = K.part(g, V3(R * 2.5, R * 2.5, R * 2.5), CF(c), C3(255, 120, 40), Enum.Material.SmoothPlastic, "Halo"); halo.Shape = Enum.PartType.Ball
+	halo.Transparency = 0.86; halo.CanQuery = false; halo.CastShadow = false
+	local L = Instance.new("PointLight"); L.Color = C3(255, 190, 110); L.Range = 160; L.Brightness = 2.2; L.Parent = body
+	-- a frame on the sphere at azimuth a (right of the face), elevation e (degrees), front (-Z) along the surface normal
+	local function at(a, e, sink)
+		local dir = V3(math.sin(rad(a)) * math.cos(rad(e)), math.sin(rad(e)), -math.cos(rad(a)) * math.cos(rad(e)))
+		local out = basis:VectorToWorldSpace(dir)
+		local pos = c + out * (R - (sink or 0))
+		return CFrame.lookAt(pos, pos + out)
+	end
+	for _, side in ipairs({-1, 1}) do
+		local f = at(side * 24, 16, 0.4)
+		K.blob(g, V3(8.4, 9.6, 2.6), f, C3(255, 255, 250), Enum.Material.SmoothPlastic, "EyeWhite")
+		K.blob(g, V3(3.6, 5.2, 1.2), f * CF(-side * 0.8, -1.1, -1.1), C3(24, 12, 8), nil, "Pupil")
+		K.blob(g, V3(9.6, 4.6, 3), f * CF(0, 3.5, -0.5) * A(0, 0, side * -13), C3(214, 66, 10), Enum.Material.SmoothPlastic, "Lid") -- half-lid: a smug look
+	end
+	for i = -5, 5 do -- one wide grin: dark segments on an upturned arc, a strip of teeth above
+		local a = i * 7
+		local e = -24 + 9 * (i / 5) ^ 2
+		local f = at(a, e, 0.3)
+		K.blob(g, V3(5.4, 4.2 - math.abs(i) * 0.2, 1.8), f * A(0, 0, -i * 5), C3(96, 14, 14), Enum.Material.SmoothPlastic, "Mouth")
+		K.blob(g, V3(4.4, 1.5, 1.4), at(a, e + 2.6, -0.3) * A(0, 0, -i * 5), C3(255, 252, 240), Enum.Material.SmoothPlastic, "Teeth")
+	end
+	-- the rope is tied round the brow: a ring of short rods at elevation 52, and a tail to the knot
+	local ring = {}
+	for i = 0, 15 do
+		local az = i * 22.5
+		local out = basis:VectorToWorldSpace(V3(math.sin(rad(az)) * math.cos(rad(52)), math.sin(rad(52)), -math.cos(rad(az)) * math.cos(rad(52))))
+		ring[i] = c + out * (R + 0.5)
+	end
+	for i = 0, 15 do rope(g, ring[i], ring[(i + 1) % 16], 1.4) end
+	g:SetAttribute("TieTop", ring[0].Y)
+	return g, ring[0]
+end
+
+---------------------------------------------------------------- ropes, knot, sign
+local LANES = {-14.8, -7.4, 0, 7.4, 14.8}
+local function ropes(root, tie)
+	local g = K.group(root, "Ropes")
+	local knot = B.at(U.KNOT, 0, 4.4)
+	rope(g, tie, knot, 2.2)
+	K.blob(g, V3(4.6, 4.6, 4.6), CF(knot), ROPE, Enum.Material.Fabric, "Knot")
+	for _, x in ipairs(LANES) do
+		local a = B.at(U.KNOT + 7, x, 4.4)
+		rope(g, knot, a, 1.0)
+		rope(g, a, B.at(U.KNOT + 7 + U.ROWS * 4.3, x, 4.4), 1.0)
+	end
+	return g
+end
+
+local HAUL = {Waist = A(10), Neck = A(-8), LeftShoulder = A(58, 0, -10), RightShoulder = A(58, 0, 10), LeftElbow = A(26), RightElbow = A(26),
+	LeftHip = A(-14), RightHip = A(18), LeftKnee = A(26)}
+-- a stand-in faces uphill (+z); turn it half round about its own feet to face the sun
+local function faceDown(m, pos)
+	local rot = CF(pos) * A(0, 180, 0) * CF(pos):Inverse()
+	for _, d in ipairs(m:GetDescendants()) do if d:IsA("BasePart") then d.CFrame = rot * d.CFrame end end
+end
+local function crowd(root, rows, real)
+	local g = K.group(root, "Crowd")
+	local names = {"Kid1", "Leo", "Kid2", "Mom", "Kid3", "Dottie", "Kid4", "Rosie", "Kid5", "Ava", "Kid6", "Whip", "Mia", "Zest", "Axer2", "Mayor"}
+	local used = 0
+	for r = 1, rows do
+		for li, lx in ipairs(LANES) do
+			for _, side in ipairs({-1.9, 1.9}) do
+				local s = U.KNOT + 8 + (r - 1) * 4.3 + rng:NextNumber(-0.7, 0.7)
+				local ground = B.at(s, lx + side + rng:NextNumber(-0.3, 0.3), 0)
+				local free = not (r == 1 and li == 3 and side > 0) and not (r == 1 and li == 2 and side > 0) -- Sam's and Dad's places
+				if free and rng:NextNumber() > 0.05 then
+					local name = r <= real and names[used % #names + 1]
+					if name and workspace.Cast:FindFirstChild(name) then
+						used += 1
+						local pose = table.clone(HAUL); pose.LeftHip = A(rng:NextInteger(-20, 10)); pose.RightHip = A(rng:NextInteger(0, 28))
+						K.lighten(K.person(g, name, ground, -1, pose, nil, "Row" .. used))
+					else
+						local m = K.standIn(g, ground, -62, rng); faceDown(m, ground)
+					end
+				end
+			end
+		end
+	end
+	K.person(g, "Sam", B.at(U.KNOT + 8, 1.9, 0), -1, HAUL, "determined", "Sam")
+	K.person(g, "Dad", B.at(U.KNOT + 8, -5.5, 0), -1, HAUL, "angry", "Dad")
+	return g
+end
+
+local function sign(root)
+	local at = CF(B.at(U.KNOT + 4, 9, 15))
+	local sg = K.board(root, at, "NEVER LET GO\nOF THE ROPE")
+	sg:ScaleTo(sg:GetScale() * 2.2)
+	local post = K.part(root, V3(0.9, 14, 0.9), at * CF(0, -8, 0.4), C3(70, 44, 26), Enum.Material.Wood, "SignPost")
+	return sg
+end
+
+---------------------------------------------------------------- the square at the top, and the dark at the foot
+local function square(root)
+	local g = K.group(root, "Square")
+	local s = U.SQ
+	local plaza = K.part(g, V3(0.8, 150, 150), CFrame.new(B.at(s, 0, 0.35)) * CFrame.Angles(-B.A, 0, math.pi / 2), C3(150, 140, 126), Enum.Material.Cobblestone, "Cobbles")
+	plaza.Shape = Enum.PartType.Cylinder
+	local oak = K.asset(g, "N2", 34, B.at(s, 0, 0.3), 20, 1); oak.Name = "Oak"
+	for i = 0, 5 do
+		local a = rad(i * 60 + 30)
+		K.asset(g, "T12", 24, B.at(s + math.cos(a) * 62, math.sin(a) * 62, 0), 90 - i * 60 + 180, 1).Name = "House" .. (i + 1)
+	end
+	return g
+end
+local function dark(root)
+	local g = K.group(root, "Dark")
+	local base = B.at(-215, 0, 0) -- right at the road's foot: farther off and the haze paints it blue
+	K.part(g, V3(1800, 800, 20), CF(base + V3(0, 300, 0)), C3(5, 7, 20), Enum.Material.SmoothPlastic, "Wall")
+	K.part(g, V3(1800, 4, 400), CF(base + V3(0, -8, -190)), C3(5, 7, 20), Enum.Material.SmoothPlastic, "Floor")
+	for i = 1, 260 do -- the tiny lights
+		local sz = rng:NextNumber(7, 15)
+		local st = K.blob(g, V3(sz, sz, sz), CF(base + V3(rng:NextNumber(-800, 800), rng:NextNumber(30, 600), -12)), C3(255, 250, 220), Enum.Material.Neon, "Star")
+		st.CastShadow = false
+	end
+	for i = 1, 14 do -- mist tendrils creeping up the road
+		local s = -250 + i * 9 + rng:NextNumber(-4, 4)
+		local m = K.blob(g, V3(rng:NextNumber(30, 60), rng:NextNumber(8, 18), rng:NextNumber(14, 24)), CF(B.at(s, rng:NextNumber(-22, 22), 5)), C3(14, 18, 44), Enum.Material.SmoothPlastic, "Mist")
+		m.Transparency = 0.3; m.CanQuery = false; m.CastShadow = false
+	end
+	return g
+end
+
+function U.build(rows, real)
+	rng = Random.new(11)
+	U.ROWS = rows or 12
+	local set = workspace.Set
+	for _, n in ipairs({"Stone", "Crew", "Town"}) do local o = set.B3P:FindFirstChild(n); if o then o:Destroy() end end
+	local old = set:FindFirstChild("B3U"); if old then old:Destroy() end
+	local root = K.group(set, "B3U")
+	local _, tie = sun(root)
+	ropes(root, tie); crowd(root, rows or 12, real or 4); sign(root); square(root); dark(root)
+	return #root:GetDescendants()
+end
+return U
