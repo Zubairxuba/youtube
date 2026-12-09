@@ -18,50 +18,75 @@ local ROPE = C3(196, 160, 98)
 local function rope(parent, a, b, d) rod(parent, a, b, d, ROPE, Enum.Material.Fabric, "Rope") end
 
 ---------------------------------------------------------------- the sun: a ball with a face on its uphill side
+local EMBER = {C3(255, 132, 26), C3(255, 108, 18), C3(244, 88, 14), C3(255, 150, 40), C3(222, 66, 10)}
 local function sun(root)
 	local g = K.group(root, "Sun")
 	local R, c = U.R, B.at(U.S, 0, U.R)
 	local basis = CFrame.lookAt(c, c + (B.at(1, 0, 0) - B.at(0, 0, 0))) -- -Z = uphill, toward the crowd
 	local body = K.part(g, V3(R * 2, R * 2, R * 2), CF(c), C3(255, 96, 14), Enum.Material.Neon, "SunBody"); body.Shape = Enum.PartType.Ball
 	local halo = K.part(g, V3(R * 2.5, R * 2.5, R * 2.5), CF(c), C3(255, 120, 40), Enum.Material.SmoothPlastic, "Halo"); halo.Shape = Enum.PartType.Ball
-	halo.Transparency = 0.86; halo.CanQuery = false; halo.CastShadow = false
+	halo.Transparency = 0.88; halo.CanQuery = false; halo.CastShadow = false
 	local L = Instance.new("PointLight"); L.Color = C3(255, 190, 110); L.Range = 160; L.Brightness = 2.2; L.Parent = body
+	local function dirOf(a, e) return basis:VectorToWorldSpace(V3(math.sin(rad(a)) * math.cos(rad(e)), math.sin(rad(e)), -math.cos(rad(a)) * math.cos(rad(e)))) end
 	-- a frame on the sphere at azimuth a (right of the face), elevation e (degrees), front (-Z) along the surface normal
 	local function at(a, e, sink)
-		local dir = V3(math.sin(rad(a)) * math.cos(rad(e)), math.sin(rad(e)), -math.cos(rad(a)) * math.cos(rad(e)))
-		local out = basis:VectorToWorldSpace(dir)
+		local out = dirOf(a, e)
 		local pos = c + out * (R - (sink or 0))
 		return CFrame.lookAt(pos, pos + out)
 	end
+	-- plasma: patches of hotter and cooler surface, a few dark sunspots, none on the face
+	for i = 1, 170 do
+		local a, e = rng:NextNumber(-180, 180), math.deg(math.asin(rng:NextNumber(-0.95, 0.95)))
+		if not (math.abs(a) < 52 and math.abs(e) < 50) then
+			local w = rng:NextNumber(6, 13)
+			local spot = i % 34 == 0
+			local f = at(a, e, 0.1)
+			K.blob(g, V3(w, w * rng:NextNumber(0.7, 1), 1.4), f * A(0, 0, rng:NextInteger(0, 180)), spot and C3(84, 22, 8) or EMBER[rng:NextInteger(1, #EMBER)], spot and Enum.Material.SmoothPlastic or Enum.Material.Neon, spot and "Sunspot" or "Plasma").CastShadow = false
+		end
+	end
+	-- the face: deep sockets, white-hot eyes with slit pupils, a heavy angry brow, a cavity of fangs
 	for _, side in ipairs({-1, 1}) do
-		local f = at(side * 24, 16, 0.4)
-		K.blob(g, V3(8.4, 9.6, 2.6), f, C3(255, 255, 250), Enum.Material.SmoothPlastic, "EyeWhite")
-		K.blob(g, V3(3.6, 5.2, 1.2), f * CF(-side * 0.8, -1.1, -1.1), C3(24, 12, 8), nil, "Pupil")
-		K.blob(g, V3(10.4, 5.6, 3.4), f * CF(0, 3.6, -0.5) * A(0, 0, side * -24), C3(190, 40, 8), Enum.Material.SmoothPlastic, "Lid") -- half-lid: a smug look
+		local f = at(side * 25, 15, 0.6)
+		K.blob(g, V3(12.4, 13.2, 3.4), f, C3(54, 14, 8), Enum.Material.Slate, "Socket")
+		K.blob(g, V3(8.2, 8.6, 2.4), f * CF(0, -0.2, -1.0), C3(255, 246, 200), Enum.Material.Neon, "Eye")
+		K.blob(g, V3(1.7, 7.2, 1.2), f * CF(-side * 0.5, -0.2, -2.0), C3(18, 6, 4), nil, "Pupil")
+		K.blob(g, V3(15, 5.4, 4.6), f * CF(-side * 0.4, 6.2, -0.4) * A(0, 0, side * 24), C3(86, 22, 10), Enum.Material.Slate, "Brow") -- inner end low: angry
+		K.blob(g, V3(8, 3, 3), f * CF(side * 3.2, 8.6, -0.9) * A(0, 0, side * 24), C3(120, 34, 12), Enum.Material.Slate, "BrowTop")
 	end
-	for i = -5, 5 do -- one wide grin: dark segments on an upturned arc, a strip of teeth above
-		local a = i * 7
-		local e = -24 + 9 * (i / 5) ^ 2
-		local f = at(a, e, 0.3)
-		K.blob(g, V3(5.4, 4.2 - math.abs(i) * 0.2, 1.8), f * A(0, 0, -i * 5), C3(96, 14, 14), Enum.Material.SmoothPlastic, "Mouth")
-		K.blob(g, V3(4.6, 2.8, 1.8), at(a, e + 3.4, -0.3) * A(0, 0, -i * 5), C3(255, 252, 240), Enum.Material.SmoothPlastic, "Teeth")
+	for i = -6, 6 do
+		local a = i * 6
+		local e = -22 + 8 * (i / 6) ^ 2
+		K.blob(g, V3(5.2, 6.4 - math.abs(i) * 0.15, 2.2), at(a, e, 0.5) * A(0, 0, -i * 4), C3(30, 4, 4), Enum.Material.SmoothPlastic, "Mouth")
+		K.blob(g, V3(3.6, 3.2, 1.4), at(a, e, -0.1), C3(255, 74, 14), Enum.Material.Neon, "MouthGlow")
+		if i % 2 ~= 0 or math.abs(i) < 2 then -- fangs: long ovals, upper ones down, lower ones up
+			K.blob(g, V3(2.1, 5.6 - math.abs(i) * 0.25, 1.7), at(a, e + 3.6, -0.5), C3(250, 226, 176), Enum.Material.SmoothPlastic, "Fang")
+			K.blob(g, V3(2.0, 4.6 - math.abs(i) * 0.2, 1.6), at(a + 3, e - 3.8, -0.5), C3(250, 226, 176), Enum.Material.SmoothPlastic, "Fang")
+		end
 	end
-	for i = 0, 27 do -- flame licks: long thin ellipsoids radiating round the disc
-		local t = rad(i * 360 / 28)
-		local out = basis:VectorToWorldSpace(V3(math.cos(t), math.sin(t), 0.12))
-		local len = (i % 2 == 0) and 17 or 10
+	-- licks of fire round the rim, each leaning a little to one side, and six arching prominences
+	for i = 0, 27 do
+		local t = rad(i * 360 / 28 + rng:NextNumber(-4, 4))
+		local rim = basis:VectorToWorldSpace(V3(math.cos(t), math.sin(t), 0.12))
+		local tang = basis:VectorToWorldSpace(V3(-math.sin(t), math.cos(t), 0))
+		local out = (rim + tang * rng:NextNumber(-0.4, 0.4)).Unit
+		local len = rng:NextNumber(12, 28)
 		local pos = c + out * (R + len * 0.35)
-		K.blob(g, V3(5.2, 5.2, len), CFrame.lookAt(pos, pos + out), (i % 2 == 0) and C3(255, 176, 30) or C3(255, 70, 10), Enum.Material.Neon, "Flame").CastShadow = false
+		K.blob(g, V3(rng:NextNumber(3.6, 6.4), rng:NextNumber(3.6, 6.4), len), CFrame.lookAt(pos, pos + out), (i % 3 == 0) and C3(255, 190, 56) or ((i % 3 == 1) and C3(255, 130, 20) or C3(240, 58, 10)), Enum.Material.Neon, "Flame").CastShadow = false
+	end
+	for i = 0, 5 do
+		local t = rad(i * 60 + 20)
+		local rim = basis:VectorToWorldSpace(V3(math.cos(t), math.sin(t), 0.1))
+		local tang = basis:VectorToWorldSpace(V3(-math.sin(t), math.cos(t), 0))
+		for j = 0, 14 do
+			local ph = j / 14 * math.pi
+			local pos = c + rim * (R + 1 + math.sin(ph) * 12) + tang * (math.cos(ph) * 10)
+			K.blob(g, V3(4.6, 4.6, 4.6), CF(pos), C3(255, 140, 30), Enum.Material.Neon, "Prominence").CastShadow = false
+		end
 	end
 	-- the rope is tied round the brow: a ring of short rods at elevation 52, and a tail to the knot
 	local ring = {}
-	for i = 0, 15 do
-		local az = i * 22.5
-		local out = basis:VectorToWorldSpace(V3(math.sin(rad(az)) * math.cos(rad(52)), math.sin(rad(52)), -math.cos(rad(az)) * math.cos(rad(52))))
-		ring[i] = c + out * (R + 0.5)
-	end
+	for i = 0, 15 do ring[i] = c + dirOf(i * 22.5, 52) * (R + 0.5) end
 	for i = 0, 15 do rope(g, ring[i], ring[(i + 1) % 16], 1.4) end
-	g:SetAttribute("TieTop", ring[0].Y)
 	return g, ring[0]
 end
 
