@@ -184,6 +184,7 @@ local function front(n, dist, side, up, fov, drop, k)
 end
 
 local OPENCAM, OPENLOOK = bk("Sam", 0.8, 4.4, 11), bk("Sam", 0, 8.4, -30)
+story.warm = function() return OPENCAM(), OPENLOOK(), 56 end
 local shots = {
 	[1] = {
 		shot(OPENCAM, OPENLOOK, 56, 0.93),
@@ -206,7 +207,7 @@ local shots = {
 	},
 	[4] = {
 		shot(bk("Juno", -1.5, 5.6, 9), bk("Juno", -0.5, 5, -12), 46, 0.95),
-		shot(bk("Juno", -12, 3, -1), bk("Juno", 0, 2.6, -7), 58, 0.93),
+		shot(bk("Juno", -4.5, 9.5, 6), bk("Juno", 0, 2.6, -3), 52, 0.93),
 		front("Juno", 8, 10, 0.5, 40, 0.2, 0.92),
 	},
 	[5] = {
@@ -258,9 +259,9 @@ local shots = {
 	[14] = {
 		shot(mo(-190, 80, 150), mo(0, 40, 0), 60, 0.93),
 		shot(mo(330, 90, 40), mo(165, 36, -100), 55, 0.94),
-		shot(wd(88, 640, -300), wd(88, -50, 0), 62, 0.95),
-		shot(mo(170, 70, 150), mo(0, 40, 0), 58, 0.93),
-		shot(mo(-30, 22, 90), mo(0, 22, 0), 48, 0.93),
+		shot(bk("Sam", -9, 6, 12), mo(0, 40, 0), 56, 0.93),
+		front("Sam", 7.5, -20, 0.5, 42, 0.2, 0.92),
+		shot(mo(-60, 30, 230), mo(0, 40, 0), 56, 0.93),
 	},
 	[15] = {
 		shot(mo(-26, 30, 60), mo(0, 22, 0), 56, 0.93),

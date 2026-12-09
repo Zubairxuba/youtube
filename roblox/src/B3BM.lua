@@ -453,7 +453,14 @@ local function step()
 	workspace:SetAttribute("ClockT", raw) -- DirectorCam cuts on this same value
 	local t = math.max(0, raw)
 	B.t = t; A3.t = t
-	camPos = workspace.CurrentCamera.CFrame.Position
+	-- LEAD-IN WARM-UP: before Go the screen is black. Look at the opening shot so the sign and Sam's first face draw now, not on frame 1
+	local cam = workspace.CurrentCamera
+	local warm = story.warm and (not workspace:GetAttribute("Go") or raw < (workspace:GetAttribute("From") or 0))
+	if warm then
+		local pos, look, fov = story.warm()
+		cam.CFrame = CFrame.lookAt(pos, look); cam.FieldOfView = fov
+	end
+	camPos = cam.CFrame.Position
 	S.Uf = at(story.U, t, "u")
 	S.ph = phaseAt(t)
 	S.mass = nil
@@ -466,6 +473,15 @@ local function step()
 	B.F.Juno = bikeFrame(byName.Juno, t)
 	S.bellAt = B.F.Juno * V3(-0.6, 3.8, 1.25)
 	for _, bk in ipairs(bikes) do stepBike(bk, t) end
+	if warm then -- every hero face plate once in front of the lens (a first draw mid-shot shows blank)
+		local i = 0
+		for _, f in pairs(faces) do
+			for _, rec in pairs(f.plates) do
+				put(rec.plate, cam.CFrame * CF(-6 + (i % 9) * 1.5, 2.2 - math.floor(i / 9) * 2, -7) * CFrame.Angles(0, math.pi, 0))
+				i += 1
+			end
+		end
+	end
 	bellStep(t)
 	roadStep(t)
 	propsStep(t)
