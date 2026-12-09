@@ -97,7 +97,7 @@ addb({E("sprang16", 0.4), face = "joy", glow = 1}); addb({E("out17"), glow = 0, 
 ---------------------------------------------------------------- props
 local props = {
 	{0, flap = 0, lid = 0, glowOn = 0, spark = 0},
-	{E("click5") - 1, flap = 0}, {L(2) - 0.05, glowOn = 0}, {L(2) + 0.05, glowOn = 0.5}, {L(2) + 1.0, glowOn = 0.5}, {L(2) + 1.1, glowOn = 0},
+	{E("click5") - 1, flap = 0}, {L(2) - 0.05, glowOn = 0}, {L(2) + 0.05, glowOn = 1}, {L(2) + 1.0, glowOn = 1}, {L(2) + 1.1, glowOn = 0},
 	{E("lit14", 0.2), spark = 1}, {BT(14, 3) + 0.3, spark = 1}, {BT(15, 1), spark = 0},
 	{E("rattle16"), lid = 0}, {E("sprang16", -0.15), lid = 0}, {E("sprang16", 0.1), lid = 6}, {E("sprang16", 0.5), lid = 0}, {E("out17", 1.5), lid = 0},
 	{E("sprang16", -0.1), glowOn = 0}, {E("sprang16", 0.3), glowOn = 1}, {BT(17, 4) + 0.6, glowOn = 1}, {L(18), glowOn = 0},
@@ -179,7 +179,7 @@ local mom = hero("determined", {
 })
 local dad = hero("grin", {
 	{0, gone = 1, x = 22, z = 14, h = 30, pose = PO.dance, dance = 1, mood = "grin"},
-	{L(2), gone = 1}, {L(2) + 0.1, gone = 0, h = 33.2, pose = PO.dance}, {L(2) + 0.9, gone = 0}, {L(2) + 1.0, gone = 1},
+	{L(2) + 0.14, gone = 1}, {L(2) + 0.15, gone = 0, h = 34.6, pose = PO.dance}, {L(2) + 0.84, gone = 0}, {L(2) + 0.85, gone = 1},
 	{E("dad17", -0.05), gone = 1, x = 22, z = 14, h = 35.4},
 	{E("dad17", 0.0), gone = 0, x = 22, z = 14, h = 35.4, pose = PO.dance2, dance = 1, mood = "grin", yaw = -25},
 	{BT(17, 4) + 0.7, gone = 0}, {L(18), gone = 1},
@@ -249,7 +249,7 @@ local shots = {
 		shot(wf(-34, 34, 74), hatch(-6, 6, 4), 58, 0.94),
 	},
 	[2] = {
-		shot(wf(62, 47, 60), wf(12, 40, 8), 50, 0.95),
+		shot(wf(48, 46, 38), wf(18, 40, 10), 40, 0.95),
 		front("Sam", 15, 6, 1.2, 50, 0.93),
 		shot(wf(-40, 16, 150), wf(-3, 5, 106), 54, 0.94),
 	},
@@ -305,9 +305,9 @@ local shots = {
 		shot(wf(55, 50, 52), hatch(-6, 8, 0), 58, 0.95),
 	},
 	[13] = {
-		shot(wf(20, 8, 125), wf(-3, 6, 92), 54, 0.93),
-		shot(wf(40, 40, 100), palm(2), 52, 0.94),
-		shot(function() return B.palm(2) + V3(40, 20, 70) end, palm(2, 0, 2, 0), 52, 0.93),
+		shot(wf(34, 12, 150), wf(-3, 8, 92), 52, 0.95),
+		shot(wf(60, 50, 112), palm(2), 50, 0.95),
+		shot(function() return B.palm(2) + V3(18, 8, 32) end, palm(2, 0, 3, 0), 42, 0.95),
 	},
 	[14] = {
 		shot(function() return B.balAt(0, 55, 42).Position end, face(0, 0, 0), 40, 0.93),

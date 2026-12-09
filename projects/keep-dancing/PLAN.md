@@ -98,3 +98,6 @@ Still to do before "ready": re-scrub 15-18, short live auto_take test (frames 0-
 
 ## Round 4 (2026-12-09): medium framing
 - 15.2/15.3/16.1 at ~80 studs from the key on the +z side, y 122-128 (above the raised leg), aimed 10 studs above the key, Sam ~8% of frame; 5.3 side view at x=105; 2.1/16.4/17.4 frame the whole box top from y 45-47 with Dad ~8% in the hatch; glow light 2.5, glow cube almost clear, glowing tutu tinted gold (226,160,110) not white. Sheets qa/fix7.jpg, fix8.jpg.
+
+## Round 5 (2026-12-10): hand pass and 2.1
+- 2.1: glow window 1.0, Dad h 34.6 and visible only while the flap is >=40% open; hatch/pedestal framing, Dad ~16% (qa/kk.jpg). Hand pass 5 samples each of 1.4, 1.5, 7.4, 9.1, 12.1, 13.1, 13.2, 13.3, 17.1, 17.2 (qa/hA.jpg, hB.jpg, kk.jpg): hands <= a third of the frame after moving 13.1 back to wf(34,12,150); 13.2 wf(60,50,112) (Sam small on the palm, ~3%); 13.3 closer so Sam reads (~12%).
