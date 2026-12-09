@@ -140,12 +140,12 @@ function P.windows(lit)
 	for _, z in ipairs({-20, 40, 100, 160}) do
 		for _, side in ipairs({-1, 1}) do
 			local a = part(workspace.Set.B3R.Town, V3(1, 1, 1), CF(P.at(side * 44, 10, z)), CREAM, nil, "Glow"); a.Transparency = 1; a.CanQuery = false
-			local l = Instance.new("PointLight"); l.Color = C3(255, 180, 96); l.Range = 55; l.Brightness = 2.4; l.Parent = a
+			local l = Instance.new("PointLight"); l.Color = C3(255, 180, 96); l.Range = 55; l.Brightness = 1.6; l.Parent = a
 		end
 	end
 	for _, v in ipairs({{-16, 18, 50}, {16, 30, 40}}) do -- warm light on the baby's face and the front haulers
 		local a = part(workspace.Set.B3R.Town, V3(1, 1, 1), CF(P.at(v[1], v[2], v[3])), CREAM, nil, "Glow"); a.Transparency = 1; a.CanQuery = false
-		local l = Instance.new("PointLight"); l.Color = C3(255, 196, 140); l.Range = 48; l.Brightness = 1.3; l.Parent = a
+		local l = Instance.new("PointLight"); l.Color = C3(255, 196, 140); l.Range = 48; l.Brightness = 0.7; l.Parent = a
 	end
 end
 

@@ -165,7 +165,7 @@ local function moveBaby(t)
 			for _, b in ipairs(leg.bits) do park(b[1], F * leg.hip * b[2]) end
 		else
 			local a = legKick * rad(48 + 34 * sin(t * 15 + i * pi))
-			move(leg.bits, F * leg.hip * CFrame.Angles(0, 0, a))
+			move(leg.bits, F * CF(0, 13 * legKick, 0) * leg.hip * CFrame.Angles(0, 0, a))
 		end
 	end
 	-- head
@@ -364,7 +364,8 @@ local function ropeStep(t, heave)
 			if mine then none(r.b); line(r.e, mine, mine + V3(0, -2, 0.4), 0.55) else line(r.b, knee, far); none(r.e); twists = true end
 		elseif mode == "baby" and not gone then -- the baby is the hauler now
 			local hand = hands[side] + V3((li - (side == "L" and 2.5 or 7)) * 0.8, 0, 0)
-			line(r.a, top, hand); line(r.b, hand, hand + V3((li - 5) * 0.4, -10, 7)); none(r.c); none(r.d); none(r.e); put(r.knot, CF(top))
+			line(r.a, top, hand); none(r.c); none(r.d); none(r.e); put(r.knot, CF(top))
+			if li % 2 == 0 then line(r.b, hand, hand + V3((li - 5) * 0.4, -7, 5)) else none(r.b) end
 		else
 			for _, n in ipairs({"a", "b", "c", "d", "e"}) do none(r[n]) end
 			park(r.knot, CF(top))
@@ -414,10 +415,10 @@ local function setupGlass()
 		local o = pane.Position - C.O
 		if o.Z < 75 and math.abs(o.X) < 70 then
 			for _ = 1, (o.X > 30 and o.X < 55) and 14 or 4 do
-				local s = mk("Shard", V3(r:NextNumber(0.5, 1.4), r:NextNumber(0.5, 1.4), 0.12), C3(200, 232, 255))
+				local s = mk("Shard", V3(r:NextNumber(0.4, 1.1), r:NextNumber(0.4, 1.1), 0.12), C3(200, 232, 255))
 				s.Material = Enum.Material.Neon; s.Transparency = 0.25
 				local out = -pane.CFrame.LookVector
-				shards[#shards + 1] = {s, pane.Position, out * r:NextNumber(8, 22) + V3(r:NextNumber(-6, 6), r:NextNumber(-2, 12), r:NextNumber(-6, 6)), r:NextNumber(4, 14)}
+				shards[#shards + 1] = {s, pane.Position, out * r:NextNumber(6, 13) + V3(r:NextNumber(-6, 6), r:NextNumber(-2, 12), r:NextNumber(-6, 6)), r:NextNumber(4, 14)}
 			end
 		end
 	end
@@ -470,6 +471,7 @@ local function light(t)
 		shownLook = look
 		C.windows(look == "night")
 		P.light(look)
+		if look == "night" then Lighting.ExposureCompensation = 0.25 end -- the shared night washed this pale square out
 		Lighting:SetAttribute("Fill", story.fill[look])
 	end
 end

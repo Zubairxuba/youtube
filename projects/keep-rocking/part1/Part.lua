@@ -35,12 +35,13 @@ local PULL = {Waist = A(-18), Neck = A(14), RightShoulder = A(78, 0, -8), RightE
 	LeftHip = A(36), LeftKnee = A(-34), RightHip = A(-24), RightKnee = A(-8)}
 local OPEN = with(PULL, {RightShoulder = A(86, 0, -12), RightElbow = A(106), LeftShoulder = A(44, 0, 34), LeftElbow = A(60)})
 local STUMBLE = {Waist = A(-34), Neck = A(20), LeftShoulder = A(118, 0, -34), RightShoulder = A(106, 0, 24), LeftHip = A(46), LeftKnee = A(-54), RightHip = A(-30)}
-local LOOKUP = {Waist = A(14), Neck = A(34), LeftShoulder = A(60, 0, -42), RightShoulder = A(74, 0, 40), LeftHip = A(24), LeftKnee = A(-36), RightHip = A(-8)}
+local LOOKUP = {Waist = A(6), Neck = A(14), LeftShoulder = A(60, 0, -42), RightShoulder = A(74, 0, 40), LeftHip = A(24), LeftKnee = A(-36), RightHip = A(-8)}
 local FLUNG = {Waist = A(16), LeftShoulder = A(70, 0, -30), RightShoulder = A(120, 0, 20), LeftHip = A(34), LeftKnee = A(-50), RightHip = A(-6)}
 local YANK = {Waist = A(-14), LeftShoulder = A(80), RightShoulder = A(84), LeftElbow = A(14), RightElbow = A(14), LeftHip = A(-20), RightHip = A(26), RightKnee = A(-30)}
-local HUSH = {Neck = A(-6), RightShoulder = A(62, 0, -26), RightElbow = A(128), LeftShoulder = A(14, 0, -10)}
+local HUSH = {Neck = A(-4), RightShoulder = A(30, -10, -60), RightElbow = A(70, 0, -40), -- solved from her joints: fingertips under the lips
+	 LeftShoulder = A(14, 0, -10)}
 local STAND = {LeftShoulder = A(8, 0, -8), RightShoulder = A(8, 0, 8)}
-local TIRED = with(PULL, {Waist = A(-40), Neck = A(-20), LeftHip = A(50), LeftKnee = A(-70)})
+local TIRED = with(PULL, {Waist = A(-24), Neck = A(2), LeftHip = A(50), LeftKnee = A(-70)})
 local LOW2 = {Waist = A(-30), Neck = A(18), LeftShoulder = A(34, 0, 6), RightShoulder = A(34, 0, -6), LeftElbow = A(20), RightElbow = A(20), LeftKnee = A(-40), LeftHip = A(34), RightHip = A(10), RightKnee = A(-40)}
 local HIGH2 = {Waist = A(16), Neck = A(14), LeftShoulder = A(168, 0, -20), RightShoulder = A(168, 0, 20), LeftElbow = A(8), RightElbow = A(8)}
 local SIT = {Root = CF(0, -1.2, 0), LeftHip = A(86, 0, 8), RightHip = A(86, 0, -8), LeftKnee = A(-70), RightKnee = A(-70),
@@ -74,7 +75,7 @@ local sam = {
 	{jump = true, L(6), pose = TIRED, mood = "worried", haul = 0.35, shiver = 1},
 	-- 7: the plan, acted out with both arms
 	{jump = true, L(7), pose = LOW2, mood = "determined", haul = 0, shiver = 0},
-	{L(7, 0.35), pose = LOW2}, {L(7, 0.75), pose = HIGH2}, {BT(7, 2) - 0.1, pose = HIGH2}, {BT(7, 2) + 0.2, pose = LOW2}, {BT(7, 2) + 0.6, pose = HIGH2, mood = "grin"},
+	{L(7, 0.15), pose = LOW2}, {L(7, 0.45), pose = HIGH2}, {BT(7, 2) - 0.1, pose = HIGH2}, {BT(7, 2) + 0.2, pose = LOW2}, {BT(7, 2) + 0.6, pose = HIGH2, mood = "grin"},
 	{jump = true, L(8), pose = PULL, mood = "determined", haul = 1.2},
 	{jump = true, L(9), mood = "shocked"},
 	-- 11: clinging to his own rope end, looking up at the fists
@@ -82,10 +83,10 @@ local sam = {
 	-- 12: pulled off his feet, into the cradle
 	{fly, x = 0, y = 0, z = 68, pose = CLING}, {fly + 0.3, x = -6, y = 22, z = 50, pose = FALL, mood = "shocked", lie = 0.2},
 	{BT(12, 3) - 0.05, x = -18, y = 36, z = 22},
-	{jump = true, BT(12, 3), on = 1, x = -20, y = 34, z = 13, yaw = -40, lie = 0, pose = FALL},
+	{jump = true, BT(12, 3), on = 1, x = -2.6, y = 32, z = 14, yaw = 12, lie = 0, pose = FALL},
 	{BT(12, 3) + 0.4, y = 19.6, pose = HOLD, mood = "scared"},
 	-- 15: queasy at the rim
-	{jump = true, L(15), x = -2.4, y = 19.8, z = 14, yaw = 0, pose = HOLD, mood = "worried", shiver = 0.6},
+	{jump = true, L(15), x = -2, y = 19.8, z = 14, yaw = 0, pose = HOLD, mood = "worried", shiver = 0.6},
 }
 local mom = {
 	{0, x = -7.5, y = 0, z = 70, on = 0, yaw = 0, lie = 0, walk = 0, haul = 0.9, ride = 0, heave = 0.3, shiver = 0, pose = PULL, mood = "determined"},
@@ -96,30 +97,32 @@ local mom = {
 	{jump = true, L(4), x = -7.5, z = 70, yaw = 0, pose = PULL, mood = "determined", haul = 0.9},
 	{jump = true, L(6), pose = TIRED, mood = "worried", haul = 0.3, shiver = 0.8},
 	{jump = true, L(7, 0.4), yaw = 40, pose = STAND, haul = 0, shiver = 0},
+	{jump = true, BT(7, 2), mood = "determined"}, {BT(7, 2) + 0.22, pose = with(STAND, {Neck = A(-22)})}, {BT(7, 2) + 0.44, pose = STAND},
+	{BT(7, 2) + 0.66, pose = with(STAND, {Neck = A(-22)})}, {BT(7, 2) + 0.88, pose = STAND},
 	{jump = true, L(8), yaw = 0, pose = PULL, mood = "determined", haul = 1.2},
 	{fly + 0.1, x = -7.5, y = 0, z = 70}, {fly + 0.45, x = -12, y = 26, z = 52, pose = FALL, mood = "shocked", lie = -0.2, haul = 0},
 	{BT(12, 3) - 0.05, x = -22, y = 38, z = 24},
-	{jump = true, BT(12, 3), on = 1, x = -25, y = 36, z = 12, yaw = -50, lie = 0, pose = FALL},
+	{jump = true, BT(12, 3), on = 1, x = 2.6, y = 35, z = 14, yaw = -12, lie = 0, pose = FALL},
 	{BT(12, 3) + 0.55, y = 19.6, pose = HOLD, mood = "scared"},
-	{jump = true, L(15), x = 2.4, y = 19.8, z = 14, yaw = 0, pose = HOLD, mood = "worried", shiver = 0.4},
+	{jump = true, L(15), x = 2, y = 19.8, z = 14, yaw = 0, pose = HOLD, mood = "worried", shiver = 0.4},
 	{jump = true, BT(15, 2), yaw = 0, pose = HUSH, shiver = 0},
 }
 -- Juno waits out of sight until she rides the rope in line 5
 local juno = {
-	{0, x = 5, y = -200, z = 66, on = 0, yaw = 0, lie = 0, walk = 0, haul = 0, ride = 0, heave = 0.2, shiver = 0, pose = SIT, mood = "grin"},
+	{0, x = 5, y = -200, z = 66, on = 0, yaw = 0, lie = 0, walk = 0, haul = 0, ride = 0, heave = 0.2, shiver = 0, pose = SIT, mood = "joy"},
 	{jump = true, L(5), x = -1.3, y = 4.4, z = 62, ride = 1},
 	{jump = true, BT(5, 3), pose = CHEER, ride = 2.2, mood = "joy"},
 	{jump = true, L(6), y = -200, ride = 0},
 	-- 13: onto the tummy
-	{jump = true, L(13), on = 1, x = 10, y = 46, z = 8, yaw = 70, pose = FALL, mood = "joy"},
+	{jump = true, L(13), on = 1, x = 10, y = 37, z = 8, yaw = 15, pose = FALL, mood = "joy"},
 	{E("land13"), y = 27, pose = SIT}, {E("land13", 0.22), y = 31.5, pose = CHEER}, {E("land13", 0.5), y = 27, pose = SIT},
-	{jump = true, BT(13, 2), pose = CHEER},
+	{jump = true, BT(13, 2), yaw = 0, pose = CHEER},
 	{jump = true, L(14), y = -200},
 }
 local grandpa = {
 	{0, x = 39.5, y = 0, z = 31.5, on = 0, yaw = -20, lie = 0, walk = 0, haul = 0, ride = 0, heave = 0.2, shiver = 0, pose = STAND, mood = "neutral"},
 	{jump = true, BT(4, 2), yaw = -50},
-	{BT(4, 3) - 0.05, pose = STAND}, {BT(4, 3) + 0.3, pose = with(LOOKUP, {Neck = A(40)}), mood = "shocked", x = 40.4, z = 30.2},
+	{BT(4, 3) - 0.05, pose = STAND}, {BT(4, 3) + 0.3, pose = with(LOOKUP, {Neck = A(20)}), mood = "shocked", x = 40.4, z = 30.2},
 	{L(5), x = 40.8, z = 29.8},
 }
 local actors = {Sam = keys(sam), Mom = keys(mom), Juno = keys(juno), Grandpa = keys(grandpa)}
@@ -148,12 +151,12 @@ local head = {
 	-- 9: wide awake
 	{jump = true, E("eyes9"), mood = "shocked", roll = 0},
 	{jump = true, BT(9, 2), mood = "grin"}, {jump = true, E("joy9", -0.25), mood = "joy", open = 1, roll = 7},
-	{jump = true, L(10), laugh = 1}, {BT(10, 2), roll = -9}, {L(11), roll = 6},
-	{jump = true, L(11), laugh = 0, mood = "grin", open = 0, look = V3(0, -0.5, 1), roll = -4},
+	{jump = true, L(10), laugh = 1}, {jump = true, BT(10, 2), p = V3(14, 37, 11), roll = -9}, {L(11), p = V3(14, 37, 11), roll = 6},
+	{jump = true, L(11), p = HOME, laugh = 0, mood = "grin", open = 0, look = V3(0, -0.5, 1), roll = -4},
 	{jump = true, L(12), mood = "joy", open = 0.6},
-	{E("yank12"), p = HOME}, {E("yank12", 0.3), p = V3(0, 44, 3), open = 1}, {BT(12, 3), p = HOME},
+	{E("yank12"), p = HOME}, {E("yank12", 0.3), p = V3(0, 44, 3), open = 1}, {jump = true, BT(12, 3), p = V3(0, 46, -4), look = V3(0, -0.4, 1), roll = 5},
 	-- 13: head aside, so Juno shows on the tummy
-	{jump = true, L(13), p = V3(-14, 36, 4), look = V3(0.65, -0.2, 1), roll = 5, mood = "grin", open = 0},
+	{jump = true, L(13), p = V3(8, 45, -10), look = V3(0.1, -0.25, 1), roll = 5, mood = "grin", open = 0},
 	{jump = true, BT(13, 2), mood = "joy", open = 0.5},
 	-- 14: climbs out and sits where Sam stood (world places from here)
 	{jump = true, L(14), w = 1, p = V3(0, 40, 12), look = V3(0, -0.2, 1), mood = "determined", open = 0, roll = 0},
@@ -179,7 +182,7 @@ local handL = keys({
 	{jump = true, L(11), w = 1, sleeve = 1, p = V3(-20, 30, 34), pitch = -40, yaw = 0, shut = 0, bend = 10},
 	{BT(11, 2), p = V3(-13, 10, 40), pitch = -20}, {jump = true, BT(11, 2), shut = 1},
 	{E("yank12"), p = V3(-13, 10, 40)}, {E("yank12", 0.3), p = V3(-18, 40, 24), pitch = 40},
-	{BT(12, 3), p = V3(-22, 34, 24)},
+	{jump = true, BT(12, 3), w = 0, sleeve = 0, p = V3(-4, 10, -4)},
 	{jump = true, L(13), w = 0, sleeve = 0, p = V3(-26, 24, 20), pitch = -35, bend = 1.5},
 	{jump = true, L(14), w = 1, sleeve = 1, p = V3(-14, 24, 22), pitch = -30, bend = 12},
 	{BT(14, 2), p = V3(7, 19, 72), pitch = 0, yaw = 200, bend = 1},
@@ -189,9 +192,9 @@ local handL = keys({
 local handR = keys({
 	with(base, {0, p = RH, pitch = -45}),
 	-- 1.6: reaches down for the nearest hauler, then sags back
-	{jump = true, BT(1, 6), w = 1, sleeve = 1, p = V3(12, 30, 36), pitch = -50, yaw = 180, shut = 0, bend = 8},
-	{BT(1, 6) + 0.7, p = V3(8, 11, 45), pitch = -35}, {BT(1, 6) + 1.0, p = V3(8, 11, 45)},
-	{L(2) - 0.1, p = V3(11, 28, 26)},
+	{jump = true, BT(1, 6), w = 1, sleeve = 1, p = V3(24, 30, 36), pitch = -50, yaw = 180, shut = 0, bend = 8},
+	{BT(1, 6) + 0.7, p = V3(24, 11, 45), pitch = -35}, {BT(1, 6) + 1.0, p = V3(24, 11, 45)},
+	{L(2) - 0.1, p = V3(18, 28, 26)},
 	{jump = true, L(2), w = 0, sleeve = 0, p = RH, pitch = -45, yaw = 0, shut = 1, bend = 1.5},
 	-- 2: flops over the side, big as the house beside it
 	{jump = true, slip + 0.1, w = 1, sleeve = 1, p = V3(13, 27, 24), pitch = -40, yaw = 180, shut = 0, bend = 12},
@@ -199,8 +202,8 @@ local handR = keys({
 	{L(3) - 0.05, p = flop},
 	-- 3: falls and slams shut where Sam stood
 	{jump = true, L(3), p = V3(3, 30, 62), pitch = -22, yaw = 168, shut = 0},
-	{BT(3, 2), p = V3(3, 21, 66)}, {slam, p = V3(3, 6.4, 66)}, {jump = true, slam, shut = 1},
-	{L(4) - 0.05, p = V3(3, 6.4, 66)},
+	{BT(3, 2), p = V3(3, 21, 66)}, {slam, p = V3(3, 5.6, 66)}, {jump = true, slam, shut = 1},
+	{L(4) - 0.05, p = V3(3, 5.6, 66)},
 	-- 4: hanging by the door
 	{jump = true, L(4), w = 0, sleeve = 0, p = RH, pitch = -45, yaw = 0, bend = 1.5},
 	{jump = true, BT(4, 2), w = 1, sleeve = 1, p = V3(29.5, 12.5, 35), pitch = -88, yaw = 180, shut = 0, bend = 12},
@@ -215,7 +218,7 @@ local handR = keys({
 	{jump = true, L(11), w = 1, sleeve = 1, p = V3(20, 30, 34), pitch = -40, yaw = 0, shut = 0, bend = 10},
 	{BT(11, 2), p = V3(13, 10, 40), pitch = -20}, {jump = true, BT(11, 2), shut = 1},
 	{E("yank12"), p = V3(13, 10, 40)}, {E("yank12", 0.3), p = V3(18, 40, 24), pitch = 40},
-	{BT(12, 3), p = V3(22, 34, 24)},
+	{jump = true, BT(12, 3), w = 0, sleeve = 0, p = V3(14, 10, -4)},
 	{jump = true, L(13), w = 0, sleeve = 0, p = V3(28, 24, 18), pitch = -35, bend = 1.5},
 	{jump = true, L(14), w = 1, sleeve = 1, p = V3(14, 24, 22), pitch = -30, bend = 12},
 	{BT(14, 2), p = V3(-12.5, 22, 70), pitch = 10, yaw = 160, bend = 1},
@@ -239,10 +242,10 @@ local cradle = keys({
 	{L(9), tilt = -13, lift = 52}, {L(10), tilt = -8, lift = 40, amp = 4}, {BT(10, 2), lift = 14, amp = 5}, {L(11) - 0.1, lift = 6},
 	{jump = true, L(11), tilt = 4, lift = 0, amp = 2},
 	{jump = true, L(13), tilt = 2, amp = 1.5},
-	{jump = true, L(14), amp = 1}, {BT(14, 3), tilt = 0, lift = 0, amp = 3}, {L(15) - 0.05, tilt = -4, lift = 30, amp = 9},
-	{jump = true, L(15), tilt = -4, lift = 34, amp = 8},
-	{BT(15, 3), amp = 9}, {BT(15, 3) + 0.4, amp = 20},
-	{END, lift = 40},
+	{jump = true, L(14), amp = 1}, {BT(14, 3), tilt = 0, lift = 0, amp = 3}, {L(15) - 0.05, tilt = -4, lift = 44, amp = 7},
+	{jump = true, L(15), tilt = -4, lift = 48, amp = 6},
+	{BT(15, 3), amp = 7}, {BT(15, 3) + 0.4, amp = 20},
+	{END, lift = 52},
 })
 local crowd = keys({
 	{0, heave = 1, droop = 0, crouch = 0, pull = 0, nod = 0},
@@ -273,7 +276,7 @@ local story = {
 	kick = keys({{0, k = 0}, {BT(6, 4) - 0.1, k = 0}, {BT(6, 4) + 0.2, k = 1}, {L(8), k = 1}, {L(8, 0.4), k = 0.2},
 		{L(9), k = 0.2}, {E("joy9"), k = 1}, {L(11) - 0.2, k = 1}, {L(11), k = 0}}),
 	light = {{0, look = "morning"}, {L(6), look = "morning"}, {L(6), look = "night"}},
-	fill = {morning = 0.55, night = 0.8},
+	fill = {morning = 0.55, night = 0.45},
 	talk = {Mom = {{13.23, 13.6}, {BT(15, 2) + 0.3, BT(15, 2) + 0.7}}, Sam = {{25.55, 26.75}, {27.35, 28.7}}, Juno = {{BT(5, 3), L(6)}, {46.15, 46.6}},
 		Baby = {{BT(6, 3), L(7)}}},
 	paci = {{0, wake + 0.1}, {L(2) - 0.35, E("flop2")}, {L(4), L(6)}},
@@ -284,19 +287,17 @@ local story = {
 	-- {from, to, x0, x1, z0, z1}: haulers who step out of a shot
 	clear = {
 		{0, END, -9.5, -5.5, 66, 74},
-		{BT(1, 6), L(2), 12, 70, 40, 100},
 		{L(2, 0.96), BT(2, 3), -14, -3, 70, 96},
 		{BT(2, 3), L(3), 10, 70, 28, 112},
 		{L(3), L(4), -20, 17, 51, 200},
 		{BT(4, 2), L(5), 8, 70, 28, 112},
 		{L(5), L(6), -4, 4, 54, 68},
 		{BT(5, 3), BT(5, 4), -13, -3, 68, 92},
-		{BT(7, 2), BT(7, 3), -27, -8, 60.5, 82},
 		{BT(7, 3), L(8), -1, 25, 56, 82},
 		{BT(10, 2), L(11), 20, 70, 36, 120},
 		{L(12), BT(12, 2), -9, 1, 78, 92},
 	},
-	cower = {{BT(1, 6), BT(1, 6) + 1.1, 8, 45, 8}},
+	cower = {{BT(1, 6), BT(1, 6) + 1.1, 23, 45, 9}},
 	dust = {{slam, V3(3, 0, 66)}, {BT(14, 2), V3(0, 0, 60)}},
 	shakes = {{0, 0.08, 0.6}, {wake, 0.2, 0.4}, {slip, 0.2, 0.4}, {slam, 0.7, 0.6}, {E("kick6"), 0.3, 0.6}, {E("fly8"), 0.35, 0.8}, {E("joy9"), 0.8, 0.6},
 		{L(10), 0.9, 2.4}, {E("break10"), 1.2, 0.5}, {E("yank12"), 0.6, 0.6}, {E("land13"), 0.25, 0.4}, {BT(14, 2), 0.5, 0.5}, {L(15), 0.25, 4.6}},
@@ -335,27 +336,27 @@ local shots = {
 	[1] = {
 		shot(OPENCAM, OPENLOOK, 64, 0.9),
 		shot(world(24, 62, 176), world(-3, 16, 22), 54, 0.9),
-		shot(world(-46, 3.5, 62), world(-30, 6, 20), 55, 0.92),
-		shot(world(-52, 18, 70), world(-10, 14, 26), 55, 0.92),
+		shot(world(-40, 3, 70), world(-29.5, 4, 42), 55, 0.92),
+		shot(world(-48, 16, 74), world(-10, 11, 34), 55, 0.92),
 		face(5, -2, 62, 42, 0.9),
-		shot(world(34, 9, 82), world(5, 18, 38), 60, 0.93),
+		shot(world(-14, 12, 92), world(13, 18.3, 39), 60, 0.93),
 	},
 	[2] = {
-		shot(world(-4, 5.6, 77), world(-0.4, 5.2, 66), 46, 0.92),
-		shot(world(-11, 8, 93), world(2, 12, 55), 55, 0.94),
+		shot(world(1.8, 5.8, 75.5), world(-0.3, 5.2, 68), 46, 0.92),
+		shot(world(-3.4, 8, 85), world(0.4, 11, 52), 60, 0.94),
 		shot(world(40, 10, 94), world(20, 17, 28), 56, 0.95),
 		shot(world(34, 12, 94), world(33, 10, 30), 50, 0.93),
 	},
 	[3] = {
-		shot(world(-5, 2.2, 80), world(1, 11, 65), 68, 0.93),
+		shot(world(-4, 4, 81), world(1, 11, 65), 68, 0.93),
 		shot(world(-9, 8, 106), world(-0.5, 12.5, 62), 60, 0.93),
 		shot(world(-11, 6, 87), world(-4.4, 5.8, 74), 46, 0.92),
-		front("Mom", 4.6, 12, 0, 38, 0.1, 0.9),
+		front("Mom", 5, 28, 0.2, 40, 0.2, 0.9),
 	},
 	[4] = {
 		face(6, -3, 64, 42, 0.92),
-		shot(world(36, 7, 72), world(34.5, 9, 32), 46, 0.94),
-		shot(who("Grandpa", -2.5, -1, 11), who("Grandpa", -1.6, 0.8, 0), 50, 0.92),
+		shot(world(38, 7, 92), world(34.5, 9.5, 32), 46, 0.94),
+		front("Grandpa", 8, 18, -0.6, 48, -0.5, 0.92),
 	},
 	[5] = {
 		shot(world(3.6, 7.2, 77), world(-0.8, 6.2, 65), 46, 0.93),
@@ -370,9 +371,9 @@ local shots = {
 		shot(world(52, 30, 106), world(14, 26, 4), 52, 0.94),
 	},
 	[7] = {
-		front("Sam", 7.4, 8, -0.4, 48, -0.2, 0.92),
-		shot(world(-15, 7, 75), world(-17.5, 4.6, 58), 42, 0.92),
-		shot(world(14, 4, 68), world(3, 15, 30), 62, 0.94),
+		front("Sam", 8.6, 8, -0.4, 50, -0.4, 0.92),
+		front("Mom", 5.4, -8, 0.2, 40, 0.3, 0.9),
+		shot(world(10.4, 4.2, 68), world(2, 15, 30), 62, 0.94),
 	},
 	[8] = {
 		shot(world(30, 52, 162), world(-4, 14, 32), 52, 0.93),
@@ -385,8 +386,8 @@ local shots = {
 		face(0, -4, 58, 42, 0.82, 3),
 	},
 	[10] = {
-		face(-8, -6, 62, 42, 0.92, 2),
-		shot(world(52, 5, 100), world(34, 16.5, 44), 55, 0.96, 1.5),
+		face(-34, -16, 70, 42, 0.92, 2),
+		shot(world(50, 4, 62), world(34, 16.4, 27.5), 62, 0.96, 1.5),
 	},
 	[11] = {
 		shot(world(0, 30, 112), world(0, 17, 34), 58, 0.94),
@@ -395,20 +396,20 @@ local shots = {
 	[12] = {
 		shot(world(-4, 6.5, 86), world(0, 19, 32), 64, 0.94),
 		shot(world(46, 42, 142), world(0, 28, 26), 55, 0.94),
-		shot(cr(-44, 30, 40), cr(-12, 28.4, 10), 50, 0.95),
+		shot(cr(0, 24, 36), cr(0, 31, 10), 55, 0.94),
 	},
 	[13] = {
-		shot(cr(15, 34, 54), cr(3, 31, 6), 50, 0.93),
-		front("Juno", 8, 4, -1.6, 50, 0, 0.9),
+		shot(cr(10, 27, 38), cr(9, 35, 4), 52, 0.94),
+		shot(cr(10.6, 28, 22), cr(9.6, 33, 6), 52, 0.94, 0.5),
 	},
 	[14] = {
-		shot(world(-50, 32, 112), world(0, 32, 36), 55, 0.94),
+		shot(world(-50, 32, 112), world(3, 32, 48), 55, 0.94),
 		face(7, -3, 66, 44, 0.9, 3),
-		shot(world(-50, 28, 118), world(0, 30, 38), 58, 0.94),
+		shot(world(-50, 28, 118), world(4, 30, 50), 58, 0.94),
 	},
 	[15] = {
-		shot(world(6, 22, 152), world(0, 29, 62), 42, 0.95),
-		shot(cr(0, 26, 31), cr(0, 24.3, 14), 44, 0.9, 0.5),
+		shot(world(6, 22, 152), world(0, 34, 62), 46, 0.95),
+		shot(cr(0, 28, 24), cr(0, 25.1, 14), 52, 0.93, 0.5),
 		shot(world(-46, 30, 152), world(0, 44, 34), 62, 0.94),
 	},
 }
