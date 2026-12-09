@@ -70,3 +70,12 @@ roblox/Stage_v1_before_keep-climbing_20261209.rbxl.
 Open: nothing moves; frame rate NOT measured; SET_KEEP, B3A and DirectorCam not pushed yet (Step 2). The roller teeth are
 not visible in the opening, only the wheels. Smoke is ParticleEmitters (shows in Edit; check cost in Play). Sam's
 "scared" face reads mild. PLAN: "bit his shoelace off" is a tiny prop: show it big (the whole shoe).
+
+## Rocking look test (2026-12-09, stills only; AWAITING the user's OK)
+Picture: rocking_looktest.jpg. Module: roblox/src/B3R.lua (build(), stage(1-4) = scene, returns camera; restore() before a
+save). Re-grab: stage(n) + set the camera in Edit, then projects/keep-rocking/looktest.py n (and `sheet`). Built from parts:
+square, houses, church, cradle, 9 ropes, giant baby (classic Head mesh + BoldFace, so its face can change), 3-wide fists.
+Shared B3P kit, B3Assets mountains, trees, lamps, clouds. Place saved; backup roblox/Stage_v1_before_keep-rocking_20261209.rbxl.
+Open: nothing moves; frame rate NOT measured (about 300 haulers, 39k instances); SET_KEEP, B3A/B3S and the Part not done
+(Step 2). Far rows are block stand-ins with dot eyes. Only the opening has Sam's hand on the rope; other haulers' hands are
+not checked close. The ending (town inside the cradle, baby on the ropes, Juno) is not built yet.
