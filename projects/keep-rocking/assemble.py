@@ -1,7 +1,7 @@
-"""Sound + final video for "Keep Climbing". Run with studio/venv/bin/python.
+"""Sound + final video for "Keep Rocking". Run with studio/venv/bin/python.
 
   assemble.py audio   # exact owned files (Sonniss GDC, Kenney CC0) + polished voice -> final/full_audio.wav
-  assemble.py video   # final/take.mp4 (screen recording, one white sync flash 0.5 s before t=0) -> full_video.mp4
+  assemble.py video   # final/take1.mp4 (screen recording, one white sync flash 0.5 s before t=0) -> full_video.mp4
 """
 import json, random, re, subprocess, sys
 from functools import lru_cache
@@ -40,52 +40,57 @@ def cues():
     c = []
     def one(name, at, secs, peak, extra="", skip=0.0): c.append((name, at, secs, peak, extra, skip, False))
     def bed(name, at, until, peak, extra="", skip=0.0): c.append((name, at, until - at, peak, extra, skip, True))
-    drag, factory = "Large Metal Box, Drag", "Factory Loop Heavy Machinery"
-    stop = E["stop14"]
-    # the machine: gets higher and louder as the stair speeds up, dies when everyone sits
-    bed(factory, 0, L(7), -18, "", 3)
-    bed(drag, 0, L(4), -17, LOW.format(0.7) + "lowpass=f=1600,", 5)
-    bed(drag, L(4), E["yank5"], -23, LOW.format(0.45) + "lowpass=f=900,", 14)
-    bed(drag, E["yank5"], L(8), -16, LOW.format(0.75) + "lowpass=f=1800,", 20)
-    bed(drag, L(8), E["shout12"], -9, LOW.format(1.25), 25)
-    bed(factory, L(7), E["sit12"], -12, LOW.format(1.3), 20)
-    bed(drag, E["shout12"], E["all13"], -14, LOW.format(0.9) + "lowpass=f=1800,", 33)
-    bed(drag, E["all13"], stop, -18, LOW.format(0.55) + "lowpass=f=1000,", 40)
-    bed("Fire Crackling Crunchy Flame Burn 03", 0, stop, -22)
-    bed("Dense Immersive Group", 0, E["sit12"], -27, "", 10)
-    bed("ChimneyWind05", L(15), END, -24, "", 20)   # silence from the stop's ring to line 15
-    bed("Meadow Pipits", L(15), END, -15, "", 5)
-    one("Booms_Vol2_214", 0.0, 2.0, -7)                       # frame 1
-    one("METAL SWING HIT", 1.35, 2.0, -7)                      # the crate goes in
-    for i in range(4):
-        one(f"impactPlank_medium_00{i}", 1.38 + i * 0.09, 0.6, -8)
-    one("Metal Hit Thud Thump Low Ring Geofon 1", E["teeth1"], 1.2, -12)
-    one("impactSoft_heavy_001", E["sit4"], 0.5, -10)
-    one("Metal Scrape Low Tonal LFE 4", E["slow4"] - 0.3, 2.6, -10)
-    one("Panting Male 02 04", 2.4, 1.6, -17)
-    one("Wind, Rush, Whoosh, Long", E["yank5"], 1.0, -11)
-    one("WHIP Snap Crack 05", E["bite6"], 1.2, -4)
-    one("METAL SWING HIT", E["bite6"] + 0.05, 1.5, -12, LOW.format(1.2))
-    one("Designed Metal Bowed Screech", E["fast8"] - 0.2, 3.2, -9, LOW.format(1.15))
-    one("Dry Ice High Metal Squeal", E["fast8"] + 0.1, 2.0, -12)
-    one("impactSoft_heavy_002", E["fall9"], 0.6, -5)
-    one("Booms_Vol2_214", E["fall9"], 1.4, -11)
-    one("impactSoft_medium_000", E["catch10"], 0.5, -7)
-    one("Panting Male 02 04", E["catch10"] + 0.1, 2.4, -12, LOW.format(0.9))
-    one("Booms_Vol2_011", E["turn11"], 2.4, -6)
-    one("Booms_Vol2_214", E["shout12"], 1.2, -10)
-    for i in range(10):                                        # row after row sitting down
-        one(f"impactSoft_medium_00{i % 5}", E["mom13"] + i * 0.2, 0.4, -9 - (i % 3) * 2)
-    one("Police Officer Cough Vocal Male 11", E["cough14"], 1.2, -12, LOW.format(0.55))
-    one("Police Officer Cough Vocal Male 11", E["cough14"] + 0.45, 1.2, -15, LOW.format(0.45))
-    one("Metal Hit Thud Thump Low Ring Geofon 1", stop, 1.4, -4)
-    one("Church Bells, Far", E["meadow15"], 3.0, -15, "", 30)
-    one("Church Bells, Far", E["end_swell"], END - E["end_swell"], -15, "", 45)
-    rnd = random.Random(7)                                     # feet on stone: (from, to, steps per second, peak)
-    for a, b, rate, peak in ((0, E["sit4"], 4, -17), (E["slow4"], E["yank5"], 1.5, -20), (E["yank5"], L(7), 4, -18),
-                             (L(7, 0.6), L(10), 11, -12), (L(11), E["sit12"], 10, -13), (E["sit12"], E["all13"], 5, -18)):
-        t = a + 0.05
-        while t < b - 0.05:
+    up = lambda r: f"asetrate=48000*{r},aresample=48000,"   # a baby: the same voices, higher
+    # beds: town by day, crickets once the light goes, wind; the cradle's squeak all the way through
+    bed("Meadow Pipits", 0, E["night6"], -20, "", 5)
+    bed("Dense Immersive Group", 0, E["heave8"], -27, "", 10)
+    bed("Crane Onboard Ride Squeaks Motors", 0, END, -26, "", 12)
+    bed("Jungle Night Humid Birds Bug Chirps", E["night6"] - 0.5, END, -24, "", 3)
+    bed("ChimneyWind05", E["night6"] - 0.5, END, -27, "", 20)
+    bed("Dense Immersive Group", E["heave8"], E["break10"], -17, up(1.0), 30)    # three hundred heaving
+    one("Booms_Vol2_214", 0.0, 2.0, -9)                                         # frame 1
+    one("Sitting Down, Creaky Seat, Squeaks 3", E["stops1"], 1.8, -10)          # the rocking stops
+    one("Crying Female 04 05", E["wakes1"], 2.2, -16, up(1.45), 0.3)            # the baby wakes
+    one("Climbing Gear, Flicking Carabiner On Rope", E["grabs1"], 1.2, -9)
+    one("WHIP Snap Crack 05", E["slip2"], 1.2, -6)                              # the rope slips
+    one("Wind, Rush, Whoosh, Long", E["flop2"], 1.2, -11)
+    one("Booms_Vol2_214", E["slam3"], 1.6, -4, "lowpass=f=900,")                # the fist slams shut
+    for i in range(3):
+        one(f"impactPlank_medium_00{i}", E["slam3"] + i * 0.07, 0.6, -6)
+    one("Wind, Rush, Whoosh, Long", E["yank3"], 0.9, -13)
+    one("Sitting Down, Creaky Seat, Squeaks 3", E["door4"], 1.6, -14, "", 1)
+    one("Laughing Female 02 06", E["squeal5"], 0.8, -12, up(1.25))              # Juno
+    one("Crying Female 04 05", E["cry6"], 2.4, -12, up(1.5), 0.8)               # the baby whimpers
+    one("impactSoft_heavy_001", E["kick6"], 0.5, -8)
+    one("impactSoft_heavy_002", E["kick6"] + 0.35, 0.5, -9)
+    one("METAL SWING HIT", E["heave8"], 1.5, -17, up(0.8))
+    one("Wind, Rush, Whoosh, Long", E["fly8"], 1.6, -9, up(0.8))
+    one("Music Box A 013", E["eyes9"], 2.4, -12)
+    one("impactSoft_medium_000", E["clap9"], 0.4, -6)
+    one("impactSoft_medium_001", E["clap9"] + 0.22, 0.4, -6)
+    one("Police Officer Laugh Vocal Male 1", E["joy9"], 1.7, -9, up(1.9))      # joy
+    one("Police Officer Laugh Vocal Male 1", E["laugh10"], 1.7, -8, up(1.7), 0.0)
+    one("Laughing Female 02 06", E["laugh10"] + 0.5, 0.8, -10, up(1.6))
+    one("Whoosh Glass Crystal Fragments Sharp Shards Dry 05", E["break10"], 2.6, -5)
+    one("Freeze Whoosh Break Impact Layered Movement Shatter 03", E["break10"] + 0.05, 2.5, -7)
+    one("Climbing Gear, Flicking Carabiner On Rope", E["grab11"], 1.2, -8)
+    one("Booms_Vol2_011", E["yank12"], 2.4, -3)                                 # the giant yank
+    one("Wind, Rush, Whoosh, Long", E["yank12"] + 0.1, 1.2, -9)
+    rnd = random.Random(5)
+    for i in range(14):                                                         # three hundred people landing
+        one(f"impactSoft_medium_00{i % 5}", E["tumble12"] + i * 0.12 + rnd.uniform(0, 0.06), 0.4, -9 - (i % 3) * 2)
+    one("Pile Of Antique Books Falling Over 8", E["tumble12"], 2.6, -12)
+    one("Accept Boing Crunch", E["land13"], 1.0, -8)
+    one("Laughing Female 02 06", E["higher13"], 0.8, -9, up(1.15))              # "Higher!"
+    one("impactSoft_heavy_001", E["climb14"], 0.5, -9)
+    one("Sitting Down, Creaky Seat, Squeaks 3", E["grip14"], 1.8, -12)
+    one("Wind, Rush, Whoosh, Long", E["swing14"], 1.4, -10, up(0.7))
+    one("Metal Hit Thud Thump Low Ring Geofon 1", E["gentle15"], 1.6, -5)       # not very gentle
+    one("Booms_Vol2_214", E["gentle15"], 1.4, -9)
+    one("Church Bells, Far", E["end_swell"], END - E["end_swell"], -18, "", 45)
+    for a_, b_, rate, peak in ((0, E["stops1"], 3, -24), (E["hush3"], E["night6"] + 3, 2.5, -26)):   # feet and ropes on stone
+        t = a_ + 0.05
+        while t < b_ - 0.05:
             one(f"footstep0{rnd.randrange(10)}", t, 0.25, peak + rnd.uniform(-3, 1))
             t += (1 / rate) * rnd.uniform(0.75, 1.25)
     return c
@@ -172,7 +177,7 @@ STRAY = []
 
 
 def video():
-    take = FIN / "take.mp4"
+    take = FIN / "take1.mp4"
     t0 = flash_time(take) + 0.5 + 0.028   # per take, from cut_sync.py (median -0.150 s at 0.178)
     end = END_F / FPS
     look = "vignette=PI/10,eq=contrast=1.02:saturation=1.03:gamma=1.12,format=yuv420p"   # take measured 77 over the first 2 s at 1.0 (KIT K4)

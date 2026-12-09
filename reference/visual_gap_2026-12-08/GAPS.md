@@ -71,7 +71,7 @@ Open: nothing moves; frame rate NOT measured; SET_KEEP, B3A and DirectorCam not 
 not visible in the opening, only the wheels. Smoke is ParticleEmitters (shows in Edit; check cost in Play). Sam's
 "scared" face reads mild. PLAN: "bit his shoelace off" is a tiny prop: show it big (the whole shoe).
 
-## Rocking look test (2026-12-09, stills only; AWAITING the user's OK)
+## Rocking look test (2026-12-09, stills only; user said "approved"; video built and delivered 2026-12-09)
 Picture: rocking_looktest.jpg. Module: roblox/src/B3R.lua (build(), stage(1-4) = scene, returns camera; restore() before a
 save). Re-grab: stage(n) + set the camera in Edit, then projects/keep-rocking/looktest.py n (and `sheet`). Built from parts:
 square, houses, church, cradle, 9 ropes, giant baby (classic Head mesh + BoldFace, so its face can change), 3-wide fists.

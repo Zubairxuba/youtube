@@ -64,3 +64,6 @@ Look approved by the user 2026-12-09: `reference/visual_gap_2026-12-08/rocking_l
 
 ## Open issues
 -
+
+## Result (2026-12-09)
+Take 1 valid (1850 frames, 42 fps with the crowd moving), one rehearsal pass. Delivered to Finalized_videos/Keep Rocking 🍼/. Repairs: black frames 0-1, blank Grandpa face at 4.3 (frame 511). Open: cam_gate unchecked (hand cameras), baby blink frame at 13.2, busy reveal at 15.2, 48 h numbers pending. Full notes in IMPROVEMENTS.md.
