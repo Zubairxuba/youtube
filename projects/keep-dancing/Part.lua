@@ -80,7 +80,7 @@ addb({L(11), bend = 0, crouch = 0, key = 300 + 360 * 9, sway = 10})
 -- the fingers close around Mom, then drop her in the hatch
 addb({L(12), Lm = "world", Lw = wd(-9, 40, 92), Lcurl = 0.15, bend = 30, crouch = 8})
 addb({E("closed12", -0.15), Lw = wd(-9, 12, 94), Lcurl = 0.15}); addb({E("closed12", 0.3), Lw = wd(-9, 12, 94), Lcurl = 1.0}); addb({BT(12, 2), Lw = wd(-9, 30, 90), Lcurl = 1.0})
-addb({BT(12, 2) + 0.55, Lw = wd(14, 62, 28), Lcurl = 1.0, bend = 6, crouch = 0}); addb({L(13) - 0.1, Lw = wd(22, 56, 14), Lcurl = 0.2})
+addb({BT(12, 2) + 0.35, Lw = wd(14, 62, 28), Lcurl = 1.0, bend = 6, crouch = 0}); addb({L(13) - 0.1, Lw = wd(22, 56, 14), Lcurl = 0.2})
 addb({L(13) + 0.2, Lm = "up", Lcurl = 0.35, sway = 12, bend = 20, crouch = 6})
 -- the other hand scoops Sam
 addb({L(13), Rm = "world", Rw = wd(-3, 40, 90), Rcurl = 0.15, Rroll = 90, Rbow = 6})
@@ -160,7 +160,7 @@ local sam = hero("scared", {
 	{BT(13, 2), x = -4, z = 87, ride = "none", arc = 0, pose = PO.dance2},
 	{BT(13, 2) + 0.01, ride = "R", rideh = 0, pose = PO.dance2, dance = 0, mood = "determined"},
 	{E("dance13", -0.3), pose = PO.bow, mood = "grin"}, {E("lit14"), pose = PO.reach, mood = "grin"},
-	{BT(15, 1), pose = PO.dance, dance = 0.4}, {BT(15, 2) + 0.05, ride = "key", rideh = -2.5, pose = PO.pull, dance = 0, mood = "determined", yaw = 180},
+	{BT(15, 1), pose = PO.dance, dance = 0.4}, {BT(15, 2), ride = "key", rideh = -2.5, pose = PO.pull, dance = 0, mood = "determined", yaw = 180},
 	{E("yank15", -0.1), pose = PO.pull}, {E("yank15", 0.4), pose = PO.pull, mood = "angry"},
 	{BT(16, 3), ride = "key", mood = "shocked"}, {BT(16, 4), ride = "none", x = 14, z = 70, h = 0, yaw = 0, arc = 0, pose = PO.leap, mood = "grin"},
 	{E("sprang16", 0.0), x = 14, z = 70, mood = "grin", pose = PO.dance, dance = 1},
@@ -173,7 +173,7 @@ local mom = hero("determined", {
 	{BT(4, 3) + 0.6, x = MOM1[1], z = MOM1[2], pose = PO.dance2, dance = 1, mood = "determined"},
 	{L(7), mood = "worried", pose = PO.wobble, dance = 0.4}, {E("wobble7"), mood = "scared", pose = PO.wobble, dance = 0},
 	{L(8), mood = "worried", pose = PO.wobble}, {L(10), mood = "scared"}, {L(11), mood = "sad", pose = PO.wobble}, {E("stopped11"), pose = PO.stand, mood = "sad", dance = 0},
-	{BT(12, 2) - 0.01, gone = 0}, {BT(12, 2), ride = "L", rideh = -11, pose = PO.shock, mood = "scared", dance = 0}, {L(13) - 0.1, rideh = -11}, {L(13) + 0.12, rideh = -20}, {L(13) + 0.14, gone = 1}, {E("out17", -0.05), gone = 1},
+	{BT(12, 2) - 0.01, gone = 0}, {BT(12, 2), ride = "L", rideh = -11, pose = PO.shock, mood = "scared", dance = 0}, {L(13) - 0.12, rideh = -11}, {L(13) - 0.02, rideh = -22}, {L(13) - 0.01, gone = 1}, {E("out17", -0.05), gone = 1},
 	{E("out17", 0.0), x = 22, z = 14, h = 38, gone = 0, pose = PO.dance, dance = 1, mood = "grin", ride = "none", rideh = 0, arc = 0},
 	{E("out17", 1.1), x = MOM1[1], z = MOM1[2], h = 0, arc = 46, gone = 0}, {L(18), gone = 1},
 })
@@ -237,12 +237,12 @@ local function front(n, dist, side, up, fov, k)
 end
 local function wf(x, y, z) return fixed(x, y, z) end
 
-local OPENCAM, OPENLOOK = wf(0.8, 3, 124), wf(0, 30, 40)
-story.warm = function() return OPENCAM(), OPENLOOK(), 80 end
+local OPENCAM, OPENLOOK = wf(0.8, 9, 124), wf(0, 28, 40)
+story.warm = function() return OPENCAM(), OPENLOOK(), 84 end
 local PLAQUE = fixed(25, 7.5, 30.6)
 local shots = {
 	[1] = {
-		shot(OPENCAM, OPENLOOK, 80, 0.94),
+		shot(OPENCAM, OPENLOOK, 84, 0.94),
 		shot(wf(-60, 62, 140), bl(0, 48, 0), 62, 0.94),
 		shot(wf(90, 110, 190), wf(0, 20, 10), 64, 0.95),
 		shot(wf(-70, 26, 105), function() return B.stopperAt(E("starts1", 2.3)) end, 54, 0.93),
@@ -302,7 +302,7 @@ local shots = {
 	},
 	[12] = {
 		shot(wf(30, 30, 125), wf(-9, 14, 97), 52, 0.94),
-		shot(wf(75, 60, 80), hatch(-4, 12, 0), 56, 0.94),
+		shot(wf(55, 50, 52), hatch(-6, 8, 0), 58, 0.95),
 	},
 	[13] = {
 		shot(wf(20, 8, 125), wf(-3, 6, 92), 54, 0.93),
@@ -316,11 +316,11 @@ local shots = {
 	},
 	[15] = {
 		shot(wf(100, 70, 140), bl(0, 60, 10), 62, 0.94),
-		shot(wf(120, 90, 10), key(), 54, 0.95),
-		shot(wf(-92, 88, -2), key(), 46, 0.95),
+		shot(wf(22, 118, 64), key(), 50, 0.95),
+		shot(wf(20, 125, 56), key(), 46, 0.95),
 	},
 	[16] = {
-		shot(wf(-120, 90, 10), key(), 56, 0.95),
+		shot(wf(14, 89, 56), key(), 46, 0.95),
 		shot(wf(-95, 55, 100), bl(0, 50, 0), 62, 0.94),
 		shot(wf(70, 60, 100), bl(0, 40, 0), 62, 0.94),
 		shot(wf(55, 48, 60), hatch(0, 8, 0), 52, 0.93),

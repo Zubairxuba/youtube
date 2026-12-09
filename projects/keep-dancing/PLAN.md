@@ -89,3 +89,9 @@ Still to do before "ready": re-scrub 15-18, short live auto_take test (frames 0-
 - Live fps (RenderStepped, no recording): 59.8 at 18.5 s (140 dancers in flight), 60.0 at 50.5 s (final eruption), 60.0 at 10 s.
 - Face sheet qa/faces.jpg: faces inside heads, front and three-quarter, Sam/Mom/Dad/ballerina.
 - NOT done (needs the user's "ready", records the real screen): 8 s auto_take test for frames 0-6 and cutsheet first frames; repairs.json hold.
+
+## Round 3 fixes (2026-12-09)
+- 1.1: camera raised to y 9, fov 84: sign fully readable, Sam below it, ballerina in frame (qa/fix4.jpg).
+- 12.2/13.1: Mom's drop moved to L(13)-0.12..-0.01 (inside 12.2); camera wf(55,50,52); Mom seen in the hand and at the hatch rim at 5 samples.
+- 15.2/15.3/16.1: key faces +z at yaw 180, so cameras sit on the +z side; 15.2/15.3 are above her raised leg (y 118-125) because the leg blocked the lens from the front. Sam on the key in all 15 samples (qa/fix5.jpg, fix6.jpg).
+- Sam's ride=key now starts exactly on the 15.2 cut. repairs.json hold [[0,1]]. Place saved (backup roblox/Stage_v1_before_keep-dancing_20261209.rbxl).
