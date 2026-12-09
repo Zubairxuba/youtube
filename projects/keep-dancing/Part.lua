@@ -97,16 +97,18 @@ addb({E("sprang16", 0.4), face = "joy", glow = 1}); addb({E("out17"), glow = 0, 
 ---------------------------------------------------------------- props
 local props = {
 	{0, flap = 0, lid = 0, glowOn = 0, spark = 0},
-	{E("click5") - 1, flap = 0}, {BT(1, 5) + 0.1, flap = 0}, {BT(1, 5) + 0.18, flap = 0.6}, {BT(1, 5) + 0.5, flap = 0.6}, {BT(1, 5) + 0.6, flap = 0},
+	{E("click5") - 1, flap = 0}, {L(2) - 0.05, glowOn = 0}, {L(2) + 0.05, glowOn = 0.5}, {L(2) + 1.0, glowOn = 0.5}, {L(2) + 1.1, glowOn = 0},
 	{E("lit14", 0.2), spark = 1}, {BT(14, 3) + 0.3, spark = 1}, {BT(15, 1), spark = 0},
 	{E("rattle16"), lid = 0}, {E("sprang16", -0.15), lid = 0}, {E("sprang16", 0.1), lid = 6}, {E("sprang16", 0.5), lid = 0}, {E("out17", 1.5), lid = 0},
 	{E("sprang16", -0.1), glowOn = 0}, {E("sprang16", 0.3), glowOn = 1}, {BT(17, 4) + 0.6, glowOn = 1}, {L(18), glowOn = 0},
 }
+-- open from just before the first arrival to just after the last (arrival = Exit + 1.3 s: stopper 4.6, group A 20.25-21.4, group B 32.2-33.9)
 local flaps = {
 	{L(2) + 0.05, L(2) + 0.95, 0.5},
-	{L(6, 0.1), L(6, 2.5), 0.9},
-	{E("closed12", 0.9), E("closed12", 1.3), 0.9},
-	{BT(10, 4) - 0.2, BT(10, 4) + 0.7, 0.9},
+	{4.1, 4.85, 0.9},
+	{19.95, 21.6, 0.9},
+	{32.0, 34.1, 0.9},
+	{L(13) - 0.25, L(13) + 0.6, 0.9},
 	{E("sprang16"), L(17) + 3.9, 1.0},
 }
 local crowdK = {
@@ -160,7 +162,7 @@ local sam = hero("scared", {
 	{E("dance13", -0.3), pose = PO.bow, mood = "grin"}, {E("lit14"), pose = PO.reach, mood = "grin"},
 	{BT(15, 1), pose = PO.dance, dance = 0.4}, {BT(15, 2) + 0.05, ride = "key", rideh = -2.5, pose = PO.pull, dance = 0, mood = "determined", yaw = 180},
 	{E("yank15", -0.1), pose = PO.pull}, {E("yank15", 0.4), pose = PO.pull, mood = "angry"},
-	{BT(16, 3), ride = "key", mood = "shocked"}, {E("sprang16", -0.3), ride = "none", x = 14, z = 70, h = 0, yaw = 0, arc = 0},
+	{BT(16, 3), ride = "key", mood = "shocked"}, {BT(16, 4), ride = "none", x = 14, z = 70, h = 0, yaw = 0, arc = 0, pose = PO.leap, mood = "grin"},
 	{E("sprang16", 0.0), x = 14, z = 70, mood = "grin", pose = PO.dance, dance = 1},
 	{L(17), x = SAM1[1], z = SAM1[2], mood = "grin", pose = PO.dance, dance = 1}, {L(18), gone = 1},
 })
@@ -171,8 +173,8 @@ local mom = hero("determined", {
 	{BT(4, 3) + 0.6, x = MOM1[1], z = MOM1[2], pose = PO.dance2, dance = 1, mood = "determined"},
 	{L(7), mood = "worried", pose = PO.wobble, dance = 0.4}, {E("wobble7"), mood = "scared", pose = PO.wobble, dance = 0},
 	{L(8), mood = "worried", pose = PO.wobble}, {L(10), mood = "scared"}, {L(11), mood = "sad", pose = PO.wobble}, {E("stopped11"), pose = PO.stand, mood = "sad", dance = 0},
-	{E("closed12", 0.0), gone = 0}, {E("closed12", 0.3), gone = 1}, {E("out17", -0.05), gone = 1},
-	{E("out17", 0.0), x = 22, z = 14, h = 38, gone = 0, pose = PO.dance, dance = 1, mood = "grin", ride = "none", arc = 0},
+	{BT(12, 2) - 0.01, gone = 0}, {BT(12, 2), ride = "L", rideh = -11, pose = PO.shock, mood = "scared", dance = 0}, {L(13) - 0.1, rideh = -11}, {L(13) + 0.12, rideh = -20}, {L(13) + 0.14, gone = 1}, {E("out17", -0.05), gone = 1},
+	{E("out17", 0.0), x = 22, z = 14, h = 38, gone = 0, pose = PO.dance, dance = 1, mood = "grin", ride = "none", rideh = 0, arc = 0},
 	{E("out17", 1.1), x = MOM1[1], z = MOM1[2], h = 0, arc = 46, gone = 0}, {L(18), gone = 1},
 })
 local dad = hero("grin", {

@@ -78,3 +78,8 @@ Look approved by the user 2026-12-09 ("go ahead"): `reference/visual_gap_2026-12
 - Dancers' Back times are compressed in B3DM to 51.45-52.07 s so the count is 200 by 17.3.
 - Line 18 doorstep: plain cream house wall (no door prop); trio only.
 - Not yet done: score.py / sound plan, assemble.py events for Dancing, frame-rate measurement with all motion, face stills for the user, Opus/advisor review of the built scene, the take.
+
+## Advisor round 1 on the built scene: NOT APPROVED, fixes applied (2026-12-09)
+Applied: spin integrates the row's held `w` (no lerp); Mom rides the left palm from 12.2 and is dropped into the hatch at 13.1; flap windows derived from Exit+1.3 s arrivals (stopper 4.1-4.85, A 19.95-21.6, B 32.0-34.1, Mom, final) with 0.12 s ramps; arm mode switches blend between the two rows' targets; hero face mood read at t+0.1; Sam leaves the key on the 16.4 cut; light in the hatch for Dad at 2.1.
+Re-scrubbed all beats of lines 1-14 after the fixes: readable. NOT yet re-scrubbed: lines 15-18 (screen locked).
+Still to do before "ready": re-scrub 15-18, short live auto_take test (frames 0-6, fps with Studio in front, cutsheet first frames of all 60 cuts, 5+ samples through moving-hand shots), repairs.json hold, save place, face sheet for the user, a second advisor round on those results.

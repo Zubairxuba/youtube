@@ -30,7 +30,7 @@ local function smooth(u) return u * u * (3 - 2 * u) end
 ---------------------------------------------------------------- integrated clocks: yaw (deg) and music phase (beats), pure functions of t
 local YAW, BEAT = {}, {}
 local DT = 1 / 60
-local function integrate(tab, keys, rate, setField)
+local function integrate(tab, keys, rate, setField, hold)
 	local acc = 0
 	tab[0] = 0
 	local ki = 1
@@ -40,7 +40,8 @@ local function integrate(tab, keys, rate, setField)
 			ki += 1
 			if setField and keys[ki][setField] ~= nil then acc = keys[ki][setField] end
 		end
-		acc += math.max(-4000, math.min(4000, at(keys, t, rate))) * DT
+		local w = hold and keys[ki][rate] or at(keys, t, rate)
+		acc += math.max(-4000, math.min(4000, w)) * DT
 		tab[i] = acc
 	end
 end
@@ -212,19 +213,19 @@ local function solveBallerina(t)
 	for i = 1, 2 do
 		local key = i == 1 and "L" or "R"
 		local s = i == 1 and -1 or 1
-		local mode = at(story.bal, t, key .. "m")
 		local sh = ub(s * 7.5, 14.5, 0)
-		local tgt
-		if mode == "world" then tgt = at(story.bal, t, key .. "w")
-		elseif mode == "point" then
-			local to = at(story.bal, t, key .. "w")
-			tgt = sh + (to - sh).Unit * at(story.bal, t, key .. "len") * S
-		elseif mode == "local" then
-			local v = at(story.bal, t, key .. "w")
-			tgt = ub(v.X, v.Y, v.Z)
-		else
-			local v = ARM_UP[i]; tgt = ub(v.X, v.Y, v.Z)
+		local function armTgt(row)
+			local mode, v = row[key .. "m"], row[key .. "w"]
+			if type(v) == "function" then v = v(t) end
+			if mode == "world" then return v
+			elseif mode == "point" then return sh + (v - sh).Unit * row[key .. "len"] * S
+			elseif mode == "local" then return ub(v.X, v.Y, v.Z) end
+			local u = ARM_UP[i]
+			return ub(u.X, u.Y, u.Z)
 		end
+		local ra, rb, ru = A3.span(story.bal, t)
+		local tgt = armTgt(ra)
+		if rb ~= ra and ru > 0 then tgt = tgt:Lerp(armTgt(rb), ru) end
 		local dist = (sh - tgt).Magnitude
 		local bow = at(story.bal, t, key .. "bow") or dist * 0.07 / S
 		local el = (sh + tgt) / 2 + (U.RightVector * s * 2.5 + U.LookVector * -1) * bow * S
@@ -353,7 +354,8 @@ local function heroStep(h, t)
 	end
 	for _, x in ipairs(r.extras) do put(x[1], world[x[2]] * x[3]) end
 	r.world = world
-	local mood = (u < 1 and a.mood) or b.mood
+	local a2, b2, u2 = A3.span(keys, t + 0.1)
+	local mood = (u2 < 1 and a2.mood) or b2.mood
 	showFace(h.name, world[r.head] * r.classic, mood)
 end
 function B.head(name)
@@ -396,7 +398,7 @@ local function propsStep(t, exited, returned)
 	-- hatch flap angle
 	local open = at(story.props, t, "flap")
 	for _, e in ipairs(story.flaps) do
-		if t >= e[1] and t < e[2] then open = math.max(open, e[3]) end
+		if t >= e[1] and t < e[2] then open = math.max(open, e[3] * math.max(0, math.min(1, (t - e[1]) / 0.12, (e[2] - t) / 0.12))) end
 	end
 	for _, x in ipairs(X.flap) do put(x[1], X.hinge * ang(-open * 112) * x[2]) end
 	-- the mirror lid: springs a little wider at the end
@@ -531,7 +533,7 @@ function B.start(s)
 	A3.setStory(s)
 	for _, k in ipairs({"bal", "crowd", "props", "light"}) do A3.prepare(s[k]); A3.snap(s[k], T.beats) end
 	for _, keys in pairs(s.actors) do A3.prepare(keys); A3.snap(keys, T.beats) end
-	integrate(YAW, s.spin, "w", "set")
+	integrate(YAW, s.spin, "w", "set", true)
 	integrate(BEAT, s.tempo, "hz")
 	L3.LOOKS.noon = {clock = 12.6, bright = 3.0, exp = 0.1, amb = {128, 128, 140}, out = {152, 152, 168}, atm = {0.28, 0.2, {206, 226, 246}, {160, 184, 220}, 1.2}, cc = {0.12, 0.2, {255, 250, 244}}, clouds = 0.45, cloud = {255, 255, 255}}
 	buildBallerina()
