@@ -175,7 +175,7 @@ def video():
     take = FIN / "take.mp4"
     t0 = flash_time(take) + 0.5 + 0.028   # per take, from cut_sync.py (median -0.150 s at 0.178)
     end = END_F / FPS
-    look = "vignette=PI/10,eq=contrast=1.02:saturation=1.03:gamma=1.0,format=yuv420p"   # set the gamma from the measured take (KIT K4)
+    look = "vignette=PI/10,eq=contrast=1.02:saturation=1.03:gamma=1.12,format=yuv420p"   # take measured 77 over the first 2 s at 1.0 (KIT K4)
     # BLINK FIX: DirectorCam logs "[REPLAN] key cut=<s> t=<s>" when a shot's first frames aimed at a stale spot.
     # Replace those frames with the first good one (freezeframes), so nothing flashes at the cut.
     log = FIN.parent / "qa" / "camlog.txt"   # written by DirectorCam v2 through the bridge
@@ -198,7 +198,7 @@ def video():
             cur = f"[s{i}]"
         rf = HERE / "reframe.json"
         # the crop filter's n runs one behind the output frame index (measured 2026-11-30), hence n+1
-        if rf.exists():   # per-beat sideways shift of the 9:16 crop (reframe.py)
+        if rf.exists() and json.loads(rf.read_text()):   # per-beat sideways shift of the 9:16 crop (reframe.py)
             m = re.match(r"crop=(\d+):(\d+):(\d+):(\d+),(.*)", crop)
             w, h, x0, y0, rest = m.groups()
             unit = (2 * int(x0) + int(w)) / 640
