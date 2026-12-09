@@ -327,6 +327,13 @@ local function ropes(parent, f, sam, drop) -- sam: pose Sam's own rope runs thro
 			local r = sam.RightHand.Position
 			capsule(g, far, r, 0.55, ROPE, "Grip")
 			capsule(g, r, r + V3(-0.15, -2, 0.35), 0.55, ROPE, "Tail")
+			for _, seg in ipairs({{far, r}, {r, r + V3(-0.15, -2, 0.35)}}) do -- the twist, so it reads as rope and not a stick
+				local along = seg[2] - seg[1]
+				for d = 0.1, along.Magnitude, 0.3 do
+					local at = seg[1] + along.Unit * d
+					rod(g, at - along.Unit * 0.05, at + along.Unit * 0.05, 0.6, ROPE2, Enum.Material.Fabric, "Twist")
+				end
+			end
 		end
 	end
 end

@@ -79,3 +79,8 @@ Shared B3P kit, B3Assets mountains, trees, lamps, clouds. Place saved; backup ro
 Open: nothing moves; frame rate NOT measured (about 300 haulers, 39k instances); SET_KEEP, B3A/B3S and the Part not done
 (Step 2). Far rows are block stand-ins with dot eyes. Only the opening has Sam's hand on the rope; other haulers' hands are
 not checked close. The ending (town inside the cradle, baby on the ropes, Juno) is not built yet.
+Traps for Step 2: (1) BoldFace.apply clears the gui, so a face change in Play wipes the baby's cheeks and soft brows: move
+that styling into a function and call it after every apply. (2) The "joy" preset lives only in B3R's private clone of
+BoldFace: K.face(..., "joy") would fall back to neutral; move it into BoldFace.lua or pass it. (3) No house is within the
+fist's reach (houses at x +-63, fist about +-30): lines 2 and 4 ("as big as a house", "bigger than our doors") need one
+near the cradle. (4) The open-mouth joy face is not yet checked from three-quarter view.
