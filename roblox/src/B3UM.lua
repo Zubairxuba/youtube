@@ -144,7 +144,7 @@ local function fxStep(t)
 		else put(p, GONE) end
 	end
 	for i, r in ipairs(roofFlames) do
-		if t >= story.fireAt then
+		if t >= story.fireAt and t < story.fireOut then
 			r.p.Size = V3(5, 10 * (1 + 0.3 * sin(t * 9 + i * 2.1)), 5)
 			put(r.p, r.cf * CF(0, 1.2 * sin(t * 8 + i), 0))
 		else put(r.p, GONE) end
@@ -245,6 +245,12 @@ function B.start(s)
 	warmFont()
 	pcall(function() require(RS.BoldFace).preload() end)
 	A3.setStory(s)
+	task.spawn(function() -- the Director hangs a year-counter pill on every actor's wrist; this video has none
+		while true do
+			for _, d in ipairs(workspace:GetDescendants()) do if d.Name == "NC_Tag" then d:Destroy() end end
+			task.wait(0.5)
+		end
+	end)
 	for _, keys in pairs(s.actors) do A3.prepare(keys); A3.snap(keys, T.beats) end
 	-- looks: the approved dark needs a thin haze (0.3 turned the wall blue)
 	local function haze(n, d) L3.LOOKS[n].atm[1] = d end

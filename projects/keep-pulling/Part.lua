@@ -125,7 +125,7 @@ for _, list in ipairs({sam, dad, grandpa, light}) do stable(list) end
 local story = {
 	sunS = sunS, crowdDs = crowdDs, lurch = lurch, heave = heave, back = back, laugh = laugh, mouth = mouth,
 	sunGone = -205, bob = function(t) return 0.25 * math.sin(t * 3.1) end,
-	jumpAt = JUMP, cutAt = E("swung14", 0.2), smokeAt = E("smoke6", -0.1), meltAt = E("melting6"), fireAt = E("caught11", -0.1),
+	jumpAt = JUMP, cutAt = E("swung14", 0.2), smokeAt = E("smoke6", -0.1), meltAt = E("melting6"), fireAt = E("caught11", -0.1), fireOut = E("cool15"),
 	oakAt = JUMP, starsAt = E("lights16", -0.2), axeFrom = E("sharpens5", -0.3), axeToSam = E("grabbed14", 0.25), axeRot = A(0, 0, 0),
 	light = light, fill = {morning = 0.55, noon = 0.55, dusk = 0.75, night = 0.8},
 	actors = {Sam = sam, Dad = dad, Grandpa = grandpa},
@@ -164,7 +164,7 @@ local shots = {
 	},
 	[2] = {
 		front("Sam", 12, -4, 1.0, 46, 0.94),                          -- 2.1 lets go
-		shot(function() return B.head("Sam") + V3(-10, 0.6, -2) end, who("Sam"), 44, 0.93), -- 2.2 scratches his nose (profile)
+		shot(function() return B.head("Sam") + V3(4, 0.5, -9) end, who("Sam", 0, -0.3, 0), 46, 0.94), -- 2.2 scratches his nose
 		shot(W(300, -95, 52), sunAt(0, 10, 0), 60, 0.95),             -- 2.3 the sun rolls back
 		shot(W(352, 10, 36), W(300, 0, 6), 58, 0.94),                 -- 2.4 the crowd stumbles
 	},
@@ -213,7 +213,7 @@ local shots = {
 		front("Sam", 9, 3, 1.5, 48, 0.94),                            -- 11.3 the glow on Sam
 	},
 	[12] = {
-		shot(W(335, -32, 72), W(-160, 0, 0), 62, 0.96),                -- 12.1 over the edge into the dark
+		shot(W(440, -30, 80), W(150, 0, 10), 62, 0.96),                 -- 12.1 the sun glows low against the void
 		shot(W(40, 0, 4), W(-215, 0, 10), 60, 0.96),                   -- 12.2 the road into the dark
 		shot(W(120, -40, 50), W(-160, 0, 10), 60, 0.95),              -- 12.3 a bed waiting
 	},
@@ -224,12 +224,12 @@ local shots = {
 	},
 	[14] = {
 		front("Dad", 12, 2, 1.0, 46, 0.93),                           -- 14.1 Dad shakes his head
-		shot(W(380, -2, 8), W(391, -4, 6), 52, 0.94),                 -- 14.2 Sam takes the axe
-		shot(W(392, -18, 12), cut, 44, 0.93),                         -- 14.3 the swing
+		shot(function() return B.head("Sam") + V3(3.5, -0.8, -10) end, function() return B.head("Sam") - V3(0, 1.8, 0) end, 52, 0.94), -- 14.2 Sam takes the axe
+		shot(function() return B.head("Sam") + V3(17, -1.5, -2) end, function() return (B.head("Sam") + cut()) / 2 - V3(0, 1.5, 0) end, 60, 0.95), -- 14.3 the swing
 	},
 	[15] = {
 		shot(W(290, -30, 100), sunAt(0, 0, 0), 62, 0.97),             -- 15.1 the sun falls away
-		shot(W(140, -75, 60), W(-215, 0, 30), 60, 0.97),               -- 15.2 into the dark
+		shot(W(300, -70, 50), sunAt(0, 0, 0), 62, 0.97),               -- 15.2 into the dark
 		shot(W(300, -20, 30), W(150, 0, 2), 56, 0.95),                -- 15.3 the road cools
 		front("Sam", 11, -3, 1.2, 46, 0.94),                          -- 15.4 relief
 	},
