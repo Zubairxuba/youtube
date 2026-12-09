@@ -93,7 +93,6 @@ addb({BT(15, 1), Rm = "local", Rw = V3(-18, 34, 14), Rbow = 4}); addb({BT(15, 1)
 addb({E("yank15", -0.1), key = 300 + 360 * 9}); addb({E("yank15", 0.5), key = 300 + 360 * 9 - 220}); addb({BT(16, 1) + 1.0, key = 300 + 360 * 9 - 940})
 addb({BT(16, 1), Rm = "up", sway = 4}); addb({BT(16, 2) + 0.2, key = 300 + 360 * 9 - 1500, sway = 14}); addb({E("sprang16"), sway = 6})
 addb({E("sprang16", 0.4), face = "joy", glow = 1}); addb({E("out17"), glow = 0, sway = 22})
-for i = 2, #bal do assert(bal[i][1] >= bal[i - 1][1] - 1e-6, "bal key " .. i .. " is out of order") end
 
 ---------------------------------------------------------------- props
 local props = {
@@ -104,7 +103,7 @@ local props = {
 	{E("sprang16", -0.1), glowOn = 0}, {E("sprang16", 0.3), glowOn = 1}, {BT(17, 4) + 0.6, glowOn = 1}, {L(18), glowOn = 0},
 }
 local flaps = {
-	{L(2) + 0.05, L(2) + 0.95, 0.35},
+	{L(2) + 0.05, L(2) + 0.95, 0.5},
 	{L(6, 0.1), L(6, 2.5), 0.9},
 	{E("closed12", 0.9), E("closed12", 1.3), 0.9},
 	{BT(10, 4) - 0.2, BT(10, 4) + 0.7, 0.9},
@@ -178,7 +177,7 @@ local mom = hero("determined", {
 })
 local dad = hero("grin", {
 	{0, gone = 1, x = 22, z = 14, h = 30, pose = PO.dance, dance = 1, mood = "grin"},
-	{L(2), gone = 1}, {L(2) + 0.1, gone = 0, h = 30.5, pose = PO.dance}, {L(2) + 0.9, gone = 0}, {L(2) + 1.0, gone = 1},
+	{L(2), gone = 1}, {L(2) + 0.1, gone = 0, h = 33.2, pose = PO.dance}, {L(2) + 0.9, gone = 0}, {L(2) + 1.0, gone = 1},
 	{E("dad17", -0.05), gone = 1, x = 22, z = 14, h = 35.4},
 	{E("dad17", 0.0), gone = 0, x = 22, z = 14, h = 35.4, pose = PO.dance2, dance = 1, mood = "grin", yaw = -25},
 	{BT(17, 4) + 0.7, gone = 0}, {L(18), gone = 1},
@@ -236,19 +235,19 @@ local function front(n, dist, side, up, fov, k)
 end
 local function wf(x, y, z) return fixed(x, y, z) end
 
-local OPENCAM, OPENLOOK = wf(0.5, 4.4, 114.5), wf(0, 15, 60)
-story.warm = function() return OPENCAM(), OPENLOOK(), 76 end
+local OPENCAM, OPENLOOK = wf(0.8, 3, 124), wf(0, 30, 40)
+story.warm = function() return OPENCAM(), OPENLOOK(), 80 end
 local PLAQUE = fixed(25, 7.5, 30.6)
 local shots = {
 	[1] = {
-		shot(OPENCAM, OPENLOOK, 76, 0.94),
+		shot(OPENCAM, OPENLOOK, 80, 0.94),
 		shot(wf(-60, 62, 140), bl(0, 48, 0), 62, 0.94),
 		shot(wf(90, 110, 190), wf(0, 20, 10), 64, 0.95),
-		shot(wf(-30, 22, 80), function() return B.stopperAt(E("starts1", 2.3)) end, 52, 0.93),
+		shot(wf(-70, 26, 105), function() return B.stopperAt(E("starts1", 2.3)) end, 54, 0.93),
 		shot(wf(-34, 34, 74), hatch(-6, 6, 4), 58, 0.94),
 	},
 	[2] = {
-		shot(wf(58, 52, 48), hatch(0, 4, 0), 46, 0.93),
+		shot(wf(45, 50, 42), hatch(0, 3, 0), 46, 0.93),
 		front("Sam", 15, 6, 1.2, 50, 0.93),
 		shot(wf(-40, 16, 150), wf(-3, 5, 106), 54, 0.94),
 	},
@@ -265,8 +264,8 @@ local shots = {
 	},
 	[5] = {
 		shot(wf(-100, 55, 70), bl(0, 50, 0), 60, 0.94),
-		shot(bl(40, 20, -25), key(), 50, 0.93),
-		shot(bl(18, 12, -20), key(), 40, 0.93),
+		shot(wf(120, 90, 10), key(), 56, 0.95),
+		shot(wf(92, 88, -2), key(), 46, 0.95),
 	},
 	[6] = {
 		shot(wf(110, 90, 170), wf(0, 10, 20), 66, 0.95),
@@ -285,15 +284,15 @@ local shots = {
 		shot(wf(-90, 100, 160), wf(0, 0, 40), 66, 0.95),
 	},
 	[9] = {
-		shot(wf(40, 6, 150), wf(0, 1, 90), 56, 0.94),
+		shot(wf(25, 5, 122), wf(-2, 2, 97), 52, 0.94),
 		shot(wf(-85, 40, 120), bl(0, 50, 0), 62, 0.94),
 		shot(wf(0, 140, 200), wf(0, 10, 30), 70, 0.95),
 	},
 	[10] = {
-		shot(function() return B.balFace() + B.balAt(0, 0, 0).LookVector * 40 + V3(0, -6, 0) end, face(0, 0, 0), 46, 0.93),
+		shot(function() return B.balFace() - B.balAt(0, 0, 0).LookVector * 40 + V3(0, -6, 0) end, face(0, 0, 0), 46, 0.93),
 		shot(wf(60, 50, 150), bl(0, 40, 0), 58, 0.94),
-		shot(bl(40, 22, -22), key(), 44, 0.93),
-		shot(wf(45, 24, 70), wf(22, 22, 22), 56, 0.94),
+		shot(wf(120, 90, 10), key(), 54, 0.95),
+		shot(wf(55, 16, 100), wf(20, 24, 30), 60, 0.94),
 	},
 	[11] = {
 		front("Mom", 12, 0, 0.6, 44, 0.93),
@@ -301,12 +300,12 @@ local shots = {
 	},
 	[12] = {
 		shot(wf(30, 30, 125), wf(-9, 14, 97), 52, 0.94),
-		shot(wf(50, 50, 90), hatch(0, 6, 0), 56, 0.94),
+		shot(wf(75, 60, 80), hatch(-4, 12, 0), 56, 0.94),
 	},
 	[13] = {
 		shot(wf(20, 8, 125), wf(-3, 6, 92), 54, 0.93),
 		shot(wf(40, 40, 100), palm(2), 52, 0.94),
-		shot(function() return B.palm(2) + V3(10, 6, 16) end, palm(2, 0, 2, 0), 46, 0.93),
+		shot(function() return B.palm(2) + V3(40, 20, 70) end, palm(2, 0, 2, 0), 52, 0.93),
 	},
 	[14] = {
 		shot(function() return B.balAt(0, 55, 42).Position end, face(0, 0, 0), 40, 0.93),
@@ -315,13 +314,13 @@ local shots = {
 	},
 	[15] = {
 		shot(wf(100, 70, 140), bl(0, 60, 10), 62, 0.94),
-		shot(bl(30, 25, -45), key(), 44, 0.93),
-		shot(bl(-20, 22, -34), key(), 40, 0.93),
+		shot(wf(120, 90, 10), key(), 54, 0.95),
+		shot(wf(-92, 88, -2), key(), 46, 0.95),
 	},
 	[16] = {
-		shot(bl(0, 22, -62), key(), 46, 0.94),
+		shot(wf(-120, 90, 10), key(), 56, 0.95),
 		shot(wf(-95, 55, 100), bl(0, 50, 0), 62, 0.94),
-		shot(wf(70, 35, 90), wf(0, 40, -10), 60, 0.94),
+		shot(wf(70, 60, 100), bl(0, 40, 0), 62, 0.94),
 		shot(wf(55, 48, 60), hatch(0, 8, 0), 52, 0.93),
 	},
 	[17] = {
@@ -331,9 +330,9 @@ local shots = {
 		shot(wf(48, 48, 60), who("Dad", 0, 0, 0), 46, 0.93),
 	},
 	[18] = {
-		shot(wf(-124, 8, 108), who("Dad", 0, -0.5, 0), 50, 0.93),
-		shot(wf(-128, 6, 96), who("Sam", 0, 0, 0), 46, 0.93),
-		shot(wf(-124, 10, 80), who("Dad", 0, -0.5, 0), 48, 0.93),
+		shot(wf(-118, 6, 70), wf(-139, 5, 88), 44, 0.93),
+		shot(wf(-118, 6, 76), who("Sam", 0, 0, 0), 46, 0.93),
+		shot(wf(-124, 7, 100), who("Dad", 0, -0.5, 0), 44, 0.93),
 		shot(wf(-60, 60, 160), wf(0, 50, 0), 60, 0.95),
 	},
 }

@@ -70,3 +70,11 @@ Look approved by the user 2026-12-09 ("go ahead"): `reference/visual_gap_2026-12
 - Arm rig: Sam carried behind her back (15.2) may pass through the tutu; judged on stills first.
 - Exit times: 110 gone by 6.3 without pulling a dancer out of a hero's shot (choose exits away from heroes); 3 more at line 10.
 - Frame rate with the per-frame ballerina solve and 200 dancers: measure in the first rehearsal.
+
+## Open issues / deviations (2026-12-09, after first scrub of all 60 beats)
+- Kept the approved propped-open mirror lid. "Lid sprang open" = hatch flap + golden PointLight + a 6 degree spring of the mirror lid (not a new lid).
+- Key shots use WORLD-space cameras at x=+-92..120 (a camera in her local frame sweeps through the back lid whenever she spins).
+- Plaque SurfaceGui is forced to Face=Front in B3DM (B3D.lua built it on Back). Counter verified 200 -> 173 -> 196 (6.3), 200 at 17.3.
+- Dancers' Back times are compressed in B3DM to 51.45-52.07 s so the count is 200 by 17.3.
+- Line 18 doorstep: plain cream house wall (no door prop); trio only.
+- Not yet done: score.py / sound plan, assemble.py events for Dancing, frame-rate measurement with all motion, face stills for the user, Opus/advisor review of the built scene, the take.

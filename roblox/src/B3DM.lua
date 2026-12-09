@@ -257,7 +257,7 @@ local function member(m, i)
 	local F = CF(feet)
 	local bits = {}
 	for _, d in ipairs(list) do bits[#bits + 1] = {d, F:ToObjectSpace(d.CFrame)} end
-	return {m = m, feet = feet, bits = bits, ph = i * 1.37, kind = m:GetAttribute("Kind"), out = m:GetAttribute("Exit"), back = m:GetAttribute("Back"), name = m.Name}
+	return {m = m, feet = feet, bits = bits, ph = i * 1.37, kind = m:GetAttribute("Kind"), out = m:GetAttribute("Exit"), back = m:GetAttribute("Back") and (51.45 + (m:GetAttribute("Back") - 51.6) * 0.28), name = m.Name}
 end
 local HATCH = P.at(22, 37, 14)
 local function dancerStep(c, t, beat, stamp, amp)
@@ -366,7 +366,9 @@ function B.hand(name, side) return A3.hand(name, side) end
 local X = {}
 local function setupProps()
 	local ex = root:WaitForChild("Extras")
+	ex.Plaque.SurfaceGui.Face = Enum.NormalId.Front
 	X.plaque = ex.Plaque.SurfaceGui.Count
+	if not ex.Glow:FindFirstChild("GlowLight") then local l = Instance.new("PointLight"); l.Name = "GlowLight"; l.Color = Color3.fromRGB(255, 214, 120); l.Range = 70; l.Brightness = 0; l.Parent = ex.Glow end
 	X.glow = ex.Glow
 	X.shoe = {ex.Shoe.ShoeTop, ex.Shoe.ShoeSole}
 	X.ring = ex.Ring
@@ -400,7 +402,9 @@ local function propsStep(t, exited, returned)
 	-- the mirror lid: springs a little wider at the end
 	local lid = at(story.props, t, "lid")
 	for _, x in ipairs(X.lid) do put(x[1], X.lidH * ang(lid) * x[2]) end
-	X.glow.Transparency = 1 - 0.55 * at(story.props, t, "glowOn")
+	local g = at(story.props, t, "glowOn")
+	X.glow.Transparency = 1 - 0.12 * g
+	X.glow.GlowLight.Brightness = 6 * g
 	-- dancer counter
 	local n = 200 - exited + returned
 	if X.plaque.Text ~= tostring(n) then X.plaque.Text = tostring(n) end
