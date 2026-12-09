@@ -5,7 +5,7 @@ local V3, C3, CF, rad = Vector3.new, Color3.fromRGB, CFrame.new, math.rad
 local RS = game:GetService("ReplicatedStorage")
 local B = require(RS.B3P:Clone())
 local K = B.kit
-local U = {S = 230, R = 18, SQ = 400, ROWS = 12}
+local U = {S = 230, R = 28, SQ = 400, ROWS = 12}
 U.KNOT = U.S + U.R + 34
 local rng
 local function A(x, y, z) return CFrame.Angles(rad(x or 0), rad(y or 0), rad(z or 0)) end
@@ -37,14 +37,21 @@ local function sun(root)
 		local f = at(side * 24, 16, 0.4)
 		K.blob(g, V3(8.4, 9.6, 2.6), f, C3(255, 255, 250), Enum.Material.SmoothPlastic, "EyeWhite")
 		K.blob(g, V3(3.6, 5.2, 1.2), f * CF(-side * 0.8, -1.1, -1.1), C3(24, 12, 8), nil, "Pupil")
-		K.blob(g, V3(9.6, 4.6, 3), f * CF(0, 3.5, -0.5) * A(0, 0, side * -13), C3(214, 66, 10), Enum.Material.SmoothPlastic, "Lid") -- half-lid: a smug look
+		K.blob(g, V3(10.4, 5.6, 3.4), f * CF(0, 3.6, -0.5) * A(0, 0, side * -24), C3(190, 40, 8), Enum.Material.SmoothPlastic, "Lid") -- half-lid: a smug look
 	end
 	for i = -5, 5 do -- one wide grin: dark segments on an upturned arc, a strip of teeth above
 		local a = i * 7
 		local e = -24 + 9 * (i / 5) ^ 2
 		local f = at(a, e, 0.3)
 		K.blob(g, V3(5.4, 4.2 - math.abs(i) * 0.2, 1.8), f * A(0, 0, -i * 5), C3(96, 14, 14), Enum.Material.SmoothPlastic, "Mouth")
-		K.blob(g, V3(4.4, 1.5, 1.4), at(a, e + 2.6, -0.3) * A(0, 0, -i * 5), C3(255, 252, 240), Enum.Material.SmoothPlastic, "Teeth")
+		K.blob(g, V3(4.6, 2.8, 1.8), at(a, e + 3.4, -0.3) * A(0, 0, -i * 5), C3(255, 252, 240), Enum.Material.SmoothPlastic, "Teeth")
+	end
+	for i = 0, 27 do -- flame licks: long thin ellipsoids radiating round the disc
+		local t = rad(i * 360 / 28)
+		local out = basis:VectorToWorldSpace(V3(math.cos(t), math.sin(t), 0.12))
+		local len = (i % 2 == 0) and 17 or 10
+		local pos = c + out * (R + len * 0.35)
+		K.blob(g, V3(5.2, 5.2, len), CFrame.lookAt(pos, pos + out), (i % 2 == 0) and C3(255, 176, 30) or C3(255, 70, 10), Enum.Material.Neon, "Flame").CastShadow = false
 	end
 	-- the rope is tied round the brow: a ring of short rods at elevation 52, and a tail to the knot
 	local ring = {}
@@ -59,7 +66,7 @@ local function sun(root)
 end
 
 ---------------------------------------------------------------- ropes, knot, sign
-local LANES = {-14.8, -7.4, 0, 7.4, 14.8}
+local LANES = {-7.4, 0, 7.4}
 local function ropes(root, tie)
 	local g = K.group(root, "Ropes")
 	local knot = B.at(U.KNOT, 0, 4.4)
@@ -89,7 +96,7 @@ local function crowd(root, rows, real)
 			for _, side in ipairs({-1.9, 1.9}) do
 				local s = U.KNOT + 8 + (r - 1) * 4.3 + rng:NextNumber(-0.7, 0.7)
 				local ground = B.at(s, lx + side + rng:NextNumber(-0.3, 0.3), 0)
-				local free = not (r == 1 and li == 3 and side > 0) and not (r == 1 and li == 2 and side > 0) -- Sam's and Dad's places
+				local free = not (r == 1 and li == 2 and side > 0) and not (r == 1 and li == 1 and side > 0) -- Sam's and Dad's places
 				if free and rng:NextNumber() > 0.05 then
 					local name = r <= real and names[used % #names + 1]
 					if name and workspace.Cast:FindFirstChild(name) then
@@ -109,10 +116,10 @@ local function crowd(root, rows, real)
 end
 
 local function sign(root)
-	local at = CF(B.at(U.KNOT + 4, 9, 15))
+	local at = CF(B.at(U.KNOT + 3, 15, 9.5)) -- beside the front row: in the middle of the road it covers the sun's mouth
 	local sg = K.board(root, at, "NEVER LET GO\nOF THE ROPE")
 	sg:ScaleTo(sg:GetScale() * 2.2)
-	local post = K.part(root, V3(0.9, 14, 0.9), at * CF(0, -8, 0.4), C3(70, 44, 26), Enum.Material.Wood, "SignPost")
+	local post = K.part(root, V3(0.9, 8, 0.9), at * CF(0, -5.2, 0.4), C3(70, 44, 26), Enum.Material.Wood, "SignPost")
 	return sg
 end
 
