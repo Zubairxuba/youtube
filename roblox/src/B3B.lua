@@ -197,9 +197,10 @@ function P.ext(list)
 	return pts
 end
 -- the tail curled round the head into its own mouth (Mouth at size 2, head-local)
-P.TAILC = {V3(0, 44, -190), V3(0, 44, -206), V3(70, 44, -236), V3(150, 40, -190), V3(175, 36, -100), V3(150, 34, -20), V3(100, 36, 36), V3(50, 38, 50), V3(15, 38, 36), V3(0, 38, 20)}
+-- curls on the WEST side (-x): the return road runs along x = 108..172, so an east loop lay on it
+P.TAILC = {V3(0, 44, -190), V3(0, 44, -206), V3(-70, 44, -236), V3(-150, 40, -190), V3(-175, 36, -100), V3(-150, 34, -20), V3(-100, 36, 36), V3(-50, 38, 50), V3(-15, 38, 36), V3(0, 38, 20)}
 -- the long fat tail: a spline of balls, thick at the Mouth and thin at the tip; control points in the Mouth's local space (s = 1)
-P.TAIL = {V3(0, 22, -80), V3(0, 22, -96), V3(-6, 14, -150), V3(-55, -4, -205), V3(-62, -24, -285), V3(8, -34, -340), V3(84, -22, -322), V3(104, -4, -270), V3(98, 5, -228), V3(96, 7, -214)}
+P.TAIL = {V3(0, 22, -80), V3(0, 22, -96), V3(-6, 14, -150), V3(-55, -4, -205), V3(-62, -24, -285), V3(-20, -34, -340), V3(30, -28, -322), V3(62, -14, -276), V3(70, -2, -236), V3(72, 4, -216)}
 function P.spline(pts, t)
 	local n = #pts - 3
 	local i = math.min(n, math.floor(t * n) + 1)
