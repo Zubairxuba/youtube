@@ -150,6 +150,7 @@ local function buildBallerina()
 	end
 end
 
+local GLOWC = Color3.fromRGB(226, 160, 110)
 local ARM_UP = {V3(-9, 36, 4), V3(9, 36, 4)}
 local function solveBallerina(t)
 	local yaw = lookup(YAW, t) + at(story.bal, t, "sway") * sin(lookup(BEAT, t) * pi)
@@ -179,10 +180,12 @@ local function solveBallerina(t)
 		local p = bal.tutu[i]
 		put(p, F0 * CF(0, (27 + i * 1.1 - cr) * S, 0) * ang(0, 0, 90))
 		p.Material = glow > 0.5 and Enum.Material.Neon or Enum.Material.Fabric
+		p.Color = glow > 0.5 and GLOWC or (i % 2 == 0 and TUTU or PINK2)
 	end
 	for _, sc in ipairs(bal.scal) do
 		put(sc[1], F0 * CF(sin(rad(sc[2])) * 24.5 * S, (27 - cr) * S, cos(rad(sc[2])) * 24.5 * S))
 		sc[1].Material = glow > 0.5 and Enum.Material.Neon or Enum.Material.Fabric
+		sc[1].Color = glow > 0.5 and GLOWC or (sc[2] % 30 == 0 and PINK2 or TUTU)
 	end
 	-- upper body
 	local U = F0 * CF(0, (31 - cr) * S, 0) * ang(bend)
@@ -405,8 +408,8 @@ local function propsStep(t, exited, returned)
 	local lid = at(story.props, t, "lid")
 	for _, x in ipairs(X.lid) do put(x[1], X.lidH * ang(lid) * x[2]) end
 	local g = at(story.props, t, "glowOn")
-	X.glow.Transparency = 1 - 0.12 * g
-	X.glow.GlowLight.Brightness = 6 * g
+	X.glow.Transparency = 1 - 0.05 * g
+	X.glow.GlowLight.Brightness = 2.5 * g
 	-- dancer counter
 	local n = 200 - exited + returned
 	if X.plaque.Text ~= tostring(n) then X.plaque.Text = tostring(n) end

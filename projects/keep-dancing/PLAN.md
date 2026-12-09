@@ -95,3 +95,6 @@ Still to do before "ready": re-scrub 15-18, short live auto_take test (frames 0-
 - 12.2/13.1: Mom's drop moved to L(13)-0.12..-0.01 (inside 12.2); camera wf(55,50,52); Mom seen in the hand and at the hatch rim at 5 samples.
 - 15.2/15.3/16.1: key faces +z at yaw 180, so cameras sit on the +z side; 15.2/15.3 are above her raised leg (y 118-125) because the leg blocked the lens from the front. Sam on the key in all 15 samples (qa/fix5.jpg, fix6.jpg).
 - Sam's ride=key now starts exactly on the 15.2 cut. repairs.json hold [[0,1]]. Place saved (backup roblox/Stage_v1_before_keep-dancing_20261209.rbxl).
+
+## Round 4 (2026-12-09): medium framing
+- 15.2/15.3/16.1 at ~80 studs from the key on the +z side, y 122-128 (above the raised leg), aimed 10 studs above the key, Sam ~8% of frame; 5.3 side view at x=105; 2.1/16.4/17.4 frame the whole box top from y 45-47 with Dad ~8% in the hatch; glow light 2.5, glow cube almost clear, glowing tutu tinted gold (226,160,110) not white. Sheets qa/fix7.jpg, fix8.jpg.
