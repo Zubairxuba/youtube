@@ -101,3 +101,6 @@ Still to do before "ready": re-scrub 15-18, short live auto_take test (frames 0-
 
 ## Round 5 (2026-12-10): hand pass and 2.1
 - 2.1: glow window 1.0, Dad h 34.6 and visible only while the flap is >=40% open; hatch/pedestal framing, Dad ~16% (qa/kk.jpg). Hand pass 5 samples each of 1.4, 1.5, 7.4, 9.1, 12.1, 13.1, 13.2, 13.3, 17.1, 17.2 (qa/hA.jpg, hB.jpg, kk.jpg): hands <= a third of the frame after moving 13.1 back to wf(34,12,150); 13.2 wf(60,50,112) (Sam small on the palm, ~3%); 13.3 closer so Sam reads (~12%).
+
+## Round 6 (2026-12-10): 13.2 / 13.3
+- Both use a side-on camera tracking the palm (+x side, 58-62 studs, 14 above / 6 below palm height); right hand curl 0.1 from BT(13,2)+0.6 so the fingers do not cup Sam. Sam stands on the palm in all 10 samples (qa/k2.jpg), hand <= a third of the frame, nothing cut off. Sam is ~4-5% of the frame (the hand is ~7x his height); moving in to reach 8% re-creates the half-frame hand crop. Place saved after the last source change.

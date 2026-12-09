@@ -84,8 +84,8 @@ addb({BT(12, 2) + 0.35, Lw = wd(14, 62, 28), Lcurl = 1.0, bend = 6, crouch = 0})
 addb({L(13) + 0.2, Lm = "up", Lcurl = 0.35, sway = 12, bend = 20, crouch = 6})
 -- the other hand scoops Sam
 addb({L(13), Rm = "world", Rw = wd(-3, 40, 90), Rcurl = 0.15, Rroll = 90, Rbow = 6})
-addb({BT(13, 1) + 0.9, Rw = wd(-4, 3, 87)}); addb({BT(13, 2), Rw = wd(-4, 3, 87)}); addb({BT(13, 2) + 0.6, Rw = wd(-2, 60, 52), Rcurl = 0.3, bend = 18, crouch = 4})
-addb({BT(13, 3), Rw = wd(0, 90, 36), bend = 10, crouch = 0})
+addb({BT(13, 1) + 0.9, Rw = wd(-4, 3, 87)}); addb({BT(13, 2), Rw = wd(-4, 3, 87)}); addb({BT(13, 2) + 0.6, Rw = wd(-2, 60, 52), Rcurl = 0.1, bend = 18, crouch = 4})
+addb({BT(13, 3), Rw = wd(0, 90, 36), Rcurl = 0.1, bend = 10, crouch = 0})
 -- her face lights up
 addb({E("lit14", -0.15), face = "neutral"}); addb({E("lit14", 0.0), face = "joy", glow = 1, sway = 14}); addb({BT(14, 3), Rw = wd(0, 86, 40)})
 -- round we went: she carries Sam round (hand in her own frame), then up to the key at her back
@@ -306,8 +306,8 @@ local shots = {
 	},
 	[13] = {
 		shot(wf(34, 12, 150), wf(-3, 8, 92), 52, 0.95),
-		shot(wf(60, 50, 112), palm(2), 50, 0.95),
-		shot(function() return B.palm(2) + V3(18, 8, 32) end, palm(2, 0, 3, 0), 42, 0.95),
+		shot(function() return B.palm(2) + V3(62, 14, 20) end, palm(2, 0, 2, 0), 50, 0.97),
+		shot(function() return B.palm(2) + V3(58, -6, 6) end, palm(2, 0, 3, 0), 46, 0.97),
 	},
 	[14] = {
 		shot(function() return B.balAt(0, 55, 42).Position end, face(0, 0, 0), 40, 0.93),
