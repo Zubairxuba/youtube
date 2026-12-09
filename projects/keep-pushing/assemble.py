@@ -201,7 +201,7 @@ def video():
             cur = f"[s{i}]"
         rf = HERE / "reframe.json"
         # the crop filter's n runs one behind the output frame index (measured 2026-11-30), hence n+1
-        if rf.exists():   # per-beat sideways shift of the 9:16 crop (reframe.py)
+        if rf.exists() and json.loads(rf.read_text()):   # per-beat sideways shift of the 9:16 crop (reframe.py)
             m = re.match(r"crop=(\d+):(\d+):(\d+):(\d+),(.*)", crop)
             w, h, x0, y0, rest = m.groups()
             unit = (2 * int(x0) + int(w)) / 640
