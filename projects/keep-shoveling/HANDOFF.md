@@ -13,3 +13,4 @@
 ## 2026-12-10 DELIVERED (take 3): Finalized_videos/Keep Shoveling ❄️/ (full_video, with_music, voiceover mp3/wav, script, music, upload.txt). Nothing uploaded.
 - B4 arm B, slot 2 (18:00 PKT). 48 h numbers due 2026-12-12; then fill stayed_pct / views_48h in channel/retention.csv.
 - NEXT (fresh chat): projects/keep-knitting (B4 slot 3; arm per gate.py, arms alternate). Reuse SH/SHM like SW/SWM; read IMPROVEMENTS 2026-12-10 Keep Shoveling first (prop axis, stills vs take, sync offset sign).
+- User 2026-12-10: rated this video 4/10 (characters stand and act, no camera moves). Decision: POST IT AS IS; the new style (CLAUDE.md "Acting and camera v6") starts with Keep Knitting.
