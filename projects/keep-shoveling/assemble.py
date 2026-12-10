@@ -150,9 +150,9 @@ STRAY = []
 
 def video():
     take = FIN / "take1.mp4"
-    t0 = flash_time(take) + 0.5 + 0.028   # per take, from cut_sync.py (median -0.150 s at 0.178)
+    t0 = flash_time(take) + 0.5 + 0.002   # per take, from cut_sync.py (take 3: median +0.040 s at -0.038; a larger offset moves cuts earlier)
     end = END_F / FPS
-    look = "vignette=PI/10,eq=contrast=1.02:saturation=1.03:gamma=1.12,format=yuv420p"   # take measured 77 over the first 2 s at 1.0 (KIT K4)
+    look = "vignette=PI/10,eq=contrast=1.02:saturation=1.03:gamma=1.12,format=yuv420p"   # take 3 output measured mean 79 / 9% dark at 1.0 and nothing over 150: room to lift (qa_take target 92+)
     # BLINK FIX: DirectorCam logs "[REPLAN] key cut=<s> t=<s>" when a shot's first frames aimed at a stale spot.
     # Replace those frames with the first good one (freezeframes), so nothing flashes at the cut.
     log = FIN.parent / "qa" / "camlog.txt"   # written by DirectorCam v2 through the bridge

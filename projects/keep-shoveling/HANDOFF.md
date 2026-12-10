@@ -9,3 +9,7 @@
 - Staging rule (user 2026-12-10, strict): no character overlaps. Park everyone not in the shot at fixed spots, 2.5+ studs apart in shot, keep a big creature 3+ studs behind people; read the `[OVERLAP]` line SWM prints. Jumps need a duplicate previous key.
 - Don't wait for the user: ask the advisor for decisions; auto_take.sh keeps its own idle/lock/mic checks (READY=yes is pre-authorised by the user's standing instruction). Stills: `IDLE=0 ./rehearse.sh "<beats>"`.
 - Brightness: Sweeping stayed ~100 (target 60-80): lower cc.Brightness / ambient before the first rehearsal.
+
+## 2026-12-10 DELIVERED (take 3): Finalized_videos/Keep Shoveling ❄️/ (full_video, with_music, voiceover mp3/wav, script, music, upload.txt). Nothing uploaded.
+- B4 arm B, slot 2 (18:00 PKT). 48 h numbers due 2026-12-12; then fill stayed_pct / views_48h in channel/retention.csv.
+- NEXT (fresh chat): projects/keep-knitting (B4 slot 3; arm per gate.py, arms alternate). Reuse SH/SHM like SW/SWM; read IMPROVEMENTS 2026-12-10 Keep Shoveling first (prop axis, stills vs take, sync offset sign).

@@ -298,10 +298,6 @@ PROPS.CloudDeck = function(t)                                -- overcast until "
 	if u >= 1 then return nil end
 	return CF(W(2600 * u, 120, 0))
 end
-PROPS.GiantShovel = function(t)                              -- his own shovel leaning by the door: the scale cue in 16.2
-	if t < BT(16, 2) then return nil end
-	return CF(O + DOOR + V3(-6.5, -2, 1.5)) * A(-8, 0, 10)
-end
 PROPS.DoorSign = function(t)                                 -- the giant's copy of the town sign: only from line 16
 	if t < BT(16, 2) then return nil end                       -- appears on the cut (his house is in 16.1's background)
 	return CF(O + DOOR + V3(0, 0, 0.6))
