@@ -38,15 +38,29 @@
   "line": 4,
   "k": 1,
   "start": 10.835,
+  "stop": 12.55,
+  "words": "it has been winter for a hundred years"
+ },
+ {
+  "line": 4,
+  "k": 2,
+  "start": 12.55,
   "stop": 13.822,
-  "words": "it has been winter for a hundred years and we have never needed a coat"
+  "words": "and we have never needed a coat"
  },
  {
   "line": 5,
   "k": 1,
   "start": 13.822,
+  "stop": 16.25,
+  "words": "grandma swears the scarf gets shorter every night"
+ },
+ {
+  "line": 5,
+  "k": 2,
+  "start": 16.25,
   "stop": 17.58,
-  "words": "grandma swears the scarf gets shorter every night and she keeps her window open"
+  "words": "and she keeps her window open"
  },
  {
   "line": 6,
@@ -66,12 +80,19 @@
   "line": 7,
   "k": 1,
   "start": 20.874,
-  "stop": 23.786,
-  "words": "then i looked down our street and a cat the size of a church was"
+  "stop": 22.224,
+  "words": "then i looked down our street"
  },
  {
   "line": 7,
   "k": 2,
+  "start": 22.224,
+  "stop": 23.786,
+  "words": "and a cat the size of a church was"
+ },
+ {
+  "line": 7,
+  "k": 3,
   "start": 23.786,
   "stop": 25.263,
   "words": "unraveling us with one paw"
@@ -129,15 +150,29 @@
   "line": 12,
   "k": 1,
   "start": 38.306,
+  "stop": 39.55,
+  "words": "catch kitty mom shouted"
+ },
+ {
+  "line": 12,
+  "k": 2,
+  "start": 39.55,
   "stop": 42.407,
-  "words": "catch kitty mom shouted and threw the biggest ball of yarn on earth down the road"
+  "words": "and threw the biggest ball of yarn on earth down the road"
  },
  {
   "line": 13,
   "k": 1,
   "start": 42.407,
+  "stop": 43.38,
+  "words": "the cat chased it"
+ },
+ {
+  "line": 13,
+  "k": 2,
+  "start": 43.38,
   "stop": 44.963,
-  "words": "the cat chased it and the cold crept through the gap"
+  "words": "and the cold crept through the gap"
  },
  {
   "line": 14,
@@ -150,14 +185,21 @@
   "line": 15,
   "k": 1,
   "start": 46.975,
-  "stop": 48.79,
+  "stop": 48.78,
   "words": "then grandma whistled from her window"
  },
  {
   "line": 15,
   "k": 2,
-  "start": 48.79,
+  "start": 48.78,
+  "stop": 50.2,
+  "words": "and the giant cat trotted"
+ },
+ {
+  "line": 15,
+  "k": 3,
+  "start": 50.2,
   "stop": 52.998,
-  "words": "and the giant cat trotted home to her porch"
+  "words": "home to her porch"
  }
 ]

@@ -285,7 +285,7 @@ end
 
 ---------------------------------------------------------------- Keep Knitting extras (build{knit = true}); props are parked until a story places them
 S.RED, S.CREAM = C3(196, 48, 52), C3(238, 226, 200)
-S.SCARF = {x0 = -112, x1 = 40, z = 2.0}   -- the scarf lies on the snow along the house side of the sidewalk, one segment per stud
+S.SCARF = {x0 = -112, x1 = 80, z = 2.0}   -- the scarf lies on the snow along the house side of the sidewalk, one segment per stud
 local function knit(root)
 	local ch = K.group(root, "Chain_Scarf")
 	local i = 0
@@ -317,12 +317,65 @@ local function knit(root)
 		put(K.group(g, n), V3(0.14, 0.14, 1), 0, 0, 0, S.RED, Fb, "Yarn")
 	end
 	for _, d in ipairs(root:GetDescendants()) do                                 -- the street lamp at x -12 stands in the walk shots' frame
-		if d:IsA("BasePart") and d.Name:find("Lamp") and math.abs(d.Position.X - (O.X - 12)) < 1.5 then d:Destroy() end
+		if d:IsA("BasePart") and d.Name:find("Lamp") and (math.abs(d.Position.X - (O.X - 12)) < 1.5 or math.abs(d.Position.X - (O.X + 48)) < 1.5) then d:Destroy() end   -- and x 48: Sam walks past it on line 5
 	end
 	-- the dog: a store mesh (Creator Store "Beagle" by cube3D, id 83287164348174, kept in ServerStorage.KnitAssets); nose along -Z
 	local src = game:GetService("ServerStorage").KnitAssets.Beagle:FindFirstChild("body_geom", true)
 	local dog = src:Clone(); dog.Name = "Beagle"; dog.Anchored = true; dog.CanCollide = false
 	dog.Parent = K.group(g, "DogBody")
+	-- the crowd's needles (lines 8-11): copies of Sam's pair
+	for _, n in ipairs({"Mom", "Dad", "Leo", "Juno", "Grandpa"}) do local c = nd:Clone(); c.Name = "Needles" .. n; c.Parent = g end
+	-- the cat and the biggest ball of yarn on earth: Studio-generated meshes (generate_mesh, 2026-12-10) kept in ServerStorage.KnitAssets; noses along -Z
+	local KA = game:GetService("ServerStorage").KnitAssets
+	for _, spec in ipairs({{"Cat", 2.9}, {"YarnBall", 2.5}}) do
+		local mp = KA[spec[1]]:FindFirstChild("body_geom", true):Clone()
+		mp.Name = spec[1]; mp.Anchored = true; mp.CanCollide = false; mp.Size = mp.Size * spec[2]; mp.CFrame = CF(mp.Position)
+		mp.Parent = K.group(g, spec[1])
+	end
+	-- knitted cosies on three chimneys (they shake loose on line 10): origin = the cosy's centre
+	for _, h in ipairs({"Sam", "Leo", "Sage"}) do
+		local cz = K.group(g, "Cosy" .. h)                                -- a generated knitted beanie (generate_mesh 2026-12-10, asset 105506957361538)
+		local mp = KA.Beanie:FindFirstChild("body_geom", true):Clone()
+		mp.Name = "Beanie"; mp.Anchored = true; mp.CanCollide = false; mp.Size = mp.Size * 1.15; mp.CFrame = CF(mp.Position); mp.Parent = cz
+	end
+	-- Grandma's open window: the right window of Rose's house becomes a lit room she leans out of
+	local rose = root.Houses.Rose
+	local H = rose.H
+	local col, mat = H.Color, H.Material
+	local function blk(n, size, x, y, z) local b = put(rose, size, x, y, z, col, mat, n); return b end
+	H:Destroy()
+	local rx0, rx1, wy0, wy1 = 62.2, 67.0, 5.2, 9.2                               -- room width and the window opening
+	blk("H", V3(rx0 - 52, 12, 14), (52 + rx0) / 2, 6, -15)
+	blk("H", V3(68 - rx1, 12, 14), (rx1 + 68) / 2, 6, -15)
+	blk("H", V3(rx1 - rx0, 1, 14), 64.6, 11.5, -15)
+	blk("H", V3(rx1 - rx0, 11, 10), 64.6, 5.5, -17)
+	blk("H", V3(rx1 - rx0, 1, 4), 64.6, 0.5, -10)
+	blk("HWall", V3(rx1 - rx0, wy0 - 1, 0.3), 64.6, (1 + wy0) / 2, -8.15)
+	blk("HWall", V3(rx1 - rx0, 11 - wy1, 0.3), 64.6, (wy1 + 11) / 2, -8.15)
+	blk("HWall", V3(62.7 - rx0, wy1 - wy0, 0.3), (rx0 + 62.7) / 2, (wy0 + wy1) / 2, -8.15)
+	blk("HWall", V3(rx1 - 66.5, wy1 - wy0, 0.3), (66.5 + rx1) / 2, (wy0 + wy1) / 2, -8.15)
+	local back = put(rose, V3(rx1 - rx0, 10, 0.2), 64.6, 6, -11.9, C3(240, 222, 186), Enum.Material.Fabric, "RoomWall")   -- warm wallpaper inside
+	local lamp = Instance.new("PointLight"); lamp.Color = C3(255, 200, 140); lamp.Range = 10; lamp.Brightness = 1.2; lamp.Parent = back
+	for _, d in ipairs(rose:GetDescendants()) do
+		if d:IsA("BasePart") then
+			local r = d.Position - O
+			local inWin = math.abs(r.X - 64.6) < 2.3 and r.Y > wy0 and r.Y < wy1 and r.Z > -8.3
+			if inWin and (d.Name == "HWin" or d.Name == "HMullV" or d.Name == "HMullH") then d:Destroy()
+			elseif inWin and d.Name == "HWinFrame" then                    -- a solid backing block: becomes 4 bars round the opening
+				local w, h, z = d.Size.X, d.Size.Y, r.Z
+				for _, bar in ipairs({{w, 0.4, 0, (h - 0.4) / 2}, {w, 0.4, 0, -(h - 0.4) / 2}, {0.4, h, (w - 0.4) / 2, 0}, {0.4, h, -(w - 0.4) / 2, 0}}) do
+					put(rose, V3(bar[1], bar[2], d.Size.Z), r.X + bar[3], r.Y + bar[4], z, d.Color, d.Material, "HWinFrame")
+				end
+				d:Destroy()
+			elseif d.Name == "HSiding" and math.abs(r.Z + 8) < 0.2 and r.Y > wy0 - 0.1 and r.Y < wy1 + 0.1 and d.Size.X > 10 then
+				local x0, x1 = r.X - d.Size.X / 2, r.X + d.Size.X / 2      -- split the strip around the opening
+				put(rose, V3(62.7 - x0, d.Size.Y, d.Size.Z), (x0 + 62.7) / 2, r.Y, r.Z, d.Color, d.Material, "HSiding")
+				put(rose, V3(x1 - 66.5, d.Size.Y, d.Size.Z), (66.5 + x1) / 2, r.Y, r.Z, d.Color, d.Material, "HSiding")
+				d:Destroy()
+			end
+		end
+	end
+	S.GWIN = V3(64.6, 7.2, -8)
 end
 
 function S.build(opts)
@@ -339,6 +392,7 @@ function S.build(opts)
 		K.person(hg, name, O + V3(x, 0, 10), 1, {}, nil, name)
 		x += 3.2
 	end
+	if opts.knit then K.person(hg, "Dottie", O + V3(x, 0, 10), 1, {}, nil, "Grandma") end   -- Keep Knitting's Grandma (white bun, cardigan)
 	-- falling snow over the street (a slow, soft emitter; the only non-scripted motion)
 	local sky = put(root, V3(160, 1, 90), 0, 40, 0, C3(255, 255, 255), Sm, "SnowSky"); sky.Transparency = 1
 	local e = Instance.new("ParticleEmitter"); e.Name = "E"; e.Texture = "rbxasset://textures/particles/smoke_main.dds"   -- soft dots (sparkles_main flashed stars on faces)
