@@ -48,6 +48,7 @@ local drift = {}     -- parts {p, off (local to DriftRoot), size, kind}
 local giant = {}     -- parts {p, off (local to GiantRoot), size, kind}
 local pool = {}
 local heroes = {}
+local chains = {}   -- folder "Chain_<name>": parts with attribute i, placed one by one by story.chains[name](t, i, baseCF) -> CFrame|nil
 
 local function setupProps()
 	for _, m in ipairs(root.Props:GetChildren()) do
@@ -72,6 +73,13 @@ local function setupProps()
 		end
 		m[spec[2]].CFrame = GONE
 	end
+	for _, f in ipairs(root:GetChildren()) do
+		if f.Name:sub(1, 6) == "Chain_" then
+			local list = {}
+			for _, p in ipairs(f:GetChildren()) do list[p:GetAttribute("i")] = {p = p, base = p.CFrame}; p.CanQuery = false end
+			chains[f.Name:sub(7)] = list
+		end
+	end
 	local fx = Instance.new("Folder"); fx.Name = "Fx"; fx.Parent = root
 	for i = 1, 160 do
 		local p = Instance.new("Part"); p.Anchored = true; p.CanCollide = false; p.CanQuery = false; p.CanTouch = false; p.CastShadow = false
@@ -93,6 +101,13 @@ local function propStep(t)
 				put(e.p, cf * e.off)
 			end
 		end
+	end
+end
+
+local function chainStep(t)
+	for name, list in pairs(chains) do
+		local fn = story.chains and story.chains[name]
+		for i, e in ipairs(list) do put(e.p, fn and fn(t, i, e.base) or GONE) end
 	end
 end
 
@@ -222,7 +237,7 @@ local function step()
 	lightStep(t)
 	A3.begin()
 	for _, h in pairs(heroes) do heroStep(h, t) end
-	propStep(t); driftStep(t); giantStep(t); fxStep(t)
+	propStep(t); chainStep(t); driftStep(t); giantStep(t); fxStep(t)
 	if warm then
 		local i = 0
 		for _, f in pairs(faces) do
@@ -268,7 +283,8 @@ function B.start(s)
 					local xi, zi = A3.val(ki, t, "x"), A3.val(ki, t, "z")
 					for j = i + 1, #names do
 						local kj = s.actors[names[j]]
-						local d = math.sqrt((xi - A3.val(kj, t, "x")) ^ 2 + (zi - A3.val(kj, t, "z")) ^ 2)
+						local off = (A3.val(ki, t, "h") or 0) < -10 or (A3.val(kj, t, "h") or 0) < -10   -- parked under the snow (v6): not on stage
+						local d = off and 99 or math.sqrt((xi - A3.val(kj, t, "x")) ^ 2 + (zi - A3.val(kj, t, "z")) ^ 2)
 						if d < 2.5 then bad += 1; print(string.format("[OVERLAP] %d.%d t=%.2f %s/%s %.1f apart", bt.line, bt.k, t, names[i], names[j], d)) end
 					end
 					local d = s.drift(t)

@@ -125,7 +125,7 @@ local function drive(r, keys, t, phase)
 		local x, y = pa[name] or CF(), pb[name] or CF()
 		return x:Lerp(y, e)
 	end
-	local step = B.stepOf(t, phase)
+	local step = B.stepOf(t * (f("cad") or 1), phase)   -- cad: step rate (Mom runs at 1.8); change it only with a jump (a cut), or the legs skip
 	local rootCF = B.place(f, step, a) * CF(0, r.height, 0)
 	local extra = {
 		LeftHip = ang(26 * step * walk), RightHip = ang(-26 * step * walk),

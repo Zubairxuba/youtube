@@ -82,7 +82,7 @@ end
 function S.signBoard(parent, at, k)
 	local frame = put(parent, V3(4.6, 2.6, 0.2) * k, at.X, at.Y, at.Z - 0.12 * k, C3(230, 196, 120), Wd, "SignFrame")
 	local b = put(parent, V3(4.2, 2.2, 0.3) * k, at.X, at.Y, at.Z, C3(48, 36, 28), Wd, "SignBoard")
-	label(b, Enum.NormalId.Back, "NEVER STOP\nSHOVELING", C3(255, 214, 92))
+	label(b, Enum.NormalId.Back, S.TEXT or "NEVER STOP\nSHOVELING", C3(255, 214, 92))
 	return frame
 end
 
@@ -282,11 +282,64 @@ local function giant(root)
 	return m
 end
 
-function S.build()
+
+---------------------------------------------------------------- Keep Knitting extras (build{knit = true}); props are parked until a story places them
+S.RED, S.CREAM = C3(196, 48, 52), C3(238, 226, 200)
+S.SCARF = {x0 = -112, x1 = 40, z = 2.0}   -- the scarf lies on the snow along the house side of the sidewalk, one segment per stud
+local function knit(root)
+	local ch = K.group(root, "Chain_Scarf")
+	local i = 0
+	for x = S.SCARF.x0, S.SCARF.x1 do
+		i += 1
+		local c = (i % 3 == 0) and S.CREAM or S.RED                                -- two red, one cream: reads as knitted stripes
+		local p = put(ch, V3(1.02, 0.22, 1.5), x, 0.11, S.SCARF.z, c, Fb, "Seg")
+		p:SetAttribute("i", i)
+	end
+	local g = root.Props
+	local nd = K.group(g, "Needles")                                              -- origin = the first needle's centre; long axis along z
+	put(nd, V3(0.12, 0.12, 1.8), -0.12, 0, 0, C3(222, 196, 120), Wd, "NeedleL", A(0, 14, 0))
+	put(nd, V3(0.12, 0.12, 1.8), 0.12, 0, 0, C3(222, 196, 120), Wd, "NeedleR", A(0, -14, 0))
+	put(nd, V3(1.0, 0.5, 0.5), 0, -0.15, 0.25, S.RED, Fb, "Work")                -- the few rows on the needles
+	local lp = K.group(g, "Loop")                                                 -- a dropped stitch: a strand and its loop, hanging down (origin = top)
+	put(lp, V3(0.1, 1.1, 0.1), 0, -0.55, 0, S.RED, Fb, "Strand")
+	ball(lp, V3(0.45, 0.45, 0.12), 0, -1.2, 0, S.RED, Fb, "Ring")
+	local fr = K.group(g, "Frost")                                                -- grows from the window's lower-left corner (Part scales it)
+	local f = put(fr, V3(3.8, 4.0, 0.06), 0, 0, 0, C3(196, 224, 255), Enum.Material.Neon, "Pane"); f.Transparency = 0.1   -- glowing ice-white against the dark glass
+	local fg = K.group(g, "Fog")                                                  -- the Cold: a slow white bank across the end of the street
+	local core = put(fg, V3(4, 34, 140), 0, 17, 0, C3(196, 216, 245), Enum.Material.Neon, "Core"); core.Transparency = 0.45   -- self-lit icy haze: the houses still show through, so it never reads as missing sky
+	for k = 0, 9 do
+		local b = ball(fg, V3(26, 22 + (k % 3) * 6, 26), 6 + (k % 2) * 5, 9 + (k % 3) * 4, -64 + k * 14, C3(205, 222, 248), Enum.Material.Neon, "Puff"); b.Transparency = 0.4
+	end
+	for _, n in ipairs({"StrandA", "StrandB"}) do                               -- yarn from the needles: down to the snow (A), along it to the laid scarf (B)
+		put(K.group(g, n), V3(0.14, 0.14, 1), 0, 0, 0, S.RED, Fb, "Yarn")
+	end
+	for _, d in ipairs(root:GetDescendants()) do                                 -- the street lamp at x -12 stands in the walk shots' frame
+		if d:IsA("BasePart") and d.Name:find("Lamp") and math.abs(d.Position.X - (O.X - 12)) < 1.5 then d:Destroy() end
+	end
+	local dg = K.group(g, "DogBody")                                              -- a brown terrier facing +x; origin = Body centre
+	local brown, dark = C3(150, 98, 58), C3(92, 60, 36)
+	put(dg, V3(2.2, 1.0, 1.0), 0, 0, 0, brown, Fb, "Body")
+	put(dg, V3(1.0, 0.95, 0.95), 1.35, 0.55, 0, brown, Fb, "Head")
+	put(dg, V3(0.55, 0.45, 0.6), 2.0, 0.4, 0, C3(214, 170, 120), Fb, "Snout")
+	put(dg, V3(0.18, 0.2, 0.26), 2.3, 0.55, 0, C3(20, 16, 16), Sm, "Nose")
+	for _, dz in ipairs({-0.33, 0.33}) do
+		put(dg, V3(0.3, 0.55, 0.3), 1.2, 1.15, dz, dark, Fb, "Ear", A(dz > 0 and 15 or -15, 0, 0))
+		put(dg, V3(0.08, 0.18, 0.16), 1.86, 0.75, dz * 0.75, C3(18, 16, 20), Sm, "Eye")
+	end
+	put(dg, V3(0.7, 0.22, 0.22), -1.35, 0.45, 0, brown, Fb, "Tail", A(0, 0, 40))
+	for _, n in ipairs({"DogLegFL", "DogLegFR", "DogLegBL", "DogLegBR"}) do
+		put(K.group(g, n), V3(0.34, 0.8, 0.34), 0, 0, 0, dark, Fb, "Leg")
+	end
+end
+
+function S.build(opts)
+	opts = opts or {}
+	S.TEXT = opts.sign
 	local set = workspace.Set
 	local old = set:FindFirstChild("SH"); if old then old:Destroy() end
 	local root = K.group(set, "SH")
 	land(root); houses(root); church(root); giantHome(root); props(root); drift(root); giant(root)
+	if opts.knit then knit(root) end
 	local hg = K.group(root, "Heroes")
 	local x = -8
 	for _, name in ipairs({"Sam", "Dad", "Mom", "Grandpa", "Juno", "Leo"}) do
