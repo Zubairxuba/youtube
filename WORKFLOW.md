@@ -1,11 +1,11 @@
-# Loophole: video workflow v4 (2026-12-01, system upgrade; v3 is in docs/history/)
+# Loophole: video workflow v4.1 (2026-12-11; v4 = 2026-12-01 system upgrade; v3 is in docs/history/)
 
 Channel **Loophole** (@Loophole): animated rule-world story Shorts made in **Roblox Studio**, 9:16, **110-160 s** (**block B3: 45-60 s**; hard cap 2:55), **3 posts a day**.
 Rules live here, one version each: when a rule changes, **edit it here**. Build commands and kit facts: `roblox/KIT.md` (read only while building). History: `docs/history/` (not rules). Evidence: `reference/growth_evidence_2026-11-30.md`.
 
 ## 0. Never break
 - **Never upload.** The user uploads. **No burned-in captions** (`CAPTIONS = False`): the user adds captions in CapCut (2026-12-10), so captions are never our work.
-- **A take records the real screen:** film only after the user says "ready" (§7).
+- **A take records the real screen:** the user pre-authorised automatic takes (§7); `auto_take.sh`'s idle, mic, lock and focus checks always stay.
 - Original stories only: copy the reference channels' format, never their stories, lines or titles.
 - **Rules change only when a test block closes, or when the user asks.** A rejected video is logged with `block = single` and does not reset the block.
 - Production is frozen (no new kit features, looks or clip libraries) except the current block's variable and fixes for a visibly broken shot.
@@ -50,6 +50,7 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 4. **Says itself in a title** of at most 45 characters a 10-year-old understands ("In This Town, ...", "Everyone ...", "Never ...").
 5. **A deadline or a number.** 6. **Frame 1 can show the hero and the threat together.** 7. **A plan the hero tries that can backfire.** 8. **Not a premise the references already used.**
 ### 3b. Structure (110-160 s, 405-585 words, 30-45 lines; narration 220 words a minute incl. pauses, user 2026-12-06)
+- **Short-story format (B3/B4; evidence 2026-12-11):** Keep Dancing (60 s, fast pacing) got 69.11% stayed and 81.45% average viewed (typical 43-48%); Keep Rocking (56 s) 63.31% and 63.19%. So aim at **55-60 s**; the twist lands by about 0:50, not later; trim the middle action (about 0:15-0:30) to 3-5 s less; no slow dialogue in the middle. **End on a question or an open creepy detail** (comments are 0 on every recent Short); the user pins a comment of their own on each upload (suggest the line in `upload.txt` notes).
 - **Line 1 = the hero's problem inside the rule**, over frame 1 showing it, with the rule as world text (a sign, paper or screen).
 - **Rule explained and an event hitting the hero by 0:10**; after that every line is an event or an action, never explanation. The hero and the person they love are clear by ~20 s.
 - **Middle:** the villain wins ground in short shown beats, 2-3 dialogue exchanges; plant the line that explains the twist.
@@ -67,6 +68,8 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 5. **A real, readable world** (user 2026-12-10, strict; it also overrides the B3 ride-set rule): houses, a street, a room, snow. Simple sets are fine, but the viewer always knows where the hero is. No abstract or fantasy-scale spaces (giant suns, endless roads, voids).
 6. **Sets and light:** at least 6 places, most shots indoors, reused sets first; detailed props, no flat backdrops; numbers live on world objects (no floating counters or name tags); shadows on; warm, dim, contrasted light indoors, night for the threat; brightness (user 2026-12-02: our looks were too light and bright) indoor day 60-80, night 35-60, faces still readable (CamFill; face mean luma >= 90 on the 9:16 crop); the look is held within a block.
 
+7. **Staging, no overlap (user 2026-12-10, strict):** characters never overlap or stand inside each other, in any shot. Simple logic: everyone **not in the shot is parked** at a fixed far spot (each actor its own); people in a shot stand **at least 2.5 studs apart** (4+ preferred, measured from the 9:16 strip, which is only about +-0.33 x camera distance wide); a big creature stands **3+ studs behind** the people near it; a held prop (broom, carrot) is derived from the hand, not from the root. Cuts hide moves: use a jump pair (a duplicate previous key, then the new one), or values glide across the cut. The motion module prints `[OVERLAP]` for every beat start, middle and end (SWM pattern): read it, fix to 0, then take stills.
+
 ## 5. Camera v5 (user 2026-12-10, strict; model: the reference "The Number", https://www.youtube.com/shorts/yU-D_3PPuDA)
 1. **One kind of shot:** the speaking or acting character is centred in the 9:16 strip, at medium distance (waist- or chest-up, the whole head and both shoulders in frame), at eye level, through a normal lens (one fixed FieldOfView for the whole video). It is the same framing in every scene. When another character speaks, they get the same framing.
 2. **Banned:** aerials, crowd or object POV, extreme close-ups, inserts, wide crowd shots, Dutch tilt, orbits, whips, punch-ins and shake. The only extra shot: one wide view at the same height and lens when the story enters a new place, so the viewer sees where they are.
@@ -78,11 +81,12 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 
 ## 6. Rehearse and review (before asking "ready")
 - One full pass in Play, then `studio/templates/cam_gate.py` and `qa_log.py` on `qa/camlog.txt` (every beat has a CAMQA/CAMKEY line); stills of every beat with `stills.py`; check §5 on them, the gate's failing beats first.
+- **Overlap and brightness self-checks:** the `[OVERLAP]` line must say 0 problems (§4.7); measure the mean luma of the 9:16 stills (target 60-80 indoor day, faces >= 90) and lower ambient / ColorCorrection brightness before the first rehearsal, not after (Keep Sweeping stayed ~100).
 - Transcribe the narration (`qa_voice.py` + one full transcript) and fix unclear lines now; re-still every camera changed after the last stills.
 - One Opus frame review: §5.0 item by item, then sound-off story clarity, twist, ending and flagged beats. One fix round (§1). Details: `roblox/KIT.md` K6.
 
 ## 7. Record (batched)
-- **Ask first. One "ready" covers the day's batch of up to 3 takes** (user-approved 2026-12-01; about 3 x (length + 2 min) of an idle Mac). For each video: swap its Part in, set `workspace.Project`, delete `roblox/go.txt`, compare sources, restart Play, run `auto_take.sh` (its idle, lock and focus checks stay), stop Play, copy the camlog. Every set in the batch must already be built and saved in the place (backup first). Stop at the first invalid take and report it. Pre-flight and commands: `roblox/KIT.md` K7.
+- **No "ready" question (user 2026-12-10, standing): after the script approval, build, take and deliver automatically; when stuck, ask the advisor, never the user.** `auto_take.sh` keeps its own privacy checks (idle 60 s, no microphone, screen unlocked, Studio in front) and deletes a take that fails them; run it with `READY=yes` (pre-authorised by this line). A batch is up to 3 takes (about 3 x (length + 2 min) of an idle Mac). For each video: swap its Part in, set `workspace.Project`, delete `roblox/go.txt`, compare sources, restart Play, run `auto_take.sh` (its idle, lock and focus checks stay), stop Play, copy the camlog. Every set in the batch must already be built and saved in the place (backup first). Stop at the first invalid take and report it. Pre-flight and commands: `roblox/KIT.md` K7.
 
 ## 8. Assemble, check, sound
 - After `timeline.py`, run `python3 studio/templates/pace.py <project>` (kit pace numbers; a report, not a gate).
