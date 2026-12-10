@@ -21,7 +21,7 @@ BLOCKS = [
     ("B1", "v3 package + 3 posts a day (one arm, vs baseline)", False),
     ("B2", "first 2 seconds: v3 opening (A) vs bold opening (B)", True),
     ("B3", "short (45-60 s) ride/challenge stories (one arm, vs baseline)", False),
-    ("B4", "voice energy: held (A) vs exaggeration 0.95 / cfg 0.3 (B)", True),
+    ("B4", "voice energy: held tempo 1.06 (A) vs tempo 1.16 / pause 0.06 (B)", True),
     ("B5", "character appeal CHAR: held (A) vs bold faces + bigger heads (B)", True),
 ]
 CLOSED = {"B2"}   # ended unread: user switched to ride stories, 2026-12-08

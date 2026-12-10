@@ -1,0 +1,200 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "shovel",
+  "gain": 1.0
+ },
+ {
+  "id": "eyes1",
+  "frame": 76,
+  "sound": "sting",
+  "gain": 1.0
+ },
+ {
+  "id": "blow2",
+  "frame": 158,
+  "sound": "blow",
+  "gain": 1.0
+ },
+ {
+  "id": "crept2",
+  "frame": 200,
+  "sound": "creak",
+  "gain": 1.0
+ },
+ {
+  "id": "shoveled3",
+  "frame": 236,
+  "sound": "shovel",
+  "gain": 1.0
+ },
+ {
+  "id": "hat3",
+  "frame": 278,
+  "sound": "pop",
+  "gain": 1.0
+ },
+ {
+  "id": "swears5",
+  "frame": 418,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "spot5",
+  "frame": 458,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "landed6",
+  "frame": 513,
+  "sound": "thump",
+  "gain": 1.0
+ },
+ {
+  "id": "warm6",
+  "frame": 553,
+  "sound": "sizzle",
+  "gain": 1.0
+ },
+ {
+  "id": "looked7",
+  "frame": 574,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "giant7",
+  "frame": 603,
+  "sound": "sting",
+  "gain": 1.0
+ },
+ {
+  "id": "roofs7",
+  "frame": 660,
+  "sound": "thump",
+  "gain": 1.0
+ },
+ {
+  "id": "yelled8",
+  "frame": 697,
+  "sound": "shout",
+  "gain": 1.0
+ },
+ {
+  "id": "ramp8",
+  "frame": 722,
+  "sound": "wood",
+  "gain": 1.0
+ },
+ {
+  "id": "flung9",
+  "frame": 774,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "fence9",
+  "frame": 828,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "scowled10",
+  "frame": 856,
+  "sound": "stomp",
+  "gain": 1.0
+ },
+ {
+  "id": "twice10",
+  "frame": 913,
+  "sound": "whoosh",
+  "gain": 1.0
+ },
+ {
+  "id": "drifts11",
+  "frame": 952,
+  "sound": "rumble",
+  "gain": 1.0
+ },
+ {
+  "id": "bell11",
+  "frame": 992,
+  "sound": "bell",
+  "gain": 1.0
+ },
+ {
+  "id": "screamed12",
+  "frame": 1065,
+  "sound": "shout",
+  "gain": 1.0
+ },
+ {
+  "id": "dirty12",
+  "frame": 1117,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "still13",
+  "frame": 1141,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "climbed13",
+  "frame": 1165,
+  "sound": "rumble",
+  "gain": 1.0
+ },
+ {
+  "id": "nothing13",
+  "frame": 1204,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "leaned14",
+  "frame": 1241,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "yawned14",
+  "frame": 1268,
+  "sound": "yawn",
+  "gain": 1.0
+ },
+ {
+  "id": "inside14",
+  "frame": 1291,
+  "sound": "door",
+  "gain": 1.0
+ },
+ {
+  "id": "sun15",
+  "frame": 1372,
+  "sound": "chime",
+  "gain": 1.0
+ },
+ {
+  "id": "door16",
+  "frame": 1443,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "sign16",
+  "frame": 1462,
+  "sound": "thud",
+  "gain": 1.0
+ },
+ {
+  "id": "end_swell",
+  "frame": 1506,
+  "sound": "swell",
+  "gain": 1.0
+ }
+]
