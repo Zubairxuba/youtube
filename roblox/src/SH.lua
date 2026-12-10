@@ -283,6 +283,48 @@ local function giant(root)
 end
 
 
+-- the open lit window room in Rose's house (Keep Knitting: Grandma; Keep Whistling: the baby brother)
+local function windowRoom(root)
+	-- Grandma's open window: the right window of Rose's house becomes a lit room she leans out of
+	local rose = root.Houses.Rose
+	local H = rose.H
+	local col, mat = H.Color, H.Material
+	local function blk(n, size, x, y, z) local b = put(rose, size, x, y, z, col, mat, n); return b end
+	H:Destroy()
+	local rx0, rx1, wy0, wy1 = 62.2, 67.0, 5.2, 9.2                               -- room width and the window opening
+	blk("H", V3(rx0 - 52, 12, 14), (52 + rx0) / 2, 6, -15)
+	blk("H", V3(68 - rx1, 12, 14), (rx1 + 68) / 2, 6, -15)
+	blk("H", V3(rx1 - rx0, 1, 14), 64.6, 11.5, -15)
+	blk("H", V3(rx1 - rx0, 11, 10), 64.6, 5.5, -17)
+	blk("H", V3(rx1 - rx0, 1, 4), 64.6, 0.5, -10)
+	blk("HWall", V3(rx1 - rx0, wy0 - 1, 0.3), 64.6, (1 + wy0) / 2, -8.15)
+	blk("HWall", V3(rx1 - rx0, 11 - wy1, 0.3), 64.6, (wy1 + 11) / 2, -8.15)
+	blk("HWall", V3(62.7 - rx0, wy1 - wy0, 0.3), (rx0 + 62.7) / 2, (wy0 + wy1) / 2, -8.15)
+	blk("HWall", V3(rx1 - 66.5, wy1 - wy0, 0.3), (66.5 + rx1) / 2, (wy0 + wy1) / 2, -8.15)
+	local back = put(rose, V3(rx1 - rx0, 10, 0.2), 64.6, 6, -11.9, C3(240, 222, 186), Enum.Material.Fabric, "RoomWall")   -- warm wallpaper inside
+	local lamp = Instance.new("PointLight"); lamp.Color = C3(255, 200, 140); lamp.Range = 10; lamp.Brightness = 1.2; lamp.Parent = back
+	for _, d in ipairs(rose:GetDescendants()) do
+		if d:IsA("BasePart") then
+			local r = d.Position - O
+			local inWin = math.abs(r.X - 64.6) < 2.3 and r.Y > wy0 and r.Y < wy1 and r.Z > -8.3
+			if inWin and (d.Name == "HWin" or d.Name == "HMullV" or d.Name == "HMullH") then d:Destroy()
+			elseif inWin and d.Name == "HWinFrame" then                    -- a solid backing block: becomes 4 bars round the opening
+				local w, h, z = d.Size.X, d.Size.Y, r.Z
+				for _, bar in ipairs({{w, 0.4, 0, (h - 0.4) / 2}, {w, 0.4, 0, -(h - 0.4) / 2}, {0.4, h, (w - 0.4) / 2, 0}, {0.4, h, -(w - 0.4) / 2, 0}}) do
+					put(rose, V3(bar[1], bar[2], d.Size.Z), r.X + bar[3], r.Y + bar[4], z, d.Color, d.Material, "HWinFrame")
+				end
+				d:Destroy()
+			elseif d.Name == "HSiding" and math.abs(r.Z + 8) < 0.2 and r.Y > wy0 - 0.1 and r.Y < wy1 + 0.1 and d.Size.X > 10 then
+				local x0, x1 = r.X - d.Size.X / 2, r.X + d.Size.X / 2      -- split the strip around the opening
+				put(rose, V3(62.7 - x0, d.Size.Y, d.Size.Z), (x0 + 62.7) / 2, r.Y, r.Z, d.Color, d.Material, "HSiding")
+				put(rose, V3(x1 - 66.5, d.Size.Y, d.Size.Z), (66.5 + x1) / 2, r.Y, r.Z, d.Color, d.Material, "HSiding")
+				d:Destroy()
+			end
+		end
+	end
+	S.GWIN = V3(64.6, 7.2, -8)
+end
+
 ---------------------------------------------------------------- Keep Knitting extras (build{knit = true}); props are parked until a story places them
 S.RED, S.CREAM = C3(196, 48, 52), C3(238, 226, 200)
 S.SCARF = {x0 = -112, x1 = 80, z = 2.0}   -- the scarf lies on the snow along the house side of the sidewalk, one segment per stud
@@ -338,44 +380,56 @@ local function knit(root)
 		local mp = KA.Beanie:FindFirstChild("body_geom", true):Clone()
 		mp.Name = "Beanie"; mp.Anchored = true; mp.CanCollide = false; mp.Size = mp.Size * 1.15; mp.CFrame = CF(mp.Position); mp.Parent = cz
 	end
-	-- Grandma's open window: the right window of Rose's house becomes a lit room she leans out of
-	local rose = root.Houses.Rose
-	local H = rose.H
-	local col, mat = H.Color, H.Material
-	local function blk(n, size, x, y, z) local b = put(rose, size, x, y, z, col, mat, n); return b end
-	H:Destroy()
-	local rx0, rx1, wy0, wy1 = 62.2, 67.0, 5.2, 9.2                               -- room width and the window opening
-	blk("H", V3(rx0 - 52, 12, 14), (52 + rx0) / 2, 6, -15)
-	blk("H", V3(68 - rx1, 12, 14), (rx1 + 68) / 2, 6, -15)
-	blk("H", V3(rx1 - rx0, 1, 14), 64.6, 11.5, -15)
-	blk("H", V3(rx1 - rx0, 11, 10), 64.6, 5.5, -17)
-	blk("H", V3(rx1 - rx0, 1, 4), 64.6, 0.5, -10)
-	blk("HWall", V3(rx1 - rx0, wy0 - 1, 0.3), 64.6, (1 + wy0) / 2, -8.15)
-	blk("HWall", V3(rx1 - rx0, 11 - wy1, 0.3), 64.6, (wy1 + 11) / 2, -8.15)
-	blk("HWall", V3(62.7 - rx0, wy1 - wy0, 0.3), (rx0 + 62.7) / 2, (wy0 + wy1) / 2, -8.15)
-	blk("HWall", V3(rx1 - 66.5, wy1 - wy0, 0.3), (66.5 + rx1) / 2, (wy0 + wy1) / 2, -8.15)
-	local back = put(rose, V3(rx1 - rx0, 10, 0.2), 64.6, 6, -11.9, C3(240, 222, 186), Enum.Material.Fabric, "RoomWall")   -- warm wallpaper inside
-	local lamp = Instance.new("PointLight"); lamp.Color = C3(255, 200, 140); lamp.Range = 10; lamp.Brightness = 1.2; lamp.Parent = back
-	for _, d in ipairs(rose:GetDescendants()) do
-		if d:IsA("BasePart") then
-			local r = d.Position - O
-			local inWin = math.abs(r.X - 64.6) < 2.3 and r.Y > wy0 and r.Y < wy1 and r.Z > -8.3
-			if inWin and (d.Name == "HWin" or d.Name == "HMullV" or d.Name == "HMullH") then d:Destroy()
-			elseif inWin and d.Name == "HWinFrame" then                    -- a solid backing block: becomes 4 bars round the opening
-				local w, h, z = d.Size.X, d.Size.Y, r.Z
-				for _, bar in ipairs({{w, 0.4, 0, (h - 0.4) / 2}, {w, 0.4, 0, -(h - 0.4) / 2}, {0.4, h, (w - 0.4) / 2, 0}, {0.4, h, -(w - 0.4) / 2, 0}}) do
-					put(rose, V3(bar[1], bar[2], d.Size.Z), r.X + bar[3], r.Y + bar[4], z, d.Color, d.Material, "HWinFrame")
-				end
-				d:Destroy()
-			elseif d.Name == "HSiding" and math.abs(r.Z + 8) < 0.2 and r.Y > wy0 - 0.1 and r.Y < wy1 + 0.1 and d.Size.X > 10 then
-				local x0, x1 = r.X - d.Size.X / 2, r.X + d.Size.X / 2      -- split the strip around the opening
-				put(rose, V3(62.7 - x0, d.Size.Y, d.Size.Z), (x0 + 62.7) / 2, r.Y, r.Z, d.Color, d.Material, "HSiding")
-				put(rose, V3(x1 - 66.5, d.Size.Y, d.Size.Z), (66.5 + x1) / 2, r.Y, r.Z, d.Color, d.Material, "HSiding")
-				d:Destroy()
-			end
+	windowRoom(root)
+end
+
+
+---------------------------------------------------------------- Keep Whistling extras (build{whistle = true}): lamp creatures, the open window, cap
+-- The lamp: generated mesh (generate_mesh 2026-12-11, ServerStorage.WhistleAssets.Lamp: head, pole, base). One chain "Lamps":
+-- per lamp a base, 5 pole segments and the head (attributes L = lamp, k = B|S1..S5|H), placed every frame by the story.
+S.LAMPSEG, S.LAMPBASE = 1.3, 2.0                 -- pole segment length; pole starts this high above the base's foot
+S.LAMPS = {{-40, 0.6}, {-20, 0.6}, {-4, 0.6}, {14, 0.6}, {30, 0.6}, {46, 0.6}, {78, 0.6},
+	{-30, 22}, {-12, 22}, {6, 22}, {22, 22}, {40, 22}, {58, 22}, {70.5, -3}}   -- 14 = the lamp in our yard that never lies down
+local function whistle(root)
+	windowRoom(root)
+	for _, d in ipairs(root:GetDescendants()) do                                 -- the old box lamps and the DAY board go
+		if d:IsA("BasePart") and (d.Name == "Lamp" or d.Name == "LampBulb" or d.Name == "DayBoard") then d:Destroy() end
+	end
+	local src = game:GetService("ServerStorage").WhistleAssets.Lamp
+	local src2 = game:GetService("ServerStorage").WhistleAssets.Lamp2            -- single-lantern lamp (second generation): its lantern and base; the slim pole from the first
+	local hs, ps, bs = src2:FindFirstChild("lantern_geom", true), src:FindFirstChild("pole_geom", true), src2:FindFirstChild("base_geom", true)
+	local ch = K.group(root, "Chain_Lamps")
+	local i = 0
+	local function add(mesh, size, L, k, cf)
+		i += 1
+		local p = mesh:Clone(); p.Name = "Lamp" .. k; p.Anchored = true; p.CanCollide = false; p.Size = size; p.CFrame = cf
+		p:SetAttribute("i", i); p:SetAttribute("L", L); p:SetAttribute("k", k); p.Parent = ch
+		return p
+	end
+	for L, at in ipairs(S.LAMPS) do
+		local x, z = at[1], at[2]
+		add(bs, bs.Size * 1.3, L, "B", CF(O + V3(x, bs.Size.Y * 0.65, z)))
+		for k = 1, 5 do add(ps, V3(0.36, S.LAMPSEG + 0.06, 0.36), L, "S" .. k, CF(O + V3(x, S.LAMPBASE + (k - 0.5) * S.LAMPSEG, z))) end
+		local h = add(hs, hs.Size * 1.15, L, "H", CF(O + V3(x, S.LAMPBASE + 5 * S.LAMPSEG + hs.Size.Y * 0.575, z)))
+		local l = Instance.new("PointLight"); l.Name = "Glow"; l.Color = C3(255, 206, 140); l.Range = 16; l.Brightness = 1.2; l.Shadows = false; l.Parent = h
+		for k = 1, 4 do                                                            -- glowing glass: the mesh texture cannot glow, four thin neon panes over its glass
+			i += 1
+			local p = Instance.new("Part"); p.Name = "LampP" .. k; p.Anchored = true; p.CanCollide = false; p.CastShadow = false
+			p.Material = Enum.Material.Neon; p.Color = C3(255, 178, 92); p.Transparency = 0.15; p.Size = V3(0.98, 1.6, 0.05); p.CFrame = h.CFrame
+			p:SetAttribute("i", i); p:SetAttribute("L", L); p:SetAttribute("k", "P" .. k); p.Parent = ch
 		end
 	end
-	S.GWIN = V3(64.6, 7.2, -8)
+	S.HEADH = hs.Size.Y * 1.15
+	-- the flat cap (Grandpa's little brother; generated mesh) as a prop: parked until the story puts it on his head or drops it
+	local cap = game:GetService("ServerStorage").WhistleAssets:FindFirstChild("Cap")
+	if cap then
+		local mp = cap:FindFirstChild("body_geom", true):Clone(); mp.Name = "Cap"; mp.Anchored = true; mp.CanCollide = false; mp.CFrame = CF(mp.Position)
+		mp.Parent = K.group(root.Props, "Cap")
+	end
+	-- the rule sign on our house (Rose's), left of the lit window
+	local sg = K.group(root, "WhistleSign")
+	S.SIGN = V3(56.5, 10.4, S.HZ + 0.45)
+	S.signBoard(sg, S.SIGN, 1.4)
 end
 
 function S.build(opts)
@@ -386,6 +440,7 @@ function S.build(opts)
 	local root = K.group(set, "SH")
 	land(root); houses(root); church(root); giantHome(root); props(root); drift(root); giant(root)
 	if opts.knit then knit(root) end
+	if opts.whistle then whistle(root) end
 	local hg = K.group(root, "Heroes")
 	local x = -8
 	for _, name in ipairs({"Sam", "Dad", "Mom", "Grandpa", "Juno", "Leo"}) do
@@ -393,6 +448,12 @@ function S.build(opts)
 		x += 3.2
 	end
 	if opts.knit then K.person(hg, "Dottie", O + V3(x, 0, 10), 1, {}, nil, "Grandma") end   -- Keep Knitting's Grandma (white bun, cardigan)
+	if opts.whistle then                                                         -- Keep Whistling: the toddler brother, Grandpa's little brother, the lamp people
+		for _, c in ipairs({{"Pip", "Baby"}, {"LilBro", "Bro"}, {"Otto", "Otto"}, {"Whip", "Whip"}, {"Grey", "Grey"}}) do
+			K.person(hg, c[1], O + V3(x, 0, 10), 1, {}, nil, c[2]); x += 3.2
+		end
+		for _, a in ipairs(hg.Bro:GetChildren()) do if a:IsA("Accessory") then a:Destroy() end end   -- his flat cap (a prop) replaces the wild hair
+	end
 	-- falling snow over the street (a slow, soft emitter; the only non-scripted motion)
 	local sky = put(root, V3(160, 1, 90), 0, 40, 0, C3(255, 255, 255), Sm, "SnowSky"); sky.Transparency = 1
 	local e = Instance.new("ParticleEmitter"); e.Name = "E"; e.Texture = "rbxasset://textures/particles/smoke_main.dds"   -- soft dots (sparkles_main flashed stars on faces)

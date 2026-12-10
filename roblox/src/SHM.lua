@@ -199,6 +199,7 @@ local function lightStep(t)
 	local at = Lighting:FindFirstChildOfClass("Atmosphere")
 	local cl = workspace.Terrain:FindFirstChildOfClass("Clouds")
 	if cl and story.light[1].cl then cl.Cover = f("cl"); cl.Density = 0.75; cl.Color = Color3.fromRGB(196, 200, 208) end
+	Lighting.ClockTime = story.light[1].ck and f("ck") or 13                   -- optional per-key clock (Keep Whistling: night / morning)
 	if at then at.Density = f("ad"); at.Color = Color3.fromRGB(f("dr"), f("dg"), f("db")); at.Haze = f("hz"); at.Offset = 0; at.Decay = Color3.fromRGB(120, 110, 100) end
 end
 
@@ -261,7 +262,7 @@ local function contactStep(t)
 		if not setList then
 			setList = {}
 			for _, c in ipairs(root:GetChildren()) do
-				if c.Name ~= "Heroes" and c.Name ~= "Props" then
+				if c.Name ~= "Heroes" and c.Name ~= "Props" and c.Name:sub(1, 6) ~= "Chain_" then   -- moving chains are not set
 					for _, d in ipairs(c:IsA("BasePart") and {c} or c:GetDescendants()) do
 						if d:IsA("BasePart") and d.Transparency < 0.99 then d.CanQuery = true; setList[#setList + 1] = d end   -- client copy only: lets the QA query see it
 					end
@@ -285,6 +286,18 @@ local function contactStep(t)
 	end
 	for name, list in pairs(chains) do
 		for _, e in ipairs(list) do test(e.p, name .. ".seg", onStage) end
+	end
+	for _, name in ipairs(story.setCheckChains or {}) do                        -- chains against the set (lamps vs houses, fences, cars)
+		for _, e in ipairs(chains[name] or {}) do
+			if setList and e.p.Transparency < 0.99 and (e.p.Position - O).Magnitude < 600 then
+				for _, hit in ipairs(workspace:GetPartsInPart(e.p, SP)) do
+					local top = hit.Position.Y + hit.Size.Y / 2
+					if top > O.Y + 0.5 and hit.Size.X < 150 and hit.Size.Z < 150 and not (story.setOK and story.setOK(name .. "." .. e.p.Name, hit, t)) and contactN < 300 then
+						contactN += 1; print(string.format("[SETHIT] t=%.2f %s.%s / %s.%s", t, name, e.p.Name, hit.Parent.Name, hit.Name))
+					end
+				end
+			end
+		end
 	end
 	local done = {}
 	for n, m in pairs(onStage) do

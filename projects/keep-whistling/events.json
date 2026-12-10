@@ -1,0 +1,218 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "whistle",
+  "gain": 1.0
+ },
+ {
+  "id": "lamps1",
+  "frame": 106,
+  "sound": "sting",
+  "gain": 1.0
+ },
+ {
+  "id": "take1",
+  "frame": 129,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "sneeze2",
+  "frame": 178,
+  "sound": "sneeze",
+  "gain": 1.0
+ },
+ {
+  "id": "creaked2",
+  "frame": 214,
+  "sound": "creak",
+  "gain": 1.0
+ },
+ {
+  "id": "sniffed2",
+  "frame": 234,
+  "sound": "sniff",
+  "gain": 1.0
+ },
+ {
+  "id": "whistled3",
+  "frame": 263,
+  "sound": "whistle",
+  "gain": 1.0
+ },
+ {
+  "id": "snapped3",
+  "frame": 301,
+  "sound": "clank",
+  "gain": 1.0
+ },
+ {
+  "id": "quieter3",
+  "frame": 333,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "fifty4",
+  "frame": 365,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "took4",
+  "frame": 452,
+  "sound": "creak",
+  "gain": 1.0
+ },
+ {
+  "id": "turned5",
+  "frame": 496,
+  "sound": "creak",
+  "gain": 1.0
+ },
+ {
+  "id": "baby6",
+  "frame": 537,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "cant6",
+  "frame": 593,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "louder7",
+  "frame": 624,
+  "sound": "whistle",
+  "gain": 1.0
+ },
+ {
+  "id": "once7",
+  "frame": 696,
+  "sound": "whistle",
+  "gain": 1.0
+ },
+ {
+  "id": "brighter8",
+  "frame": 745,
+  "sound": "hum",
+  "gain": 1.0
+ },
+ {
+  "id": "pulled8",
+  "frame": 782,
+  "sound": "crack",
+  "gain": 1.0
+ },
+ {
+  "id": "stalking9",
+  "frame": 857,
+  "sound": "clank",
+  "gain": 1.0
+ },
+ {
+  "id": "window9",
+  "frame": 896,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "bobbing10",
+  "frame": 938,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "dancing10",
+  "frame": 994,
+  "sound": "sting",
+  "gain": 1.0
+ },
+ {
+  "id": "lullaby11",
+  "frame": 1043,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "slowest11",
+  "frame": 1094,
+  "sound": "lullaby",
+  "gain": 1.0
+ },
+ {
+  "id": "slower12",
+  "frame": 1149,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "lay12",
+  "frame": 1167,
+  "sound": "thud",
+  "gain": 1.0
+ },
+ {
+  "id": "giggled13",
+  "frame": 1246,
+  "sound": "giggle",
+  "gain": 1.0
+ },
+ {
+  "id": "purred13",
+  "frame": 1289,
+  "sound": "purr",
+  "gain": 1.0
+ },
+ {
+  "id": "morning14",
+  "frame": 1310,
+  "sound": "chime",
+  "gain": 1.0
+ },
+ {
+  "id": "empty14",
+  "frame": 1344,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "yawning14",
+  "frame": 1386,
+  "sound": "yawn",
+  "gain": 1.0
+ },
+ {
+  "id": "hugged15",
+  "frame": 1420,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "older15",
+  "frame": 1491,
+  "sound": null,
+  "gain": 1.0
+ },
+ {
+  "id": "lamp16",
+  "frame": 1519,
+  "sound": "sting",
+  "gain": 1.0
+ },
+ {
+  "id": "leans16",
+  "frame": 1576,
+  "sound": "creak",
+  "gain": 1.0
+ },
+ {
+  "id": "end_swell",
+  "frame": 1625,
+  "sound": "swell",
+  "gain": 1.0
+ }
+]
