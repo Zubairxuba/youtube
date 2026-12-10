@@ -60,6 +60,12 @@
 - 15 lines, 50.6 s voice, ~52 s video; take 58 s.
 
 ## Review log
-- Round 1 (advisor):
+- Round 1 (advisor): NOT buildable as written, 6 fixes, all applied: walking verified (B3A swings hips +-26 deg; added a `cad` step rate for Mom's run), 3/4 lead instead of profile trucks (Sam walks +x, the scarf trails back to the Cold, which is in frame by 1.5 s), cameras follow the ROOT at a fixed height (no step bob), one move per beat, the sample built inside SH (no fork), sample delivered as video (Roblox MCP video_capture, 30 fps, 2048x976). Sample: motion 7.14 / frozen 2% (Shoveling: 2.84 / 5%).
 
 ## Open issues
+
+- Sample v1 user feedback (2026-12-10): "very low class assets", "characters and assets should not overlap". Round 2 (advisor): store/generated assets for hero props; add an automatic prop-vs-body and body-vs-body contact check; zero contacts gates the sample. Applied:
+  - Dog = Creator Store Beagle mesh (cube3D, 83287164348174) with a bounce-trot; the box dog and legs are gone. The store TabbyCat/YarnBall turned out to be placeholder boxes and were deleted; generate_mesh failed once (download error).
+  - Frost = store decal "Window Frost" (image 19514583); the Cold = translucent wall + rolling smoke-particle mist.
+  - SHM contactStep (GetPartsInPart every 0.1 s of story time; story.contactOK whitelists hands on needles, loop in Mom's teeth). First run logged ~300 contacts (dog turned sideways through Sam, ground yarn under his 1-stud feet, Mom's arms in his, knitted rows in his jacket); fixed to 0.
+  - Sample v2: 0 contacts, motion 7.82 / frozen 4%.

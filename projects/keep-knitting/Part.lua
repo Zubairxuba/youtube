@@ -81,14 +81,14 @@ key(sam, E("shut3", 0.1), {pose = PO.relief, mood = "grin"})
 park(sam, BT(4, 1))
 stable(sam)
 
-local MOMZ, MOM_AT = 4.6, 7.0
+local MOMZ, MOM_AT = 4.6, 9.0                  -- 4.6 from Sam: her knitting hands stay clear of his arms (contact check)
 local mom = {}
 park(mom, 0)
 jump(mom, BT(3, 1), {x = 12.5, z = MOMZ, h = 0, yaw = -90, pose = PO.run, mood = "determined", walk = 1.2, cad = 1.8, heave = 0})
 key(mom, E("caught3", -0.05), {x = MOM_AT, z = MOMZ, yaw = -90, walk = 1.2, pose = PO.run})
 key(mom, E("caught3", 0.15), {x = MOM_AT, yaw = -60, walk = 0, pose = PO.bite, mood = "determined"})
 key(mom, E("teeth3", 0.15), {pose = PO.bite})
-knitting(mom, E("shut3", -0.6), E("shut3", 0.2), PO.momKnitA, PO.momKnitB, {yaw = -50, mood = "grin"})
+knitting(mom, E("shut3", -0.6), E("shut3", 0.2), PO.momKnitA, PO.momKnitB, {yaw = -25, mood = "grin"})   -- knits toward the street, not into Sam
 park(mom, BT(4, 1))
 stable(mom)
 
@@ -97,39 +97,48 @@ local dad, grandpa, juno, leo = {}, {}, {}, {}
 idle(dad); idle(grandpa); idle(juno); idle(leo)
 
 ---------------------------------------------------------------- the dog: runs up beside Sam on line 2, sits by him, trots aside for Mom
-local DOGZ = 6.0
+local DOGZ = 7.2                               -- runs up the street side, clear of Sam's arms
 local function dog(t)
 	if t < BT(2, 1) or t >= BT(4, 1) then return nil end
-	local stopX = samX(SAM_STOP) + 2.3
+	local SX0 = samX(SAM_STOP)
+	local stopX, stopZ = SX0 + 3.6, 4.8
+	local face = math.deg(math.atan2(SX0 - stopX, WALKZ - stopZ))                -- looking up at Sam (yaw 0 = +z, 90 = +x)
 	if t < BT(3, 1) then
 		local t0, t1 = BT(2, 1), E("wave2", 0.1)
 		local u = (t - t0) / (t1 - t0)
-		if u < 1 then return {x = lerp(stopX - 11, stopX, u), z = lerp(DOGZ, 4.2, sm((u - 0.7) / 0.3)), yaw = 0, run = 1, bob = 1} end
-		return {x = stopX, z = 4.2, yaw = -150, run = 0, bob = 0, wag = 1}   -- in front of Sam (2.3 ahead on his path), turned up to him
+		if u < 1 then return {x = lerp(stopX - 11, stopX, u), z = lerp(DOGZ, stopZ, sm((u - 0.82) / 0.18)), yaw = lerp(90, face, sm((u - 0.85) / 0.15)), run = 1} end
+		return {x = stopX, z = stopZ, yaw = face, run = 0, wag = 1}                -- ahead of Sam on his path, turned up to him
 	end
-	return {x = samX(SAM_STOP) - 2.3, z = 5.6, yaw = -90, run = 0, bob = 0, wag = 1}  -- on Sam's other side while Mom comes in
+	return {x = SX0 - 3.4, z = 6.4, yaw = 90, run = 0, wag = 1}                   -- on Sam's other side, watching Mom come in
 end
-local DOG_BODY_Y = 1.3
-local LEGS = {DogLegFL = {0.75, 0.3, 0}, DogLegFR = {0.75, -0.3, math.pi}, DogLegBL = {-0.75, 0.3, math.pi}, DogLegBR = {-0.75, -0.3, 0}}
+local DOG_BODY_Y = 1.25                         -- the store Beagle is 2.5 tall; its nose is local -Z, so yaw + 180 matches the actors' yaw
 local function dogBody(t)
 	local d = dog(t); if not d then return nil end
-	local bob = (d.bob or 0) * 0.12 * math.abs(math.sin(t * 14))
-	return CF(W(d.x, DOG_BODY_Y + bob, d.z)) * A(0, d.yaw, 0)
+	local run = d.run or 0
+	local bob = run * 0.15 * math.abs(math.sin(t * 12))                            -- bounce-trot (a rigid mesh must not glide)
+	local rock = run * 5 * math.sin(t * 12) + (d.wag or 0) * 2 * math.sin(t * 9)    -- pitch rock on the run, a small happy sway when it stands
+	return CF(W(d.x, DOG_BODY_Y + bob, d.z)) * A(0, d.yaw + 180, 0) * A(rock, 0, 0)
 end
 
 ---------------------------------------------------------------- the scarf: lies on the snow, then a short run up to Sam's needles
 local SC = SH.SCARF
 local function needlesAt()
 	local l, r = B.handCF("Sam", "Left").Position, B.handCF("Sam", "Right").Position
+	if (l - r).Magnitude > 1.6 then return l end                                  -- waving: the needles stay in his left hand
 	return (l + r) / 2
 end
+local function needleCF() return CF(needlesAt()) * B.root("Sam").Rotation * A(-25, 0, 0) * CF(0, 0, -1.0) end   -- held at the back end: the sticks and rows sit out in front of his jacket
 local function strandPts()
 	local root = B.root("Sam")
-	local n = needlesAt()
+	local n = (needleCF() * CF(0, -0.45, -0.3)).Position                          -- under the knitted rows on the needles
 	local fwd = (root.LookVector * V3(1, 0, 1)).Unit
-	local drop = V3(n.X, O.Y + 0.15, n.Z) + fwd * 0.25                             -- straight down from the needles to the snow in front of his feet
-	local G = V3(root.Position.X - 2.0, O.Y + 0.15, O.Z + SC.z)                    -- where the yarn meets the laid scarf
-	return n, drop, G
+	local base = V3(root.Position.X, O.Y + 0.15, root.Position.Z)
+	local drop = base + fwd * 2.0                                                  -- down to the snow in front of him, past his stride (feet are 1 stud)
+	local G = V3(math.min(root.Position.X, samX(SAM_STOP)) - 2.0, O.Y + 0.15, O.Z + SC.z)   -- where the yarn meets the laid scarf (frozen once he stops)
+	local right = (root.RightVector * V3(1, 0, 1)).Unit
+	local side = ((G - base):Dot(right) >= 0) and right or -right
+	local P = base + side * 1.8 + fwd * 1.2                                        -- around him on the scarf's side, never under his feet
+	return n, drop, G, P
 end
 local function scarf(t, i, base)
 	if t >= BT(4, 1) then return base end                                         -- (placeholder after the sample)
@@ -146,7 +155,7 @@ end
 local PROPS = {}
 PROPS.Needles = function(t)
 	if t >= BT(4, 1) then return nil end
-	return CF(needlesAt()) * B.root("Sam").Rotation * A(-25, 0, 0)
+	return needleCF()
 end
 local WIN = V3(5.8, 7.8, -7.62)                                                    -- Sam's right front window
 local function frostK(t)
@@ -155,8 +164,8 @@ local function frostK(t)
 	if t > E("shut3", -0.1) then k = k * (1 - sm((t - E("shut3", -0.1)) / 0.6)) end
 	return k
 end
-PROPS.StrandA = function(t) if t >= BT(4, 1) then return nil end local n, d = strandPts(); return yarn(n, d) end
-PROPS.StrandB = function(t) if t >= BT(4, 1) then return nil end local _, d, G = strandPts(); return yarn(d, G) end
+PROPS.StrandA = function(t) if t >= BT(4, 1) then return nil end local n, _, _, P = strandPts(); return yarn(n, P) end   -- one clean line from the needles down beside him
+PROPS.StrandC = function(t) if t >= BT(4, 1) then return nil end local _, _, G, P = strandPts(); return yarn(P, G) end
 PROPS.Frost = function(t)
 	local k = frostK(t)
 	if k < 0.02 or t >= BT(4, 1) then return nil end
@@ -164,7 +173,7 @@ PROPS.Frost = function(t)
 end
 PROPS.Loop = function(t)
 	if t < E("dropped2", -0.05) or t >= E("shut3", 0.05) or t >= BT(4, 1) then return nil end
-	local tip = (CF(needlesAt()) * B.root("Sam").Rotation * A(-25, 0, 0) * CF(0.12, 0, -0.9)).Position   -- the right needle's tip
+	local tip = (needleCF() * CF(0.12, 0, -0.9)).Position                         -- the right needle's tip
 	if t < E("caught3", 0.1) then return CF(tip) end
 	local mouth = (B.root("Mom") * CF(0, 1.2, -1.2)).Position                     -- into Mom's teeth, then she knits it shut
 	return CF(tip:Lerp(mouth, sm((t - E("caught3", 0.1)) / 0.45)))
@@ -175,15 +184,6 @@ PROPS.Fog = function(t)                                                         
 end
 PROPS.CloudDeck = function() return CF(W(0, 120, 0)) end                          -- overcast grey sky (as Keep Shoveling)
 PROPS.DogBody = dogBody
-for name, L in pairs(LEGS) do
-	PROPS[name] = function(t)
-		local d = dog(t); if not d then return nil end
-		local body = dogBody(t)
-		local swing = (d.run or 0) * 0.65 * math.sin(t * 14 + L[3])
-		local hip = body * CF(L[1], -0.45, L[2])
-		return hip * A(0, 0, math.deg(swing)) * CF(0, -0.4, 0)
-	end
-end
 
 ---------------------------------------------------------------- light: grey snowy overcast (Keep Shoveling's measured look)
 local function lk(t, f) f[1] = t; return f end
@@ -195,6 +195,12 @@ local story = {
 	drift = function() return nil end, giant = function() return nil end, props = PROPS, chains = {Scarf = scarf},
 	bursts = {}, flights = {}, light = light, fill = 0.9, shakes = {},
 }
+-- the only contacts allowed by SHM's contact check: Sam's hands on his needles, the loop in Mom's teeth
+story.contactOK = function(a, b, t)
+	if a:sub(1, 8) == "Needles." and (b == "Sam.LeftHand" or b == "Sam.RightHand") then return true end
+	if a:sub(1, 5) == "Loop." and b:sub(1, 4) == "Mom." and b:find("Head") and t > E("caught3", 0.3) then return true end
+	return false
+end
 story.warm = function() return W(X0 + 7.5, 4.8, WALKZ - 2.5), W(X0, 4.4, WALKZ), 50 end
 task.spawn(B.start, story)
 
@@ -222,7 +228,7 @@ local shots = {
 	},
 	[3] = {
 		-- 3.1 TRUCK: the camera runs in with Mom from screen-right and settles on the two-shot as she bites the loop and knits it shut
-		cam({{0, rt("Mom", 0, EYE, 11), rt("Mom", 0, HEAD - 0.6, 0)}, {0.4, mid("Sam", "Mom", EYE, 11.5), mid("Sam", "Mom", 3.6)}, {1, mid("Sam", "Mom", EYE, 10.5), mid("Sam", "Mom", 3.6)}}, true),
+		cam({{0, rt("Mom", 0, EYE, 11), rt("Mom", 0, HEAD - 0.6, 0)}, {0.4, mid("Sam", "Mom", EYE, 14.5), mid("Sam", "Mom", 3.6)}, {1, mid("Sam", "Mom", EYE, 13.5), mid("Sam", "Mom", 3.6)}}, true),
 	},
 }
 -- lines 4-15: placeholder (the sample is lines 1-3)

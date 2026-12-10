@@ -223,6 +223,51 @@ function B.root(name)
 end
 B.O = O
 
+-- contact check (v6, user 2026-12-10 "characters and assets should not overlap"): during a run, every 0.1 s of story time,
+-- every shown prop part and every on-stage body part is tested against the other bodies; story.contactOK(a, b, t) whitelists grips.
+local OP = OverlapParams.new(); OP.FilterType = Enum.RaycastFilterType.Include
+local contactLast, contactN = -1, 0
+local function contactStep(t)
+	if t - contactLast < 0.1 and t >= contactLast then return end
+	contactLast = t
+	local onStage = {}
+	for n, h in pairs(heroes) do
+		local m = root.Heroes[n]
+		if m.HumanoidRootPart.Position.Y > O.Y - 10 then onStage[n] = m end
+	end
+	local function test(part, label, models)
+		if part.Transparency >= 0.99 or (part.Position - O).Magnitude > 600 then return end
+		local list = {}
+		for _, m in pairs(models) do list[#list + 1] = m end
+		if #list == 0 then return end
+		OP.FilterDescendantsInstances = list
+		for _, hit in ipairs(workspace:GetPartsInPart(part, OP)) do
+			if hit.Transparency < 0.99 and hit.Name ~= "HumanoidRootPart" then
+				local m = hit; while m.Parent ~= root.Heroes do m = m.Parent end
+				local who = m.Name .. "." .. hit.Name
+				if not (story.contactOK and story.contactOK(label, who, t)) and contactN < 300 then
+					contactN += 1; print(string.format("[CONTACT] t=%.2f %s / %s", t, label, who))
+				end
+			end
+		end
+	end
+	for name, rec in pairs(props) do
+		for _, e in ipairs(rec.parts) do test(e.p, name .. "." .. e.p.Name, onStage) end
+	end
+	for name, list in pairs(chains) do
+		for _, e in ipairs(list) do test(e.p, name .. ".seg", onStage) end
+	end
+	local done = {}
+	for n, m in pairs(onStage) do
+		done[n] = true
+		local others = {}
+		for n2, m2 in pairs(onStage) do if not done[n2] then others[n2] = m2 end end
+		for _, d in ipairs(m:GetDescendants()) do
+			if d:IsA("BasePart") and d.Name ~= "HumanoidRootPart" then test(d, n .. "." .. d.Name, others) end
+		end
+	end
+end
+
 local function step()
 	local raw = A3.now()
 	workspace:SetAttribute("ClockT", raw)
@@ -248,6 +293,7 @@ local function step()
 		end
 	end
 	A3.flush()
+	if not warm and workspace:GetAttribute("Go") then contactStep(t) end
 	local a = 0.015
 	for _, k in ipairs(story.shakes) do
 		if t >= k[1] and t < k[1] + k[3] then a += k[2] * (1 - (t - k[1]) / k[3]) end
