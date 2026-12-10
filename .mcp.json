@@ -6,6 +6,12 @@
       "headers": {
         "X-OmniVoice-Client-Id": "claude-code"
       }
+    },
+    "Roblox_Studio": {
+      "type": "stdio",
+      "command": "/Applications/RobloxStudio.app/Contents/MacOS/StudioMCP",
+      "args": [],
+      "env": {}
     }
   }
 }

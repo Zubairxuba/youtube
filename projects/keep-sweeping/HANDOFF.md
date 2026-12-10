@@ -3,3 +3,7 @@
 - Block B4 arm A (held voice), B3-style story. Build order 1 of 3; slot per gate.py.
 - NEXT (fresh chat): gate.py, PLAN.md from studio/templates, one Opus plan review, build per WORKFLOW 4-6. Camera v5, hero Sam. Cost rules: see keep-pulling/HANDOFF.md (max 2 advisor rounds).
 - Filmability note: easiest: one living room, Mom/Dad/Grandpa, dust bunny as the one creature.
+
+## 2026-12-10 status (end of chat 1)
+- PLAN.md written and reviewed (1 Opus round, 8 fixes applied, counts as approved). Nothing built in Studio yet.
+- Roblox_Studio MCP is registered in .mcp.json (and personal config); needs a fresh Claude Code session to load. Next: SW.lua (living room + bunny), SWM.lua (client motion), Part.lua, voices (voices.json, VoiceStudio), timeline, rehearsal (WORKFLOW 6). Then Keep Shoveling, Keep Knitting.
