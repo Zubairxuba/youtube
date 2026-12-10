@@ -150,7 +150,7 @@ key(sam, BT(8, 1) + 0.9, {x = SY + 1.5, walk = 0.75})
 key(sam, BT(8, 1) + 1.0, {walk = 0})
 toggle(sam, BT(8, 1) + 0.3, BE(8, 1) - 0.05, PO.yell, PO.yellB, 0.25)
 -- 9: the line knits faster (everyone at 5-stud spacing on the sidewalk)
-local LINE = {Sam = 4.5, Mom = -0.5, Dad = -5.5, Leo = -10.5, Juno = -15.5, Grandpa = -20.5}   -- 5 apart: knitting elbows clear (contact check)
+local LINE = {Sam = 5.2, Mom = -0.5, Dad = -5.5, Leo = -10.5, Juno = -15.5, Grandpa = -20.5}   -- 5 apart: knitting elbows clear (contact check)
 local LZ, DRAG = 3.9, 4
 jump(sam, BT(9, 1), {x = LINE.Sam, z = WALKZ, yaw = 15, pose = PO.knitA, mood = "determined", walk = 0})
 knitting(sam, BT(9, 1), BT(10, 1) - 0.03, nil, nil, nil, 0.11)
@@ -179,7 +179,7 @@ key(sam, BT(14, 1) + 1.4, {x = SAMB.X - 0.3, z = SAMB.Z + 1.6, walk = 0.75})
 key(sam, BT(14, 1) + 1.5, {walk = 0})
 -- 15.3: he walks along to Grandma's as the cat settles
 park(sam, BT(15, 1))
-local S15 = 57
+local S15 = 60                                   -- ends under Grandma's window
 jump(sam, BT(15, 3), {x = S15, z = WALKZ, h = 0, yaw = 90, pose = PO.stand, mood = "grin", walk = 0.75})
 key(sam, BE(15, 3) - 0.5, {x = S15 + SPEED * (BE(15, 3) - 0.5 - BT(15, 3)), yaw = 90, walk = 0.75})
 key(sam, BE(15, 3) - 0.3, {walk = 0, yaw = 60})
@@ -344,7 +344,7 @@ end
 ---------------------------------------------------------------- props
 local PROPS = {}
 PROPS.Needles = function(t)
-	if t >= T_DROP then return nil end
+	if t >= BT(11, 2) - 0.1 then return nil end                                  -- dropped with the strands
 	return needleCF("Sam")
 end
 local HOLD = {Mom = {{E("shut3", -0.6), BT(4, 1)}, {BT(4, 2), BT(5, 1)}, {BT(8, 1) + 1.3, D0}},             -- when each knitter has needles in hand
@@ -420,7 +420,8 @@ local function catState(t)
 	end
 	local u = math.clamp((t - BT(15, 3)) / 1.6, 0, 1)                              -- up to Grandma's and sits, looking at her window
 	local k = 1 - u
-	return {x = lerp(50, 80, sm(u)), z = lerp(24, 2, sm(u)), yaw = lerp(90, 237, sm((u - 0.5) / 0.5)), pitch = 4 * k * math.sin(t * 9), roll = 0, bob = k * 1.0 * math.abs(math.sin(t * 9))}   -- beside Grandma's house (ends x 69), looking at her window
+	return {x = lerp(50, 80, sm(u / 0.55)), z = (u < 0.5) and lerp(24, 18, sm(u / 0.3)) or lerp(18, 2, sm((u - 0.5) / 0.5)),   -- along the far side first, then forward to sit: never across Sam's walk
+		 yaw = lerp(90, -90, sm((u - 0.5) / 0.5)), pitch = 4 * k * math.sin(t * 9), roll = 0, bob = k * 1.0 * math.abs(math.sin(t * 9))}   -- beside Grandma's house (ends x 69); turns through the lens to sit in profile, looking at her window
 end
 PROPS.Cat = function(t)
 	local c = catState(t); if not c then return nil end
@@ -495,6 +496,11 @@ story.contactOK = function(a, b, t)
 	if a == "Scarf.seg" and (b:find("Foot$") or b:find("LowerLeg$")) then return true end   -- stepping over the scarf on the snow
 	if a:sub(1, 9) == "YarnBall." and who == "Mom" and b:find("Hand$") and t > BT(12, 2) - 0.2 and t < E("threw12", 0.4) then return true end
 	if a:sub(1, 5) == "Loop." and b:sub(1, 4) == "Mom." and b:find("Head") and t > E("caught3", 0.3) then return true end
+	return false
+end
+story.setCheck = {"Cat", "YarnBall", "DogBody", "CosySam", "CosyLeo", "CosySage"}
+story.setOK = function(name, hit, t)                                              -- each cosy sits on its own chimney until it pops
+	if name:sub(1, 4) == "Cosy" and hit.Name:find("^HChimney") and hit:IsDescendantOf(workspace.Set.SH.Houses[name:sub(5)]) and t < E("chimney10", 0.5) + 0.6 then return true end
 	return false
 end
 story.warm = function() return W(X0 + 7.5, 4.8, WALKZ - 2.5), W(X0, 4.4, WALKZ), 50 end
@@ -601,7 +607,7 @@ shots[15] = {
 	-- 15.2 TRUCK: alongside the giant cat trotting home
 	cam({{0, catCam(13, 9, 25), catAim(10)}, {1, catCam(11, 9, 25), catAim(10)}}),   -- leading it: its face, not its back
 	-- 15.3 DOLLY OUT: the cat sits down by Grandma's window, she waves, Sam walks up under it
-	cam({{0, at(W(70, 8, 30)), at(W(72, 9, -2))}, {1, at(W(70, 10, 44)), at(W(72, 10, -2))}}, true),
+	cam({{0, at(W(68, 8.5, 32)), at(W(70, 9, -2))}, {1, at(W(68, 10, 44)), at(W(72, 9.5, -2))}}, true),   -- window and Sam centred, the cat's face in profile at the right
 }
 for i = 1, 15 do
 	local want = 0

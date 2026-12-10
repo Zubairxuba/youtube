@@ -226,6 +226,8 @@ B.O = O
 -- contact check (v6, user 2026-12-10 "characters and assets should not overlap"): during a run, every 0.1 s of story time,
 -- every shown prop part and every on-stage body part is tested against the other bodies; story.contactOK(a, b, t) whitelists grips.
 local OP = OverlapParams.new(); OP.FilterType = Enum.RaycastFilterType.Include
+local SP = OverlapParams.new(); SP.FilterType = Enum.RaycastFilterType.Include
+local setList
 local contactLast, contactN = -1, 0
 local function contactStep(t)
 	if t - contactLast < 0.1 and t >= contactLast then return end
@@ -253,6 +255,33 @@ local function contactStep(t)
 	end
 	for name, rec in pairs(props) do
 		for _, e in ipairs(rec.parts) do test(e.p, name .. "." .. e.p.Name, onStage) end
+	end
+	-- props listed in story.setCheck against the set itself (houses, church, lamps, fences, trees); ground is not a hit
+	if story.setCheck then
+		if not setList then
+			setList = {}
+			for _, c in ipairs(root:GetChildren()) do
+				if c.Name ~= "Heroes" and c.Name ~= "Props" then
+					for _, d in ipairs(c:IsA("BasePart") and {c} or c:GetDescendants()) do
+						if d:IsA("BasePart") and d.Transparency < 0.99 then d.CanQuery = true; setList[#setList + 1] = d end   -- client copy only: lets the QA query see it
+					end
+				end
+			end
+			SP.FilterDescendantsInstances = setList
+		end
+		for _, name in ipairs(story.setCheck) do
+			local rec = props[name]
+			for _, e in ipairs(rec and rec.parts or {}) do
+				if e.p.Transparency < 0.99 and (e.p.Position - O).Magnitude < 600 then
+					for _, hit in ipairs(workspace:GetPartsInPart(e.p, SP)) do
+						local top = hit.Position.Y + hit.Size.Y / 2
+						if top > O.Y + 0.5 and hit.Size.X < 150 and hit.Size.Z < 150 and not (story.setOK and story.setOK(name, hit, t)) and contactN < 300 then
+							contactN += 1; print(string.format("[SETHIT] t=%.2f %s / %s.%s", t, name, hit.Parent.Name, hit.Name))
+						end
+					end
+				end
+			end
+		end
 	end
 	for name, list in pairs(chains) do
 		for _, e in ipairs(list) do test(e.p, name .. ".seg", onStage) end
