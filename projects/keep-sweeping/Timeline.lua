@@ -22,8 +22,7 @@ T.shots = {
 T.beats = {
 	{line = 1, k = 1, start = 0.0, stop = 1.35, words = "never stop sweeping"},
 	{line = 1, k = 2, start = 1.35, stop = 2.98, words = "if the dust sits for one minute"},
-	{line = 1, k = 3, start = 2.98, stop = 3.79, words = "it grows teeth"},
-	{line = 1, k = 4, start = 3.79, stop = 5.276, words = "and the dust eats the house"},
+	{line = 1, k = 3, start = 2.98, stop = 5.276, words = "it grows teeth and the dust eats the house"},
 	{line = 2, k = 1, start = 5.276, stop = 7.396, words = "this morning i leaned on my broom to yawn"},
 	{line = 2, k = 2, start = 7.396, stop = 9.56, words = "and a gray bunny rose out of the floorboards"},
 	{line = 3, k = 1, start = 9.56, stop = 11.161, words = "dad swept it flat with one swing"},

@@ -107,7 +107,7 @@ local function bunnyStep(t)
 	if vis < 0.5 then for _, e in ipairs(bun) do put(e.p, GONE) end return end
 	local S, flat = f("s") * (1 + 0.02 * sin(t * 4)), f("flat")
 	local k = V3(S * (1 + 0.7 * flat), S * (1 - 0.88 * flat), S * f("sz") * (1 + 0.7 * flat))
-	local base = CF(O + V3(f("x"), f("y"), f("z"))) * ang(0, f("yaw"))
+	local base = CF(O + V3(f("x"), f("y"), f("z"))) * ang(0, f("yaw") + 180) -- front (-Z) toward the camera
 	local teeth, open, ear, calm = f("teeth"), f("open"), f("ear"), f("calm")
 	B.bunnyPos = O + V3(f("x"), f("y") + 1.2 * S, f("z"))
 	for _, e in ipairs(bun) do
@@ -154,7 +154,7 @@ local function lightStep(t)
 	Lighting.Brightness = f("br"); Lighting.ExposureCompensation = f("ex")
 	local amb = Color3.fromRGB(f("ar"), f("ag"), f("ab")); Lighting.Ambient = amb; Lighting.OutdoorAmbient = amb
 	local cc = Lighting:FindFirstChildOfClass("ColorCorrectionEffect")
-	if cc then cc.TintColor = Color3.fromRGB(f("tr"), f("tg"), f("tb")); cc.Saturation = f("sat"); cc.Contrast = f("con"); cc.Brightness = 0 end
+	if cc then cc.TintColor = Color3.fromRGB(f("tr"), f("tg"), f("tb")); cc.Saturation = f("sat"); cc.Contrast = f("con"); cc.Brightness = f("cb") end
 	local at = Lighting:FindFirstChildOfClass("Atmosphere")
 	if at then at.Density = f("ad"); at.Color = Color3.fromRGB(f("dr"), f("dg"), f("db")); at.Haze = f("hz"); at.Offset = 0; at.Decay = Color3.fromRGB(120, 110, 100) end
 end
@@ -228,6 +228,34 @@ function B.start(s)
 	for _, keys in pairs(s.actors) do A3.prepare(keys); A3.snap(keys, T.beats) end
 	A3.prepare(s.bunny); A3.prepare(s.light); A3.snap(s.bunny, T.beats)
 	setupProps()
+	-- self-check: nobody inside anybody else at any beat start or middle (people >= 2.5 studs apart, bunny by its size)
+	do
+		local bad = 0
+		for _, bt in ipairs(T.beats) do
+			for _, t in ipairs({bt.start + 0.05, (bt.start + bt.stop) / 2, bt.stop - 0.05}) do
+				local names = {}
+				for n in pairs(s.actors) do names[#names + 1] = n end
+				for i = 1, #names do
+					local ki = s.actors[names[i]]
+					local xi, zi = A3.val(ki, t, "x"), A3.val(ki, t, "z")
+					for j = i + 1, #names do
+						local kj = s.actors[names[j]]
+						local d = math.sqrt((xi - A3.val(kj, t, "x")) ^ 2 + (zi - A3.val(kj, t, "z")) ^ 2)
+						if d < 2.5 then bad += 1; print(string.format("[OVERLAP] %d.%d t=%.2f %s/%s %.1f apart", bt.line, bt.k, t, names[i], names[j], d)) end
+					end
+					if A3.val(s.bunny, t, "vis") > 0.5 and A3.val(s.bunny, t, "y") > -3.2 then
+						local S = A3.val(s.bunny, t, "s")
+						local bx, bz = A3.val(s.bunny, t, "x"), A3.val(s.bunny, t, "z")
+						local rx, rz = 1.15 * S + 1.0, 1.2 * S * A3.val(s.bunny, t, "sz") + 1.0
+						if A3.val(s.bunny, t, "y") < 3 and math.abs(xi - bx) < rx and math.abs(zi - bz) < rz then
+							bad += 1; print(string.format("[OVERLAP] %d.%d t=%.2f %s/bunny", bt.line, bt.k, t, names[i]))
+						end
+					end
+				end
+			end
+		end
+		print("[SWM] overlap check: " .. bad .. " problems")
+	end
 	for name, keys in pairs(s.actors) do
 		local m = root.Heroes:WaitForChild(name)
 		local ch = m:FindFirstChild("ClassicHead")

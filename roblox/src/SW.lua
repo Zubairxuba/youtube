@@ -101,7 +101,6 @@ end
 local function shelves(root)
 	local g = K.group(root, "Shelves")
 	put(g, V3(3.4, 0.35, 1.4), 1.5, 3.7, -11.1, WOOD, Wd, "WallShelf")
-	for _, x in ipairs({-0.1, 3.1}) do put(g, V3(0.3, 0.8, 1.2), x, 3.2, -11.2, DARKWOOD, Wd, "Bracket") end
 	for i, c in ipairs({C3(168, 52, 48), C3(60, 94, 150), C3(220, 180, 70)}) do put(g, V3(0.35, 1.3 - i * 0.1, 0.9), 2.6 + i * 0.45, 4.5 - i * 0.05, -11.1, c, Pl, "Book") end
 	-- tall bookcase on the back wall right
 	put(g, V3(5, 12, 1.6), 9, 6, -11.1, DARKWOOD, Wd, "Bookcase")
@@ -166,27 +165,30 @@ local function props(root)
 	for _, n in ipairs({"BroomSam", "BroomDad", "BroomMom"}) do broom(g, n) end
 	-- rule photo (Grandpa): young Grandpa with a small gray bunny; front = -Z
 	local ph = prop(g, "Photo")
-	put(ph, V3(2.2, 2.8, 0.2), 0, 0, 0, C3(96, 64, 38), Wd, "Frame")
-	put(ph, V3(1.8, 2.4, 0.1), 0, 0, -0.1, C3(240, 224, 190), Sm, "Back")
-	put(ph, V3(0.6, 0.8, 0.1), -0.3, -0.35, -0.16, C3(220, 180, 60), Sm, "Body")
-	put(ph, V3(0.5, 0.5, 0.1), -0.3, 0.3, -0.16, C3(250, 210, 160), Sm, "Head")
-	put(ph, V3(0.55, 0.2, 0.1), -0.3, 0.6, -0.17, C3(180, 180, 186), Sm, "Hair")
-	ball(ph, V3(0.6, 0.55, 0.1), 0.45, -0.8, -0.16, C3(150, 150, 156), Fb, "Bun")
-	ball(ph, V3(0.18, 0.5, 0.05), 0.4, -0.35, -0.16, C3(150, 150, 156), Fb, "Ear")
-	ball(ph, V3(0.18, 0.5, 0.05), 0.55, -0.35, -0.16, C3(150, 150, 156), Fb, "Ear")
+	put(ph, V3(3.5, 4.4, 0.2), 0, 0, 0, C3(96, 64, 38), Wd, "Frame")
+	put(ph, V3(2.9, 3.8, 0.1), 0, 0, -0.1, C3(240, 224, 190), Sm, "Back")
+	put(ph, V3(1.0, 1.3, 0.1), -0.5, -0.55, -0.16, C3(220, 180, 60), Sm, "Body")
+	put(ph, V3(0.8, 0.8, 0.1), -0.5, 0.5, -0.16, C3(250, 210, 160), Sm, "Head")
+	put(ph, V3(0.9, 0.3, 0.1), -0.5, 0.95, -0.17, C3(180, 180, 186), Sm, "Hair")
+	ball(ph, V3(1.0, 0.9, 0.1), 0.75, -1.3, -0.16, C3(150, 150, 156), Fb, "Bun")
+	ball(ph, V3(0.3, 0.8, 0.05), 0.65, -0.55, -0.16, C3(150, 150, 156), Fb, "Ear")
+	ball(ph, V3(0.3, 0.8, 0.05), 0.9, -0.55, -0.16, C3(150, 150, 156), Fb, "Ear")
 	-- carrot
 	local ca = prop(g, "Carrot")
 	local c1 = put(ca, V3(2.4, 0.5, 0.5), 0, 0, 0, C3(244, 130, 30), Sm, "Carrot"); c1.Shape = Enum.PartType.Cylinder
 	local c2 = put(ca, V3(1.0, 0.24, 0.24), 1.6, 0, 0, C3(230, 110, 24), Sm, "Tip"); c2.Shape = Enum.PartType.Cylinder
 	for i = -1, 1 do put(ca, V3(0.6, 0.12, 0.2), -1.4, i * 0.1, 0.0, C3(70, 160, 70), Fb, "Leaf", A(0, i * 20, 0)) end
 	-- the dust clump that grows teeth (opening): small, then a bigger one
-	for _, v in ipairs({{"ClumpA", 0.9}, {"ClumpB", 1.35}}) do
+	for _, v in ipairs({{"ClumpA", 1.4}, {"ClumpB", 1.9}}) do
 		local cl = prop(g, v[1]); local s = v[2]
 		ball(cl, V3(1.6, 1.3, 1.4) * s, 0, 0, 0, C3(140, 138, 140), Fb, "Fuzz")
 		ball(cl, V3(0.5, 0.5, 0.5) * s, -0.35 * s, 0.1 * s, -0.55 * s, C3(255, 40, 30), Enum.Material.Neon, "Eye")
 		ball(cl, V3(0.5, 0.5, 0.5) * s, 0.35 * s, 0.1 * s, -0.55 * s, C3(255, 40, 30), Enum.Material.Neon, "Eye")
 		for i = -2, 2 do put(cl, V3(0.14, 0.4, 0.1) * s * (v[1] == "ClumpB" and 1.5 or 0.7), i * 0.22 * s, -0.4 * s, -0.66 * s, C3(250, 246, 230), Sm, "Tooth") end
 	end
+	local st = prop(g, "SideTable") -- holds the dust clump in the opening only
+	put(st, V3(2.4, 0.3, 2.4), 1.7, 3.0, -5.4, WOOD, Wd, "SideTop")
+	for _, dx in ipairs({-0.9, 0.9}) do for _, dz in ipairs({-0.9, 0.9}) do put(st, V3(0.3, 2.9, 0.3), 1.7 + dx, 1.45, -5.4 + dz, DARKWOOD, Wd, "SideLeg") end end
 	local ey = prop(g, "Eyes") -- two red eyes glinting under the sofa
 	for _, sx in ipairs({-0.55, 0.55}) do local e = ball(ey, V3(0.55, 0.45, 0.3), sx, 0, 0, C3(255, 30, 24), Enum.Material.Neon, "Eye"); glow(e, C3(255, 40, 30), 7, 1.5) end
 	-- chandelier over the table (drops into the soup)
