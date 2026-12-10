@@ -8,3 +8,9 @@
 - Characters travel (walk, carry, work across the room or street, enter and exit); no standing in front of the lens acting.
 - Every shot has a motivated camera move (pan, truck, dolly, tilt); the hero stays readable near centre; no aerials or cameras inside props.
 - Build a 10-15 s style sample first and get the user's rating before the full build. Expect motion_qa >= 3.5.
+
+## 2026-12-11 DELIVERED (take 1) -> Finalized_videos/Keep Knitting 🧶/
+- Post slot 3 (21:00 PKT), B4 arm A. 48 h after posting: Studio "Stayed to watch" % and views into channel/retention.csv.
+- Checks: 0 contacts (bodies, props, set), sync median -0.013 s, motion 7.96 / frozen 0%, brightness 90, -14 LUFS both.
+- Reusable for the next v6 video: SHM contactStep + story.setCheck/setOK/contactOK, Part.lua smoothFill (walk keys), 9:16 aim rule, capture in two halves with `go <s>`.
+- Known weak spots: cat is a rigid sitting mesh (glides on 15.2), six people for "three hundred", busy closing shot.
