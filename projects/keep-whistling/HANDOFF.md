@@ -6,3 +6,4 @@
 - Build one lamp creature (bending pole, head that sniffs) and reuse it for leaning, walking and lying down; one lamp keeps standing at the end over the baby brother's window.
 - Cast: Sam, Mom, the baby brother (in the window), Grandpa, Grandpa's little brother (young, matches Grandpa's look), a crowd. Puckered whistle mouth on whistling faces.
 - Pinned comment for upload.txt: "Who's inside the lamp that never lay down?"
+- DELIVERED 2026-12-11 take 1 -> Finalized_videos/Keep Whistling 😗/ (upload.txt has the pinned comment). Place saved; Part.lua, SH.lua, SHM.lua committed. Next build: Keep Skating (arm A), fresh chat.
