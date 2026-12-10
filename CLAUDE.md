@@ -11,6 +11,6 @@ When the user says "let's start work", "next video" or asks for a script, follow
 ## How the user wants us to work
 - **Growth over polish.** Judge every proposal by stayed-to-watch % and views at 48 h (WORKFLOW §G), and name the test block it serves. Say plainly what did not work.
 - **Reviews:** when the user asks for an advisor review, run Opus review rounds until it answers APPROVED, applying each round's fixes.
-- **Acting and camera (v3, user 2026-12-01):** body actions caused by the words (no idle fidgets, but never people just standing), a slow push-in on every shot, varied angles on one side of the action, a picture change about every second (WORKFLOW §4, §5).
+- **Acting and camera (v5, user 2026-12-10, strict):** body actions caused by the words (no idle fidgets, but never people just standing). One kind of shot: the character centred, medium distance, normal lens, the same framing in every scene, a cut about every 2 s. A real, readable world (houses, a street, a room, snow). One consistent hero. No glitches. The user adds captions in CapCut (WORKFLOW §4, §5).
 - **Numbers:** `channel/retention.csv` is the shared hand-off between Claude accounts. The user pastes Studio "Stayed to watch" % and views; never block on vidIQ (the connector here is linked to another channel).
 - **Studio:** one Studio instance with `roblox/Stage_v1.rbxl`. The bridge `python3 roblox/bridge.py` must be running (127.0.0.1:8765) for pushes and takes.

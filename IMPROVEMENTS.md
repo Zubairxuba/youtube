@@ -75,3 +75,17 @@ Goal: **pass the Shorts feed's test batch**: stayed-to-watch 70%+ and views at 4
 
 - 2026-12-10 **Keep Dancing** (B3, arm B, ~496 min with waits, ~510 calls; targets not yet measured). **Advisor-before-recording rule (user 2026-12-09)** cost 6 Opus rounds but the take needed no repairs: cut sheets all clean, sync -0.028 s. Lessons: (1) **Restart play between the 8 s test and the full take**: `go 0` starts the story once per play session, so take 1 filmed a frozen scene (no flash, no story) and was thrown away; auto_take should end with a play restart (todo). (2) When a subject is too small or hidden, change the **angle or occluder first, distance last** (13.3 front camera = fingers half the frame; side-on at 58 studs works). (3) Stills cannot show first draws; the 8 s test showed black, flash, black, story: the 9:16 crop is correct and the face-preload grid is outside it. (4) Sounds: `find()` matches by substring, so name library files with their prefix (`lib_whoosh_0.7`). (5) Next time: palm-up carry (Rroll 0) so front cameras see the rider; count real fps and run the transcript check before delivery. Not worked: Sam small at 13.2/13.3; one blank face frame at the 18.3 cut.
 - 2026-12-10 **Keep Pulling** (B3 slot 3, arm B): new set module B3U + client-only motion module B3UM (pure function of story time; the crowd never walks, the cut to the square is a rigid jump of crowd and sun). Advisor round 2 caught what my own stills missed: the climax cameras were not on Sam (11-stud 9:16 crop is only ~30 degrees wide: aim at the actor, not between actors), a hero's wrist `NC_Tag` pill ("7") hung in ~10 shots (B3UM now deletes every NC_Tag), and stars were aimed above the lens (check what is on screen during the line that names it). Cameras that start inside a 28-stud sun read as solid orange: keep >= 3x the radius away. Lesson: restill.sh from 0 for several beats waits the full pass, so batch every fix per round. Face-plate atlas shows top-left in the 16:9 crop (not the Short).
+
+## 2026-12-10 — Camera v5 (user, strict, after Keep Pulling)
+- The user compared Keep Pulling to the reference "The Number" (butter blox) and called ours chaotic: too many camera styles, glitches, imperfect frames.
+- New rules (WORKFLOW §4.4, §4.5, §5):
+  - One centred medium shot through a normal lens, the same framing in every scene.
+  - A cut about every 2 s.
+  - A real, readable world (houses, a street, a room, snow).
+  - One consistent hero.
+  - A glitch scan of every rehearsal frame before a take.
+- Captions are done by the user in CapCut.
+- Tooling to-do at the next build:
+  - Add a single `medium(name)` camera helper to replace hand-keyed cameras.
+  - Retune `cam_gate.py` (drop the head ≥ 30% check; add a centring check and solid-frame and blank-frame checks).
+- Keep Pulling is on hold (not uploaded); it breaks v5 (sun set, 53 varied cameras).

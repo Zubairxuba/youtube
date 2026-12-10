@@ -75,7 +75,7 @@ Read this only while building, rehearsing, filming or assembling. The rules are 
 ## K8. Assemble and check
 - `assemble.py audio`, `score.py`, then `assemble.py video` (aligns on the white flash, freezes `[REPLAN]` frames, 1440x2560, x264 crf 15), `assemble_music.sh` (score -3 dB, sidechain threshold 0.1 ratio 2, `alimiter level=disabled`).
 - On the finished video: `cut_sync.py` (median within +-0.05 s; if not, change the trim offset in `assemble.py`, 0.235 s on 2026-11-27), `flashes.py` plus frame grids (`strip.py`), contact sheets, `qa_take.py`, `motion_qa.py`, -14 LUFS on both versions, a transcript compared with the script.
-- **v3 targets (not yet reached):** frozen frames under 5% and movement 5 or more (`motion_qa.py`; Most Coins 37% / 3.0), a picture change every 1 s or less. Report a miss plainly; it is not by itself a reason for a retake.
+- **v3 targets (not yet reached):** frozen frames under 5% and movement 5 or more (`motion_qa.py`; Most Coins 37% / 3.0). Cut rate: about 2 s (camera v5, WORKFLOW §5). Report a miss plainly; it is not by itself a reason for a retake.
 - Bad frames: repair before asking for a retake (`repair.py` reads `repairs.json`: hold stray frames, or punch back from a later good frame). Off-centre subject: shift the crop from the full-width take (`studio/templates/reframe.py` + the `reframe.json` block in `projects/the-footprints/assemble.py`). Bright sets (snow): lower the assembly gamma (1.01).
 - If the score has its own heartbeat, stop it where the sound-effects heartbeat starts.
 

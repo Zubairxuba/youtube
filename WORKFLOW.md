@@ -4,7 +4,7 @@ Channel **Loophole** (@Loophole): animated rule-world story Shorts made in **Rob
 Rules live here, one version each: when a rule changes, **edit it here**. Build commands and kit facts: `roblox/KIT.md` (read only while building). History: `docs/history/` (not rules). Evidence: `reference/growth_evidence_2026-11-30.md`.
 
 ## 0. Never break
-- **Never upload.** The user uploads. **No burned-in captions** (`CAPTIONS = False`).
+- **Never upload.** The user uploads. **No burned-in captions** (`CAPTIONS = False`): the user adds captions in CapCut (2026-12-10), so captions are never our work.
 - **A take records the real screen:** film only after the user says "ready" (§7).
 - Original stories only: copy the reference channels' format, never their stories, lines or titles.
 - **Rules change only when a test block closes, or when the user asks.** A rejected video is logged with `block = single` and does not reset the block.
@@ -59,22 +59,22 @@ Rules live here, one version each: when a rule changes, **edit it here**. Build 
 - **Title = the rule sentence + one emoji**, ≤45 characters, Title Case, no hashtags. The rule text in frame 1 matches it word for word.
 
 ## 4. Build (one fresh chat per video)
-**HOLD lifted (user 2026-12-02, option A).** The B1 variable includes the v3 camera: push-in on every shot, the §5 face sizes in the guard, the close-up cap at 35%. **Camera v4 proof = the first B1 video's rehearsal** (`cam_gate.py`, 9:16 stills): head >= 30% of frame height on at least 20% of beats, and no cut-off, empty or face-covered beat. If it misses, fix that Part's shots (one fix round, §1) and note it in IMPROVEMENTS; it does not stop the batch. The plan lists a HEAD target per shot (PLAN.md §4): at most 1 crowd wide per act with a named front face, at most 1 insert in 10 and none repeated, tags and props never over a face.
+**Camera v5 (user 2026-12-10) replaces the v3/v4 camera rules.** `cam_gate.py` still checks the old "head >= 30% on 20% of beats" target; until it is updated, read its output against §5 and ignore that one check. The plan lists one line per shot: who is centred and in which place.
 1. **Plan:** copy `studio/templates/PLAN.md` to `projects/<slug>/PLAN.md` (first-10-s shot list, set and cast reuse, the block's variable). **One Opus review round** (inputs: file paths only; most effort on the first 5 s and sound-off clarity); apply its fixes; open items go under "Open issues". Build exactly what the plan says.
 2. **Apply the block's arm** (`gate.py` says which) and hold everything else.
 3. Start from the latest project's scripts (`projects/most-coins/`); part writers get `studio/templates/BRIEF.md`; per-video data is written fresh, never copied (`repairs.json`, `force.json`, `voices.json`, events and walks, quotes). Voice, timeline, Studio, cast, sets: `roblox/KIT.md` K1-K5.
-4. **Cast:** classic blocky avatars; the regulars look the same every video (Sam, Mom, Juno, Leo); one hero in a bold outfit; most shots hold 1-3 characters; every person shot has a face matching the words; body actions caused by the words, no idle fidgets, never people just standing.
-5. **Sets and light:** at least 6 places, most shots indoors, reused sets first; detailed props, no flat backdrops; numbers live on world objects (no floating counters or name tags); shadows on; warm, dim, contrasted light indoors, night for the threat; brightness (user 2026-12-02: our looks were too light and bright) indoor day 60-80, night 35-60, faces still readable (CamFill; face mean luma >= 90 on the 9:16 crop); the look is held within a block.
+4. **Cast:** classic blocky avatars; the regulars look the same every video (Sam, Mom, Juno, Leo); **one consistent hero** (user 2026-12-10, strict): the same hero with the same look, outfit and face from the first frame to the last, in most shots; one hero in a bold outfit; most shots hold 1-3 characters; every person shot has a face matching the words; body actions caused by the words, no idle fidgets, never people just standing.
+5. **A real, readable world** (user 2026-12-10, strict; it also overrides the B3 ride-set rule): houses, a street, a room, snow. Simple sets are fine, but the viewer always knows where the hero is. No abstract or fantasy-scale spaces (giant suns, endless roads, voids).
+6. **Sets and light:** at least 6 places, most shots indoors, reused sets first; detailed props, no flat backdrops; numbers live on world objects (no floating counters or name tags); shadows on; warm, dim, contrasted light indoors, night for the threat; brightness (user 2026-12-02: our looks were too light and bright) indoor day 60-80, night 35-60, faces still readable (CamFill; face mean luma >= 90 on the 9:16 crop); the look is held within a block.
 
-## 5. Camera
-0. **The first 2 seconds** (checked on rehearsal stills and the finished video; all yes or no take): the camera is already pushing in at frame 1 toward the hero or villain with something moving, the main face at least 30% of frame height; the threat is visible by 1.5 s; the rule text is readable at phone size and lives in the world; mean luma of the first 2 s ≥70 (lowered from 85 on 2026-12-02 for the moodier look; if B1 shows a worse first-seconds drop, raise it again); sound on frame 1; ours side by side with `reference/first_frames/` is not smaller, darker or calmer (yt-dlp video downloads work: deno installed 2026-12-01). In the first 10 s cut every 0.8-1.2 s, each cut a new framing.
-1. **Every shot moves:** a slow constant push-in (5-10% closer by the cut) from the first frame; follow walkers; one quick punch-in on the scare. No handheld sway, orbit or roll.
-2. **Level, one side of the action, varied angles with a reason** (three-quarter, over-the-shoulder, profile, slightly low for a threat, slightly high for a small moment); never more than two cuts in a row from the same angle; no near-identical framings back to back.
-3. **Subject whole and centred where it matters:** the head stays inside 9:16 for the whole push, with the hand or prop the line is about; both people of a two-shot visible.
-4. **Closer faces:** normal shots waist- or chest-up, head ≤40% of frame height; scare, twist and big reactions 50-65% (about 1 shot in 4).
-5. **No settling after a cut, no overlap with furniture or walls, feet move whenever the body moves** (walk with a leg cycle; never slide or teleport).
-6. **A picture change about every second** (median ≤1.0 s).
-- Kit facts for all of this: `roblox/KIT.md` K5.
+## 5. Camera v5 (user 2026-12-10, strict; model: the reference "The Number", https://www.youtube.com/shorts/yU-D_3PPuDA)
+1. **One kind of shot:** the speaking or acting character is centred in the 9:16 strip, at medium distance (waist- or chest-up, the whole head and both shoulders in frame), at eye level, through a normal lens (one fixed FieldOfView for the whole video). It is the same framing in every scene. When another character speaks, they get the same framing.
+2. **Banned:** aerials, crowd or object POV, extreme close-ups, inserts, wide crowd shots, Dutch tilt, orbits, whips, punch-ins and shake. The only extra shot: one wide view at the same height and lens when the story enters a new place, so the viewer sees where they are.
+3. **Calm movement:** the shot is static or makes one slow push-in (at most 5% closer by the cut). Walkers are followed at the same framing.
+4. **Cut rate:** about one cut every 2 s (the reference's rate), on the line or action change; no cut within 1 s of the last one.
+5. **The first 2 seconds:** the hero and the threat are both readable by 1.5 s, in the same medium framing; sound on frame 1.
+6. **No glitches (scan every rehearsal frame before any take):** no solid-colour or blank frames; the camera is never inside or behind a prop or wall; nothing covers the face; the head is never cut off; no floating tags or name labels; no settling or jump after a cut; feet move whenever the body moves (never slide or teleport).
+- Kit facts: `roblox/KIT.md` K5 (its "varied angles" advice is replaced by this section).
 
 ## 6. Rehearse and review (before asking "ready")
 - One full pass in Play, then `studio/templates/cam_gate.py` and `qa_log.py` on `qa/camlog.txt` (every beat has a CAMQA/CAMKEY line); stills of every beat with `stills.py`; check §5 on them, the gate's failing beats first.
