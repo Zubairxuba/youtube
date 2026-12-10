@@ -47,8 +47,7 @@ T.beats = {
 	{line = 13, k = 2, start = 39.854, stop = 40.843, words = "and nothing ate us"},
 	{line = 14, k = 1, start = 40.843, stop = 42.543, words = "the giant leaned on his shovel yawned"},
 	{line = 14, k = 2, start = 42.543, stop = 43.847, words = "and went inside"},
-	{line = 15, k = 1, start = 43.847, stop = 45.447, words = "for the first time in a hundred days"},
-	{line = 15, k = 2, start = 45.447, stop = 46.999, words = "the sun came out over frostbury"},
+	{line = 15, k = 1, start = 43.847, stop = 46.999, words = "for the first time in a hundred days the sun came out over frostbury"},
 	{line = 16, k = 1, start = 46.999, stop = 48.599, words = "and on the giant's front door hung a"},
 	{line = 16, k = 2, start = 48.599, stop = 51.755, words = "sign never stop shoveling"},
 }

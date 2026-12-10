@@ -211,8 +211,11 @@ local function props(root)
 	put(ramp, V3(3.2, 0.3, 9), 0, 0, 0, C3(170, 124, 80), Wd, "RampDeck")
 	for _, x in ipairs({-1.4, 1.4}) do put(ramp, V3(0.3, 0.5, 9), x, 0.3, 0, C3(130, 92, 60), Wd, "RampEdge") end
 	put(ramp, V3(3.0, 0.1, 8.6), 0, 0.2, 0, SNOW, Sn, "RampSnow")
-	local ds = K.group(g, "DoorSign")       -- the giant's copy of the town sign, x4.2 (hung on his door at 16.0 by SHM)
-	S.signBoard(ds, V3(0, 0, 0), 4.2)
+	local ds = K.group(g, "DoorSign")       -- the giant's copy of the town sign, x2.6 (on his door from the 16.2 cut)
+	S.signBoard(ds, V3(0, 0, 0), 2.6)
+	local gs = K.group(g, "GiantShovel")    -- his shovel at giant scale (20-stud handle), leaning by his door
+	put(gs, V3(0.9, 20, 0.9), 0, 10, 0, C3(150, 104, 64), Wd, "Handle")
+	put(gs, V3(8, 0.6, 7), 0, 0.4, 2.2, C3(120, 124, 132), Enum.Material.Metal, "Blade", A(-70, 0, 0))
 	local chunk = K.group(g, "WarmChunk")
 	ball(chunk, V3(1.3, 0.8, 1.1), 0, 0, 0, C3(244, 246, 250), Sn, "Chunk")
 	-- the drift wall in front of the houses: one long bank, raised by SHM (level = height in studs)
@@ -295,9 +298,9 @@ function S.build()
 	end
 	-- falling snow over the street (a slow, soft emitter; the only non-scripted motion)
 	local sky = put(root, V3(160, 1, 90), 0, 40, 0, C3(255, 255, 255), Sm, "SnowSky"); sky.Transparency = 1
-	local e = Instance.new("ParticleEmitter"); e.Name = "E"; e.Texture = "rbxasset://textures/particles/sparkles_main.dds"
+	local e = Instance.new("ParticleEmitter"); e.Name = "E"; e.Texture = "rbxasset://textures/particles/smoke_main.dds"   -- soft dots (sparkles_main flashed stars on faces)
 	e.Color = ColorSequence.new(C3(255, 255, 255)); e.Size = NumberSequence.new(0.22); e.Rate = 260; e.Lifetime = NumberRange.new(9, 12)
-	e.Speed = NumberRange.new(4, 6); e.SpreadAngle = Vector2.new(15, 15); e.EmissionDirection = Enum.NormalId.Bottom; e.LightEmission = 0.2
+	e.Speed = NumberRange.new(4, 6); e.SpreadAngle = Vector2.new(15, 15); e.EmissionDirection = Enum.NormalId.Bottom; e.LightEmission = 0
 	e.Parent = sky
 	quiet(root)
 	for _, d in ipairs(root.Heroes:GetDescendants()) do if d:IsA("BasePart") then d.CanQuery = true end end

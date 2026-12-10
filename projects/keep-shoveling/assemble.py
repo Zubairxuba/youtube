@@ -57,7 +57,7 @@ def cues():
     one("thunder_4", E["drifts11"], 2.0, -16, "lowpass=f=600,"); one("bell_1.6", E["bell11"], 1.2, -18, "lowpass=f=1200,")
     one("stinger_1.5", E["screamed12"], 1.4, -21); one("slide_1.3", E["screamed12"] + 0.3, 0.6, -18, LO)
     one("boom_3", E["climbed13"], 2.4, -20, "lowpass=f=250,")
-    one("draft_2.2", E["yawned14"], 1.6, -19, "asetrate=48000*0.7,aresample=48000,"); one("knock_2.4", E["inside14"], 0.8, -18, "lowpass=f=600,")
+    one("draft_2.2", E["yawned14"], 1.6, -19, "asetrate=48000*0.7,aresample=48000,"); one("knock_2.4", E["inside14"] + 0.35, 0.8, -18, "lowpass=f=600,")
     one("chime_3", E["sun15"], 2.6, -18)
     one("fthud_0.6", E["sign16"], 0.6, -15)
     one("endswell_1.6", E["end_swell"], min(1.6, END - E["end_swell"]), -20)

@@ -74,7 +74,7 @@ end
 ---------------------------------------------------------------- spots
 local PORCH, GAP, RAMPF, CHURCH, LEOH, SAGEH = {x = 0, z = 0}, {x = 17.5, z = 3}, {x = 13.5, z = 0}, {x = -46, z = 2}, {x = -26, z = 0}, {x = 36, z = 3}
 local DOOR = workspace.Set.SH.FM_DOORSIGN.Mark.Position - O       -- the giant's door (local)
-local AT_DOOR = {x = DOOR.X - 3.5, z = DOOR.Z + 22, h = TOP}         -- line 16.2: Sam on the giant's driveway, the door sign over his shoulder
+local AT_DOOR = {x = DOOR.X - 1, z = DOOR.Z + 16, h = TOP}         -- line 16.2: Sam on the giant's driveway, the door sign over his shoulder
 local P1, P3 = 0.8, 0.6                                           -- Sam's and Dad's shoveling periods
 
 ---------------------------------------------------------------- the people
@@ -110,7 +110,6 @@ park(sam, "Sam", BT(13, 2))
 jump(sam, BT(14, 1), {x = GAP.x, z = GAP.z, pose = PO.still, mood = "worried", heave = 1}); key(sam, E("yawned14", 0.2), {mood = "suspicious"})
 key(sam, BT(14, 2) + 0.1, {pose = PO.lookUp, mood = "suspicious"}); key(sam, E("inside14", 0.4), {pose = PO.stand, mood = "grin", heave = 0})
 jump(sam, BT(15, 1), {pose = PO.sunUp, mood = "grin"}); key(sam, E("sun15", 0.3), {pose = PO.cheer, mood = "grin"})
-park(sam, "Sam", BT(15, 2))
 jump(sam, BT(16, 1), {x = GAP.x, z = GAP.z, pose = PO.stand, mood = "grin"}); key(sam, E("door16", -0.2), {pose = PO.lookUp, mood = "suspicious"})
 jump(sam, BT(16, 2), {x = AT_DOOR.x, z = AT_DOOR.z, h = AT_DOOR.h, pose = PO.lookUp, mood = "shocked"})
 key(sam, E("sign16", 0.6), {mood = "stare"})
@@ -131,8 +130,6 @@ cycle(mom, BT(9, 1), BT(9, 2), 0.7)
 park(mom, "Mom", BT(9, 2))
 jump(mom, BT(13, 2), {x = PORCH.x, z = PORCH.z, pose = PO.still, mood = "worried", heave = 1}); key(mom, E("nothing13", 0.2), {mood = "suspicious"})
 park(mom, "Mom", BT(14, 1))
-jump(mom, BT(15, 2), {x = PORCH.x, z = PORCH.z, pose = PO.sunUp, mood = "grin", heave = 0})
-park(mom, "Mom", BT(16, 1))
 
 local leo = {{0, x = PARK.Leo.x, z = PARK.Leo.z, h = 0, yaw = 0, pose = PO.stand, mood = "determined", heave = 0}}
 jump(leo, BT(9, 2), {x = 19.5, z = 0, pose = PO.digA, mood = "grin"})
@@ -166,7 +163,7 @@ local function drift(t)
 		local b = E("nothing13", 0.1)
 		if t > b and t < b + 0.3 then d.blink = math.sin(math.pi * (t - b) / 0.3) end
 	end
-	if t >= BT(15, 2) then d.sy = 2.2 - 1.6 * sm((t - BT(15, 2) - 0.3) / 1.6) end   -- it melts in the sun
+	if t >= E("sun15") then d.sy = 2.2 - 1.6 * sm((t - E("sun15")) / 1.6) end   -- it melts in the sun
 	return d
 end
 
@@ -198,11 +195,11 @@ local function giant(t)
 		local y = E("yawned14", -0.1)
 		if t >= y then g.yawn = math.sin(math.pi * math.clamp((t - y) / 1.0, 0, 1)); g.tilt = 14 * g.yawn end
 	end
-	local go = BT(14, 2) + 0.2
-	if t >= go then                                           -- turns and walks to his door, then he is inside
-		local u = math.clamp((t - go) / 2.0, 0, 1)
+	local go = BT(14, 2) + 0.1
+	if t >= go then                                           -- turns and walks to his doorstep, then in on "inside"
+		local u = math.clamp((t - go) / (E("inside14", 0.35) - go), 0, 1)
 		g.yaw = 180 * sm(math.min(1, u * 3))
-		g.z = G0.z - (G0.z - (DOOR.Z - 4)) * sm(u)
+		g.z = G0.z - (G0.z - (DOOR.Z + 3)) * sm(u)
 		g.x = G0.x + (DOOR.X - G0.x) * sm(u)
 		g.legL, g.legR = 22 * math.sin(t * 7), -22 * math.sin(t * 7)
 		g.arm, g.yawn, g.tilt = 10, 0, 0
@@ -301,9 +298,13 @@ PROPS.CloudDeck = function(t)                                -- overcast until "
 	if u >= 1 then return nil end
 	return CF(W(2600 * u, 120, 0))
 end
+PROPS.GiantShovel = function(t)                              -- his own shovel leaning by the door: the scale cue in 16.2
+	if t < BT(16, 2) then return nil end
+	return CF(O + DOOR + V3(-6.5, -2, 1.5)) * A(-8, 0, 10)
+end
 PROPS.DoorSign = function(t)                                 -- the giant's copy of the town sign: only from line 16
-	if t < E("door16", -0.1) then return nil end
-	return CF(O + DOOR + V3(0, 2, 0.6))
+	if t < BT(16, 2) then return nil end                       -- appears on the cut (his house is in 16.1's background)
+	return CF(O + DOOR + V3(0, 0, 0.6))
 end
 
 -- snow chunks on parabolas (world points)
@@ -353,14 +354,14 @@ end
 
 ---------------------------------------------------------------- light: grey snowy overcast; the sun breaks on line 15
 local function lk(t, f) f[1] = t; return f end
-local base = {br = 1.4, ex = -0.2, ar = 150, ag = 156, ab = 168, tr = 226, tg = 232, tb = 246, sat = -0.12, con = 0.12, cb = -0.03, ad = 0.3, dr = 186, dg = 190, db = 198, hz = 2.0, cl = 0.95}
+local base = {br = 1.4, ex = -0.7, ar = 150, ag = 156, ab = 168, tr = 226, tg = 232, tb = 246, sat = -0.12, con = 0.12, cb = -0.03, ad = 0.3, dr = 186, dg = 190, db = 198, hz = 2.0, cl = 0.95}
 local function mix(a, b) local r = {}; for k, v in pairs(a) do r[k] = v end; for k, v in pairs(b) do r[k] = v end; return r end
-local sun = mix(base, {br = 2.0, ex = -0.45, ar = 140, ag = 126, ab = 108, tr = 255, tg = 238, tb = 206, sat = 0.08, ad = 0.12, dr = 230, dg = 210, db = 180, hz = 0.3, cl = 0.35})
+local sun = mix(base, {br = 2.4, ex = -0.35, ar = 140, ag = 126, ab = 108, tr = 255, tg = 238, tb = 206, sat = 0.08, ad = 0.12, dr = 230, dg = 210, db = 180, hz = 0.3, cl = 0.35})
 local light = {lk(0, base), lk(E("sun15", -0.2), base), lk(E("sun15", 0.8), sun), lk(BT(16, 2), sun)}
 
 local story = {
 	actors = {Sam = sam, Dad = dad, Mom = mom, Grandpa = grandpa, Juno = juno, Leo = leo}, drift = drift, giant = giant, props = PROPS,
-	bursts = bursts, flights = flights, light = light, fill = 0.6,
+	bursts = bursts, flights = flights, light = light, fill = 0.9,
 	shakes = {{E("hat3"), 0.15, 0.3}, {E("landed6"), 0.15, 0.3}, {E("giant7"), 0.2, 0.4}, {E("scowled10"), 0.35, 0.5}, {E("drifts11", 0.2), 0.6, 0.6},
 		{E("bell11", 0.2), 0.3, 0.5}, {E("climbed13"), 0.2, 0.8}},
 }
@@ -400,7 +401,7 @@ local shots = {
 	[12] = {med("Sam", 10, 0, -0.4), med("Dad", 10, 0, -0.4)},              -- 12.1 "Put the shovels down!"; 12.2 Dad lowers his
 	[13] = {med("Sam", 10, 0, 0.0), med("Mom", 10, 0.6, -0.4)},             -- 13.1 still, the snow climbs past Leo's windows; 13.2 Mom still, the Drift only blinks
 	[14] = {med("Sam", 10, 0, UP), med("Sam", 10, 0, UP)},                   -- 14.1 the giant leans and yawns; 14.2 he goes inside
-	[15] = {med("Sam", 10, 0, 0.2), med("Mom", 10, 0.6, -0.2)},             -- 15.1 the sun on Sam's face; 15.2 on Mom's
+	[15] = {med("Sam", 10, 0, 0.2)},                                        -- 15.1 the sun breaks on Sam's face (one shot: the payoff stays on the hero)
 	[16] = {med("Sam", 10, 0, UP),                                           -- 16.1 Sam's smile drops, he looks up the hill
 		med("Sam", 10, 0, 1.4)},                                           -- 16.2 at the giant's door: NEVER STOP SHOVELING over his shoulder
 }
