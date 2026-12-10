@@ -63,8 +63,8 @@ PO.sit = {LeftHip = A(88), RightHip = A(88), LeftShoulder = A(10, 0, -16), Right
 PO.sitStretch = {LeftHip = A(88), RightHip = A(88), Waist = A(-14), Neck = A(-10), LeftShoulder = A(170, 0, -14), RightShoulder = A(170, 0, 14), LeftElbow = A(10), RightElbow = A(10)}
 PO.stretch = {Waist = A(-10), Neck = A(-12), LeftShoulder = A(170, 0, -14), RightShoulder = A(170, 0, 14), LeftElbow = A(10), RightElbow = A(10)}
 PO.rub = {Neck = A(6), LeftShoulder = A(140, 0, 26), LeftElbow = A(140), RightShoulder = A(8, 0, 8), RightElbow = A(10)}
-PO.hug = {Waist = A(24), Neck = A(-8), LeftShoulder = A(48, 0, 30), RightShoulder = A(48, 0, -30), LeftElbow = A(28), RightElbow = A(28)}   -- arms round a short boy, below his own face
-PO.hugB = {Neck = A(-14), LeftShoulder = A(70, 0, 28), RightShoulder = A(70, 0, -28), LeftElbow = A(60), RightElbow = A(60)}
+PO.hug = {Neck = A(-10), LeftShoulder = A(-5), RightShoulder = A(-5), LeftElbow = A(89), RightElbow = A(89)}   -- upper arms hang, forearms forward across the short boy's shoulders (clear of his head)
+PO.hugB = {Neck = A(-16), LeftShoulder = A(104), RightShoulder = A(104), LeftElbow = A(12), RightElbow = A(12)}   -- arms round his big brother's waist
 
 local function key(list, t, f) f[1] = t; list[#list + 1] = f end
 local function jump(list, t, f) list[#list + 1] = {t, _cut = true}; f[1] = t; list[#list + 1] = f end
@@ -219,7 +219,7 @@ local gp = crowd.Grandpa
 jump(gp, BT(15, 1), {x = HUG.X - 9, z = WALKZ + 1.5, h = 0, yaw = 80, pose = PO.run, mood = "shocked", walk = 1.0, cad = 1.4, heave = 0})
 key(gp, BT(15, 1) + 1.3, {x = HUG.X - 1.9, z = HUG.Z - 0.6, yaw = 70, walk = 1.0})
 key(gp, BT(15, 1) + 1.45, {walk = 0, pose = PO.stand, mood = "cry"})
-key(gp, BT(15, 2) + 0.1, {x = HUG.X - 1.7, z = HUG.Z - 0.5, yaw = 70, pose = PO.hug, mood = "cry"})
+key(gp, BT(15, 2) + 0.1, {x = HUG.X - 1.6, z = HUG.Z - 0.47, yaw = 74, pose = PO.hug, mood = "cry"})
 park(gp, BT(16, 1))
 for _, l in pairs(crowd) do stable(l) end
 
@@ -236,7 +236,7 @@ key(bro, BSTOP + 0.35, {pose = PO.scratch, mood = "worried"})
 key(bro, BT(4, 2) + 0.4, {pose = PO.lookUp, mood = "scared", yaw = 60})
 park(bro, E("took4", 0.0))
 -- 14: sits in the snow where his lamp lay, rubs his eyes; 15 stands for the hug
-jump(bro, BT(14, 2), {x = 49, z = 11.5, h = -1.15, yaw = 165, pose = PO.sit, mood = "yawn", walk = 0, cad = 1, heave = 0})
+jump(bro, BT(14, 2), {x = 49, z = 11.5, h = -1.15, yaw = -20, pose = PO.sit, mood = "yawn", walk = 0, cad = 1, heave = 0})
 key(bro, BT(14, 2) + 0.6, {pose = PO.sitStretch, mood = "yawn"})
 key(bro, BT(14, 2) + 1.4, {pose = PO.sit, mood = "blank"})
 jump(bro, BT(15, 1), {x = HUG.X, z = HUG.Z, h = 0, yaw = -110, pose = PO.rub, mood = "blank", walk = 0, cad = 1, heave = 0})
@@ -247,7 +247,7 @@ stable(bro)
 
 ---------------------------------------------------------------- the lamp people waking up (14)
 local wakers = {}
-local WAKE = {Otto = {54, 12, 160, 0.3}, Whip = {64, 12.2, 200, 0.0}, Grey = {59, 15.5, 175, 0.55}}
+local WAKE = {Otto = {54, 12, -30, 0.3}, Whip = {64, 12.2, 15, 0.0}, Grey = {59, 15.5, -10, 0.55}}
 for n, w in pairs(WAKE) do
 	local l = {}
 	park(l, 0)
@@ -456,7 +456,8 @@ local MORN = {ck = 8.2, br = 2.0, ex = -0.5, ar = 150, ag = 142, ab = 136, tr = 
 local function copy(t) local c = {}; for k, v in pairs(t) do c[k] = v end; return c end
 local light = {lk(0, copy(NIGHT))}
 local function cut(t, look) light[#light + 1] = lk(t - 0.001, copy(light[#light])); light[#light + 1] = lk(t, copy(look)) end
-cut(BT(4, 1), SEPIA); cut(BT(5, 1), NIGHT); cut(BT(14, 1), MORN); cut(BT(16, 1), NIGHT)
+local BLAZE = copy(NIGHT); BLAZE.ex = -1.05; BLAZE.br = 1.1   -- once the lamps blaze (8.3 on) the snow under them glares: measured luma 65-117, night wants 35-60
+cut(BT(4, 1), SEPIA); cut(BT(5, 1), NIGHT); cut(BT(8, 3), BLAZE); cut(BT(14, 1), MORN); cut(BT(16, 1), BLAZE)
 
 local story = {
 	actors = {Sam = sam, Mom = mom, Dad = crowd.Dad, Grandpa = crowd.Grandpa, Leo = crowd.Leo, Juno = crowd.Juno, Baby = baby, Bro = bro,
@@ -467,8 +468,15 @@ local story = {
 story.contactOK = function(a, b, t)
 	if a:sub(1, 4) == "Cap." and b:sub(1, 4) == "Bro." and b:find("Head") then return true end   -- on his head
 	if a == "Lamps.seg" and b:sub(1, 4) == "Sam." and b:find("Hand") and t >= BT(13, 2) and t < BT(14, 1) then return true end   -- the pat
-	local hug = t >= BT(15, 1) + 1.2 and t < BT(16, 1)                -- the hug: arms round each other, and the cap against his arms
-	if hug and ((a:sub(1, 8) == "Grandpa." and b:sub(1, 4) == "Bro.") or (a:sub(1, 4) == "Bro." and b:sub(1, 8) == "Grandpa.") or (a:sub(1, 4) == "Cap." and b:sub(1, 8) == "Grandpa.")) then return true end
+	if t >= BT(15, 2) - 0.5 and t < BT(16, 1) then                     -- the hug (arms blend in from just before the cut): only arms on torsos/arms, never heads, hair or the cap
+		local function arm(n) return n:find("Arm") or n:find("Hand") end
+		local function body(n) return n:find("Torso") or arm(n) end
+		for _, q in ipairs({{a, b}, {b, a}}) do
+			local x, y = q[1], q[2]
+			if x:sub(1, 4) == "Bro." and y:sub(1, 8) == "Grandpa." and arm(x) and body(y) then return true end
+			if x:sub(1, 8) == "Grandpa." and y:sub(1, 4) == "Bro." and (x:find("LowerArm") or x:find("Hand")) and body(y) then return true end
+		end
+	end
 	return false
 end
 story.setCheck = {"Cap"}
@@ -552,7 +560,7 @@ local shots = {
 	},
 	[11] = {
 		-- 11.1 TRUCK: Sam turns to the line and shouts
-		cam({{0, rt("Sam", 6.0, EYE + 0.3, 10.5), rt("Sam", -2, HEAD - 0.4, 0)}, {1, rt("Sam", 5.0, EYE + 0.3, 11.5), rt("Sam", -2, HEAD - 0.4, 0)}}),
+		cam({{0, at(W(52.4, EYE + 0.5, 0.5)), at(W(LINE.Sam, HEAD - 0.6, LINEZ - 2.0))}, {1, at(W(53.6, EYE + 0.5, 1.3)), at(W(LINE.Sam, HEAD - 0.6, LINEZ - 2.0))}}, true),   -- he steps out and yells down the line (yaw -100): from the house side, his face, the lamp rows glowing behind
 		-- 11.2 DOLLY with him: behind his shoulder as he walks out to the lamps whistling slow
 		cam({{0, rt("Sam", 3.6, EYE + 0.8, -8.5), rt("Sam", -1.0, HEAD + 0.4, 5)}, {1, rt("Sam", 3.6, EYE + 0.8, -8.5), rt("Sam", -1.0, HEAD + 0.4, 5)}}),
 	},
@@ -570,15 +578,15 @@ local shots = {
 	},
 	[14] = {
 		-- 14.1 TILT DOWN: morning; from an empty lamp pole down to people sitting up in the snow
-		cam({{0, at(W(58, 4.4, 3.0)), at(W(58, 9, 22))}, {1, at(W(58, 4.4, 3.0)), at(W(58, 2.4, 13))}}, true),
+		cam({{0, at(W(51, 6.0, 25.5)), at(W(46, 9, 0.6))}, {1, at(W(51, 6.0, 25.5)), at(W(57, 2.4, 13))}}, true),
 		-- 14.2 TRUCK: along the waking people (Bro in his cap among them); lamp 14 still has its head
-		cam({{0, at(W(45, EYE, 1.0)), at(W(51, 2.4, 12))}, {1, at(W(57, EYE, 1.0)), at(W(61, 2.4, 13))}}, true),
+		cam({{0, at(W(45, 5.6, 25.5)), at(W(51, 2.6, 12.5))}, {1, at(W(53, 5.6, 25.5)), at(W(59, 2.6, 13))}}, true),
 	},
 	[15] = {
 		-- 15.1 TRUCK: alongside Grandpa hurrying up the street to his little brother
-		cam({{0, at(W(HUG.X + 3, EYE, 0.5)), at(W(HUG.X - 8.5, HEAD - 0.4, WALKZ + 1.5))}, {1, at(W(HUG.X + 3, EYE, 0.5)), mid("Grandpa", "Bro", HEAD - 0.6)}}, true),   -- PAN: he runs at us, then to Bro
+		cam({{0, at(W(HUG.X + 4, EYE, 17)), at(W(HUG.X - 8.5, HEAD - 0.4, WALKZ + 1.5))}, {1, at(W(HUG.X + 4, EYE, 17)), mid("Grandpa", "Bro", HEAD - 0.6)}}, true),   -- PAN: he runs at us, then to Bro
 		-- 15.2 DOLLY IN: the hug
-		cam({{0, at(W(HUG.X + 5.5, EYE + 0.4, HUG.Z - 9)), at(W(HUG.X - 0.8, HEAD + 0.2, HUG.Z - 0.3))}, {1, at(W(HUG.X + 4.0, EYE + 0.3, HUG.Z - 7)), at(W(HUG.X - 0.8, HEAD + 0.2, HUG.Z - 0.3))}}, true),   -- over Bro's shoulder onto Grandpa's face
+		cam({{0, at(W(HUG.X + 5.0, EYE + 0.4, HUG.Z + 8)), at(W(HUG.X - 0.8, HEAD, HUG.Z - 0.3))}, {1, at(W(HUG.X + 3.6, EYE + 0.3, HUG.Z + 6)), at(W(HUG.X - 0.8, HEAD, HUG.Z - 0.3))}}, true),   -- over Bro's shoulder onto Grandpa's face
 	},
 	[16] = {
 		-- 16.1 DOLLY IN: night; one lamp still standing in our yard, its head turned to the window
