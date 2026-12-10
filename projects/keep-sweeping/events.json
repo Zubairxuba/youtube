@@ -1,0 +1,134 @@
+[
+ {
+  "id": "open",
+  "frame": 1,
+  "sound": "broomswish",
+  "gain": 1.0
+ },
+ {
+  "id": "teeth1",
+  "frame": 107,
+  "sound": "sting",
+  "gain": 1.0
+ },
+ {
+  "id": "yawn2",
+  "frame": 211,
+  "sound": "yawn",
+  "gain": 1.0
+ },
+ {
+  "id": "rose2",
+  "frame": 245,
+  "sound": "puff",
+  "gain": 1.0
+ },
+ {
+  "id": "swept3",
+  "frame": 296,
+  "sound": "swish",
+  "gain": 1.0
+ },
+ {
+  "id": "hissed3",
+  "frame": 346,
+  "sound": "hiss",
+  "gain": 1.0
+ },
+ {
+  "id": "swears5",
+  "frame": 511,
+  "sound": "tick",
+  "gain": 1.0
+ },
+ {
+  "id": "soft6",
+  "frame": 625,
+  "sound": "thump",
+  "gain": 1.0
+ },
+ {
+  "id": "breathed6",
+  "frame": 644,
+  "sound": "breath",
+  "gain": 1.0
+ },
+ {
+  "id": "stared7",
+  "frame": 739,
+  "sound": "sting",
+  "gain": 1.0
+ },
+ {
+  "id": "yelled8",
+  "frame": 823,
+  "sound": "shout",
+  "gain": 1.0
+ },
+ {
+  "id": "sank9",
+  "frame": 923,
+  "sound": "sink",
+  "gain": 1.0
+ },
+ {
+  "id": "rose10",
+  "frame": 962,
+  "sound": "creak",
+  "gain": 1.0
+ },
+ {
+  "id": "dropped10",
+  "frame": 1008,
+  "sound": "splash",
+  "gain": 1.0
+ },
+ {
+  "id": "screamed11",
+  "frame": 1075,
+  "sound": "shout",
+  "gain": 1.0
+ },
+ {
+  "id": "pried12",
+  "frame": 1163,
+  "sound": "tug",
+  "gain": 1.0
+ },
+ {
+  "id": "threw12",
+  "frame": 1191,
+  "sound": "glass",
+  "gain": 1.0
+ },
+ {
+  "id": "sneezed13",
+  "frame": 1255,
+  "sound": "sneeze",
+  "gain": 1.0
+ },
+ {
+  "id": "curled13",
+  "frame": 1279,
+  "sound": "calm",
+  "gain": 1.0
+ },
+ {
+  "id": "carrot14",
+  "frame": 1347,
+  "sound": "crunch",
+  "gain": 1.0
+ },
+ {
+  "id": "wrote14",
+  "frame": 1405,
+  "sound": "chime",
+  "gain": 1.0
+ },
+ {
+  "id": "end_swell",
+  "frame": 1424,
+  "sound": "swell",
+  "gain": 1.0
+ }
+]
