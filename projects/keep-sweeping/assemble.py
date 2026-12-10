@@ -1,4 +1,4 @@
-"""Sound + final video for "Keep Pulling". Run with studio/venv/bin/python.
+"""Sound + final video for "Keep Sweeping". Run with studio/venv/bin/python.
 
   assemble.py audio   # exact owned files (Sonniss GDC, Kenney CC0) + polished voice -> final/full_audio.wav
   assemble.py video   # final/take1.mp4 (screen recording, one white sync flash 0.5 s before t=0) -> full_video.mp4
@@ -40,27 +40,25 @@ def cues():
     c = []
     def one(name, at, secs, peak, extra="", skip=0.0): c.append((name, at, secs, peak, extra, skip, False))
     LO = "lowpass=f=1500,"
-    one("creak_1.3", E["open"], 1.3, -19)
-    one("boom_3", E["swallows1"], 1.6, -22, "lowpass=f=400,")
-    one("tick_1.5", E["scratch2"], 0.8, -24)
-    one("boom_3", E["rolled2"], 1.6, -17, "lowpass=f=400,"); one("lib_whoosh_0.7", E["rolled2"] + 0.1, 0.7, -21, LO)
-    one("fthud_0.6", E["dug3"], 0.6, -14)
-    one("creak_1.3", E["dragged3"], 1.3, -21)
-    one("carve_0.8", E["sharpens5"], 0.8, -21)
-    one("crackle_88.5", E["melting6"], 1.5, -26, "", 10.0)
-    one("draft_2.2", E["smoke6"], 1.8, -27)
-    one("stinger_1.5", E["grinning7"], 1.4, -20)
-    one("fthud_0.6", E["hauled9"], 0.6, -16); one("lib_whoosh_0.7", E["looped9"], 0.7, -20, LO)
-    one("boom_3", E["opened10"], 2.2, -12, "lowpass=f=250,"); one("buzz_1.4", E["opened10"] + 0.1, 1.2, -24)
-    one("crackle_88.5", E["caught11"], 2.5, -22, "", 30.0)
-    one("gust_3", E["bed12"], 2.5, -28)
-    one("stinger_1.5", E["screamed13"], 1.4, -18); one("tick_1.5", E["cut13"], 0.8, -22)
-    one("lib_whoosh_0.7", E["grabbed14"], 0.7, -20, LO)
-    one("crunch_0.28", E["swung14"], 0.28, -9); one("fthud_0.6", E["swung14"], 0.6, -12)
-    one("boom_3", E["dropped15"], 2.6, -12, "lowpass=f=400,"); one("drop_3", E["dropped15"], 2.4, -17)
-    one("chime_3", E["cool15"], 2.4, -16)
-    one("glass_1.2", E["lights16"], 1.2, -22); one("bell_1.6", E["lights16"] + 0.05, 1.5, -22)
-    one("pop_0.2", E["told16"], 0.2, -13)
+    one("lib_whoosh_0.7", E["open"], 0.7, -17, LO)
+    one("stinger_1.5", E["teeth1"], 1.4, -20)
+    one("draft_2.2", E["yawn2"], 1.8, -27)
+    one("pop_0.2", E["rose2"], 0.2, -14); one("fthud_0.6", E["rose2"] + 0.05, 0.6, -19)
+    one("lib_whoosh_0.7", E["swept3"], 0.7, -15, LO); one("fthud_0.6", E["swept3"] + 0.1, 0.6, -15)
+    one("buzz_1.4", E["hissed3"], 1.2, -21)
+    one("tick_1.5", E["swears5"], 0.8, -24)
+    one("fthud_0.6", E["soft6"], 0.6, -16); one("draft_2.2", E["breathed6"], 1.8, -25)
+    one("stinger_1.5", E["stared7"], 1.4, -19); one("boom_3", E["stared7"], 1.6, -22, "lowpass=f=400,")
+    one("lib_whoosh_0.7", E["yelled8"], 0.7, -22, LO)
+    one("boom_3", E["sank9"], 1.6, -18, "lowpass=f=400,")
+    one("creak_1.3", E["rose10"], 1.3, -16); one("boom_3", E["rose10"] + 0.1, 1.6, -19, "lowpass=f=300,")
+    one("glass_1.2", E["dropped10"], 1.2, -13); one("drop_3", E["dropped10"] + 0.05, 2.4, -17)
+    one("stinger_1.5", E["screamed11"], 1.4, -20)
+    one("tick_1.5", E["pried12"], 0.8, -21); one("lib_whoosh_0.7", E["threw12"], 0.7, -17, LO)
+    one("pop_0.2", E["sneezed13"], 0.2, -13); one("draft_2.2", E["sneezed13"], 1.2, -24)
+    one("chime_3", E["curled13"], 2.4, -19)
+    one("crunch_0.28", E["carrot14"], 0.28, -10)
+    one("bell_1.6", E["wrote14"], 1.5, -21)
     one("endswell_1.6", E["end_swell"], min(1.6, END - E["end_swell"]), -20)
     return c
 
